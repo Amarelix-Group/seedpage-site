@@ -3,23 +3,48 @@
   "content": [
     {
       "name": "columns",
+      "id": "a197c1ca4e53",
       "rows": [
         [
-          {
-            "title": "SeedPage",
-            "text": "O planejador para equipes pequenas."
-          },
-          {
-            "title": "Produto",
-            "text": "Recursos · Preços · Guia"
-          },
-          {
-            "title": "Fale conosco",
-            "text": "ola@example.com"
-          }
+          [
+            {
+              "text": "SeedPage",
+              "bold": true
+            },
+            {
+              "text": "Sites sem servidor."
+            }
+          ],
+          [
+            {
+              "text": "Produto",
+              "bold": true
+            },
+            {
+              "text": "Recursos",
+              "href": "/pt-br/features/"
+            },
+            {
+              "text": "Primeiros passos",
+              "href": "/pt-br/guide/"
+            },
+            {
+              "text": "Código aberto",
+              "href": "/pt-br/open-source/"
+            }
+          ],
+          [
+            {
+              "text": "Código",
+              "bold": true
+            },
+            {
+              "text": "Este site no GitHub",
+              "href": "https://github.com/concriz-group/seedpage-site"
+            }
+          ]
         ]
-      ],
-      "id": "a197c1ca4e53"
+      ]
     },
     {
       "p": "© SeedPage. Escreva aqui o seu rodapé.",
