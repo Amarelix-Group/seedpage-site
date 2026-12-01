@@ -15,8 +15,28 @@
       "id": "26f3dc6e55ff",
       "rows": [
         [
-          "What we offer: small groups and local guides.",
-          "Where we go: mountains, forests and coasts."
+          [
+            {
+              "text": "This site is its own example",
+              "bold": true
+            },
+            {
+              "text": "This website is a SeedPage site kept in a public GitHub repository. Every page here is a file in it, written in SeedPage's editor."
+            },
+            {
+              "text": "See this site's source",
+              "href": "https://github.com/concriz-group/seedpage-site"
+            }
+          ],
+          [
+            {
+              "text": "SeedPage's own code",
+              "bold": true
+            },
+            {
+              "text": "SeedPage's code opens to everyone at launch. Until then it is reviewed in private, so that what opens is ready to be read, used and changed."
+            }
+          ]
         ]
       ]
     },
