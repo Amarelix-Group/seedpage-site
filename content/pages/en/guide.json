@@ -97,8 +97,11 @@
       "id": "91cf2a3a3059",
       "rows": [
         [
-          "What we offer: small groups and local guides.",
-          "Where we go: mountains, forests and coasts."
+          [
+            {
+              "text": "In SeedPage's folder, run npm install once, then npm start. SeedPage opens the list of sites in your browser."
+            }
+          ]
         ]
       ]
     },
