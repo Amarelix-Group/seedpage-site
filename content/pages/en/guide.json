@@ -19,6 +19,18 @@
       "id": "toc"
     },
     {
+      "name": "title",
+      "variants": [
+        "2"
+      ],
+      "id": "e7d4a7d37735",
+      "rows": [
+        [
+          "Our adventures"
+        ]
+      ]
+    },
+    {
       "p": "Press New project, give it a name and choose who can see it. A project can be a launch, a client or a team's week."
     },
     {
