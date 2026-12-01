@@ -155,8 +155,11 @@
       "id": "0b08ea141504",
       "rows": [
         [
-          "What we offer: small groups and local guides.",
-          "Where we go: mountains, forests and coasts."
+          [
+            {
+              "text": "Open the site and pick a page. Click a component to change its words and images, drag new ones from the side panel, and see the page as it will look. Every change is saved where the site lives."
+            }
+          ]
         ]
       ]
     },
