@@ -9,7 +9,7 @@
       "O que há de novo no SeedPage: versões, melhorias e histórias de equipes."
     ],
     [
-      "hideInNavigation",
+      "hideinnavigation",
       "true"
     ],
     [
@@ -19,6 +19,10 @@
     [
       "doc_id",
       "content/pages/pt-br/news/index.json"
+    ],
+    [
+      "hide_in_navigation",
+      "yes"
     ]
   ]
 }
