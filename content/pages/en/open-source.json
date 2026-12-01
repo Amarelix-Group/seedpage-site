@@ -41,6 +41,19 @@
       ]
     },
     {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "id": "8c8a39649cf3",
+      "rows": [
+        [
+          "Our adventures"
+        ]
+      ]
+    },
+    {
       "name": "/main",
       "id": "0414927b925b",
       "rows": []
