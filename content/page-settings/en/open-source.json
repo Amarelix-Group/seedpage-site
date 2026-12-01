@@ -11,6 +11,14 @@
     [
       "template",
       "page"
+    ],
+    [
+      "title",
+      "Open source"
+    ],
+    [
+      "description",
+      "This site is a public SeedPage site, and SeedPage's own code opens at launch."
     ]
   ],
   "layout": [
