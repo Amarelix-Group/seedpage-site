@@ -268,12 +268,16 @@
         "2",
         "section"
       ],
+      "id": "83b69789ad06",
       "rows": [
         [
-          "Questions"
+          [
+            {
+              "text": "Preguntas"
+            }
+          ]
         ]
-      ],
-      "id": "83b69789ad06"
+      ]
     },
     {
       "name": "accordion",
