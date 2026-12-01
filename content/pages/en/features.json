@@ -14,6 +14,16 @@
       "p": "Everything a website needs, and nothing a server needs."
     },
     {
+      "name": "image",
+      "id": "c799e0b35f85",
+      "rows": [
+        [
+          "",
+          "Morning on the lake"
+        ]
+      ]
+    },
+    {
       "name": "columns",
       "variants": [
         "showcase"
