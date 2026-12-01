@@ -184,8 +184,11 @@
       "id": "d4560df72cdb",
       "rows": [
         [
-          "What we offer: small groups and local guides.",
-          "Where we go: mountains, forests and coasts."
+          [
+            {
+              "text": "Press Publish and choose GitHub Pages or Cloudflare Pages. The first time, SeedPage asks you to sign in to GitHub or to paste a Cloudflare token, with the steps on screen. When it is done, the live address appears."
+            }
+          ]
         ]
       ]
     },
