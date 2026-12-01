@@ -39,8 +39,11 @@
       "id": "d7fd30bfb917",
       "rows": [
         [
-          "What we offer: small groups and local guides.",
-          "Where we go: mountains, forests and coasts."
+          [
+            {
+              "text": "A computer with macOS, Windows or Linux and Node.js 22 or newer. A GitHub or Google account only if the site should live there."
+            }
+          ]
         ]
       ]
     },
