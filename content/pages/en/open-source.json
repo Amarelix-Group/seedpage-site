@@ -65,36 +65,40 @@
       "id": "dd855d7c26b8",
       "rows": [
         [
-          "",
+          [],
           [
             {
-              "text": "Climbing",
+              "text": "Try a starter",
               "bold": true
             },
             {
-              "text": "Routes for every level."
+              "text": "Make a site from one of the starters and tell us what got in your way."
             }
-          ],
-          {
-            "text": "See trips",
-            "href": "https://example.com/climbing/"
-          }
+          ]
         ],
         [
-          "",
+          [],
           [
             {
-              "text": "Cycling",
+              "text": "Translate SeedPage",
               "bold": true
             },
             {
-              "text": "Forest and coast."
+              "text": "The whole interface is in plain text files, one per language. Add yours."
             }
-          ],
-          {
-            "text": "See trips",
-            "href": "https://example.com/cycling/"
-          }
+          ]
+        ],
+        [
+          [],
+          [
+            {
+              "text": "Build a component",
+              "bold": true
+            },
+            {
+              "text": "A component is a small module and its markup. Make one your site needs and share it."
+            }
+          ]
         ]
       ]
     },
