@@ -8,14 +8,11 @@
     },
     {
       "name": "nav",
-      "variants": [
-        "last-button"
-      ],
       "id": "d48b75cd2ee0",
       "rows": [
         [
           "order",
-          "manual"
+          "title"
         ],
         [
           "items",
