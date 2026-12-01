@@ -11,6 +11,7 @@
       "variants": [
         "last-button"
       ],
+      "id": "d48b75cd2ee0",
       "rows": [
         [
           "order",
@@ -18,33 +19,25 @@
         ],
         [
           "items",
-          {
-            "list": [
-              {
-                "link": "Features",
-                "page": "en/features"
-              },
-              {
-                "link": "Pricing",
-                "page": "en/pricing"
-              },
-              {
-                "link": "Guide",
-                "page": "en/guide"
-              },
-              {
-                "link": "News",
-                "page": "en/news/index"
-              },
-              {
-                "link": "Start free",
-                "page": "en/pricing"
-              }
-            ]
-          }
+          [
+            {
+              "text": "Features",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Ffeatures.json"
+            },
+            {
+              "text": "Open source",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fpricing.json"
+            },
+            {
+              "text": "Get started",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fguide.json"
+            }
+          ]
         ]
-      ],
-      "id": "d48b75cd2ee0"
+      ]
     },
     {
       "name": "language-switcher",
