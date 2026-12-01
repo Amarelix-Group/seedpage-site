@@ -17,24 +17,24 @@
         [
           [
             {
-              "text": "This site is its own example",
+              "text": "Este sitio es su propio ejemplo",
               "bold": true
             },
             {
-              "text": "This website is a SeedPage site kept in a public GitHub repository. Every page here is a file in it, written in SeedPage's editor."
+              "text": "Este sitio web es un sitio SeedPage guardado en un repositorio público de GitHub. Cada página que lees aquí es un archivo en él, escrito en el editor de SeedPage."
             },
             {
-              "text": "See this site's source",
+              "text": "Ver el código de este sitio",
               "href": "https://github.com/concriz-group/seedpage-site"
             }
           ],
           [
             {
-              "text": "SeedPage's own code",
+              "text": "El código de SeedPage",
               "bold": true
             },
             {
-              "text": "SeedPage's code opens to everyone at launch. Until then it is reviewed in private, so that what opens is ready to be read, used and changed."
+              "text": "El código de SeedPage se abre a todos en el lanzamiento. Hasta entonces se revisa en privado, para que lo que se abra esté listo para leerse, usarse y cambiarse."
             }
           ]
         ]
