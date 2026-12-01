@@ -94,7 +94,7 @@
         [
           [
             {
-              "text": "In SeedPage's folder, run npm install once, then npm start. SeedPage opens the list of sites in your browser."
+              "text": "En la carpeta de SeedPage, ejecuta npm install una vez y luego npm start. SeedPage abre la lista de sitios en tu navegador."
             }
           ]
         ]
