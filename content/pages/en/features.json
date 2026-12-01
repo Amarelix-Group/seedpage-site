@@ -100,7 +100,7 @@
               "bold": true
             },
             {
-              "text": "Heroes, cards, columns, tables, forms of questions, galleries and more, each with its own fields and variations."
+              "text": "Heroes, cards, columns, tables, galleries, questions and answers and more, each with its own fields and variations."
             }
           ]
         ],
@@ -132,11 +132,11 @@
           [],
           [
             {
-              "text": "Data in spreadsheets",
+              "text": "Data tables",
               "bold": true
             },
             {
-              "text": "Prices, menus and schedules come from a spreadsheet, so a change there reaches every page that shows it."
+              "text": "Prices, menus and schedules come from one table, so a change there reaches every page that shows it."
             }
           ]
         ],
