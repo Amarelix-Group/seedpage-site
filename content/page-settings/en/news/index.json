@@ -9,7 +9,7 @@
       "What is new in SeedPage: releases, improvements and stories from teams."
     ],
     [
-      "hideInNavigation",
+      "hideinnavigation",
       "true"
     ],
     [
@@ -19,6 +19,10 @@
     [
       "doc_id",
       "content/pages/en/news/index.json"
+    ],
+    [
+      "hide_in_navigation",
+      "yes"
     ]
   ]
 }
