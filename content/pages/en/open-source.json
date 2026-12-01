@@ -49,7 +49,11 @@
       "id": "8c8a39649cf3",
       "rows": [
         [
-          "Our adventures"
+          [
+            {
+              "text": "Ways to help"
+            }
+          ]
         ]
       ]
     },
