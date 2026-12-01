@@ -112,12 +112,16 @@
         "2",
         "section"
       ],
+      "id": "151e28571bed",
       "rows": [
         [
-          "Tudo de que a sua equipe precisa para entregar"
+          [
+            {
+              "text": "Páginas onde você já trabalha, um site que não quebra"
+            }
+          ]
         ]
-      ],
-      "id": "151e28571bed"
+      ]
     },
     {
       "name": "cards",
