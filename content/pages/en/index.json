@@ -112,12 +112,16 @@
         "2",
         "section"
       ],
+      "id": "5f374406de25",
       "rows": [
         [
-          "Everything your team needs to ship"
+          [
+            {
+              "text": "Pages where you already work, a site that cannot break"
+            }
+          ]
         ]
-      ],
-      "id": "5f374406de25"
+      ]
     },
     {
       "name": "cards",
