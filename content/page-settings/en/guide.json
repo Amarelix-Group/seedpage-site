@@ -6,7 +6,15 @@
     ],
     [
       "description",
-      "Your first project in SeedPage, step by step: invite the team, add tasks, plan the dates."
+      "From nothing to a site online with SeedPage, step by step."
+    ],
+    [
+      "title",
+      "Get started"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/guide.json"
     ]
   ]
 }
