@@ -209,30 +209,6 @@
       "variants": [
         "showcase"
       ],
-      "id": "87bf9df71e7b",
-      "rows": [
-        [
-          {
-            "text": "calendar.png",
-            "href": "cms-ref:content%2Fassets%2Fcalendar.png"
-          },
-          [
-            {
-              "text": "Edit the page you see",
-              "bold": true
-            },
-            {
-              "text": "Open a page, change a sentence, swap a photo, add a component. SeedPage saves to your Drive or your repository as you go."
-            }
-          ]
-        ]
-      ]
-    },
-    {
-      "name": "columns",
-      "variants": [
-        "showcase"
-      ],
       "id": "186272036262",
       "rows": [
         [
