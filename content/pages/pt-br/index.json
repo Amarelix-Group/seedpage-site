@@ -281,25 +281,69 @@
     },
     {
       "name": "accordion",
+      "id": "faq",
       "rows": [
         [
-          "Como mudo este site? (para quem cuida do site)",
-          "Este site é um exemplo de página de produto feita com o SeedPage. Troque os textos de cada página, substitua as telas nas imagens e coloque seus preços na planilha de planos. Depois apague esta pergunta."
+          [
+            {
+              "text": "O SeedPage é gratuito?"
+            }
+          ],
+          [
+            {
+              "text": "Sim. O SeedPage roda no seu computador e publica em serviços gratuitos. Você só paga por um domínio, se quiser um."
+            }
+          ]
         ],
         [
-          "Existe plano grátis?",
-          "Sim. Até três pessoas e três projetos, grátis pelo tempo que quiser."
+          [
+            {
+              "text": "Preciso saber programar?"
+            }
+          ],
+          [
+            {
+              "text": "Não. Escolha um starter, escreva no navegador e publique. Quem programa pode criar componentes e temas próprios."
+            }
+          ]
         ],
         [
-          "Posso importar de outra ferramenta?",
-          "Sim. Traga suas tarefas de uma planilha ou de outro planejador em poucos cliques."
+          [
+            {
+              "text": "Por que um site feito de arquivos é mais seguro?"
+            }
+          ],
+          [
+            {
+              "text": "O site público não tem programa de servidor, banco de dados nem login de administrador, então não há nada nele para invadir ou manter atualizado. Os visitantes recebem arquivos e mais nada."
+            }
+          ]
         ],
         [
-          "Onde ficam os meus dados?",
-          "Em data centers na União Europeia, criptografados, com backup todos os dias."
+          [
+            {
+              "text": "Onde ficam as minhas páginas?"
+            }
+          ],
+          [
+            {
+              "text": "Numa pasta do seu Google Drive ou num repositório do seu GitHub. O SeedPage não guarda cópia em servidores próprios."
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Posso usar meu próprio domínio?"
+            }
+          ],
+          [
+            {
+              "text": "Sim. O GitHub Pages e o Cloudflare Pages servem o site no seu domínio, configurado no próprio serviço."
+            }
+          ]
         ]
-      ],
-      "id": "faq"
+      ]
     },
     {
       "name": "container",
