@@ -77,26 +77,26 @@
       "rows": [
         [
           "image",
-          ""
-        ],
-        [
-          "pretitle",
-          "Magazine"
+          {
+            "text": "seedpage-publish.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-publish.png"
+          }
         ],
         [
           "title",
-          "Surfing the cold north"
+          [
+            {
+              "text": "Publish where you choose"
+            }
+          ]
         ],
         [
           "text",
-          "Wetsuits, waves and northern light."
-        ],
-        [
-          "link",
-          {
-            "text": "Read more",
-            "href": "https://example.com/magazine/"
-          }
+          [
+            {
+              "text": "GitHub Pages or Cloudflare Pages, both free. One press builds the site and sends only what changed, then shows the live address."
+            }
+          ]
         ]
       ]
     },
