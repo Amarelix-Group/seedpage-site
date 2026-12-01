@@ -86,7 +86,7 @@
           "title",
           [
             {
-              "text": "Publish where you choose"
+              "text": "Publique onde quiser"
             }
           ]
         ],
@@ -94,7 +94,7 @@
           "text",
           [
             {
-              "text": "GitHub Pages or Cloudflare Pages, both free. One press builds the site and sends only what changed, then shows the live address."
+              "text": "GitHub Pages ou Cloudflare Pages, os dois gratuitos. Um clique monta o site e envia só o que mudou, e depois mostra o endereço no ar."
             }
           ]
         ]
