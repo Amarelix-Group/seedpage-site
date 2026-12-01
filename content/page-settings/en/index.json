@@ -6,7 +6,15 @@
     ],
     [
       "description",
-      "SeedPage: the planner for small teams. Tasks, dates and files in one calm place."
+      "SeedPage makes websites that are only files: nothing to hack, nothing to patch, no hosting bill. Edit in your browser, publish to GitHub Pages or Cloudflare Pages."
+    ],
+    [
+      "title",
+      "Websites without a server"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/index.json"
     ]
   ],
   "layout": [
