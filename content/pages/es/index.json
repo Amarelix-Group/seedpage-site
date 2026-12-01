@@ -25,16 +25,16 @@
           },
           [
             {
-              "text": "The safest server is the one you don't have.",
+              "text": "El servidor más seguro es el que no tienes.",
               "style": "HEADING_1"
             },
             {
-              "text": "SeedPage makes websites that are only files: no server to break into, no plugins to patch, no hosting bill. Write your pages in your browser, keep them in your Google Drive or your GitHub, and SeedPage publishes them to the edge."
+              "text": "SeedPage hace sitios web que son solo archivos: ningún servidor que atacar, ningún plugin que actualizar, ninguna factura de alojamiento. Escribe tus páginas en el navegador, guárdalas en tu Google Drive o en tu GitHub, y SeedPage las publica en el borde."
             }
           ],
           {
-            "text": "Get started",
-            "href": "/en/guide/"
+            "text": "Empezar",
+            "href": "/es/guide/"
           }
         ]
       ]
