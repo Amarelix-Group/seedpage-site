@@ -28,7 +28,7 @@
           "title",
           [
             {
-              "text": "Edit the page you see"
+              "text": "Edita la página que ves"
             }
           ]
         ],
@@ -36,7 +36,7 @@
           "text",
           [
             {
-              "text": "Open a page and change it where it shows: a sentence, a photo, a whole component. Drag components into place, and the layout decides their width on every screen."
+              "text": "Abre una página y cámbiala donde se muestra: una frase, una foto, un componente entero. Arrastra componentes a su sitio, y el diseño decide su ancho en cada pantalla."
             }
           ]
         ]
