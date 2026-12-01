@@ -47,30 +47,6 @@
       "variants": [
         "showcase"
       ],
-      "id": "96e61610068a",
-      "rows": [
-        [
-          {
-            "text": "calendar.png",
-            "href": "cms-ref:content%2Fassets%2Fcalendar.png"
-          },
-          [
-            {
-              "text": "Edit the page you see",
-              "bold": true
-            },
-            {
-              "text": "Open a page and change it where it shows: a sentence, a photo, a whole component. Drag components into place, and the layout decides their width on every screen."
-            }
-          ]
-        ]
-      ]
-    },
-    {
-      "name": "columns",
-      "variants": [
-        "showcase"
-      ],
       "id": "37eece9e35a2",
       "rows": [
         [
