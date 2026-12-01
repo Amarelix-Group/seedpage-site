@@ -1,0 +1,22 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/open-source.json"
+    ],
+    [
+      "template",
+      "page"
+    ]
+  ],
+  "layout": [
+    [
+      "component_type",
+      "component_id"
+    ]
+  ]
+}
