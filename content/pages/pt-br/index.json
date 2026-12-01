@@ -49,21 +49,45 @@
       "variants": [
         "stats"
       ],
+      "id": "f21b7dd24911",
       "rows": [
         [
-          "equipes planejam com o SeedPage",
-          "12.000+"
+          [
+            {
+              "text": "no Lighthouse em todas as categorias, conferido a cada build"
+            }
+          ],
+          [
+            {
+              "text": "100"
+            }
+          ]
         ],
         [
-          "tarefas concluídas por semana",
-          "1,4 mi"
+          [
+            {
+              "text": "servidores para atualizar, bancos de dados para vazar ou logins para invadir"
+            }
+          ],
+          [
+            {
+              "text": "0"
+            }
+          ]
         ],
         [
-          "nota média dos usuários",
-          "4,8"
+          [
+            {
+              "text": "por mês de hospedagem, no GitHub Pages ou no Cloudflare Pages"
+            }
+          ],
+          [
+            {
+              "text": "R$ 0"
+            }
+          ]
         ]
-      ],
-      "id": "f21b7dd24911"
+      ]
     },
     {
       "name": "title",
