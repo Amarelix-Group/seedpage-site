@@ -7,7 +7,8 @@
       "id": "2d21fc3c9237"
     },
     {
-      "h1": "Get started"
+      "h1": "Get started",
+      "id": "30dba119f74f"
     },
     {
       "p": "Your first project in ten minutes. Follow these steps, then make it your own."
@@ -18,7 +19,8 @@
       "id": "toc"
     },
     {
-      "h2": "Create a project"
+      "h2": "Create a project",
+      "id": "d8e597882685"
     },
     {
       "p": "Press New project, give it a name and choose who can see it. A project can be a launch, a client or a team's week."
