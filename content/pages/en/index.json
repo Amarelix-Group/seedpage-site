@@ -49,21 +49,45 @@
       "variants": [
         "stats"
       ],
+      "id": "7fda582f8fe3",
       "rows": [
         [
-          "teams plan with SeedPage",
-          "12,000+"
+          [
+            {
+              "text": "on Lighthouse in every category, checked on every build"
+            }
+          ],
+          [
+            {
+              "text": "100"
+            }
+          ]
         ],
         [
-          "tasks finished every week",
-          "1.4 M"
+          [
+            {
+              "text": "servers to patch, databases to leak or logins to break into"
+            }
+          ],
+          [
+            {
+              "text": "0"
+            }
+          ]
         ],
         [
-          "average rating from users",
-          "4.8"
+          [
+            {
+              "text": "a month to host, on GitHub Pages or Cloudflare Pages"
+            }
+          ],
+          [
+            {
+              "text": "$0"
+            }
+          ]
         ]
-      ],
-      "id": "7fda582f8fe3"
+      ]
     },
     {
       "name": "title",
