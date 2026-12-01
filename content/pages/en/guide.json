@@ -55,7 +55,11 @@
       "id": "2e2273e561f5",
       "rows": [
         [
-          "Our adventures"
+          [
+            {
+              "text": "Get SeedPage"
+            }
+          ]
         ]
       ]
     },
