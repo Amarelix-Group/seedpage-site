@@ -16,24 +16,28 @@
       "variants": [
         "product"
       ],
+      "id": "d112d2ae8709",
       "rows": [
         [
           {
-            "image": "board.png",
-            "alt": "O quadro do SeedPage com tarefas em quatro colunas"
+            "text": "seedpage-editor.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
           },
+          [
+            {
+              "text": "O servidor mais seguro é o que você não tem.",
+              "style": "HEADING_1"
+            },
+            {
+              "text": "O SeedPage faz sites que são só arquivos: nenhum servidor para invadir, nenhum plugin para atualizar, nenhuma conta de hospedagem. Escreva as páginas no navegador, guarde no seu Google Drive ou no seu GitHub, e o SeedPage publica na borda."
+            }
+          ],
           {
-            "title": "Planeje o trabalho. Sem caos.",
-            "level": 1,
-            "text": "O SeedPage reúne tarefas, datas e arquivos da sua equipe num só lugar tranquilo, para todo mundo saber o que fazer em seguida."
-          },
-          {
-            "link": "Comece grátis",
-            "page": "pt-br/pricing"
+            "text": "Começar",
+            "href": "/pt-br/guide/"
           }
         ]
-      ],
-      "id": "d112d2ae8709"
+      ]
     },
     {
       "name": "/container",
