@@ -5,6 +5,16 @@
       "name": "site-logo",
       "id": "bf0f2c608283",
       "rows": []
+    },
+    {
+      "name": "nav",
+      "id": "d2ef331ca15f",
+      "rows": [
+        [
+          "depth",
+          "1"
+        ]
+      ]
     }
   ]
 }
