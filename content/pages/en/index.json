@@ -257,25 +257,69 @@
     },
     {
       "name": "accordion",
+      "id": "faq",
       "rows": [
         [
-          "How do I change this site? (for the site owner)",
-          "This site is an example of a product page made with SeedPage. Change the words in each page, replace the screens in the images, and set your prices in the plans spreadsheet. Then delete this question."
+          [
+            {
+              "text": "Is SeedPage free?"
+            }
+          ],
+          [
+            {
+              "text": "Yes. SeedPage runs on your computer and publishes to hosts that are free. You pay only for a domain, if you want one."
+            }
+          ]
         ],
         [
-          "Is there a free plan?",
-          "Yes. Up to three people and three projects, free for as long as you like."
+          [
+            {
+              "text": "Do I need to know how to code?"
+            }
+          ],
+          [
+            {
+              "text": "No. Pick a starter, write in your browser or in Google Docs, and press Publish. People who code can add their own components and themes."
+            }
+          ]
         ],
         [
-          "Can I import from another tool?",
-          "Yes. Bring your tasks from a spreadsheet or another planner in a few clicks."
+          [
+            {
+              "text": "Why is a site made of files safer?"
+            }
+          ],
+          [
+            {
+              "text": "The public site has no server program, no database and no admin login, so there is nothing on it to break into or to keep patched. Visitors receive files and nothing else."
+            }
+          ]
         ],
         [
-          "Where is my data kept?",
-          "In data centres in the European Union, encrypted, with a backup every day."
+          [
+            {
+              "text": "Where do my pages live?"
+            }
+          ],
+          [
+            {
+              "text": "In your own Google Drive or your own Git repository. SeedPage keeps no copy on servers of its own."
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Can I use my own domain?"
+            }
+          ],
+          [
+            {
+              "text": "Yes. GitHub Pages and Cloudflare Pages both serve a site on your own domain, set in the host's settings."
+            }
+          ]
         ]
-      ],
-      "id": "faq"
+      ]
     },
     {
       "name": "container",
