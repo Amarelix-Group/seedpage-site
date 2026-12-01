@@ -58,6 +58,47 @@
       ]
     },
     {
+      "name": "cards",
+      "variants": [
+        "features"
+      ],
+      "id": "dd855d7c26b8",
+      "rows": [
+        [
+          "",
+          [
+            {
+              "text": "Climbing",
+              "bold": true
+            },
+            {
+              "text": "Routes for every level."
+            }
+          ],
+          {
+            "text": "See trips",
+            "href": "https://example.com/climbing/"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "Cycling",
+              "bold": true
+            },
+            {
+              "text": "Forest and coast."
+            }
+          ],
+          {
+            "text": "See trips",
+            "href": "https://example.com/cycling/"
+          }
+        ]
+      ]
+    },
+    {
       "name": "/main",
       "id": "0414927b925b",
       "rows": []
