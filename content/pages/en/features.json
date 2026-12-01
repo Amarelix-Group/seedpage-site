@@ -66,19 +66,24 @@
       "variants": [
         "showcase"
       ],
+      "id": "eb1bde622a6a",
       "rows": [
         [
           {
-            "image": "phone.png",
-            "alt": "SeedPage on a phone showing today's tasks"
+            "text": "phone.png",
+            "href": "cms-ref:content%2Fassets%2Fphone.png"
           },
-          {
-            "title": "Your day in your pocket",
-            "text": "The app opens on what matters today. Tick a task and the board updates for everyone."
-          }
+          [
+            {
+              "text": "Publish where you choose",
+              "bold": true
+            },
+            {
+              "text": "GitHub Pages or Cloudflare Pages, both free. One press builds the site and sends only what changed, then shows the live address."
+            }
+          ]
         ]
-      ],
-      "id": "eb1bde622a6a"
+      ]
     },
     {
       "name": "cards",
