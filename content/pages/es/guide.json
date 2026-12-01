@@ -1,0 +1,223 @@
+{
+  "title": "Get started",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "2d21fc3c9237"
+    },
+    {
+      "h1": "Get started",
+      "id": "30dba119f74f"
+    },
+    {
+      "p": "From nothing to a site online, on your own computer. Follow these steps, then make the site your own."
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2"
+      ],
+      "id": "e7d4a7d37735",
+      "rows": [
+        [
+          [
+            {
+              "text": "What you need"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "columns",
+      "id": "d7fd30bfb917",
+      "rows": [
+        [
+          [
+            {
+              "text": "A computer with macOS, Windows or Linux and Node.js 22 or newer. A GitHub or Google account only if the site should live there."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2"
+      ],
+      "id": "2e2273e561f5",
+      "rows": [
+        [
+          [
+            {
+              "text": "Get SeedPage"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "columns",
+      "id": "e1bd36ab9190",
+      "rows": [
+        [
+          [
+            {
+              "text": "SeedPage's code opens to everyone at launch. Until then, the people testing it get its folder from the team."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2"
+      ],
+      "id": "c16257d39dac",
+      "rows": [
+        [
+          [
+            {
+              "text": "Start SeedPage"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "columns",
+      "id": "91cf2a3a3059",
+      "rows": [
+        [
+          [
+            {
+              "text": "In SeedPage's folder, run npm install once, then npm start. SeedPage opens the list of sites in your browser."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2"
+      ],
+      "id": "8d173c728f5d",
+      "rows": [
+        [
+          [
+            {
+              "text": "Create a site"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "columns",
+      "id": "5eca49e605a3",
+      "rows": [
+        [
+          [
+            {
+              "text": "Press Create site and pick a starter. Give the site its name and its languages, then choose where it lives: only on this computer to try it, in your GitHub, or in your Google Drive."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2"
+      ],
+      "id": "50e803d034a4",
+      "rows": [
+        [
+          [
+            {
+              "text": "Edit a page"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "columns",
+      "id": "0b08ea141504",
+      "rows": [
+        [
+          [
+            {
+              "text": "Open the site and pick a page. Click a component to change its words and images, drag new ones from the side panel, and see the page as it will look. Every change is saved where the site lives."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2"
+      ],
+      "id": "60de5edce40c",
+      "rows": [
+        [
+          [
+            {
+              "text": "Put it online"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "columns",
+      "id": "d4560df72cdb",
+      "rows": [
+        [
+          [
+            {
+              "text": "Press Publish and choose GitHub Pages or Cloudflare Pages. The first time, SeedPage asks you to sign in to GitHub or to paste a Cloudflare token, with the steps on screen. When it is done, the live address appears."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "p": "Press New project, give it a name and choose who can see it. A project can be a launch, a client or a team's week."
+    },
+    {
+      "h2": "Invite your team"
+    },
+    {
+      "p": "Open Members and type their e-mail addresses. Each person gets a link to join; nobody needs a password to see what you share."
+    },
+    {
+      "h2": "Add tasks"
+    },
+    {
+      "p": "Write one task per line in To do. Give each one a person and a date. Drag a task to the next column when its state changes."
+    },
+    {
+      "h2": "Plan the dates"
+    },
+    {
+      "p": "Open Calendar to see every date of the project. Drag a task to another day to move its deadline."
+    },
+    {
+      "h2": "Check how it goes"
+    },
+    {
+      "p": "Reports show what got done each week and what is at risk. Share the page with whoever needs to know."
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "76cd294f7fb5"
+    }
+  ]
+}
