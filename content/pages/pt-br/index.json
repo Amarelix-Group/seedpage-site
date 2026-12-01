@@ -128,45 +128,81 @@
       "variants": [
         "features"
       ],
+      "id": "f72dd1b481d3",
       "rows": [
         [
-          {
-            "title": "Quadros",
-            "text": "Mova as tarefas de A fazer para Feito e veja onde o trabalho travou."
-          }
+          [],
+          [
+            {
+              "text": "Google Drive ou GitHub",
+              "bold": true
+            },
+            {
+              "text": "As páginas ficam numa pasta do seu Google Drive ou num repositório do seu GitHub. Nada fica preso num banco de dados nosso."
+            }
+          ]
         ],
         [
-          {
-            "title": "Calendário",
-            "text": "Prazos e reuniões lado a lado, para a equipe inteira."
-          }
+          [],
+          [
+            {
+              "text": "Edite no navegador",
+              "bold": true
+            },
+            {
+              "text": "Escolha componentes, escreva, arraste para o lugar e veja a página como ela vai ficar."
+            }
+          ]
         ],
         [
-          {
-            "title": "Relatórios",
-            "text": "O que foi feito na semana e o que vai atrasar, num relance."
-          }
+          [],
+          [
+            {
+              "text": "Feito de arquivos simples",
+              "bold": true
+            },
+            {
+              "text": "Cada publicação transforma as páginas em HTML, CSS e imagens. É só isso que um visitante alcança."
+            }
+          ]
         ],
         [
-          {
-            "title": "No celular",
-            "text": "Veja as tarefas do dia no caminho e marque como feitas na volta."
-          }
+          [],
+          [
+            {
+              "text": "Na borda, de graça",
+              "bold": true
+            },
+            {
+              "text": "O GitHub Pages ou o Cloudflare Pages servem o site de centros de dados perto dos visitantes, sem custo."
+            }
+          ]
         ],
         [
-          {
-            "title": "Arquivos no lugar",
-            "text": "Cada arquivo junto da tarefa a que pertence. Chega de procurar."
-          }
+          [],
+          [
+            {
+              "text": "Rápido de propósito",
+              "bold": true
+            },
+            {
+              "text": "Todo starter tira 100 no Lighthouse, e uma verificação a cada build mantém assim."
+            }
+          ]
         ],
         [
-          {
-            "title": "Privado por padrão",
-            "text": "Seus projetos só aparecem para quem você convidar."
-          }
+          [],
+          [
+            {
+              "text": "Nas suas línguas",
+              "bold": true
+            },
+            {
+              "text": "Inglês, português, espanhol ou outra, cada uma no seu endereço, com seletor de idioma."
+            }
+          ]
         ]
-      ],
-      "id": "f72dd1b481d3"
+      ]
     },
     {
       "name": "teaser",
