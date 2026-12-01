@@ -18,7 +18,7 @@
     ],
     [
       "theme",
-      "launch"
+      "seedpage"
     ],
     [
       "container_mode",
@@ -30,7 +30,7 @@
     ],
     [
       "other_languages",
-      "pt-BR"
+      "pt-BR, es"
     ]
   ],
   "theme": [
