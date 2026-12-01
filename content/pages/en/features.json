@@ -179,19 +179,24 @@
       "variants": [
         "band-dark"
       ],
+      "id": "d669a97ac0b7",
       "rows": [
         [
+          [
+            {
+              "text": "Your site, without a server",
+              "bold": true
+            },
+            {
+              "text": "Start from a designed site and publish it today."
+            }
+          ],
           {
-            "title": "Ready when you are",
-            "text": "Start free today. No card needed, cancel any time."
-          },
-          {
-            "link": "See the plans",
-            "page": "en/pricing"
+            "text": "Get started",
+            "href": "/en/guide/"
           }
         ]
-      ],
-      "id": "d669a97ac0b7"
+      ]
     },
     {
       "name": "/container",
