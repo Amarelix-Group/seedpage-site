@@ -20,8 +20,8 @@
       "rows": [
         [
           {
-            "image": "board.png",
-            "alt": "The SeedPage board with tasks in four columns"
+            "text": "seedpage-editor.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
           },
           [
             {
