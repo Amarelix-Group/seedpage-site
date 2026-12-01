@@ -15,6 +15,14 @@
           "title"
         ]
       ]
+    },
+    {
+      "name": "language-switcher",
+      "variants": [
+        "short"
+      ],
+      "id": "3f6f35be23fd",
+      "rows": []
     }
   ]
 }
