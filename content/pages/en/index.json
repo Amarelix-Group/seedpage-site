@@ -134,11 +134,11 @@
           [],
           [
             {
-              "text": "Google Docs or Git",
+              "text": "Google Drive or GitHub",
               "bold": true
             },
             {
-              "text": "Your pages live in a Google Drive folder or in a Git repository. Nothing is locked in a database of ours."
+              "text": "Your pages live in a folder of your Google Drive or in a repository of your GitHub. Nothing is locked in a database of ours."
             }
           ]
         ],
