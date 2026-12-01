@@ -210,26 +210,26 @@
       "rows": [
         [
           "image",
-          ""
-        ],
-        [
-          "pretitle",
-          "Magazine"
+          {
+            "text": "seedpage-editor.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
+          }
         ],
         [
           "title",
-          "Surfing the cold north"
+          [
+            {
+              "text": "Edit the page you see"
+            }
+          ]
         ],
         [
           "text",
-          "Wetsuits, waves and northern light."
-        ],
-        [
-          "link",
-          {
-            "text": "Read more",
-            "href": "https://example.com/magazine/"
-          }
+          [
+            {
+              "text": "Open a page, change a sentence, swap a photo, add a component. SeedPage saves to your Drive or your repository as you go."
+            }
+          ]
         ]
       ]
     },
