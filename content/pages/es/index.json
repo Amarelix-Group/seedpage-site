@@ -219,7 +219,7 @@
           "title",
           [
             {
-              "text": "Edit the page you see"
+              "text": "Edita la página que ves"
             }
           ]
         ],
@@ -227,7 +227,7 @@
           "text",
           [
             {
-              "text": "Open a page, change a sentence, swap a photo, add a component. SeedPage saves to your Drive or your repository as you go."
+              "text": "Abre una página, cambia una frase, una foto, añade un componente. SeedPage guarda en tu Drive o en tu repositorio mientras trabajas."
             }
           ]
         ]
