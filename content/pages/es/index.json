@@ -1,0 +1,387 @@
+{
+  "title": "SeedPage",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c160b5139978"
+    },
+    {
+      "name": "container",
+      "rows": [],
+      "id": "top"
+    },
+    {
+      "name": "hero",
+      "variants": [
+        "product"
+      ],
+      "id": "5526d23f472e",
+      "rows": [
+        [
+          {
+            "text": "seedpage-editor.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
+          },
+          [
+            {
+              "text": "The safest server is the one you don't have.",
+              "style": "HEADING_1"
+            },
+            {
+              "text": "SeedPage makes websites that are only files: no server to break into, no plugins to patch, no hosting bill. Write your pages in your browser, keep them in your Google Drive or your GitHub, and SeedPage publishes them to the edge."
+            }
+          ],
+          {
+            "text": "Get started",
+            "href": "/en/guide/"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/container",
+      "rows": [],
+      "id": "6a050530325d"
+    },
+    {
+      "name": "facts",
+      "variants": [
+        "stats"
+      ],
+      "id": "7fda582f8fe3",
+      "rows": [
+        [
+          [
+            {
+              "text": "on Lighthouse in every category, checked on every build"
+            }
+          ],
+          [
+            {
+              "text": "100"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "servers to patch, databases to leak or logins to break into"
+            }
+          ],
+          [
+            {
+              "text": "0"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "a month to host, on GitHub Pages or Cloudflare Pages"
+            }
+          ],
+          [
+            {
+              "text": "$0"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "3",
+        "eyebrow"
+      ],
+      "id": "6b8d0d2d6ff0",
+      "rows": [
+        [
+          [
+            {
+              "text": "How it works"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "id": "5f374406de25",
+      "rows": [
+        [
+          [
+            {
+              "text": "Pages where you already work, a site that cannot break"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "cards",
+      "variants": [
+        "features"
+      ],
+      "id": "f567cc315cca",
+      "rows": [
+        [
+          [],
+          [
+            {
+              "text": "Google Drive or GitHub",
+              "bold": true
+            },
+            {
+              "text": "Your pages live in a folder of your Google Drive or in a repository of your GitHub. Nothing is locked in a database of ours."
+            }
+          ]
+        ],
+        [
+          [],
+          [
+            {
+              "text": "Edit in your browser",
+              "bold": true
+            },
+            {
+              "text": "Pick components, write, drag them into place, and see the page as it will look."
+            }
+          ]
+        ],
+        [
+          [],
+          [
+            {
+              "text": "Built into plain files",
+              "bold": true
+            },
+            {
+              "text": "Each publish turns your pages into HTML, CSS and images. That is all a visitor ever reaches."
+            }
+          ]
+        ],
+        [
+          [],
+          [
+            {
+              "text": "On the edge, free",
+              "bold": true
+            },
+            {
+              "text": "GitHub Pages or Cloudflare Pages serve your site from data centres near your visitors, at no cost."
+            }
+          ]
+        ],
+        [
+          [],
+          [
+            {
+              "text": "Fast by design",
+              "bold": true
+            },
+            {
+              "text": "Every starter scores 100 on Lighthouse, and a check on every build keeps it there."
+            }
+          ]
+        ],
+        [
+          [],
+          [
+            {
+              "text": "In your languages",
+              "bold": true
+            },
+            {
+              "text": "English, Portuguese, Spanish or any other, each at its own address, with a language switcher."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "teaser",
+      "id": "15051150a179",
+      "rows": [
+        [
+          "image",
+          {
+            "text": "seedpage-editor.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
+          }
+        ],
+        [
+          "title",
+          [
+            {
+              "text": "Edit the page you see"
+            }
+          ]
+        ],
+        [
+          "text",
+          [
+            {
+              "text": "Open a page, change a sentence, swap a photo, add a component. SeedPage saves to your Drive or your repository as you go."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "teaser",
+      "id": "691bc624c968",
+      "rows": [
+        [
+          "image",
+          {
+            "text": "seedpage-starters.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-starters.png"
+          }
+        ],
+        [
+          "title",
+          [
+            {
+              "text": "Start from a designed site"
+            }
+          ]
+        ],
+        [
+          "text",
+          [
+            {
+              "text": "Ten starters, from a restaurant to a software product, each with its own theme. This website began as one of them."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "rows": [
+        [
+          "Questions"
+        ]
+      ],
+      "id": "83b69789ad06"
+    },
+    {
+      "name": "accordion",
+      "id": "faq",
+      "rows": [
+        [
+          [
+            {
+              "text": "Is SeedPage free?"
+            }
+          ],
+          [
+            {
+              "text": "Yes. SeedPage runs on your computer and publishes to hosts that are free. You pay only for a domain, if you want one."
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Do I need to know how to code?"
+            }
+          ],
+          [
+            {
+              "text": "No. Pick a starter, write in your browser and press Publish. People who code can add their own components and themes."
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Why is a site made of files safer?"
+            }
+          ],
+          [
+            {
+              "text": "The public site has no server program, no database and no admin login, so there is nothing on it to break into or to keep patched. Visitors receive files and nothing else."
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Where do my pages live?"
+            }
+          ],
+          [
+            {
+              "text": "In a folder of your own Google Drive or in a repository of your own GitHub. SeedPage keeps no copy on servers of its own."
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Can I use my own domain?"
+            }
+          ],
+          [
+            {
+              "text": "Yes. GitHub Pages and Cloudflare Pages both serve a site on your own domain, set in the host's settings."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "container",
+      "variants": [
+        "band-dark"
+      ],
+      "rows": [],
+      "id": "band"
+    },
+    {
+      "name": "cta",
+      "variants": [
+        "band-dark"
+      ],
+      "id": "220a91b772a1",
+      "rows": [
+        [
+          [
+            {
+              "text": "Your site, without a server",
+              "bold": true
+            },
+            {
+              "text": "Start from a designed site and publish it today."
+            }
+          ],
+          {
+            "text": "Get started",
+            "href": "/en/guide/"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/container",
+      "rows": [],
+      "id": "6a995387172a"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "12cad4e97ce5"
+    }
+  ]
+}

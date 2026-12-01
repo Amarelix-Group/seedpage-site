@@ -1,0 +1,49 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "SeedPage makes websites that are only files: nothing to hack, nothing to patch, no hosting bill. Edit in your browser, publish to GitHub Pages or Cloudflare Pages."
+    ],
+    [
+      "title",
+      "Websites without a server"
+    ],
+    [
+      "doc_id",
+      "content/pages/es/index.json"
+    ]
+  ],
+  "layout": [
+    [
+      "component_type",
+      "component_id",
+      "md",
+      "lg",
+      "offset",
+      "width",
+      "background"
+    ],
+    [
+      "container",
+      "top",
+      "",
+      "",
+      "",
+      "full",
+      ""
+    ],
+    [
+      "container",
+      "band",
+      "",
+      "",
+      "",
+      "band",
+      ""
+    ]
+  ]
+}
