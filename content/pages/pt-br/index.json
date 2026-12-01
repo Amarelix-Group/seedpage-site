@@ -20,8 +20,8 @@
       "rows": [
         [
           {
-            "text": "seedpage-editor.png",
-            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
+            "image": "seedpage-editor.png",
+            "alt": "O editor do SeedPage com a página inicial de um restaurante aberta"
           },
           [
             {
@@ -84,6 +84,162 @@
           [
             {
               "text": "R$ 0"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "3",
+        "eyebrow"
+      ],
+      "id": "why",
+      "rows": [
+        [
+          [
+            {
+              "text": "Por que sem servidor"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "id": "1b95f32c8232",
+      "rows": [
+        [
+          [
+            {
+              "text": "Segurança que você não precisa operar"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "teaser",
+      "id": "a48c7500c023",
+      "rows": [
+        [
+          "image",
+          {
+            "image": "just-pages.svg",
+            "alt": "Três arquivos, HTML, CSS e uma imagem, com um sinal de certo"
+          }
+        ],
+        [
+          "title",
+          [
+            {
+              "text": "Nada para invadir. Nada para atualizar. Só páginas."
+            }
+          ]
+        ],
+        [
+          "text",
+          [
+            {
+              "text": "O que seus visitantes acessam são arquivos HTML, CSS e imagens na rede do GitHub ou da Cloudflare. Nenhum programa seu roda quando alguém abre uma página, então não há o que invadir nem o que atualizar num domingo à noite."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "teaser",
+      "variants": [
+        "image-right"
+      ],
+      "id": "1c5a27b3efec",
+      "rows": [
+        [
+          "image",
+          {
+            "image": "no-login.svg",
+            "alt": "Um formulário de login riscado"
+          }
+        ],
+        [
+          "title",
+          [
+            {
+              "text": "Sem página de login. Sem plugins. Sem banco de dados. Sem vazamento."
+            }
+          ]
+        ],
+        [
+          "text",
+          [
+            {
+              "text": "Seu site não tem página de administração para alguém adivinhar uma senha, nem banco de dados para vazar. Você edita no seu computador, e as páginas ficam no seu Google Drive ou no seu GitHub, protegidas pelo login e pela verificação em duas etapas que você já usa."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "teaser",
+      "id": "a33a18b733c7",
+      "rows": [
+        [
+          "image",
+          {
+            "image": "cve-feed.svg",
+            "alt": "Uma lista de alertas de segurança ao lado de um escudo com um sinal de certo"
+          }
+        ],
+        [
+          "title",
+          [
+            {
+              "text": "Toda semana, uma nova CVE. Seu site nem percebe."
+            }
+          ]
+        ],
+        [
+          "text",
+          [
+            {
+              "text": "Alertas de segurança de plugins e temas de CMS saem toda semana, e cada um exige uma atualização antes que alguém se aproveite. Um site SeedPage não roda plugins em servidor, então o próximo alerta não tem nada seu para atingir."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "teaser",
+      "variants": [
+        "image-right"
+      ],
+      "id": "ba8bb83b0137",
+      "rows": [
+        [
+          "image",
+          {
+            "image": "edge.svg",
+            "alt": "Um escudo no centro de um globo, com o tráfego de ataque contido nas bordas"
+          }
+        ],
+        [
+          "title",
+          [
+            {
+              "text": "Seu site não deveria precisar de uma equipe de segurança."
+            }
+          ]
+        ],
+        [
+          "text",
+          [
+            {
+              "text": "Empresa grande ou pequena, um site feito de arquivos tira trabalho de quem cuida da sua segurança: nenhum servidor web ou CMS para blindar, nenhuma regra de firewall (WAF) para ajustar contra ataques de injeção, nenhum login para defender de robôs. O GitHub Pages e o Cloudflare Pages servem o site de redes globais feitas para absorver ataques de tráfego (DDoS). Sua equipe de segurança pode cuidar do que só ela pode proteger."
             }
           ]
         ]
@@ -211,8 +367,8 @@
         [
           "image",
           {
-            "text": "seedpage-editor.png",
-            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
+            "image": "seedpage-editor.png",
+            "alt": "O editor do SeedPage com a página inicial de um restaurante aberta"
           }
         ],
         [
@@ -240,8 +396,8 @@
         [
           "image",
           {
-            "text": "seedpage-starters.png",
-            "href": "cms-ref:content%2Fassets%2Fseedpage-starters.png"
+            "image": "seedpage-starters.png",
+            "alt": "A galeria de sites prontos, um cartão por tipo de site"
           }
         ],
         [
@@ -260,6 +416,9 @@
             }
           ]
         ]
+      ],
+      "variants": [
+        "image-right"
       ]
     },
     {
