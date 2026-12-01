@@ -111,11 +111,11 @@
           [],
           [
             {
-              "text": "Components",
+              "text": "Componentes",
               "bold": true
             },
             {
-              "text": "Heroes, cards, columns, tables, galleries, questions and answers and more, each with its own fields and variations."
+              "text": "Portadas, tarjetas, columnas, tablas, galerías, preguntas y respuestas y más, cada uno con sus campos y variaciones."
             }
           ]
         ],
@@ -123,11 +123,11 @@
           [],
           [
             {
-              "text": "Templates and layout",
+              "text": "Plantillas y diseño",
               "bold": true
             },
             {
-              "text": "A template decides what a kind of page holds, and the layout decides widths per screen size."
+              "text": "Una plantilla decide qué contiene un tipo de página, y el diseño decide los anchos según el tamaño de pantalla."
             }
           ]
         ],
@@ -135,11 +135,11 @@
           [],
           [
             {
-              "text": "Content types",
+              "text": "Tipos de contenido",
               "bold": true
             },
             {
-              "text": "Events, products, people: fill in the fields once, and SeedPage makes a page for each item."
+              "text": "Eventos, productos, personas: rellena los campos una vez, y SeedPage hace una página para cada elemento."
             }
           ]
         ],
@@ -147,11 +147,11 @@
           [],
           [
             {
-              "text": "Data tables",
+              "text": "Tablas de datos",
               "bold": true
             },
             {
-              "text": "Prices, menus and schedules come from one table, so a change there reaches every page that shows it."
+              "text": "Precios, menús y horarios salen de una tabla, así que un cambio allí llega a todas las páginas que la muestran."
             }
           ]
         ],
@@ -159,11 +159,11 @@
           [],
           [
             {
-              "text": "Translations",
+              "text": "Traducciones",
               "bold": true
             },
             {
-              "text": "A copy of a page in another language, made in one click and translated in place."
+              "text": "Una copia de una página en otro idioma, hecha con un clic y traducida en su sitio."
             }
           ]
         ],
@@ -171,11 +171,11 @@
           [],
           [
             {
-              "text": "Your AI agent",
+              "text": "Tu agente de IA",
               "bold": true
             },
             {
-              "text": "Connect Claude, Codex or Gemini and ask for pages in its chat. It works with the site's own components and rules."
+              "text": "Conecta Claude, Codex o Gemini y pide páginas en su chat. Trabaja con los componentes y las reglas del propio sitio."
             }
           ]
         ]
