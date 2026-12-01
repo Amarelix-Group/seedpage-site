@@ -286,60 +286,60 @@
         [
           [
             {
-              "text": "Is SeedPage free?"
+              "text": "¿SeedPage es gratis?"
             }
           ],
           [
             {
-              "text": "Yes. SeedPage runs on your computer and publishes to hosts that are free. You pay only for a domain, if you want one."
+              "text": "Sí. SeedPage funciona en tu ordenador y publica en servicios gratuitos. Solo pagas un dominio, si lo quieres."
             }
           ]
         ],
         [
           [
             {
-              "text": "Do I need to know how to code?"
+              "text": "¿Necesito saber programar?"
             }
           ],
           [
             {
-              "text": "No. Pick a starter, write in your browser and press Publish. People who code can add their own components and themes."
+              "text": "No. Elige un starter, escribe en el navegador y publica. Quien programa puede añadir sus propios componentes y temas."
             }
           ]
         ],
         [
           [
             {
-              "text": "Why is a site made of files safer?"
+              "text": "¿Por qué es más seguro un sitio hecho de archivos?"
             }
           ],
           [
             {
-              "text": "The public site has no server program, no database and no admin login, so there is nothing on it to break into or to keep patched. Visitors receive files and nothing else."
+              "text": "El sitio público no tiene programa de servidor, ni base de datos, ni acceso de administrador, así que no hay nada que atacar ni que mantener actualizado. Los visitantes reciben archivos y nada más."
             }
           ]
         ],
         [
           [
             {
-              "text": "Where do my pages live?"
+              "text": "¿Dónde viven mis páginas?"
             }
           ],
           [
             {
-              "text": "In a folder of your own Google Drive or in a repository of your own GitHub. SeedPage keeps no copy on servers of its own."
+              "text": "En una carpeta de tu propio Google Drive o en un repositorio de tu propio GitHub. SeedPage no guarda copias en servidores propios."
             }
           ]
         ],
         [
           [
             {
-              "text": "Can I use my own domain?"
+              "text": "¿Puedo usar mi propio dominio?"
             }
           ],
           [
             {
-              "text": "Yes. GitHub Pages and Cloudflare Pages both serve a site on your own domain, set in the host's settings."
+              "text": "Sí. GitHub Pages y Cloudflare Pages sirven el sitio en tu dominio, configurado en el propio servicio."
             }
           ]
         ]
