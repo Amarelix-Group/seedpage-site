@@ -358,19 +358,24 @@
       "variants": [
         "band-dark"
       ],
+      "id": "01c1ec907b05",
       "rows": [
         [
+          [
+            {
+              "text": "O seu site, sem servidor",
+              "bold": true
+            },
+            {
+              "text": "Comece de um site pronto e publique hoje."
+            }
+          ],
           {
-            "title": "Pronto quando você estiver",
-            "text": "Comece grátis hoje. Sem cartão, cancele quando quiser."
-          },
-          {
-            "link": "Ver os planos",
-            "page": "pt-br/pricing"
+            "text": "Começar",
+            "href": "/pt-br/guide/"
           }
         ]
-      ],
-      "id": "01c1ec907b05"
+      ]
     },
     {
       "name": "/container",
