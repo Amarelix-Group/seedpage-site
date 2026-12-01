@@ -167,26 +167,26 @@
       "rows": [
         [
           "image",
-          ""
-        ],
-        [
-          "pretitle",
-          "Magazine"
+          {
+            "text": "seedpage-starters.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-starters.png"
+          }
         ],
         [
           "title",
-          "Surfing the cold north"
+          [
+            {
+              "text": "Comece de um site pronto"
+            }
+          ]
         ],
         [
           "text",
-          "Wetsuits, waves and northern light."
-        ],
-        [
-          "link",
-          {
-            "text": "Read more",
-            "href": "https://example.com/magazine/"
-          }
+          [
+            {
+              "text": "Dez starters, de um restaurante a um produto de software, cada um com o seu tema. Este site começou como um deles."
+            }
+          ]
         ]
       ]
     },
