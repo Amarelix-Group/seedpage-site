@@ -113,7 +113,11 @@
       "id": "8d173c728f5d",
       "rows": [
         [
-          "Our adventures"
+          [
+            {
+              "text": "Create a site"
+            }
+          ]
         ]
       ]
     },
