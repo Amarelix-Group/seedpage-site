@@ -234,6 +234,35 @@
       ]
     },
     {
+      "name": "teaser",
+      "id": "691bc624c968",
+      "rows": [
+        [
+          "image",
+          ""
+        ],
+        [
+          "pretitle",
+          "Magazine"
+        ],
+        [
+          "title",
+          "Surfing the cold north"
+        ],
+        [
+          "text",
+          "Wetsuits, waves and northern light."
+        ],
+        [
+          "link",
+          {
+            "text": "Read more",
+            "href": "https://example.com/magazine/"
+          }
+        ]
+      ]
+    },
+    {
       "name": "title",
       "variants": [
         "2",
