@@ -128,45 +128,81 @@
       "variants": [
         "features"
       ],
+      "id": "f567cc315cca",
       "rows": [
         [
-          {
-            "title": "Boards",
-            "text": "Move tasks from To do to Done and see where work is stuck."
-          }
+          [],
+          [
+            {
+              "text": "Google Docs or Git",
+              "bold": true
+            },
+            {
+              "text": "Your pages live in a Google Drive folder or in a Git repository. Nothing is locked in a database of ours."
+            }
+          ]
         ],
         [
-          {
-            "title": "Calendar",
-            "text": "Deadlines and meetings side by side, for the whole team."
-          }
+          [],
+          [
+            {
+              "text": "Edit in your browser",
+              "bold": true
+            },
+            {
+              "text": "Pick components, write, drag them into place, and see the page as it will look."
+            }
+          ]
         ],
         [
-          {
-            "title": "Reports",
-            "text": "What got done this week, and what will be late, in one look."
-          }
+          [],
+          [
+            {
+              "text": "Built into plain files",
+              "bold": true
+            },
+            {
+              "text": "Each publish turns your pages into HTML, CSS and images. That is all a visitor ever reaches."
+            }
+          ]
         ],
         [
-          {
-            "title": "On your phone",
-            "text": "Check today's tasks on the way in, tick them off on the way out."
-          }
+          [],
+          [
+            {
+              "text": "On the edge, free",
+              "bold": true
+            },
+            {
+              "text": "GitHub Pages or Cloudflare Pages serve your site from data centres near your visitors, at no cost."
+            }
+          ]
         ],
         [
-          {
-            "title": "Files in place",
-            "text": "Every file next to the task it belongs to. No more searching."
-          }
+          [],
+          [
+            {
+              "text": "Fast by design",
+              "bold": true
+            },
+            {
+              "text": "Every starter scores 100 on Lighthouse, and a check on every build keeps it there."
+            }
+          ]
         ],
         [
-          {
-            "title": "Private by default",
-            "text": "Your projects are visible only to the people you invite."
-          }
+          [],
+          [
+            {
+              "text": "In your languages",
+              "bold": true
+            },
+            {
+              "text": "English, Portuguese, Spanish or any other, each at its own address, with a language switcher."
+            }
+          ]
         ]
-      ],
-      "id": "f567cc315cca"
+      ]
     },
     {
       "name": "columns",
