@@ -14,6 +14,35 @@
       "p": "Everything a website needs, and nothing a server needs."
     },
     {
+      "name": "teaser",
+      "id": "1cbb0d07a4b6",
+      "rows": [
+        [
+          "image",
+          ""
+        ],
+        [
+          "pretitle",
+          "Magazine"
+        ],
+        [
+          "title",
+          "Surfing the cold north"
+        ],
+        [
+          "text",
+          "Wetsuits, waves and northern light."
+        ],
+        [
+          "link",
+          {
+            "text": "Read more",
+            "href": "https://example.com/magazine/"
+          }
+        ]
+      ]
+    },
+    {
       "name": "columns",
       "variants": [
         "showcase"
