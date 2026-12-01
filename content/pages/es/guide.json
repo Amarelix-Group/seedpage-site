@@ -188,7 +188,8 @@
       ]
     },
     {
-      "h2": "Add tasks"
+      "h2": "Add tasks",
+      "id": "a1cd493da98e"
     },
     {
       "p": "Write one task per line in To do. Give each one a person and a date. Drag a task to the next column when its state changes."
