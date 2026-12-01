@@ -6,8 +6,43 @@
       "id": "796525961ee4",
       "rows": [
         [
-          "What we offer: small groups and local guides.",
-          "Where we go: mountains, forests and coasts."
+          [
+            {
+              "text": "SeedPage",
+              "bold": true
+            },
+            {
+              "text": "Sitios web sin servidor."
+            }
+          ],
+          [
+            {
+              "text": "Producto",
+              "bold": true
+            },
+            {
+              "text": "Funciones",
+              "href": "/es/features/"
+            },
+            {
+              "text": "Primeros pasos",
+              "href": "/es/guide/"
+            },
+            {
+              "text": "Código abierto",
+              "href": "/es/open-source/"
+            }
+          ],
+          [
+            {
+              "text": "Código",
+              "bold": true
+            },
+            {
+              "text": "Este sitio en GitHub",
+              "href": "https://github.com/concriz-group/seedpage-site"
+            }
+          ]
         ]
       ]
     }
