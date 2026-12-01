@@ -68,11 +68,11 @@
           [],
           [
             {
-              "text": "Try a starter",
+              "text": "Teste um starter",
               "bold": true
             },
             {
-              "text": "Make a site from one of the starters and tell us what got in your way."
+              "text": "Faça um site com um dos starters e conte o que atrapalhou."
             }
           ]
         ],
@@ -80,11 +80,11 @@
           [],
           [
             {
-              "text": "Translate SeedPage",
+              "text": "Traduza o SeedPage",
               "bold": true
             },
             {
-              "text": "The whole interface is in plain text files, one per language. Add yours."
+              "text": "A interface inteira está em arquivos de texto simples, um por língua. Inclua o seu."
             }
           ]
         ],
@@ -92,11 +92,11 @@
           [],
           [
             {
-              "text": "Build a component",
+              "text": "Crie um componente",
               "bold": true
             },
             {
-              "text": "A component is a small module and its markup. Make one your site needs and share it."
+              "text": "Um componente é um pequeno módulo e o seu HTML. Faça um que o seu site precisa e compartilhe."
             }
           ]
         ]
