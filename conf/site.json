@@ -1,0 +1,46 @@
+{
+  "site": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "name",
+      "SeedPage"
+    ],
+    [
+      "title_template",
+      "{title} · {site}"
+    ],
+    [
+      "default_og_image",
+      "board.png"
+    ],
+    [
+      "theme",
+      "launch"
+    ],
+    [
+      "container_mode",
+      "nested"
+    ],
+    [
+      "default_language",
+      "en"
+    ],
+    [
+      "other_languages",
+      "pt-BR"
+    ]
+  ],
+  "theme": [
+    [
+      "token",
+      "value"
+    ],
+    [
+      "color-primary",
+      "#15803d"
+    ]
+  ]
+}

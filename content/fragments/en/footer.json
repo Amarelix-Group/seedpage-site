@@ -1,0 +1,28 @@
+{
+  "title": "footer",
+  "content": [
+    {
+      "name": "columns",
+      "rows": [
+        [
+          {
+            "title": "SeedPage",
+            "text": "The planner for small teams."
+          },
+          {
+            "title": "Product",
+            "text": "Features · Pricing · Guide"
+          },
+          {
+            "title": "Talk to us",
+            "text": "hello@example.com"
+          }
+        ]
+      ],
+      "id": "c01b701f5abf"
+    },
+    {
+      "p": "© SeedPage. Write your own footer here."
+    }
+  ]
+}

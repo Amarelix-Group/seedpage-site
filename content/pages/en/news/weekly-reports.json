@@ -1,0 +1,36 @@
+{
+  "title": "Weekly reports, by e-mail",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "9de39038589d"
+    },
+    {
+      "h1": "Weekly reports, by e-mail"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "reports.png",
+            "alt": "The SeedPage reports"
+          }
+        ]
+      ],
+      "id": "ca3b3e7646d6"
+    },
+    {
+      "p": "Every Monday at 8:00, each project sends its members a short summary: what got done, what is late and what is due this week."
+    },
+    {
+      "p": "Nobody has to write a status update again."
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "cd606b0e8fb0"
+    }
+  ]
+}

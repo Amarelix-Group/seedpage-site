@@ -1,0 +1,58 @@
+{
+  "title": "header",
+  "content": [
+    {
+      "name": "site-logo",
+      "rows": [],
+      "id": "5a8c57a827a4"
+    },
+    {
+      "name": "nav",
+      "variants": [
+        "last-button"
+      ],
+      "rows": [
+        [
+          "order",
+          "manual"
+        ],
+        [
+          "items",
+          {
+            "list": [
+              {
+                "link": "Recursos",
+                "page": "pt-br/features"
+              },
+              {
+                "link": "Preços",
+                "page": "pt-br/pricing"
+              },
+              {
+                "link": "Guia",
+                "page": "pt-br/guide"
+              },
+              {
+                "link": "Novidades",
+                "page": "pt-br/news/index"
+              },
+              {
+                "link": "Comece grátis",
+                "page": "pt-br/pricing"
+              }
+            ]
+          }
+        ]
+      ],
+      "id": "732968b2f75e"
+    },
+    {
+      "name": "language-switcher",
+      "variants": [
+        "short"
+      ],
+      "rows": [],
+      "id": "8e62407f2137"
+    }
+  ]
+}

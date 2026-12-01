@@ -1,0 +1,58 @@
+{
+  "title": "header",
+  "content": [
+    {
+      "name": "site-logo",
+      "rows": [],
+      "id": "a49e6e47d65b"
+    },
+    {
+      "name": "nav",
+      "variants": [
+        "last-button"
+      ],
+      "rows": [
+        [
+          "order",
+          "manual"
+        ],
+        [
+          "items",
+          {
+            "list": [
+              {
+                "link": "Features",
+                "page": "en/features"
+              },
+              {
+                "link": "Pricing",
+                "page": "en/pricing"
+              },
+              {
+                "link": "Guide",
+                "page": "en/guide"
+              },
+              {
+                "link": "News",
+                "page": "en/news/index"
+              },
+              {
+                "link": "Start free",
+                "page": "en/pricing"
+              }
+            ]
+          }
+        ]
+      ],
+      "id": "d48b75cd2ee0"
+    },
+    {
+      "name": "language-switcher",
+      "variants": [
+        "short"
+      ],
+      "rows": [],
+      "id": "35613073bcdc"
+    }
+  ]
+}
