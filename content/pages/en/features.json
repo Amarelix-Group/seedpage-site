@@ -18,19 +18,24 @@
       "variants": [
         "showcase"
       ],
+      "id": "96e61610068a",
       "rows": [
         [
           {
-            "image": "calendar.png",
-            "alt": "The SeedPage calendar with a week of meetings"
+            "text": "calendar.png",
+            "href": "cms-ref:content%2Fassets%2Fcalendar.png"
           },
-          {
-            "title": "Every date in one calendar",
-            "text": "Deadlines, meetings and launch days in one week view. Drag a task to a new day and everyone sees the change."
-          }
+          [
+            {
+              "text": "Edit the page you see",
+              "bold": true
+            },
+            {
+              "text": "Open a page and change it where it shows: a sentence, a photo, a whole component. Drag components into place, and the layout decides their width on every screen."
+            }
+          ]
         ]
-      ],
-      "id": "96e61610068a"
+      ]
     },
     {
       "name": "columns",
