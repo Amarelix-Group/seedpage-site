@@ -126,8 +126,11 @@
       "id": "5eca49e605a3",
       "rows": [
         [
-          "What we offer: small groups and local guides.",
-          "Where we go: mountains, forests and coasts."
+          [
+            {
+              "text": "Press Create site and pick a starter. Give the site its name and its languages, then choose where it lives: only on this computer to try it, in your GitHub, or in your Google Drive."
+            }
+          ]
         ]
       ]
     },
