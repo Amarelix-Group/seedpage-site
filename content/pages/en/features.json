@@ -18,8 +18,10 @@
       "id": "c799e0b35f85",
       "rows": [
         [
-          "",
-          "Morning on the lake"
+          {
+            "text": "seedpage-editor.png",
+            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
+          }
         ]
       ]
     },
