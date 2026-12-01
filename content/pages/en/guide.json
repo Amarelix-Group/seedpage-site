@@ -48,6 +48,18 @@
       ]
     },
     {
+      "name": "title",
+      "variants": [
+        "2"
+      ],
+      "id": "2e2273e561f5",
+      "rows": [
+        [
+          "Our adventures"
+        ]
+      ]
+    },
+    {
       "p": "Press New project, give it a name and choose who can see it. A project can be a launch, a client or a team's week."
     },
     {
