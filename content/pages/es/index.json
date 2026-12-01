@@ -134,11 +134,11 @@
           [],
           [
             {
-              "text": "Google Drive or GitHub",
+              "text": "Google Drive o GitHub",
               "bold": true
             },
             {
-              "text": "Your pages live in a folder of your Google Drive or in a repository of your GitHub. Nothing is locked in a database of ours."
+              "text": "Tus páginas viven en una carpeta de tu Google Drive o en un repositorio de tu GitHub. Nada queda atrapado en una base de datos nuestra."
             }
           ]
         ],
@@ -146,11 +146,11 @@
           [],
           [
             {
-              "text": "Edit in your browser",
+              "text": "Edita en el navegador",
               "bold": true
             },
             {
-              "text": "Pick components, write, drag them into place, and see the page as it will look."
+              "text": "Elige componentes, escribe, arrástralos a su sitio y mira la página tal como se verá."
             }
           ]
         ],
@@ -158,11 +158,11 @@
           [],
           [
             {
-              "text": "Built into plain files",
+              "text": "Hecho de archivos simples",
               "bold": true
             },
             {
-              "text": "Each publish turns your pages into HTML, CSS and images. That is all a visitor ever reaches."
+              "text": "Cada publicación convierte tus páginas en HTML, CSS e imágenes. Eso es todo lo que alcanza un visitante."
             }
           ]
         ],
@@ -170,11 +170,11 @@
           [],
           [
             {
-              "text": "On the edge, free",
+              "text": "En el borde, gratis",
               "bold": true
             },
             {
-              "text": "GitHub Pages or Cloudflare Pages serve your site from data centres near your visitors, at no cost."
+              "text": "GitHub Pages o Cloudflare Pages sirven tu sitio desde centros de datos cerca de tus visitantes, sin coste."
             }
           ]
         ],
@@ -182,11 +182,11 @@
           [],
           [
             {
-              "text": "Fast by design",
+              "text": "Rápido por diseño",
               "bold": true
             },
             {
-              "text": "Every starter scores 100 on Lighthouse, and a check on every build keeps it there."
+              "text": "Cada starter saca 100 en Lighthouse, y una comprobación en cada build lo mantiene así."
             }
           ]
         ],
@@ -194,11 +194,11 @@
           [],
           [
             {
-              "text": "In your languages",
+              "text": "En tus idiomas",
               "bold": true
             },
             {
-              "text": "English, Portuguese, Spanish or any other, each at its own address, with a language switcher."
+              "text": "Inglés, portugués, español u otro, cada uno en su dirección, con un selector de idioma."
             }
           ]
         ]
