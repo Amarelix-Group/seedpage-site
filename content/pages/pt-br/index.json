@@ -162,25 +162,6 @@
       ]
     },
     {
-      "name": "columns",
-      "variants": [
-        "showcase"
-      ],
-      "rows": [
-        [
-          {
-            "title": "Saiba onde você está",
-            "text": "Planejado contra concluído, semana a semana. Perceba um projeto escorregando antes que ele atrase."
-          },
-          {
-            "image": "reports.png",
-            "alt": "Os relatórios do SeedPage com tarefas concluídas por semana"
-          }
-        ]
-      ],
-      "id": "0d011902be32"
-    },
-    {
       "name": "title",
       "variants": [
         "2",
