@@ -84,7 +84,11 @@
       "id": "c16257d39dac",
       "rows": [
         [
-          "Our adventures"
+          [
+            {
+              "text": "Start SeedPage"
+            }
+          ]
         ]
       ]
     },
