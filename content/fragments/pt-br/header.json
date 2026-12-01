@@ -8,43 +8,43 @@
     },
     {
       "name": "nav",
-      "variants": [
-        "last-button"
-      ],
+      "id": "732968b2f75e",
       "rows": [
         [
           "order",
-          "manual"
+          "title"
         ],
         [
           "items",
-          {
-            "list": [
-              {
-                "link": "Recursos",
-                "page": "pt-br/features"
-              },
-              {
-                "link": "Preços",
-                "page": "pt-br/pricing"
-              },
-              {
-                "link": "Guia",
-                "page": "pt-br/guide"
-              },
-              {
-                "link": "Novidades",
-                "page": "pt-br/news/index"
-              },
-              {
-                "link": "Comece grátis",
-                "page": "pt-br/pricing"
-              }
-            ]
-          }
+          [
+            {
+              "text": "Recursos",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Ffeatures.json"
+            },
+            {
+              "text": "Preços",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fpricing.json"
+            },
+            {
+              "text": "Guia",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fguide.json"
+            },
+            {
+              "text": "Novidades",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fnews%2Findex.json"
+            },
+            {
+              "text": "Comece grátis",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fpricing.json"
+            }
+          ]
         ]
-      ],
-      "id": "732968b2f75e"
+      ]
     },
     {
       "name": "language-switcher",
