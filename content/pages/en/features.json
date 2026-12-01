@@ -72,30 +72,6 @@
       ]
     },
     {
-      "name": "columns",
-      "variants": [
-        "showcase"
-      ],
-      "id": "eb1bde622a6a",
-      "rows": [
-        [
-          {
-            "text": "phone.png",
-            "href": "cms-ref:content%2Fassets%2Fphone.png"
-          },
-          [
-            {
-              "text": "Publish where you choose",
-              "bold": true
-            },
-            {
-              "text": "GitHub Pages or Cloudflare Pages, both free. One press builds the site and sends only what changed, then shows the live address."
-            }
-          ]
-        ]
-      ]
-    },
-    {
       "name": "cards",
       "variants": [
         "features"
