@@ -199,16 +199,16 @@
         [
           [
             {
-              "text": "Your site, without a server",
+              "text": "Tu sitio, sin servidor",
               "bold": true
             },
             {
-              "text": "Start from a designed site and publish it today."
+              "text": "Empieza con un sitio diseñado y publícalo hoy."
             }
           ],
           {
-            "text": "Get started",
-            "href": "/en/guide/"
+            "text": "Empezar",
+            "href": "/es/guide/"
           }
         ]
       ]
