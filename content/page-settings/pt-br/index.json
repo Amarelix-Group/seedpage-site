@@ -6,7 +6,15 @@
     ],
     [
       "description",
-      "SeedPage: o planejador para equipes pequenas. Tarefas, datas e arquivos num só lugar tranquilo."
+      "O SeedPage faz sites que são só arquivos: nada para invadir, nada para atualizar, nenhuma conta de hospedagem. Edite no navegador, publique no GitHub Pages ou no Cloudflare Pages."
+    ],
+    [
+      "title",
+      "Sites sem servidor"
+    ],
+    [
+      "doc_id",
+      "content/pages/pt-br/index.json"
     ]
   ],
   "layout": [
