@@ -171,27 +171,6 @@
       "id": "0d011902be32"
     },
     {
-      "name": "quote",
-      "variants": [
-        "big"
-      ],
-      "rows": [
-        [
-          "text",
-          "Paramos de perder tarefas em conversas de chat. Nossos lançamentos agora saem no dia planejado."
-        ],
-        [
-          "name",
-          "Ana Ribeiro"
-        ],
-        [
-          "roles",
-          "Diretora de marketing, Northwind"
-        ]
-      ],
-      "id": "quote"
-    },
-    {
       "name": "title",
       "variants": [
         "2",
