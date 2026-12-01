@@ -68,8 +68,11 @@
       "id": "e1bd36ab9190",
       "rows": [
         [
-          "What we offer: small groups and local guides.",
-          "Where we go: mountains, forests and coasts."
+          [
+            {
+              "text": "SeedPage's code opens to everyone at launch. Until then, the people testing it get its folder from the team."
+            }
+          ]
         ]
       ]
     },
