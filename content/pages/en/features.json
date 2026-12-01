@@ -90,45 +90,81 @@
       "variants": [
         "features"
       ],
+      "id": "04165631876e",
       "rows": [
         [
-          {
-            "title": "Boards",
-            "text": "Move tasks from To do to Done and see where work is stuck."
-          }
+          [],
+          [
+            {
+              "text": "Components",
+              "bold": true
+            },
+            {
+              "text": "Heroes, cards, columns, tables, forms of questions, galleries and more, each with its own fields and variations."
+            }
+          ]
         ],
         [
-          {
-            "title": "Calendar",
-            "text": "Deadlines and meetings side by side, for the whole team."
-          }
+          [],
+          [
+            {
+              "text": "Templates and layout",
+              "bold": true
+            },
+            {
+              "text": "A template decides what a kind of page holds, and the layout decides widths per screen size."
+            }
+          ]
         ],
         [
-          {
-            "title": "Reports",
-            "text": "What got done this week, and what will be late, in one look."
-          }
+          [],
+          [
+            {
+              "text": "Content types",
+              "bold": true
+            },
+            {
+              "text": "Events, products, people: fill in the fields once, and SeedPage makes a page for each item."
+            }
+          ]
         ],
         [
-          {
-            "title": "On your phone",
-            "text": "Check today's tasks on the way in, tick them off on the way out."
-          }
+          [],
+          [
+            {
+              "text": "Data in spreadsheets",
+              "bold": true
+            },
+            {
+              "text": "Prices, menus and schedules come from a spreadsheet, so a change there reaches every page that shows it."
+            }
+          ]
         ],
         [
-          {
-            "title": "Files in place",
-            "text": "Every file next to the task it belongs to. No more searching."
-          }
+          [],
+          [
+            {
+              "text": "Translations",
+              "bold": true
+            },
+            {
+              "text": "A copy of a page in another language, made in one click and translated in place."
+            }
+          ]
         ],
         [
-          {
-            "title": "Private by default",
-            "text": "Your projects are visible only to the people you invite."
-          }
+          [],
+          [
+            {
+              "text": "Your AI agent",
+              "bold": true
+            },
+            {
+              "text": "Connect Claude, Codex or Gemini and ask for pages in its chat. It works with the site's own components and rules."
+            }
+          ]
         ]
-      ],
-      "id": "04165631876e"
+      ]
     },
     {
       "name": "container",
