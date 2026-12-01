@@ -14,18 +14,6 @@
       "p": "Everything a website needs, and nothing a server needs."
     },
     {
-      "name": "image",
-      "id": "c799e0b35f85",
-      "rows": [
-        [
-          {
-            "text": "seedpage-editor.png",
-            "href": "cms-ref:content%2Fassets%2Fseedpage-editor.png"
-          }
-        ]
-      ]
-    },
-    {
       "name": "columns",
       "variants": [
         "showcase"
