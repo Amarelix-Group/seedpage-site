@@ -234,30 +234,6 @@
       ]
     },
     {
-      "name": "columns",
-      "variants": [
-        "showcase"
-      ],
-      "id": "186272036262",
-      "rows": [
-        [
-          [
-            {
-              "text": "Start from a designed site",
-              "bold": true
-            },
-            {
-              "text": "Ten starters, from a restaurant to a software product, each with its own theme. This website began as one of them."
-            }
-          ],
-          {
-            "text": "reports.png",
-            "href": "cms-ref:content%2Fassets%2Freports.png"
-          }
-        ]
-      ]
-    },
-    {
       "name": "title",
       "variants": [
         "2",
