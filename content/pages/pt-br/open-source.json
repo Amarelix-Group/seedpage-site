@@ -1,0 +1,111 @@
+{
+  "title": "",
+  "content": [
+    {
+      "name": "main",
+      "id": "db24d4b429ae",
+      "rows": []
+    },
+    {
+      "h1": "Open source",
+      "id": "b4830a47a4ec"
+    },
+    {
+      "name": "columns",
+      "id": "26f3dc6e55ff",
+      "rows": [
+        [
+          [
+            {
+              "text": "This site is its own example",
+              "bold": true
+            },
+            {
+              "text": "This website is a SeedPage site kept in a public GitHub repository. Every page here is a file in it, written in SeedPage's editor."
+            },
+            {
+              "text": "See this site's source",
+              "href": "https://github.com/concriz-group/seedpage-site"
+            }
+          ],
+          [
+            {
+              "text": "SeedPage's own code",
+              "bold": true
+            },
+            {
+              "text": "SeedPage's code opens to everyone at launch. Until then it is reviewed in private, so that what opens is ready to be read, used and changed."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "id": "8c8a39649cf3",
+      "rows": [
+        [
+          [
+            {
+              "text": "Ways to help"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "cards",
+      "variants": [
+        "features"
+      ],
+      "id": "dd855d7c26b8",
+      "rows": [
+        [
+          [],
+          [
+            {
+              "text": "Try a starter",
+              "bold": true
+            },
+            {
+              "text": "Make a site from one of the starters and tell us what got in your way."
+            }
+          ]
+        ],
+        [
+          [],
+          [
+            {
+              "text": "Translate SeedPage",
+              "bold": true
+            },
+            {
+              "text": "The whole interface is in plain text files, one per language. Add yours."
+            }
+          ]
+        ],
+        [
+          [],
+          [
+            {
+              "text": "Build a component",
+              "bold": true
+            },
+            {
+              "text": "A component is a small module and its markup. Make one your site needs and share it."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "id": "0414927b925b",
+      "rows": []
+    }
+  ]
+}
