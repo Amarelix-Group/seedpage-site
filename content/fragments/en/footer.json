@@ -3,23 +3,48 @@
   "content": [
     {
       "name": "columns",
+      "id": "c01b701f5abf",
       "rows": [
         [
-          {
-            "title": "SeedPage",
-            "text": "The planner for small teams."
-          },
-          {
-            "title": "Product",
-            "text": "Features · Pricing · Guide"
-          },
-          {
-            "title": "Talk to us",
-            "text": "hello@example.com"
-          }
+          [
+            {
+              "text": "SeedPage",
+              "bold": true
+            },
+            {
+              "text": "Websites without a server."
+            }
+          ],
+          [
+            {
+              "text": "Product",
+              "bold": true
+            },
+            {
+              "text": "Features",
+              "href": "/en/features/"
+            },
+            {
+              "text": "Get started",
+              "href": "/en/guide/"
+            },
+            {
+              "text": "Open source",
+              "href": "/en/open-source/"
+            }
+          ],
+          [
+            {
+              "text": "Source",
+              "bold": true
+            },
+            {
+              "text": "This site on GitHub",
+              "href": "https://github.com/concriz-group/seedpage-site"
+            }
+          ]
         ]
-      ],
-      "id": "c01b701f5abf"
+      ]
     },
     {
       "p": "© SeedPage. Write your own footer here.",
