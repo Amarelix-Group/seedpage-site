@@ -243,27 +243,6 @@
       "id": "186272036262"
     },
     {
-      "name": "quote",
-      "variants": [
-        "big"
-      ],
-      "rows": [
-        [
-          "text",
-          "We stopped losing tasks in chat threads. Our launches now land on the day we planned."
-        ],
-        [
-          "name",
-          "Ana Ribeiro"
-        ],
-        [
-          "roles",
-          "Head of marketing, Northwind"
-        ]
-      ],
-      "id": "quote"
-    },
-    {
       "name": "title",
       "variants": [
         "2",
