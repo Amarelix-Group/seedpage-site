@@ -1,0 +1,30 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "doc_id",
+      "content/pages/es/open-source.json"
+    ],
+    [
+      "template",
+      "page"
+    ],
+    [
+      "title",
+      "Open source"
+    ],
+    [
+      "description",
+      "This site is a public SeedPage site, and SeedPage's own code opens at launch."
+    ]
+  ],
+  "layout": [
+    [
+      "component_type",
+      "component_id"
+    ]
+  ]
+}
