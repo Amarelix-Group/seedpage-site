@@ -4,7 +4,10 @@
     {
       "name": "site-logo",
       "id": "bf0f2c608283",
-      "rows": []
+      "rows": [],
+      "variants": [
+        "with-name"
+      ]
     },
     {
       "name": "nav",
