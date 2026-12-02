@@ -415,6 +415,15 @@
               "text": "Diez starters, de un restaurante a un producto de software, cada uno con su tema. Este sitio empezó como uno de ellos."
             }
           ]
+        ],
+        [
+          "link",
+          [
+            {
+              "text": "Ver los starters en vivo",
+              "href": "https://concriz-group.github.io/seedpage/"
+            }
+          ]
         ]
       ],
       "variants": [
