@@ -51,6 +51,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
           },
           ": Every warning SeedPage can show while editing or building a site, and what to do about it."
+        ],
+        [
+          {
+            "link": "Visitor texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fvisitor-texts.json"
+          },
+          ": Every text SeedPage writes on published pages for visitors, by component, in English."
         ]
       ]
     },

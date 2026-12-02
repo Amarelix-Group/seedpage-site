@@ -1,0 +1,830 @@
+{
+  "title": "Visitor texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "20afb8277c94"
+    },
+    {
+      "h1": "Visitor texts"
+    },
+    {
+      "p": "Besides what authors write, a published page shows a few texts of SeedPage’s own: the search box, the carousel’s buttons, the share links, the words a list or a form uses. They come in the page’s language from the languages that come with SeedPage (English, Spanish, Brazilian Portuguese); a language that is missing is added on the Translate SeedPage page of the list of sites. A site cannot change one of these texts by itself."
+    },
+    {
+      "p": "Words in braces, such as {count}, are filled in when the page is built. A text with one and other forms is chosen by the number."
+    },
+    {
+      "h2": "Breadcrumb"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.breadcrumb.label"
+          },
+          "Breadcrumb"
+        ],
+        [
+          {
+            "text": "site.breadcrumb.home"
+          },
+          "Home"
+        ]
+      ],
+      "id": "ebe457cb1d95"
+    },
+    {
+      "h2": "Cards"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.cards.more"
+          },
+          "Learn more"
+        ]
+      ],
+      "id": "7aa6947de322"
+    },
+    {
+      "h2": "Carousel"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.carousel.label"
+          },
+          "Highlights"
+        ],
+        [
+          {
+            "text": "site.carousel.previous"
+          },
+          "Previous"
+        ],
+        [
+          {
+            "text": "site.carousel.next"
+          },
+          "Next"
+        ],
+        [
+          {
+            "text": "site.carousel.pause"
+          },
+          "Pause"
+        ],
+        [
+          {
+            "text": "site.carousel.play"
+          },
+          "Play"
+        ],
+        [
+          {
+            "text": "site.carousel.slide"
+          },
+          "{n} of {total}"
+        ],
+        [
+          {
+            "text": "site.carousel.goTo"
+          },
+          "Show slide {n}"
+        ]
+      ],
+      "id": "c91c09e88832"
+    },
+    {
+      "h2": "Code"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.code.copy"
+          },
+          "Copy"
+        ],
+        [
+          {
+            "text": "site.code.copied"
+          },
+          "Copied"
+        ]
+      ],
+      "id": "36ac464a3937"
+    },
+    {
+      "h2": "Common field names"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.field.name"
+          },
+          "Name"
+        ],
+        [
+          {
+            "text": "site.field.title"
+          },
+          "Title"
+        ],
+        [
+          {
+            "text": "site.field.price"
+          },
+          "Price"
+        ],
+        [
+          {
+            "text": "site.field.description"
+          },
+          "Description"
+        ],
+        [
+          {
+            "text": "site.field.summary"
+          },
+          "Summary"
+        ],
+        [
+          {
+            "text": "site.field.image"
+          },
+          "Image"
+        ],
+        [
+          {
+            "text": "site.field.photo"
+          },
+          "Photo"
+        ],
+        [
+          {
+            "text": "site.field.link"
+          },
+          "Link"
+        ],
+        [
+          {
+            "text": "site.field.category"
+          },
+          "Category"
+        ],
+        [
+          {
+            "text": "site.field.featured"
+          },
+          "Featured"
+        ],
+        [
+          {
+            "text": "site.field.date"
+          },
+          "Date"
+        ],
+        [
+          {
+            "text": "site.field.time"
+          },
+          "Time"
+        ],
+        [
+          {
+            "text": "site.field.start"
+          },
+          "Start"
+        ],
+        [
+          {
+            "text": "site.field.end"
+          },
+          "End"
+        ],
+        [
+          {
+            "text": "site.field.place"
+          },
+          "Place"
+        ],
+        [
+          {
+            "text": "site.field.location"
+          },
+          "Location"
+        ],
+        [
+          {
+            "text": "site.field.address"
+          },
+          "Address"
+        ],
+        [
+          {
+            "text": "site.field.author"
+          },
+          "Author"
+        ],
+        [
+          {
+            "text": "site.field.email"
+          },
+          "Email"
+        ],
+        [
+          {
+            "text": "site.field.phone"
+          },
+          "Phone"
+        ],
+        [
+          {
+            "text": "site.field.tags"
+          },
+          "Tags"
+        ],
+        [
+          {
+            "text": "site.field.duration"
+          },
+          "Duration"
+        ],
+        [
+          {
+            "text": "site.field.size"
+          },
+          "Size"
+        ],
+        [
+          {
+            "text": "site.field.color"
+          },
+          "Colour"
+        ],
+        [
+          {
+            "text": "site.field.stock"
+          },
+          "In stock"
+        ]
+      ],
+      "id": "f6a4f098f6b8"
+    },
+    {
+      "h2": "Content item values"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.item.yes"
+          },
+          "Yes"
+        ],
+        [
+          {
+            "text": "site.item.no"
+          },
+          "No"
+        ]
+      ],
+      "id": "f7656df05740"
+    },
+    {
+      "h2": "Dishes"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.dishes.index"
+          },
+          "Sections of the menu"
+        ],
+        [
+          {
+            "text": "site.dishes.legend"
+          },
+          "Diet marks"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.new"
+          },
+          "New"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.popular"
+          },
+          "Most ordered"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.vegan"
+          },
+          "Vegan"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.vegetarian"
+          },
+          "Vegetarian"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.gluten-free"
+          },
+          "Gluten free"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.spicy"
+          },
+          "Spicy"
+        ],
+        [
+          {
+            "text": "site.dishes.mark.vegan"
+          },
+          "VG"
+        ],
+        [
+          {
+            "text": "site.dishes.mark.vegetarian"
+          },
+          "V"
+        ],
+        [
+          {
+            "text": "site.dishes.mark.gluten-free"
+          },
+          "GF"
+        ],
+        [
+          {
+            "text": "site.dishes.mark.spicy"
+          },
+          "S"
+        ],
+        [
+          {
+            "text": "site.dishes.book"
+          },
+          "Book"
+        ]
+      ],
+      "id": "240f2e4fa8cc"
+    },
+    {
+      "h2": "Embed"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.embed.defaultTitle"
+          },
+          "Embedded content"
+        ]
+      ],
+      "id": "e2a0de34feeb"
+    },
+    {
+      "h2": "Language menu"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.languages.label"
+          },
+          "Language"
+        ]
+      ],
+      "id": "e2bc9b8fd97d"
+    },
+    {
+      "h2": "List filter"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.filter.label"
+          },
+          "Filter"
+        ],
+        [
+          {
+            "text": "site.filter.all"
+          },
+          "All"
+        ],
+        [
+          {
+            "text": "site.filter.results"
+          },
+          "one: {count} result; other: {count} results"
+        ]
+      ],
+      "id": "501a6305c251"
+    },
+    {
+      "h2": "Navigation"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.nav.label"
+          },
+          "Main navigation"
+        ],
+        [
+          {
+            "text": "site.nav.footer"
+          },
+          "Footer navigation"
+        ],
+        [
+          {
+            "text": "site.nav.menu"
+          },
+          "Menu"
+        ],
+        [
+          {
+            "text": "site.nav.side"
+          },
+          "Section navigation"
+        ]
+      ],
+      "id": "3b6813c2d526"
+    },
+    {
+      "h2": "Previous and next"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.pager.label"
+          },
+          "Pages of this guide"
+        ],
+        [
+          {
+            "text": "site.pager.previous"
+          },
+          "Previous"
+        ],
+        [
+          {
+            "text": "site.pager.next"
+          },
+          "Next"
+        ]
+      ],
+      "id": "4c260bbe8441"
+    },
+    {
+      "h2": "Products"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.products.buy"
+          },
+          "Buy"
+        ],
+        [
+          {
+            "text": "site.products.whatsapp"
+          },
+          "Order on WhatsApp"
+        ],
+        [
+          {
+            "text": "site.products.message"
+          },
+          "Hello! I would like to order: {name}"
+        ]
+      ],
+      "id": "9f9ef670390c"
+    },
+    {
+      "h2": "Search"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.search.label"
+          },
+          "Search the site"
+        ],
+        [
+          {
+            "text": "site.search.placeholder"
+          },
+          "Search the site"
+        ],
+        [
+          {
+            "text": "site.search.submit"
+          },
+          "Search"
+        ],
+        [
+          {
+            "text": "site.search.results"
+          },
+          "one: {count} result; other: {count} results"
+        ],
+        [
+          {
+            "text": "site.search.noResults"
+          },
+          "Nothing found for \"{query}\"."
+        ],
+        [
+          {
+            "text": "site.search.loadError"
+          },
+          "Search could not be loaded."
+        ]
+      ],
+      "id": "707bd9b1b86a"
+    },
+    {
+      "h2": "Share"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.share.label"
+          },
+          "Share this page"
+        ],
+        [
+          {
+            "text": "site.share.on"
+          },
+          "Share on {network}"
+        ],
+        [
+          {
+            "text": "site.share.email"
+          },
+          "E-mail"
+        ],
+        [
+          {
+            "text": "site.share.facebook"
+          },
+          "Facebook"
+        ],
+        [
+          {
+            "text": "site.share.x"
+          },
+          "X"
+        ],
+        [
+          {
+            "text": "site.share.linkedin"
+          },
+          "LinkedIn"
+        ],
+        [
+          {
+            "text": "site.share.whatsapp"
+          },
+          "WhatsApp"
+        ],
+        [
+          {
+            "text": "site.share.bluesky"
+          },
+          "Bluesky"
+        ],
+        [
+          {
+            "text": "site.share.telegram"
+          },
+          "Telegram"
+        ],
+        [
+          {
+            "text": "site.share.reddit"
+          },
+          "Reddit"
+        ],
+        [
+          {
+            "text": "site.share.pinterest"
+          },
+          "Pinterest"
+        ],
+        [
+          {
+            "text": "site.share.other"
+          },
+          "Link"
+        ]
+      ],
+      "id": "fe4740cf2ab5"
+    },
+    {
+      "h2": "Table"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.table.yes"
+          },
+          "Yes"
+        ],
+        [
+          {
+            "text": "site.table.no"
+          },
+          "No"
+        ]
+      ],
+      "id": "185ca2e07374"
+    },
+    {
+      "h2": "Table of contents"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.toc.label"
+          },
+          "On this page"
+        ]
+      ],
+      "id": "52623ffae4c1"
+    },
+    {
+      "h2": "Tabs"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.tabs.untitled"
+          },
+          "Tab {n}"
+        ]
+      ],
+      "id": "25745da1a05e"
+    },
+    {
+      "h2": "Timetable"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.schedule.book"
+          },
+          "Book"
+        ]
+      ],
+      "id": "22ccce165859"
+    },
+    {
+      "h2": "Video"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.video.defaultTitle"
+          },
+          "Video"
+        ]
+      ],
+      "id": "14dfb9d741af"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "a08f0afa389d"
+    }
+  ]
+}
