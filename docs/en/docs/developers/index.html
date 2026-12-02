@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For developers · SeedPage</title>
+  <meta name="description" content="How a SeedPage site is made: storage, templates, containers, layout and breakpoints, components, themes and the build.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/">
+  <link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/developers/">
+  <link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/developers/">
+  <link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/">
+  <link rel="alternate" hreflang="x-default" href="https://seedpage.uk/en/docs/developers/">
+  <meta property="og:title" content="For developers">
+  <meta property="og:description" content="How a SeedPage site is made: storage, templates, containers, layout and breakpoints, components, themes and the build.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/bee82e1f5f61-1600.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/docs/developers/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/docs/developers/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/" aria-current="page">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item" aria-current="page">For developers</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>For developers</h1><p>SeedPage is a CMS whose output is static HTML. There is no server at request time: the site is built from its pages and settings, and the files are served by a CDN. This page explains the model; the code is on GitHub.</p><h2 id="where-a-site-lives">Where a site lives</h2><p>A site is a folder of readable files, a GitHub repository, or a folder in Google Drive, behind one storage interface. In a folder or repository, pages are JSON files and settings are JSON tables; in Drive, pages are Google Docs and settings are Google Sheets.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Site folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">conf/                  site administrators
+  site                 site settings
+  policies             which components each container takes
+  resources            external CSS and JS, and where each loads
+  templates/           one per template: template, structure, layout
+content/               editors
+  pages/               the page tree (index = the folder&#39;s own page)
+  page-settings/       properties and layout of each page
+  fragments/           shared pieces (header, footer)
+  assets/              images and files
+  data/                collections</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="templates-and-containers">Templates and containers</h2><p>A template frames every page made from it. Its structure lists components in screen order: locked ones are the same on every page (a header fragment, a breadcrumb); containers marked editable are the areas where each page adds its own components, like the unlocked containers of AEM. A parent column puts a component inside a container.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Template structure</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">component_id | component_type | parent | editable | element | fragment
+header       | fragment       |        |          | header  | header
+body         | container      |        |          | div     |
+menu         | fragment       | body   |          | aside   | docs-menu
+main         | container      | body   | yes      | main    |
+footer       | fragment       |        |          | footer  | footer</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Policies say which components a container accepts, shared by every template that names them. A page holds only components; its title is its first heading.</p><h2 id="layout-and-breakpoints">Layout and breakpoints</h2><p>Every component spans 12 columns by default. Spans, offsets and hidden breakpoints are kept per component in the layout of the page or template, and edited in the editor&#39;s Layout mode on an emulated phone, tablet or desktop. A component&#39;s style arranges things inside its box; the layout decides the box&#39;s width.</p><p>The grid follows the theme&#39;s CSS framework, with its breakpoints:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Breakpoint</p></th><th scope="col"><p>Bootstrap</p></th><th scope="col"><p>Tailwind</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>sm</p></td><td><p>576 px</p></td><td><p>640 px</p></td></tr>
+                            <tr><td><p>md</p></td><td><p>768 px</p></td><td><p>768 px</p></td></tr>
+                            <tr><td><p>lg</p></td><td><p>992 px</p></td><td><p>1024 px</p></td></tr>
+                            <tr><td><p>xl</p></td><td><p>1200 px</p></td><td><p>1280 px</p></td></tr>
+                            <tr><td><p>xxl / 2xl</p></td><td><p>1400 px</p></td><td><p>1536 px</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="components">Components</h2><p>Each component is a folder: its fields, its Liquid markup, its CSS and, when it needs one, a small script that enhances it in the browser. Class names follow one convention, so themes can rely on them: name, name__part, name--variant.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Component folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">components/teaser/
+  component.json   fields, variants, &quot;extends&quot;
+  teaser.liquid    the markup
+  title.liquid     one part of it
+  teaser.css       styles
+  teaser.js        optional browser enhancement</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Components come in layers: the SeedPage core, then libraries and themes (a company&#39;s shared &quot;commons&quot;, for example), then the site&#39;s own conf/components/. A higher layer overrides a file of a lower one, and &quot;extends&quot; inherits every file of another component and overrides only some, like AEM&#39;s resource super type.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">conf/components/trip-teaser/component.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;extends&quot;: &quot;teaser&quot;,
+  &quot;variants&quot;: [&quot;featured&quot;]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="note note--warning warning" role="note">
+                          <div class="note__text"><p>Liquid templates cannot run code: their output is escaped and filtered, and Drive never supplies scripts.</p></div>
+                        </div>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="themes">Themes</h2><p>A theme is a folder with a theme.json manifest: design tokens (colours, fonts, spacing), the variants it adds to components, its grid and its stylesheets. A theme can extend another and change only what differs.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">themes/my-theme/theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;name&quot;: &quot;my-theme&quot;,
+  &quot;extends&quot;: &quot;clean&quot;,
+  &quot;tokens&quot;: { &quot;color-primary&quot;: &quot;#13733e&quot; },
+  &quot;styles&quot;: [{ &quot;id&quot;: &quot;main&quot;, &quot;src&quot;: &quot;css/main.css&quot; }]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-build">The build</h2><p>The build reads the site, composes each page from its template, its components and its layout, renders the components, and writes static files: HTML pages with responsive images, a sitemap, robots.txt, structured data and a strict Content Security Policy. Only what changed is built again.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm test               # tests, no network
+npm run build:demo     # the demo site into ./dist
+npm run library -- --theme base --out dist/library</code></pre>
+                        </figure>
+
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/components/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Component catalog</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/admins/" rel="next"><span class="pager__label">Next</span><span class="pager__title">For administrators</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#where-a-site-lives">Where a site lives</a></li>
+            <li class="toc__item"><a class="toc__link" href="#templates-and-containers">Templates and containers</a></li>
+            <li class="toc__item"><a class="toc__link" href="#layout-and-breakpoints">Layout and breakpoints</a></li>
+            <li class="toc__item"><a class="toc__link" href="#components">Components</a></li>
+            <li class="toc__item"><a class="toc__link" href="#themes">Themes</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-build">The build</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>

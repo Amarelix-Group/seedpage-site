@@ -1,6 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://seedpage.uk/en/docs/admins/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/ai/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/ai/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/ai/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/authors/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/authors/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/authors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/authors/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/components/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/components/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/components/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/components/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/developers/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/developers/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/developers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/tutorial/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
+  </url>
+  <url>
     <loc>https://seedpage.uk/en/features/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/features/"/>
@@ -29,6 +78,55 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/open-source/"/>
   </url>
   <url>
+    <loc>https://seedpage.uk/es/docs/admins/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/es/docs/ai/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/ai/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/ai/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/es/docs/authors/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/authors/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/authors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/authors/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/es/docs/components/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/components/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/components/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/components/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/es/docs/developers/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/developers/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/developers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/es/docs/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/es/docs/tutorial/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
+  </url>
+  <url>
     <loc>https://seedpage.uk/es/features/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/features/"/>
@@ -55,6 +153,55 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/open-source/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/open-source/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/open-source/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/pt-br/docs/admins/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/pt-br/docs/ai/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/ai/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/ai/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/pt-br/docs/authors/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/authors/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/authors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/authors/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/pt-br/docs/components/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/components/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/components/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/components/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/pt-br/docs/developers/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/developers/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/developers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/pt-br/docs/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/"/>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/pt-br/docs/tutorial/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/features/</loc>

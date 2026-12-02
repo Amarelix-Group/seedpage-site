@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para administradores · SeedPage</title>
+  <meta name="description" content="Instalar SeedPage, dónde se guardan los sitios, acceso a Google y GitHub, publicación, dominio propio y seguridad.">
+  <link rel="canonical" href="https://seedpage.uk/es/docs/admins/">
+  <link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/">
+  <link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/">
+  <link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/">
+  <link rel="alternate" hreflang="x-default" href="https://seedpage.uk/en/docs/admins/">
+  <meta property="og:title" content="Para administradores">
+  <meta property="og:description" content="Instalar SeedPage, dónde se guardan los sitios, acceso a Google y GitHub, publicación, dominio propio y seguridad.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/es/docs/admins/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="es">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/bee82e1f5f61-1600.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/es/"},{"@type":"ListItem","position":2,"name":"Documentación","item":"https://seedpage.uk/es/docs/"},{"@type":"ListItem","position":3,"name":"Para administradores","item":"https://seedpage.uk/es/docs/admins/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/es/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Navegación principal" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menú</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/es/open-source/">Código abierto</a></li>
+            <li class="nav__item"><a class="nav__link" href="/es/docs/">Documentación</a></li>
+            <li class="nav__item"><a class="nav__link" href="/es/features/">Funciones</a></li>
+            <li class="nav__item"><a class="nav__link" href="/es/guide/">Primeros pasos</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Idioma">
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/en/docs/admins/" lang="en" hreflang="en" title="English">EN</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/docs/admins/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="es" title="Español">ES</span></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Navegación de la sección" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/es/docs/">Documentación</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/es/docs/tutorial/">Tutorial: tu primer sitio</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/es/docs/authors/">Para autores</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/es/docs/components/">Catálogo de componentes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/es/docs/developers/">Para desarrolladores</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/es/docs/admins/" aria-current="page">Para administradores</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/es/docs/ai/">IA</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Ruta de navegación">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/es/docs/">Documentación</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Para administradores</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Para administradores</h1><h2 id="instalacion">Instalación</h2><p>SeedPage necesita Node.js 22 o más reciente, en macOS, Windows o Linux. Clónalo o descárgalo, ejecuta npm install una vez y luego npm start. Abre la lista de sitios en tu navegador, en una dirección que solo esta computadora alcanza.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copiar" data-copied="Copiado">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">git clone https://github.com/concriz-group/seedpage.git
+cd seedpage &amp;&amp; npm install &amp;&amp; npm start</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="donde-se-guardan-los-sitios">Dónde se guardan los sitios</h2><ul><li>En esta computadora: una carpeta de archivos legibles, lo mejor para probar.</li><li>En GitHub: un repositorio, con un commit por cambio; varias personas pueden editar, y los cambios hechos en otro lugar se combinan.</li><li>En Google Drive: las páginas son Google Docs y los ajustes son Google Sheets; el uso compartido de Drive decide quién ve y cambia qué.</li></ul><h2 id="acceso-a-google">Acceso a Google</h2><p>Cada instalación usa su propio proyecto de Google Cloud; ningún servicio nuestro se interpone entre SeedPage y Drive. Una vez por instalación:</p><ul><li>En Google Cloud, crea un proyecto y activa las API de Drive, Docs y Sheets.</li><li>En la pantalla de consentimiento OAuth, elige Internal en Google Workspace, o External y luego Publish app en una cuenta personal.</li><li>Crea un cliente OAuth de tipo Desktop app y descarga su archivo JSON.</li></ul></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copiar" data-copied="Copiado">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run google -- client --file ~/Downloads/client_secret.json
+npm run google -- login</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="publicacion">Publicación</h2><p>SeedPage publica en GitHub Pages o Cloudflare Pages, ambos gratuitos para la mayoría de los sitios. En GitHub, cada persona entra una vez con un código; SeedPage crea el repositorio de las páginas publicadas. En Cloudflare, pide un token de API con el permiso Cloudflare Pages.</p><h2 id="dominio-propio">Dominio propio</h2><p>Escribe la dirección en los ajustes del sitio (por ejemplo https://www.ejemplo.com) y publica. SeedPage la configura en GitHub Pages y dice qué registros DNS crear en el proveedor de tu dominio:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Dominio</p></th><th scope="col"><p>Registro</p></th><th scope="col"><p>Valor</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>ejemplo.com</p></td><td><p>A (cuatro registros)</p></td><td><p>185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153</p></td></tr>
+                            <tr><td><p>www.ejemplo.com</p></td><td><p>CNAME</p></td><td><p>&lt;tu-cuenta&gt;.github.io</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="note note--warning warning" role="note">
+                          <div class="note__text"><p>GitHub emite el certificado HTTPS cuando los registros responden, normalmente en menos de una hora. Hasta entonces el sitio responde solo por http.</p></div>
+                        </div>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="seguridad">Seguridad</h2><ul><li>El sitio publicado son solo archivos: ningún servidor, base de datos o página de inicio de sesión que atacar.</li><li>Cada página lleva una Content Security Policy estricta; los scripts vienen solo del propio sitio.</li><li>El editor funciona solo en tu computadora. Claves e inicios de sesión se guardan en ella, nunca en el sitio.</li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Páginas de esta guía">
+                          <a class="pager__link pager__link--previous" href="/es/docs/developers/" rel="prev"><span class="pager__label">Anterior</span><span class="pager__title">Para desarrolladores</span></a>
+                          <a class="pager__link pager__link--next" href="/es/docs/ai/" rel="next"><span class="pager__label">Siguiente</span><span class="pager__title">IA</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="En esta página">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#instalacion">Instalación</a></li>
+            <li class="toc__item"><a class="toc__link" href="#donde-se-guardan-los-sitios">Dónde se guardan los sitios</a></li>
+            <li class="toc__item"><a class="toc__link" href="#acceso-a-google">Acceso a Google</a></li>
+            <li class="toc__item"><a class="toc__link" href="#publicacion">Publicación</a></li>
+            <li class="toc__item"><a class="toc__link" href="#dominio-propio">Dominio propio</a></li>
+            <li class="toc__item"><a class="toc__link" href="#seguridad">Seguridad</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Sitios web sin servidor.</p></div>
+                <div class="columns__column"><p><strong>Producto</strong></p><p><a href="/es/features/">Funciones</a></p><p><a href="/es/guide/">Primeros pasos</a></p><p><a href="/es/open-source/">Código abierto</a></p></div>
+                <div class="columns__column"><p><strong>Código</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage en GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Comunidad</a></p><p><a href="https://github.com/concriz-group/seedpage-site">Este sitio en GitHub</a></p></div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>

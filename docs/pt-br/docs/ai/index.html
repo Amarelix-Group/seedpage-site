@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IA · SeedPage</title>
+  <meta name="description" content="O chat de IA no console do SeedPage e como ligar o seu próprio agente de IA (Claude, Codex, Gemini e outros) pelo MCP.">
+  <link rel="canonical" href="https://seedpage.uk/pt-br/docs/ai/">
+  <link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/ai/">
+  <link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/ai/">
+  <link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/ai/">
+  <link rel="alternate" hreflang="x-default" href="https://seedpage.uk/en/docs/ai/">
+  <meta property="og:title" content="IA">
+  <meta property="og:description" content="O chat de IA no console do SeedPage e como ligar o seu próprio agente de IA (Claude, Codex, Gemini e outros) pelo MCP.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/pt-br/docs/ai/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/bee82e1f5f61-1600.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/pt-br/"},{"@type":"ListItem","position":2,"name":"Documentação","item":"https://seedpage.uk/pt-br/docs/"},{"@type":"ListItem","position":3,"name":"IA","item":"https://seedpage.uk/pt-br/docs/ai/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/pt-br/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Navegação principal" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/pt-br/open-source/">Código aberto</a></li>
+            <li class="nav__item"><a class="nav__link" href="/pt-br/docs/">Documentação</a></li>
+            <li class="nav__item"><a class="nav__link" href="/pt-br/guide/">Primeiros passos</a></li>
+            <li class="nav__item"><a class="nav__link" href="/pt-br/features/">Recursos</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Idioma">
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/en/docs/ai/" lang="en" hreflang="en" title="English">EN</a></li>
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="pt-BR" title="Português">PT</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/docs/ai/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Navegação da seção" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/pt-br/docs/">Documentação</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/pt-br/docs/tutorial/">Tutorial: seu primeiro site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/pt-br/docs/authors/">Para autores</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/pt-br/docs/components/">Catálogo de componentes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/pt-br/docs/developers/">Para desenvolvedores</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/pt-br/docs/admins/">Para administradores</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/pt-br/docs/ai/" aria-current="page">IA</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Trilha de navegação">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/pt-br/docs/">Documentação</a></li>
+                  <li class="breadcrumb__item" aria-current="page">IA</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>IA</h1><p>O SeedPage trabalha com IA de dois jeitos: um chat dentro do console para quem edita o site, e um servidor MCP para o agente de IA que você já usa trabalhar nos seus sites. Nos dois casos a IA muda conteúdo e configurações, nunca código, e nunca publica sozinha.</p><h2 id="o-chat-no-console">O chat no console</h2><p>Abra a seção IA do console, escolha um provedor (Anthropic, OpenAI, Google Gemini ou OpenRouter) e cole a sua própria chave uma vez; Testar e salvar confere a chave. Depois peça com palavras simples: &quot;traduza a página Sobre para o espanhol&quot;, &quot;crie uma página para o nosso novo cardápio&quot;.</p><p>A IA lê o site e responde com um plano: os passos em palavras simples, com Aplicar e Cancelar. Nada muda até você clicar em Aplicar.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="note note--tip tip" role="note">
+                          <div class="note__text"><p>A sua chave fica no seu computador, legível só por você. Ela nunca é enviada ao site, ao Drive nem às páginas publicadas.</p></div>
+                        </div>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="o-seu-proprio-agente-pelo-mcp">O seu próprio agente, pelo MCP</h2><p>O SeedPage no seu computador também é um servidor MCP. Ligue na seção IA do console, na conexão para agentes: ela mostra a chave e o que colar em cada agente (Claude Code, Claude Desktop, Codex, Gemini CLI, Antigravity ou qualquer cliente MCP).</p><p>Agentes que falam MCP por HTTP usam o endereço local com a chave:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copiar" data-copied="Copiado">
+                          <figcaption class="code__language">HTTP</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">POST http://127.0.0.1:&lt;porta&gt;/seedpage/mcp
+Authorization: Bearer &lt;chave&gt;</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Agentes que iniciam um programa local usam a ponte, que repassa para o SeedPage em execução:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copiar" data-copied="Copiado">
+                          <figcaption class="code__language">Configuração do cliente MCP</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;mcpServers&quot;: {
+    &quot;seedpage&quot;: {
+      &quot;command&quot;: &quot;node&quot;,
+      &quot;args&quot;: [&quot;&lt;pasta do seedpage&gt;/src/mcp-bridge.js&quot;],
+      &quot;env&quot;: { &quot;SEEDPAGE_HOME&quot;: &quot;&lt;pasta de dados do SeedPage&gt;&quot; }
+    }
+  }
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="o-que-um-agente-pode-fazer">O que um agente pode fazer</h2><p>As ferramentas são as próprias operações do console: listar e ler sites e páginas, criar e traduzir páginas, inserir, mudar, mover e remover componentes, definir layouts e propriedades, mudar configurações do site, tags, fragmentos e templates. Os agentes são orientados a planejar primeiro e esperar o seu de acordo.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="note" role="note">
+                          <div class="note__text"><p>Só este computador pode se conectar: outros endereços e páginas da web são recusados. Toda mudança fica no histórico do site (Git ou Drive).</p></div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Páginas deste guia">
+                          <a class="pager__link pager__link--previous" href="/pt-br/docs/admins/" rel="prev"><span class="pager__label">Anterior</span><span class="pager__title">Para administradores</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="Nesta página">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#o-chat-no-console">O chat no console</a></li>
+            <li class="toc__item"><a class="toc__link" href="#o-seu-proprio-agente-pelo-mcp">O seu próprio agente, pelo MCP</a></li>
+            <li class="toc__item"><a class="toc__link" href="#o-que-um-agente-pode-fazer">O que um agente pode fazer</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Sites sem servidor.</p></div>
+                <div class="columns__column"><p><strong>Produto</strong></p><p><a href="/pt-br/features/">Recursos</a></p><p><a href="/pt-br/guide/">Primeiros passos</a></p><p><a href="/pt-br/open-source/">Código aberto</a></p></div>
+                <div class="columns__column"><p><strong>Código</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage no GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Comunidade</a></p><p><a href="https://github.com/concriz-group/seedpage-site">Este site no GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. Este site é feito e publicado com o SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
