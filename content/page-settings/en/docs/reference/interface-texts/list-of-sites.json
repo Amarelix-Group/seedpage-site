@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The first screen of SeedPage: your sites, new sites, signing in."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/reference/interface-texts/list-of-sites.json"
+    ]
+  ]
+}

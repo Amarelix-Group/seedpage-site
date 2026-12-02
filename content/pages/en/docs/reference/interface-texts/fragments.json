@@ -1,0 +1,124 @@
+{
+  "title": "Fragments texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "5a57c8ad13c4"
+    },
+    {
+      "h1": "Fragments texts"
+    },
+    {
+      "p": "The Fragments section."
+    },
+    {
+      "h2": "Fragments"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.fragments.new"
+          },
+          "New fragment"
+        ],
+        [
+          {
+            "text": "author.fragments.newFolder"
+          },
+          "New folder"
+        ],
+        [
+          {
+            "text": "author.fragments.kind"
+          },
+          "Kind"
+        ],
+        [
+          {
+            "text": "author.fragments.folder"
+          },
+          "Folder"
+        ],
+        [
+          {
+            "text": "author.fragments.fragment"
+          },
+          "Fragment"
+        ],
+        [
+          {
+            "text": "author.fragments.empty"
+          },
+          "Nothing here yet. Make a fragment or a folder."
+        ],
+        [
+          {
+            "text": "author.fragments.nameHint"
+          },
+          "Its name in the site and in templates; on a site with languages, put it in the folder of its language."
+        ],
+        [
+          {
+            "text": "author.fragments.delete"
+          },
+          "Delete fragment"
+        ],
+        [
+          {
+            "text": "author.fragments.deleteConfirm"
+          },
+          "{name} goes to Drive's trash, with its settings; pages and templates that show it show nothing there until it comes back."
+        ],
+        [
+          {
+            "text": "author.fragments.deleteConfirm.files"
+          },
+          "{name} goes to the site's trash folder (.trash), with its settings; pages and templates that show it show nothing there until it comes back."
+        ],
+        [
+          {
+            "text": "author.fragment.label"
+          },
+          "Fragment"
+        ],
+        [
+          {
+            "text": "author.fragment.content"
+          },
+          "Fragment content"
+        ],
+        [
+          {
+            "text": "author.fragments.count"
+          },
+          "{count} inside"
+        ],
+        [
+          {
+            "text": "author.fragments.path"
+          },
+          "Path"
+        ],
+        [
+          {
+            "text": "author.fragments.inside"
+          },
+          "Inside"
+        ]
+      ],
+      "id": "78027c6a8375"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "712c0e173481"
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "title": "Console texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "e5d18eb60b1a"
+    },
+    {
+      "h1": "Console texts"
+    },
+    {
+      "p": "The console’s frame: sections, folders, toolbar, user menu."
+    },
+    {
+      "h2": "Console"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.panel.toggle"
+          },
+          "Show or hide the components"
+        ],
+        [
+          {
+            "text": "author.console.nav"
+          },
+          "Sections"
+        ],
+        [
+          {
+            "text": "author.console.pages"
+          },
+          "Pages"
+        ],
+        [
+          {
+            "text": "author.console.templates"
+          },
+          "Templates"
+        ],
+        [
+          {
+            "text": "author.console.tags"
+          },
+          "Tags"
+        ],
+        [
+          {
+            "text": "author.console.tagsHint"
+          },
+          "The site's tags: a slug that never changes, a title, and a title for each language. Pages and lists pick them from here."
+        ],
+        [
+          {
+            "text": "author.console.fragments"
+          },
+          "Fragments"
+        ],
+        [
+          {
+            "text": "author.console.fragmentsHint"
+          },
+          "Parts shared by many pages, such as the header, the footer or a promotion. A change here shows on every page that has it."
+        ],
+        [
+          {
+            "text": "author.console.title"
+          },
+          "Title"
+        ],
+        [
+          {
+            "text": "author.console.address"
+          },
+          "Address"
+        ],
+        [
+          {
+            "text": "author.console.template"
+          },
+          "Template"
+        ],
+        [
+          {
+            "text": "author.console.name"
+          },
+          "Name"
+        ],
+        [
+          {
+            "text": "author.console.containers"
+          },
+          "Open to pages"
+        ],
+        [
+          {
+            "text": "author.product"
+          },
+          "SeedPage"
+        ],
+        [
+          {
+            "text": "author.console.view"
+          },
+          "View"
+        ],
+        [
+          {
+            "text": "author.console.columnView"
+          },
+          "Column view"
+        ],
+        [
+          {
+            "text": "author.console.listView"
+          },
+          "List view"
+        ],
+        [
+          {
+            "text": "author.console.gridView"
+          },
+          "Folder view"
+        ],
+        [
+          {
+            "text": "author.console.none"
+          },
+          "Nothing here yet."
+        ],
+        [
+          {
+            "text": "author.console.pagesUsing"
+          },
+          "Pages using it"
+        ],
+        [
+          {
+            "text": "author.console.create"
+          },
+          "Create page"
+        ],
+        [
+          {
+            "text": "author.console.edit"
+          },
+          "Edit"
+        ],
+        [
+          {
+            "text": "author.console.properties"
+          },
+          "Properties"
+        ],
+        [
+          {
+            "text": "author.console.createChild"
+          },
+          "Create a page in it"
+        ],
+        [
+          {
+            "text": "author.console.selected"
+          },
+          "1 selected"
+        ],
+        [
+          {
+            "text": "author.console.clear"
+          },
+          "Clear the selection"
+        ],
+        [
+          {
+            "text": "author.console.move"
+          },
+          "Move"
+        ],
+        [
+          {
+            "text": "author.console.copy"
+          },
+          "Copy"
+        ],
+        [
+          {
+            "text": "author.console.delete"
+          },
+          "Delete"
+        ],
+        [
+          {
+            "text": "author.console.copySuffix"
+          },
+          "(copy)"
+        ],
+        [
+          {
+            "text": "author.console.deleteConfirm"
+          },
+          "Delete “{title}”? It goes to the trash in Drive, where it can still be brought back."
+        ],
+        [
+          {
+            "text": "author.console.deleteConfirm.files"
+          },
+          "Delete “{title}”? It goes to the trash folder of the site (.trash), and the site's history keeps it."
+        ],
+        [
+          {
+            "text": "author.console.deleted"
+          },
+          "Moved to the trash in Drive"
+        ],
+        [
+          {
+            "text": "author.console.deleted.files"
+          },
+          "Moved to the site's trash folder"
+        ],
+        [
+          {
+            "text": "author.console.language"
+          },
+          "Language"
+        ],
+        [
+          {
+            "text": "author.console.noHome"
+          },
+          "No home page yet"
+        ],
+        [
+          {
+            "text": "author.console.missing"
+          },
+          "Not created yet"
+        ],
+        [
+          {
+            "text": "author.console.notPublished"
+          },
+          "Not published"
+        ],
+        [
+          {
+            "text": "author.console.createMissing"
+          },
+          "Create this page"
+        ],
+        [
+          {
+            "text": "author.console.missingHelp"
+          },
+          "There is no page at {address}. The pages under it are not published until it exists."
+        ],
+        [
+          {
+            "text": "author.console.missingLike"
+          },
+          "It will be a copy of {address}, its content and properties, to translate here."
+        ],
+        [
+          {
+            "text": "author.console.untranslated"
+          },
+          "Not translated yet"
+        ],
+        [
+          {
+            "text": "author.console.untranslatedHelp"
+          },
+          "This page is not in {language} yet. Creating it copies {from}, its content and properties, to translate here."
+        ],
+        [
+          {
+            "text": "author.console.translations"
+          },
+          "Languages"
+        ],
+        [
+          {
+            "text": "author.console.translateAbove"
+          },
+          "create {address} first"
+        ],
+        [
+          {
+            "text": "author.console.translationShow"
+          },
+          "Show"
+        ],
+        [
+          {
+            "text": "author.console.translationCreate"
+          },
+          "Create"
+        ],
+        [
+          {
+            "text": "author.console.createAbove"
+          },
+          "Create {address} first: a page goes under the one above it."
+        ],
+        [
+          {
+            "text": "author.console.unplacedHelp"
+          },
+          "Not published: the page {parent} above it is missing. Create that page first."
+        ],
+        [
+          {
+            "text": "author.console.modified"
+          },
+          "Modified"
+        ],
+        [
+          {
+            "text": "author.console.inNavigation"
+          },
+          "In navigation"
+        ],
+        [
+          {
+            "text": "author.console.yes"
+          },
+          "Yes"
+        ],
+        [
+          {
+            "text": "author.console.no"
+          },
+          "No"
+        ]
+      ],
+      "id": "c14f7c7b7af7"
+    },
+    {
+      "h2": "Folders"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.tree.title"
+          },
+          "Content tree"
+        ],
+        [
+          {
+            "text": "author.tree.text"
+          },
+          "Text"
+        ],
+        [
+          {
+            "text": "author.tree.notShown"
+          },
+          "This component is not shown at this width."
+        ]
+      ],
+      "id": "afc4026e7dc2"
+    },
+    {
+      "h2": "Toolbar"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.toolbar.locked"
+          },
+          "Part of the template or of a fragment: change it there."
+        ],
+        [
+          {
+            "text": "author.toolbar.openDoc"
+          },
+          "Edit in Google Docs"
+        ],
+        [
+          {
+            "text": "author.toolbar.edit"
+          },
+          "Edit"
+        ],
+        [
+          {
+            "text": "author.toolbar.up"
+          },
+          "Move up"
+        ],
+        [
+          {
+            "text": "author.toolbar.down"
+          },
+          "Move down"
+        ],
+        [
+          {
+            "text": "author.toolbar.delete"
+          },
+          "Delete"
+        ],
+        [
+          {
+            "text": "author.toolbar.editFragment"
+          },
+          "Edit fragment"
+        ]
+      ],
+      "id": "af5f4f9fd157"
+    },
+    {
+      "h2": "User menu"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.language"
+          },
+          "Language of this interface"
+        ],
+        [
+          {
+            "text": "author.user.menu"
+          },
+          "Your menu"
+        ],
+        [
+          {
+            "text": "author.user.preferences"
+          },
+          "Preferences"
+        ],
+        [
+          {
+            "text": "author.user.advanced"
+          },
+          "Show advanced options"
+        ]
+      ],
+      "id": "9bf918725602"
+    },
+    {
+      "h2": "Choosing a page or fragment"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.choose.filter"
+          },
+          "Filter by name"
+        ],
+        [
+          {
+            "text": "author.choose.select"
+          },
+          "Select"
+        ],
+        [
+          {
+            "text": "author.choose.none"
+          },
+          "Nothing here"
+        ],
+        [
+          {
+            "text": "author.choose.button"
+          },
+          "Choose…"
+        ],
+        [
+          {
+            "text": "author.choose.nothing"
+          },
+          "None chosen"
+        ],
+        [
+          {
+            "text": "author.choose.fragmentButton"
+          },
+          "Choose fragment"
+        ],
+        [
+          {
+            "text": "author.choose.fragment"
+          },
+          "Choose a fragment"
+        ],
+        [
+          {
+            "text": "author.choose.pageButton"
+          },
+          "Choose page"
+        ],
+        [
+          {
+            "text": "author.choose.page"
+          },
+          "Choose a page"
+        ]
+      ],
+      "id": "7165bba09037"
+    },
+    {
+      "h2": "Component groups"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.group.text"
+          },
+          "Text"
+        ],
+        [
+          {
+            "text": "author.group.media"
+          },
+          "Media"
+        ],
+        [
+          {
+            "text": "author.group.navigation"
+          },
+          "Navigation"
+        ],
+        [
+          {
+            "text": "author.group.lists"
+          },
+          "Lists"
+        ],
+        [
+          {
+            "text": "author.group.layout"
+          },
+          "Layout"
+        ],
+        [
+          {
+            "text": "author.group.site"
+          },
+          "This site"
+        ]
+      ],
+      "id": "191988a2c189"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "3e013feb2637"
+    }
+  ]
+}

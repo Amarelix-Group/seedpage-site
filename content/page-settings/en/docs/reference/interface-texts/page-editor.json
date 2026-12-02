@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Editing a page: modes, devices, the palette, component dialogs, layout, images, links and page properties."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/reference/interface-texts/page-editor.json"
+    ]
+  ]
+}

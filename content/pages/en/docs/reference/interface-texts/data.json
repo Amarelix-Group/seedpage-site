@@ -1,0 +1,232 @@
+{
+  "title": "Data texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "1b017d2a4dfc"
+    },
+    {
+      "h1": "Data texts"
+    },
+    {
+      "p": "The Data section: tables of data and their columns."
+    },
+    {
+      "h2": "Data"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.data.title"
+          },
+          "Data"
+        ],
+        [
+          {
+            "text": "author.data.save"
+          },
+          "Save"
+        ],
+        [
+          {
+            "text": "author.data.about"
+          },
+          "Lists and tables the pages show, like prices, opening hours or a menu. Edited row by row, here."
+        ],
+        [
+          {
+            "text": "author.data.new"
+          },
+          "New collection"
+        ],
+        [
+          {
+            "text": "author.data.newHint"
+          },
+          "A table the pages can show: name its columns, then add its rows. On a site with several languages it is made in each of them, to be translated."
+        ],
+        [
+          {
+            "text": "author.data.name"
+          },
+          "Name"
+        ],
+        [
+          {
+            "text": "author.data.columns"
+          },
+          "Columns"
+        ],
+        [
+          {
+            "text": "author.data.columnsHint"
+          },
+          "One per line."
+        ],
+        [
+          {
+            "text": "author.data.columnsExample"
+          },
+          "Service\nPrice"
+        ],
+        [
+          {
+            "text": "author.data.created"
+          },
+          "Collection made. Add its rows and save."
+        ],
+        [
+          {
+            "text": "author.data.error.exists"
+          },
+          "There is already a collection with this name."
+        ],
+        [
+          {
+            "text": "author.data.error.invalid_name"
+          },
+          "Give the collection a name with letters or numbers."
+        ],
+        [
+          {
+            "text": "author.data.error.invalid_collection"
+          },
+          "Write at least one column, each with its own name."
+        ],
+        [
+          {
+            "text": "author.data.pick"
+          },
+          "Choose a collection on the left: a menu, products, classes. Each one is a table the site's pages show."
+        ],
+        [
+          {
+            "text": "author.data.none"
+          },
+          "This site has no collections. A collection is a list the pages show, like a menu or products."
+        ],
+        [
+          {
+            "text": "author.data.delete"
+          },
+          "Delete the collection"
+        ],
+        [
+          {
+            "text": "author.data.deleteConfirm"
+          },
+          "Delete \"{name}\" in every language? It goes to the trash. A page that still shows it warns when the site is published."
+        ],
+        [
+          {
+            "text": "author.data.count"
+          },
+          "one: {count} item; other: {count} items"
+        ],
+        [
+          {
+            "text": "author.data.add"
+          },
+          "Add an item"
+        ],
+        [
+          {
+            "text": "author.data.makeType"
+          },
+          "Make it a content type"
+        ],
+        [
+          {
+            "text": "author.data.makeTypeTitle"
+          },
+          "A content type from this collection"
+        ],
+        [
+          {
+            "text": "author.data.makeTypeHint"
+          },
+          "Each column becomes a field, its type read from its values, and each row an item, in every language the collection has. The collection stays as it is: change the pages that show it once the items are ready."
+        ],
+        [
+          {
+            "text": "author.data.noPages"
+          },
+          "No pages (its data only)"
+        ],
+        [
+          {
+            "text": "author.data.saveFirst"
+          },
+          "Save the table first."
+        ],
+        [
+          {
+            "text": "author.data.madeType"
+          },
+          "The content type \"{name}\" has {count} items. Find them in Content."
+        ],
+        [
+          {
+            "text": "author.data.madeTypeLanguages"
+          },
+          "The content type \"{name}\" has {count} items in each of {languages} languages. Find them in Content."
+        ],
+        [
+          {
+            "text": "author.data.up"
+          },
+          "Move up"
+        ],
+        [
+          {
+            "text": "author.data.down"
+          },
+          "Move down"
+        ],
+        [
+          {
+            "text": "author.data.remove"
+          },
+          "Remove"
+        ],
+        [
+          {
+            "text": "author.data.noImage"
+          },
+          "No image"
+        ],
+        [
+          {
+            "text": "author.data.unsavedTitle"
+          },
+          "Changes not saved"
+        ],
+        [
+          {
+            "text": "author.data.unsaved"
+          },
+          "This table has changes that are not saved. Leave it without saving them?"
+        ],
+        [
+          {
+            "text": "author.data.discard"
+          },
+          "Leave without saving"
+        ]
+      ],
+      "id": "dcdfa8a26beb"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9c9d0a98e72f"
+    }
+  ]
+}

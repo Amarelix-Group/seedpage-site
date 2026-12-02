@@ -1,0 +1,748 @@
+{
+  "title": "Page editor texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "7cbee39c4008"
+    },
+    {
+      "h1": "Page editor texts"
+    },
+    {
+      "p": "Editing a page: modes, devices, the palette, component dialogs, layout, images, links and page properties."
+    },
+    {
+      "h2": "Page"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.page.new"
+          },
+          "New page"
+        ],
+        [
+          {
+            "text": "author.page.properties"
+          },
+          "Page properties"
+        ],
+        [
+          {
+            "text": "author.page.openDoc"
+          },
+          "Open in Google Docs"
+        ],
+        [
+          {
+            "text": "author.page.warnings"
+          },
+          "This page has {count} warnings; see the build report."
+        ],
+        [
+          {
+            "text": "author.page.editTemplate"
+          },
+          "Edit template"
+        ],
+        [
+          {
+            "text": "author.page.notFound"
+          },
+          "This page is not in the site."
+        ],
+        [
+          {
+            "text": "author.page.info"
+          },
+          "Page information"
+        ],
+        [
+          {
+            "text": "author.page.openConsole"
+          },
+          "Open in the console"
+        ],
+        [
+          {
+            "text": "author.editor.back"
+          },
+          "Back to the site’s console"
+        ],
+        [
+          {
+            "text": "author.newPage.parent"
+          },
+          "Under"
+        ],
+        [
+          {
+            "text": "author.newPage.title"
+          },
+          "Title"
+        ],
+        [
+          {
+            "text": "author.newPage.name"
+          },
+          "Name in the address"
+        ],
+        [
+          {
+            "text": "author.newPage.nameHint"
+          },
+          "The Doc's name; it becomes the page's address."
+        ],
+        [
+          {
+            "text": "author.newPage.template"
+          },
+          "Template"
+        ]
+      ],
+      "id": "37fb2c72ae26"
+    },
+    {
+      "h2": "Modes and devices"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.mode.edit"
+          },
+          "Edit"
+        ],
+        [
+          {
+            "text": "author.mode.layout"
+          },
+          "Layout"
+        ],
+        [
+          {
+            "text": "author.mode.preview"
+          },
+          "Preview"
+        ],
+        [
+          {
+            "text": "author.device.label"
+          },
+          "Device"
+        ],
+        [
+          {
+            "text": "author.device.phone"
+          },
+          "Phone"
+        ],
+        [
+          {
+            "text": "author.device.tablet"
+          },
+          "Tablet"
+        ],
+        [
+          {
+            "text": "author.device.desktop"
+          },
+          "Desktop"
+        ]
+      ],
+      "id": "baff1c19fbe0"
+    },
+    {
+      "h2": "Components"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.components.title"
+          },
+          "Components"
+        ],
+        [
+          {
+            "text": "author.components.filter"
+          },
+          "Filter"
+        ],
+        [
+          {
+            "text": "author.components.hint"
+          },
+          "Drag a component into a container of the page."
+        ],
+        [
+          {
+            "text": "author.components.hintOther"
+          },
+          "Components are added in Edit mode."
+        ],
+        [
+          {
+            "text": "author.dialog.close"
+          },
+          "Close"
+        ],
+        [
+          {
+            "text": "author.dialog.cancel"
+          },
+          "Cancel"
+        ],
+        [
+          {
+            "text": "author.dialog.done"
+          },
+          "Done"
+        ],
+        [
+          {
+            "text": "author.drop.here"
+          },
+          "Drag components here"
+        ],
+        [
+          {
+            "text": "author.locked"
+          },
+          "locked"
+        ],
+        [
+          {
+            "text": "author.component.noImage"
+          },
+          "No image yet"
+        ],
+        [
+          {
+            "text": "author.component.linkText"
+          },
+          "Text"
+        ],
+        [
+          {
+            "text": "author.component.linkAddress"
+          },
+          "Address"
+        ],
+        [
+          {
+            "text": "author.component.item"
+          },
+          "Item {n}"
+        ],
+        [
+          {
+            "text": "author.component.items"
+          },
+          "Items"
+        ],
+        [
+          {
+            "text": "author.component.textMarks"
+          },
+          "A line a paragraph. ## starts a heading, - a bullet; [text](address) is a link, **text** bold."
+        ],
+        [
+          {
+            "text": "author.component.listMarks"
+          },
+          "One item a line: [text](address), a page by its address (/en/about/) or a web address."
+        ],
+        [
+          {
+            "text": "author.component.titlePart"
+          },
+          "Title"
+        ],
+        [
+          {
+            "text": "author.component.fromCollection"
+          },
+          "This list shows the items of the site's collection “{name}”. Change them in Data."
+        ],
+        [
+          {
+            "text": "author.component.collectionMissing"
+          },
+          "This list shows the collection “{name}”, which the site does not have."
+        ],
+        [
+          {
+            "text": "author.component.openData"
+          },
+          "Open in Data"
+        ],
+        [
+          {
+            "text": "author.component.addItem"
+          },
+          "Add an item"
+        ],
+        [
+          {
+            "text": "author.component.removeItem"
+          },
+          "Remove the item"
+        ],
+        [
+          {
+            "text": "author.component.up"
+          },
+          "Move up"
+        ],
+        [
+          {
+            "text": "author.component.down"
+          },
+          "Move down"
+        ],
+        [
+          {
+            "text": "author.component.options"
+          },
+          "Options"
+        ],
+        [
+          {
+            "text": "author.component.nothing"
+          },
+          "This component has nothing to fill in."
+        ],
+        [
+          {
+            "text": "author.component.content"
+          },
+          "Content"
+        ],
+        [
+          {
+            "text": "author.component.styles"
+          },
+          "Styles"
+        ],
+        [
+          {
+            "text": "author.component.linkTextHint"
+          },
+          "What the link says"
+        ],
+        [
+          {
+            "text": "author.component.linkAddressHint"
+          },
+          "https://… or /a-page/"
+        ],
+        [
+          {
+            "text": "author.component.notListed"
+          },
+          "{value} (not found in the site)"
+        ],
+        [
+          {
+            "text": "author.component.openLink"
+          },
+          "Open"
+        ],
+        [
+          {
+            "text": "author.component.choose"
+          },
+          "Choose…"
+        ],
+        [
+          {
+            "text": "author.component.picked"
+          },
+          "Chosen by hand"
+        ],
+        [
+          {
+            "text": "author.component.pickedHint"
+          },
+          "Pages and content items shown in this order, in place of the folder, tag or type above."
+        ],
+        [
+          {
+            "text": "author.component.pickedNone"
+          },
+          "None: the list shows what the settings above find."
+        ],
+        [
+          {
+            "text": "author.component.pickedAdd"
+          },
+          "Add a page or item"
+        ],
+        [
+          {
+            "text": "author.component.pickedTitle"
+          },
+          "A page or item for the list"
+        ]
+      ],
+      "id": "89f13477b35d"
+    },
+    {
+      "h2": "Layout"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.layout.resize"
+          },
+          "Drag to change the columns it takes"
+        ],
+        [
+          {
+            "text": "author.layout.hide"
+          },
+          "Hide here"
+        ],
+        [
+          {
+            "text": "author.layout.show"
+          },
+          "Show here"
+        ],
+        [
+          {
+            "text": "author.layout.offset"
+          },
+          "Drag to move along the row (empty columns before it)"
+        ],
+        [
+          {
+            "text": "author.layout.width"
+          },
+          "Width"
+        ],
+        [
+          {
+            "text": "author.layout.width.auto"
+          },
+          "Width: automatic"
+        ],
+        [
+          {
+            "text": "author.layout.width.content"
+          },
+          "Width: reading width"
+        ],
+        [
+          {
+            "text": "author.layout.width.band"
+          },
+          "Width: band, background edge to edge"
+        ],
+        [
+          {
+            "text": "author.layout.width.full"
+          },
+          "Width: edge to edge"
+        ]
+      ],
+      "id": "e4c63fa475a2"
+    },
+    {
+      "h2": "Images"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.image.open"
+          },
+          "Open"
+        ],
+        [
+          {
+            "text": "author.image.remove"
+          },
+          "Remove"
+        ],
+        [
+          {
+            "text": "author.image.address"
+          },
+          "Image address (https://…)"
+        ],
+        [
+          {
+            "text": "author.image.select"
+          },
+          "Select"
+        ],
+        [
+          {
+            "text": "author.image.chooseTitle"
+          },
+          "Choose an image"
+        ],
+        [
+          {
+            "text": "author.image.useAddress"
+          },
+          "Use a web address"
+        ],
+        [
+          {
+            "text": "author.image.replace"
+          },
+          "Replace from assets"
+        ],
+        [
+          {
+            "text": "author.image.apply"
+          },
+          "Use this image"
+        ],
+        [
+          {
+            "text": "author.image.addressInvalid"
+          },
+          "Enter an address that starts with https://"
+        ],
+        [
+          {
+            "text": "author.image.from.asset"
+          },
+          "From the site's assets"
+        ],
+        [
+          {
+            "text": "author.image.from.external"
+          },
+          "From a web address"
+        ],
+        [
+          {
+            "text": "author.image.from.doc"
+          },
+          "Pasted in the Google Doc"
+        ],
+        [
+          {
+            "text": "author.image.from.none"
+          },
+          "No image yet"
+        ]
+      ],
+      "id": "dd1b6cd61fbb"
+    },
+    {
+      "h2": "Linked pages"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.linked.legend"
+          },
+          "Image, title and text"
+        ],
+        [
+          {
+            "text": "author.linked.fromPage"
+          },
+          "From the linked page"
+        ],
+        [
+          {
+            "text": "author.linked.own"
+          },
+          "Written here"
+        ],
+        [
+          {
+            "text": "author.linked.source"
+          },
+          "From {address}: change them there and this teaser follows."
+        ],
+        [
+          {
+            "text": "author.linked.ownHint"
+          },
+          "Written here; a field left empty still shows that of \"{title}\"."
+        ],
+        [
+          {
+            "text": "author.linked.noPage"
+          },
+          "The link does not lead to a page of this site, so they are written here."
+        ],
+        [
+          {
+            "text": "author.linked.noDescription"
+          },
+          "The page has no description."
+        ],
+        [
+          {
+            "text": "author.linked.edit"
+          },
+          "Edit that page"
+        ],
+        [
+          {
+            "text": "author.linked.openDoc"
+          },
+          "Open in Google Docs"
+        ],
+        [
+          {
+            "text": "author.linked.openLink"
+          },
+          "Open the link"
+        ]
+      ],
+      "id": "2d6c7aa5a8b6"
+    },
+    {
+      "h2": "Page properties"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.properties.basic"
+          },
+          "Basic"
+        ],
+        [
+          {
+            "text": "author.properties.social"
+          },
+          "Social media"
+        ],
+        [
+          {
+            "text": "author.properties.template"
+          },
+          "Template"
+        ],
+        [
+          {
+            "text": "author.properties.description"
+          },
+          "Description"
+        ],
+        [
+          {
+            "text": "author.properties.descriptionHint"
+          },
+          "What search engines and shared links show under the title."
+        ],
+        [
+          {
+            "text": "author.properties.date"
+          },
+          "Date"
+        ],
+        [
+          {
+            "text": "author.properties.dateHint"
+          },
+          "The content's own date; empty uses the Doc's last change."
+        ],
+        [
+          {
+            "text": "author.properties.tags"
+          },
+          "Tags"
+        ],
+        [
+          {
+            "text": "author.properties.tagsHint"
+          },
+          "Separated by commas."
+        ],
+        [
+          {
+            "text": "author.properties.hideInNavigation"
+          },
+          "Hide in navigation"
+        ],
+        [
+          {
+            "text": "author.properties.noindex"
+          },
+          "Hide from search engines"
+        ],
+        [
+          {
+            "text": "author.properties.ogImage"
+          },
+          "Image for link previews (og:image)"
+        ],
+        [
+          {
+            "text": "author.properties.ogImageHint"
+          },
+          "A file of content/assets or an https address; empty uses the page's first image."
+        ],
+        [
+          {
+            "text": "author.properties.canonical"
+          },
+          "Canonical address"
+        ],
+        [
+          {
+            "text": "author.properties.canonicalHint"
+          },
+          "Only when this page repeats another one."
+        ]
+      ],
+      "id": "05e6079caf67"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "b9278a75b6a0"
+    }
+  ]
+}

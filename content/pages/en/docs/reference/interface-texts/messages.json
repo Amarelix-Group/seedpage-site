@@ -1,0 +1,276 @@
+{
+  "title": "Messages and errors texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "5226e024f73a"
+    },
+    {
+      "h1": "Messages and errors texts"
+    },
+    {
+      "p": "Messages any screen can show: waiting, saved, confirmations and errors."
+    },
+    {
+      "h2": "Waiting and saving"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.loading.page"
+          },
+          "Loading the page…"
+        ],
+        [
+          {
+            "text": "author.loading.site"
+          },
+          "Loading the site…"
+        ],
+        [
+          {
+            "text": "author.loading.data"
+          },
+          "Loading the table…"
+        ],
+        [
+          {
+            "text": "author.saving"
+          },
+          "Saving…"
+        ],
+        [
+          {
+            "text": "author.saved"
+          },
+          "Saved"
+        ],
+        [
+          {
+            "text": "author.refreshing"
+          },
+          "Saved. Reading the site again…"
+        ]
+      ],
+      "id": "bf3ce885f181"
+    },
+    {
+      "h2": "Confirmations"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.confirm.delete"
+          },
+          "Delete this component from the page?"
+        ]
+      ],
+      "id": "80d05c1867fc"
+    },
+    {
+      "h2": "Errors"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.error.invalid_tag"
+          },
+          "Every tag needs a slug of its own."
+        ],
+        [
+          {
+            "text": "author.error.invalid_setting"
+          },
+          "This setting cannot take that value."
+        ],
+        [
+          {
+            "text": "author.error.missing_parent"
+          },
+          "The page above it is missing too: create that one first."
+        ],
+        [
+          {
+            "text": "author.error.has_children"
+          },
+          "This page has pages inside: move or delete them first."
+        ],
+        [
+          {
+            "text": "author.error.too_large"
+          },
+          "This file is larger than 10 MB."
+        ],
+        [
+          {
+            "text": "author.error.signed_out"
+          },
+          "Google no longer accepts your sign-in. Sign in again in the list of sites."
+        ],
+        [
+          {
+            "text": "author.error.invalid_folder"
+          },
+          "That is not a link to a Drive folder nor the full path of a folder."
+        ],
+        [
+          {
+            "text": "author.error.no_access"
+          },
+          "Drive does not show you that folder. Ask its owner to share it with you."
+        ],
+        [
+          {
+            "text": "author.error.not_a_site"
+          },
+          "That folder is not a site: it needs conf/site and content/pages."
+        ],
+        [
+          {
+            "text": "author.error.failed"
+          },
+          "The change could not be saved. Try again."
+        ],
+        [
+          {
+            "text": "author.error.not_found"
+          },
+          "That is no longer there; the page was reloaded."
+        ],
+        [
+          {
+            "text": "author.error.folder_taken"
+          },
+          "There is already a folder where the site was. Move it away and try again."
+        ],
+        [
+          {
+            "text": "author.error.invalid_collection"
+          },
+          "The table could not be saved: every column needs a different name."
+        ],
+        [
+          {
+            "text": "author.error.not_allowed"
+          },
+          "This container does not take that component."
+        ],
+        [
+          {
+            "text": "author.error.read_only"
+          },
+          "This site is read without permission to write. Sign in with your own Google account (npm run google -- login) to edit it here."
+        ],
+        [
+          {
+            "text": "author.error.exists"
+          },
+          "A page with that name is already there."
+        ],
+        [
+          {
+            "text": "author.error.invalid_name"
+          },
+          "Give the page a name with letters or digits."
+        ],
+        [
+          {
+            "text": "author.error.unknown_component"
+          },
+          "There is no such component."
+        ],
+        [
+          {
+            "text": "author.error.forbidden"
+          },
+          "The change was refused: open the author interface from SeedPage."
+        ],
+        [
+          {
+            "text": "author.error.bad_request"
+          },
+          "The change was not understood."
+        ],
+        [
+          {
+            "text": "author.error.repo_taken"
+          },
+          "The repository {repo} already exists. Choose another name, or leave it empty for a free one."
+        ],
+        [
+          {
+            "text": "author.error.same_repo"
+          },
+          "The two repositories need different names."
+        ],
+        [
+          {
+            "text": "author.error.partial"
+          },
+          "GitHub stopped halfway. These repositories were made and are used again when you try once more: {repos}."
+        ],
+        [
+          {
+            "text": "author.error.invalid_repo"
+          },
+          "That is not a repository name: letters, digits, dots, hyphens and underscores only."
+        ],
+        [
+          {
+            "text": "author.error.invalid_owner"
+          },
+          "That is not a GitHub organization name: letters, digits and hyphens only."
+        ],
+        [
+          {
+            "text": "author.error.github_owner"
+          },
+          "GitHub did not create the repository in that organization. Check that you are a member who can create repositories there and that the organization allows SeedPage."
+        ],
+        [
+          {
+            "text": "author.error.no_github_client"
+          },
+          "This copy of SeedPage has no GitHub connection set up (SEEDPAGE_GITHUB_CLIENT_ID)."
+        ],
+        [
+          {
+            "text": "author.error.not_local"
+          },
+          "Only a site kept on this computer can be moved."
+        ],
+        [
+          {
+            "text": "author.error.convert_blocked"
+          },
+          "These files have no place in a Google Drive site, so nothing was moved: {what}."
+        ]
+      ],
+      "id": "d2ab9738bc74"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "0c2bdf251dc2"
+    }
+  ]
+}

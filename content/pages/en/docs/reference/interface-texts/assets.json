@@ -1,0 +1,118 @@
+{
+  "title": "Assets texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "f7af51417440"
+    },
+    {
+      "h1": "Assets texts"
+    },
+    {
+      "p": "The Assets section."
+    },
+    {
+      "h2": "Assets"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.assets.delete"
+          },
+          "Delete the file"
+        ],
+        [
+          {
+            "text": "author.assets.deleteConfirm"
+          },
+          "Delete \"{name}\"? It goes to the trash. A page that still shows it warns when the site is published."
+        ],
+        [
+          {
+            "text": "author.assets.title"
+          },
+          "Assets"
+        ],
+        [
+          {
+            "text": "author.assets.filter"
+          },
+          "Filter"
+        ],
+        [
+          {
+            "text": "author.assets.hint"
+          },
+          "Drag an image onto the page to show it there."
+        ],
+        [
+          {
+            "text": "author.assets.choose"
+          },
+          "Choose from assets"
+        ],
+        [
+          {
+            "text": "author.assets.none"
+          },
+          "No files in content/assets."
+        ],
+        [
+          {
+            "text": "author.assets.where"
+          },
+          "Files of content/assets"
+        ],
+        [
+          {
+            "text": "author.assets.newFolder"
+          },
+          "Create folder"
+        ],
+        [
+          {
+            "text": "author.assets.upload"
+          },
+          "Upload"
+        ],
+        [
+          {
+            "text": "author.assets.folderName"
+          },
+          "Folder name"
+        ],
+        [
+          {
+            "text": "author.assets.empty"
+          },
+          "This folder is empty."
+        ],
+        [
+          {
+            "text": "author.assets.uploading"
+          },
+          "Uploading {name} ({n} of {count})…"
+        ],
+        [
+          {
+            "text": "author.assets.uploaded"
+          },
+          "{count} file(s) uploaded"
+        ]
+      ],
+      "id": "2c1a2a2bb51a"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9e01b0561210"
+    }
+  ]
+}

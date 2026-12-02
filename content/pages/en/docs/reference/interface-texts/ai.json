@@ -1,0 +1,623 @@
+{
+  "title": "AI texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "604862f430f6"
+    },
+    {
+      "h1": "AI texts"
+    },
+    {
+      "p": "The AI section: the chat and the agents that connect to SeedPage."
+    },
+    {
+      "h2": "Chat"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.chat.setupTitle"
+          },
+          "Connect an AI to help you here"
+        ],
+        [
+          {
+            "text": "author.chat.error.no_signin"
+          },
+          "This computer is not signed in to Anthropic. Run ant auth login first, or use a key."
+        ],
+        [
+          {
+            "text": "author.chat.addProvider"
+          },
+          "Add or change key"
+        ],
+        [
+          {
+            "text": "author.chat.signedIn"
+          },
+          "Signed in on this computer"
+        ],
+        [
+          {
+            "text": "author.chat.useSignin"
+          },
+          "Use this computer's sign-in"
+        ],
+        [
+          {
+            "text": "author.chat.signinLink"
+          },
+          "How to sign in with ant"
+        ],
+        [
+          {
+            "text": "author.chat.signin.step2"
+          },
+          "Then click Use this computer's sign-in. No key is kept by SeedPage."
+        ],
+        [
+          {
+            "text": "author.chat.signin.step1"
+          },
+          "For people who use Anthropic's command-line tool: sign in once on this computer with ant auth login."
+        ],
+        [
+          {
+            "text": "author.chat.steps.openrouter.step3"
+          },
+          "Paste it here and click Test and save."
+        ],
+        [
+          {
+            "text": "author.chat.steps.openrouter.step2"
+          },
+          "Click Create Key, name it SeedPage and copy the key. With it you can use Claude, GPT, Gemini and others."
+        ],
+        [
+          {
+            "text": "author.chat.steps.openrouter.step1"
+          },
+          "Open OpenRouter below, sign in, and add some credit."
+        ],
+        [
+          {
+            "text": "author.chat.steps.gemini.step3"
+          },
+          "Paste it here and click Test and save."
+        ],
+        [
+          {
+            "text": "author.chat.steps.gemini.step2"
+          },
+          "Click Create API key and copy it. A free tier exists, with limits; for more, turn on billing there."
+        ],
+        [
+          {
+            "text": "author.chat.steps.gemini.step1"
+          },
+          "Open Google AI Studio below and sign in with your Google account."
+        ],
+        [
+          {
+            "text": "author.chat.steps.openai.step3"
+          },
+          "Paste it here and click Test and save."
+        ],
+        [
+          {
+            "text": "author.chat.steps.openai.step2"
+          },
+          "Click Create new secret key, name it SeedPage and copy the key."
+        ],
+        [
+          {
+            "text": "author.chat.steps.openai.step1"
+          },
+          "Open the keys page below. Sign in, and add some credit under Billing."
+        ],
+        [
+          {
+            "text": "author.chat.steps.anthropic.step3"
+          },
+          "Paste it here and click Test and save."
+        ],
+        [
+          {
+            "text": "author.chat.steps.anthropic.step2"
+          },
+          "Choose Somewhere else (use an API key), click Create Key, name it SeedPage and copy the key."
+        ],
+        [
+          {
+            "text": "author.chat.steps.anthropic.step1"
+          },
+          "Open the keys page below. Sign in, and add some credit under Billing (US$5 lasts a long time)."
+        ],
+        [
+          {
+            "text": "author.chat.providerHint.anthropic-signin"
+          },
+          "No key: this computer's sign-in (technical)"
+        ],
+        [
+          {
+            "text": "author.chat.providerHint.openrouter"
+          },
+          "Many AIs with one key"
+        ],
+        [
+          {
+            "text": "author.chat.providerHint.gemini"
+          },
+          "Gemini, by Google"
+        ],
+        [
+          {
+            "text": "author.chat.providerHint.openai"
+          },
+          "GPT, by OpenAI"
+        ],
+        [
+          {
+            "text": "author.chat.providerHint.anthropic"
+          },
+          "Claude, by Anthropic"
+        ],
+        [
+          {
+            "text": "author.chat.provider"
+          },
+          "AI"
+        ],
+        [
+          {
+            "text": "author.chat.setupIntro"
+          },
+          "The AI works on your own account with an AI company. Pick one below and get a key from them: a long code you create once on their site and paste here. They charge you by use, usually a few cents per request."
+        ],
+        [
+          {
+            "text": "author.chat.keyPageLink"
+          },
+          "Open the keys page"
+        ],
+        [
+          {
+            "text": "author.chat.keyLabel"
+          },
+          "Your key"
+        ],
+        [
+          {
+            "text": "author.chat.save"
+          },
+          "Test and save"
+        ],
+        [
+          {
+            "text": "author.chat.testing"
+          },
+          "Testing the key…"
+        ],
+        [
+          {
+            "text": "author.chat.keyWorks"
+          },
+          "The key works."
+        ],
+        [
+          {
+            "text": "author.chat.keepKey"
+          },
+          "Keep the current key"
+        ],
+        [
+          {
+            "text": "author.chat.cost"
+          },
+          "Rough cost: from about US$0.01 to US$0.10 per request with the default model; less with a smaller model, which you can choose later."
+        ],
+        [
+          {
+            "text": "author.chat.keyNote"
+          },
+          "The key stays on this computer only. It is never written to Google Drive, to the site's code or to the published site."
+        ],
+        [
+          {
+            "text": "author.chat.model"
+          },
+          "Model"
+        ],
+        [
+          {
+            "text": "author.chat.key"
+          },
+          "Key ending in {last4}"
+        ],
+        [
+          {
+            "text": "author.chat.remove"
+          },
+          "Remove key"
+        ],
+        [
+          {
+            "text": "author.chat.removeConfirm"
+          },
+          "Remove the key? The chat stops until you paste one again."
+        ],
+        [
+          {
+            "text": "author.chat.newChat"
+          },
+          "New conversation"
+        ],
+        [
+          {
+            "text": "author.chat.newChatConfirm"
+          },
+          "Start over? This conversation is cleared."
+        ],
+        [
+          {
+            "text": "author.chat.spent"
+          },
+          "This conversation: about US${cost}"
+        ],
+        [
+          {
+            "text": "author.chat.empty"
+          },
+          "Ask for a change or a question about the site. The AI reads the site, shows you a plan, and changes nothing until you click Apply."
+        ],
+        [
+          {
+            "text": "author.chat.placeholder"
+          },
+          "For example: Create a FAQ page under About with three questions about booking"
+        ],
+        [
+          {
+            "text": "author.chat.send"
+          },
+          "Send"
+        ],
+        [
+          {
+            "text": "author.chat.you"
+          },
+          "You"
+        ],
+        [
+          {
+            "text": "author.chat.ai"
+          },
+          "AI"
+        ],
+        [
+          {
+            "text": "author.chat.thinking"
+          },
+          "Thinking…"
+        ],
+        [
+          {
+            "text": "author.chat.reading"
+          },
+          "Reading {what}…"
+        ],
+        [
+          {
+            "text": "author.chat.readingSite"
+          },
+          "the site"
+        ],
+        [
+          {
+            "text": "author.chat.planTitle"
+          },
+          "Plan: nothing changes until you click Apply"
+        ],
+        [
+          {
+            "text": "author.chat.apply"
+          },
+          "Apply"
+        ],
+        [
+          {
+            "text": "author.chat.cancel"
+          },
+          "Cancel"
+        ],
+        [
+          {
+            "text": "author.chat.applied"
+          },
+          "Applied"
+        ],
+        [
+          {
+            "text": "author.chat.cancelled"
+          },
+          "Cancelled"
+        ],
+        [
+          {
+            "text": "author.chat.proposed"
+          },
+          "Waiting"
+        ],
+        [
+          {
+            "text": "author.chat.deletes"
+          },
+          "Deletes:"
+        ],
+        [
+          {
+            "text": "author.chat.stepOk"
+          },
+          "Done"
+        ],
+        [
+          {
+            "text": "author.chat.stepFailed"
+          },
+          "Not done:"
+        ],
+        [
+          {
+            "text": "author.chat.forTechnical"
+          },
+          "For technical people: connect your own AI agent (Claude Code, Codex, Gemini…)"
+        ],
+        [
+          {
+            "text": "author.chat.error.no_key"
+          },
+          "Paste your key first."
+        ],
+        [
+          {
+            "text": "author.chat.error.bad_key"
+          },
+          "The key did not work. Check that you copied all of it, or create a new one."
+        ],
+        [
+          {
+            "text": "author.chat.error.no_credit"
+          },
+          "Your AI account has no credit. Add credit on the provider's Billing page and try again."
+        ],
+        [
+          {
+            "text": "author.chat.error.busy"
+          },
+          "The AI is busy right now. Wait a minute and try again."
+        ],
+        [
+          {
+            "text": "author.chat.error.no_connection"
+          },
+          "Could not reach the AI. Check the internet connection."
+        ],
+        [
+          {
+            "text": "author.chat.error.stale_plan"
+          },
+          "This plan is out of date. Ask again."
+        ],
+        [
+          {
+            "text": "author.chat.error.failed"
+          },
+          "Something went wrong. Try again."
+        ]
+      ],
+      "id": "e8cad170c18b"
+    },
+    {
+      "h2": "Agents"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.agents.title"
+          },
+          "AI"
+        ],
+        [
+          {
+            "text": "author.agents.intro"
+          },
+          "Connect the AI agent you already use (Claude, Codex, Gemini, Antigravity…) to SeedPage and ask it in its own chat for changes: new pages, components, translations, layout. It works with the site's own components and rules, as you do here, with your agent's subscription."
+        ],
+        [
+          {
+            "text": "author.agents.what"
+          },
+          "How it works: Turn on makes a key, kept on this computer. A program here that is given the key (your agent) can read and change the sites in this SeedPage, the way you do in the editor. Nothing outside this computer can use it, and nothing is sent anywhere. Turn off cuts every agent off at once."
+        ],
+        [
+          {
+            "text": "author.agents.on"
+          },
+          "AI agents can connect"
+        ],
+        [
+          {
+            "text": "author.agents.off"
+          },
+          "AI agents cannot connect"
+        ],
+        [
+          {
+            "text": "author.agents.turnOn"
+          },
+          "Turn on"
+        ],
+        [
+          {
+            "text": "author.agents.turnOff"
+          },
+          "Turn off"
+        ],
+        [
+          {
+            "text": "author.agents.key"
+          },
+          "Key"
+        ],
+        [
+          {
+            "text": "author.agents.show"
+          },
+          "Show"
+        ],
+        [
+          {
+            "text": "author.agents.hide"
+          },
+          "Hide"
+        ],
+        [
+          {
+            "text": "author.agents.copy"
+          },
+          "Copy"
+        ],
+        [
+          {
+            "text": "author.agents.copied"
+          },
+          "Copied."
+        ],
+        [
+          {
+            "text": "author.agents.newKey"
+          },
+          "New key"
+        ],
+        [
+          {
+            "text": "author.agents.newKeyConfirm"
+          },
+          "Make a new key? Agents connected by address stop working until they get it; agents connected by command keep working."
+        ],
+        [
+          {
+            "text": "author.agents.connect"
+          },
+          "Connect your agent"
+        ],
+        [
+          {
+            "text": "author.agents.agent.claude-code"
+          },
+          "Claude Code"
+        ],
+        [
+          {
+            "text": "author.agents.agent.claude-desktop"
+          },
+          "Claude Desktop"
+        ],
+        [
+          {
+            "text": "author.agents.agent.codex"
+          },
+          "Codex"
+        ],
+        [
+          {
+            "text": "author.agents.agent.gemini"
+          },
+          "Gemini CLI"
+        ],
+        [
+          {
+            "text": "author.agents.agent.antigravity"
+          },
+          "Antigravity"
+        ],
+        [
+          {
+            "text": "author.agents.agent.http"
+          },
+          "Other (address)"
+        ],
+        [
+          {
+            "text": "author.agents.how.claude-code"
+          },
+          "Run this once in a terminal, then start Claude Code; /mcp lists seedpage."
+        ],
+        [
+          {
+            "text": "author.agents.how.claude-desktop"
+          },
+          "In Claude Desktop: Settings → Developer → Edit Config. Put this in claude_desktop_config.json (if it already has mcpServers, add only the seedpage entry) and restart Claude."
+        ],
+        [
+          {
+            "text": "author.agents.how.codex"
+          },
+          "Add this to ~/.codex/config.toml and start Codex again."
+        ],
+        [
+          {
+            "text": "author.agents.how.gemini"
+          },
+          "Add this to ~/.gemini/settings.json (inside mcpServers if it is already there) and start Gemini CLI again."
+        ],
+        [
+          {
+            "text": "author.agents.how.antigravity"
+          },
+          "In Antigravity's agent panel: … → MCP Servers → Manage MCP Servers → View raw config. Add this to mcp_config.json (inside mcpServers if it is already there)."
+        ],
+        [
+          {
+            "text": "author.agents.how.http"
+          },
+          "For an agent that connects to an MCP server by address (Streamable HTTP). It works while SeedPage runs on this port; a new key here has to be given to it again."
+        ],
+        [
+          {
+            "text": "author.agents.try"
+          },
+          "Then try: \"In the site, list the pages and the components the templates allow\", or \"Create a FAQ page under About with three questions; show me the plan first\"."
+        ],
+        [
+          {
+            "text": "author.agents.note"
+          },
+          "SeedPage answers agents only on this computer, only while it runs, and only while this is on. Agents are told to propose a plan and wait for your agreement; every change is kept in the site's history (Google Drive's versions, or the folder's and Git's history) and deleted pages go to the trash. Components, themes and code cannot be changed by agents."
+        ]
+      ],
+      "id": "41e890d18221"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "6ad65daaf430"
+    }
+  ]
+}

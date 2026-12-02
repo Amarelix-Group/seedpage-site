@@ -1,0 +1,329 @@
+{
+  "title": "Templates texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "21f3924407e6"
+    },
+    {
+      "h1": "Templates texts"
+    },
+    {
+      "p": "The Templates section and the template editor."
+    },
+    {
+      "h2": "Templates"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.templates.new"
+          },
+          "New template"
+        ],
+        [
+          {
+            "text": "author.templates.newHint"
+          },
+          "Start blank, with one container the pages fill, or from a copy of another template with its pieces, containers, allowed components and widths. Arrange it after in its editor; pages choose it in their properties."
+        ],
+        [
+          {
+            "text": "author.templates.from"
+          },
+          "Start from"
+        ],
+        [
+          {
+            "text": "author.templates.copyOf"
+          },
+          "A copy of {name}"
+        ],
+        [
+          {
+            "text": "author.templates.blank"
+          },
+          "Blank (one container for the content)"
+        ],
+        [
+          {
+            "text": "author.templates.delete"
+          },
+          "Delete template"
+        ],
+        [
+          {
+            "text": "author.templates.deleteConfirm"
+          },
+          "Move the template \"{name}\" to Drive's trash? It can be brought back from there."
+        ],
+        [
+          {
+            "text": "author.templates.deleteConfirm.files"
+          },
+          "Move the template \"{name}\" to the site's trash folder (.trash)? The site's history keeps it."
+        ],
+        [
+          {
+            "text": "author.templates.error.exists"
+          },
+          "There is already a template with that name."
+        ],
+        [
+          {
+            "text": "author.templates.error.invalid_name"
+          },
+          "Give the template a title with letters or digits."
+        ],
+        [
+          {
+            "text": "author.templates.error.template_default"
+          },
+          "\"{template}\" is the template pages take when they name none: it cannot be deleted."
+        ],
+        [
+          {
+            "text": "author.templates.error.template_in_use"
+          },
+          "{count} pages use this template. Give them another in their properties first."
+        ],
+        [
+          {
+            "text": "author.templates.error.template_of_model"
+          },
+          "The content type \"{model}\" makes its pages with this template. Choose another in Edit type first."
+        ]
+      ],
+      "id": "6019f9419bf5"
+    },
+    {
+      "h2": "Template editor"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.template.hint"
+          },
+          "Drag pieces onto the page. A locked container is the same on every page; open its padlock so each page can fill it."
+        ],
+        [
+          {
+            "text": "author.template.policy"
+          },
+          "Components allowed"
+        ],
+        [
+          {
+            "text": "author.template.fragment"
+          },
+          "Fragment"
+        ],
+        [
+          {
+            "text": "author.template.badge"
+          },
+          "Template"
+        ],
+        [
+          {
+            "text": "author.template.structure"
+          },
+          "Structure"
+        ],
+        [
+          {
+            "text": "author.template.pieces"
+          },
+          "Pieces of the template"
+        ],
+        [
+          {
+            "text": "author.template.container"
+          },
+          "Container"
+        ],
+        [
+          {
+            "text": "author.template.containerPurpose"
+          },
+          "An area of the page; unlocked, pages put their own components in it."
+        ],
+        [
+          {
+            "text": "author.template.fragmentPurpose"
+          },
+          "Shared content, like the header or the footer, the same on every page."
+        ],
+        [
+          {
+            "text": "author.template.chooseFragment"
+          },
+          "Which fragment?"
+        ],
+        [
+          {
+            "text": "author.template.lock"
+          },
+          "Lock"
+        ],
+        [
+          {
+            "text": "author.template.unlock"
+          },
+          "Unlock"
+        ],
+        [
+          {
+            "text": "author.template.locked"
+          },
+          "Locked: the same on every page. Click to open it to pages."
+        ],
+        [
+          {
+            "text": "author.template.unlocked"
+          },
+          "Open to pages: each page adds its own components here. Click to lock it."
+        ],
+        [
+          {
+            "text": "author.template.confirmDelete"
+          },
+          "Remove this piece, and what it holds, from the template? Pages lose what they put in it."
+        ],
+        [
+          {
+            "text": "author.template.elementLabel"
+          },
+          "Shown as"
+        ],
+        [
+          {
+            "text": "author.template.anyComponent"
+          },
+          "Any component"
+        ],
+        [
+          {
+            "text": "author.template.policyHint"
+          },
+          "The components pages can add in this container."
+        ],
+        [
+          {
+            "text": "author.template.element.div"
+          },
+          "A block"
+        ],
+        [
+          {
+            "text": "author.template.element.section"
+          },
+          "A section"
+        ],
+        [
+          {
+            "text": "author.template.element.main"
+          },
+          "The main content"
+        ],
+        [
+          {
+            "text": "author.template.element.aside"
+          },
+          "A side column"
+        ],
+        [
+          {
+            "text": "author.template.element.article"
+          },
+          "An article"
+        ],
+        [
+          {
+            "text": "author.template.element.nav"
+          },
+          "Navigation"
+        ],
+        [
+          {
+            "text": "author.template.element.header"
+          },
+          "A header"
+        ],
+        [
+          {
+            "text": "author.template.element.footer"
+          },
+          "A footer"
+        ],
+        [
+          {
+            "text": "author.template.structureGroup"
+          },
+          "Structure"
+        ],
+        [
+          {
+            "text": "author.template.root"
+          },
+          "Page (root)"
+        ],
+        [
+          {
+            "text": "author.template.models"
+          },
+          "Content types"
+        ],
+        [
+          {
+            "text": "author.template.modelsHint"
+          },
+          "The types whose items may be pages under the pages made from this template."
+        ],
+        [
+          {
+            "text": "author.template.noModels"
+          },
+          "This site has no content types yet. Create one in Content."
+        ],
+        [
+          {
+            "text": "author.template.itemFields"
+          },
+          "Item fields"
+        ],
+        [
+          {
+            "text": "author.template.itemFieldsHint"
+          },
+          "On the pages of {models}, this component shows the fields ticked here, in the type's order."
+        ],
+        [
+          {
+            "text": "author.template.itemRows"
+          },
+          "Rows (a label and a value per field)"
+        ]
+      ],
+      "id": "051317520144"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "1e7b8ad03ef7"
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "title": "Setup wizard texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "2c4f99dc96dd"
+    },
+    {
+      "h1": "Setup wizard texts"
+    },
+    {
+      "p": "The steps that make a new site: starter, name, languages, where it lives and where it is published."
+    },
+    {
+      "h2": "Setup wizard"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "wizard.lang"
+          },
+          "en"
+        ],
+        [
+          {
+            "text": "wizard.allSites"
+          },
+          "← All sites"
+        ],
+        [
+          {
+            "text": "wizard.title"
+          },
+          "Create your site"
+        ],
+        [
+          {
+            "text": "wizard.signedInAs"
+          },
+          "Signed in as {email}"
+        ],
+        [
+          {
+            "text": "wizard.signIn.waiting"
+          },
+          "Finish signing in on the page that opened in your browser…"
+        ],
+        [
+          {
+            "text": "wizard.sites.title"
+          },
+          "Your sites"
+        ],
+        [
+          {
+            "text": "wizard.sites.open"
+          },
+          "See it"
+        ],
+        [
+          {
+            "text": "wizard.sites.folder"
+          },
+          "Open in Drive"
+        ],
+        [
+          {
+            "text": "wizard.sites.repository"
+          },
+          "Open on GitHub"
+        ],
+        [
+          {
+            "text": "wizard.gallery.title"
+          },
+          "Pick a starting point"
+        ],
+        [
+          {
+            "text": "wizard.gallery.text"
+          },
+          "Each one is a complete site. You can change everything afterwards."
+        ],
+        [
+          {
+            "text": "wizard.gallery.thumbnail"
+          },
+          "{name}, its home page"
+        ],
+        [
+          {
+            "text": "wizard.gallery.pick"
+          },
+          "Use this one"
+        ],
+        [
+          {
+            "text": "wizard.gallery.example"
+          },
+          "Example: {name}"
+        ],
+        [
+          {
+            "text": "wizard.customize.title"
+          },
+          "Make it yours"
+        ],
+        [
+          {
+            "text": "wizard.customize.name"
+          },
+          "Site name"
+        ],
+        [
+          {
+            "text": "wizard.customize.color"
+          },
+          "Colors"
+        ],
+        [
+          {
+            "text": "wizard.customize.logoLater"
+          },
+          "You can add a logo later, in the site settings of SeedPage."
+        ],
+        [
+          {
+            "text": "wizard.customize.back"
+          },
+          "Back"
+        ],
+        [
+          {
+            "text": "wizard.customize.create"
+          },
+          "Create my site"
+        ],
+        [
+          {
+            "text": "wizard.customize.storage"
+          },
+          "Where to keep the site"
+        ],
+        [
+          {
+            "text": "wizard.customize.storageDrive"
+          },
+          "Google Drive"
+        ],
+        [
+          {
+            "text": "wizard.customize.storageDriveHint"
+          },
+          "Pages are Google Docs and settings Google Sheets in your Drive. Google asks you to sign in when the site is created."
+        ],
+        [
+          {
+            "text": "wizard.customize.storageGit"
+          },
+          "GitHub"
+        ],
+        [
+          {
+            "text": "wizard.customize.storageGitHint"
+          },
+          "The site is a folder of files on this computer, kept in sync with GitHub, where it is published. GitHub asks for a code when it is created."
+        ],
+        [
+          {
+            "text": "wizard.customize.owner"
+          },
+          "GitHub organization (optional)"
+        ],
+        [
+          {
+            "text": "wizard.customize.ownerHint"
+          },
+          "Leave it empty to make the repositories in your own account."
+        ],
+        [
+          {
+            "text": "wizard.customize.previewTitle"
+          },
+          "Preview"
+        ],
+        [
+          {
+            "text": "wizard.customize.previewing"
+          },
+          "updating…"
+        ],
+        [
+          {
+            "text": "wizard.progress.title"
+          },
+          "Creating your site"
+        ],
+        [
+          {
+            "text": "wizard.progress.retry"
+          },
+          "Try again"
+        ],
+        [
+          {
+            "text": "wizard.progress.back"
+          },
+          "Back"
+        ],
+        [
+          {
+            "text": "wizard.done.title"
+          },
+          "Your site is ready"
+        ],
+        [
+          {
+            "text": "wizard.done.text"
+          },
+          "See the preview in your browser. Edit the pages in Google Docs and the settings in Google Sheets, in your site folder: the preview follows."
+        ],
+        [
+          {
+            "text": "wizard.done.folder"
+          },
+          "Open the site folder in Drive"
+        ],
+        [
+          {
+            "text": "wizard.done.repository"
+          },
+          "Open the repository on GitHub"
+        ],
+        [
+          {
+            "text": "wizard.done.textGit"
+          },
+          "See the preview in your browser and edit the site there. Every change is saved on this computer and sent to GitHub, where others who edit the site get it."
+        ],
+        [
+          {
+            "text": "wizard.done.textLocal"
+          },
+          "See the preview in your browser and edit the site there. It is kept only on this computer, with the history of every change; to put it online, move it to GitHub or Google Drive from the list of sites."
+        ],
+        [
+          {
+            "text": "wizard.done.edit"
+          },
+          "Edit the site"
+        ],
+        [
+          {
+            "text": "wizard.done.newTab"
+          },
+          "See the preview"
+        ],
+        [
+          {
+            "text": "wizard.done.another"
+          },
+          "Back to the start"
+        ],
+        [
+          {
+            "text": "wizard.step.signIn"
+          },
+          "Signing in with Google on the page that opened…"
+        ],
+        [
+          {
+            "text": "wizard.step.creating"
+          },
+          "Creating {starter} in your Drive…"
+        ],
+        [
+          {
+            "text": "wizard.step.created"
+          },
+          "Created \"{name}\" in your Drive."
+        ],
+        [
+          {
+            "text": "wizard.step.building"
+          },
+          "Building your site from Drive…"
+        ],
+        [
+          {
+            "text": "wizard.error.unknown_starter"
+          },
+          "That starting point is not available."
+        ],
+        [
+          {
+            "text": "wizard.error.unknown_palette"
+          },
+          "That color combination is not offered for this starter."
+        ],
+        [
+          {
+            "text": "wizard.error.unknown_site"
+          },
+          "That site is not on this computer."
+        ],
+        [
+          {
+            "text": "wizard.error.bad_request"
+          },
+          "That request was not understood."
+        ],
+        [
+          {
+            "text": "wizard.error.forbidden"
+          },
+          "SeedPage was started again since this page opened. Reload the page and try again."
+        ],
+        [
+          {
+            "text": "wizard.error.not_found"
+          },
+          "SeedPage was started again since this page opened. Reload the page and try again."
+        ],
+        [
+          {
+            "text": "wizard.error.folder_taken"
+          },
+          "There is already a folder where the site was. Move it away and try again."
+        ],
+        [
+          {
+            "text": "wizard.error.invalid_owner"
+          },
+          "That is not a GitHub organization name: letters, digits and hyphens only."
+        ],
+        [
+          {
+            "text": "wizard.error.github_owner"
+          },
+          "GitHub did not create the repository in that organization. Check that you are a member who can create repositories there and that the organization allows SeedPage."
+        ],
+        [
+          {
+            "text": "wizard.error.failed"
+          },
+          "Something went wrong: {message}"
+        ],
+        [
+          {
+            "text": "wizard.customize.language"
+          },
+          "Language of the site"
+        ],
+        [
+          {
+            "text": "wizard.customize.also"
+          },
+          "Also in"
+        ],
+        [
+          {
+            "text": "wizard.customize.translateText"
+          },
+          "Don't see your language?"
+        ],
+        [
+          {
+            "text": "wizard.customize.translate"
+          },
+          "Translate SeedPage into it"
+        ],
+        [
+          {
+            "text": "wizard.customize.storageLocal"
+          },
+          "Only on this computer"
+        ],
+        [
+          {
+            "text": "wizard.customize.storageLocalHint"
+          },
+          "To try SeedPage: the site is a folder here that nobody else sees, with no copy anywhere else. You can move it to GitHub or Google Drive later."
+        ],
+        [
+          {
+            "text": "wizard.customize.visibility"
+          },
+          "Who sees the sources"
+        ],
+        [
+          {
+            "text": "wizard.customize.visibilityPrivate"
+          },
+          "Private sources"
+        ],
+        [
+          {
+            "text": "wizard.customize.visibilityPrivateHint"
+          },
+          "Two repositories: the sources private, only the published pages public."
+        ],
+        [
+          {
+            "text": "wizard.customize.visibilityPublic"
+          },
+          "Everything public"
+        ],
+        [
+          {
+            "text": "wizard.customize.visibilityPublicHint"
+          },
+          "One public repository with the sources and the published pages together. Anyone can see drafts and settings."
+        ],
+        [
+          {
+            "text": "wizard.customize.whyTwo"
+          },
+          "Why two repositories? GitHub Pages on a free plan publishes only from public repositories, so the published pages need one of their own."
+        ],
+        [
+          {
+            "text": "wizard.customize.whySources"
+          },
+          "Private repository: your pages, settings, drafts, images and their history. Only you and the people you invite see it."
+        ],
+        [
+          {
+            "text": "wizard.customize.whyPages"
+          },
+          "Public repository: only the published pages, as anyone sees them on the site."
+        ],
+        [
+          {
+            "text": "wizard.customize.sourcesRepo"
+          },
+          "Private repository (sources)"
+        ],
+        [
+          {
+            "text": "wizard.customize.repo"
+          },
+          "Repository"
+        ],
+        [
+          {
+            "text": "wizard.customize.repoAuto"
+          },
+          "Leave it empty and SeedPage picks a free name from the site's name."
+        ],
+        [
+          {
+            "text": "wizard.customize.pagesRepo"
+          },
+          "Public repository (published pages)"
+        ],
+        [
+          {
+            "text": "wizard.customize.pagesRepoHint"
+          },
+          "Its name is in the site's address: owner.github.io/name. Empty: a free name from the site's name."
+        ],
+        [
+          {
+            "text": "wizard.done.online"
+          },
+          "Put it online"
+        ],
+        [
+          {
+            "text": "wizard.sites.online"
+          },
+          "Put it online"
+        ],
+        [
+          {
+            "text": "wizard.sites.republish"
+          },
+          "Publish again"
+        ],
+        [
+          {
+            "text": "wizard.sites.live"
+          },
+          "Online"
+        ],
+        [
+          {
+            "text": "wizard.progress.onlineTitle"
+          },
+          "Putting your site online"
+        ],
+        [
+          {
+            "text": "wizard.live.title"
+          },
+          "Your site is online"
+        ],
+        [
+          {
+            "text": "wizard.live.text"
+          },
+          "Anyone can open it at this address. After you edit the Docs, choose \"Publish again\" here."
+        ],
+        [
+          {
+            "text": "wizard.live.open"
+          },
+          "Open the site"
+        ],
+        [
+          {
+            "text": "wizard.step.githubCode"
+          },
+          "On the GitHub page that opened, type this code and allow SeedPage:"
+        ],
+        [
+          {
+            "text": "wizard.step.creatingRepo"
+          },
+          "Creating the repository {repo} on GitHub…"
+        ],
+        [
+          {
+            "text": "wizard.step.sendingSite"
+          },
+          "Sending the site's files to GitHub…"
+        ],
+        [
+          {
+            "text": "wizard.step.settingAddress"
+          },
+          "Writing the address {url} in the site settings…"
+        ],
+        [
+          {
+            "text": "wizard.step.uploading"
+          },
+          "Sending {count} files to GitHub…"
+        ],
+        [
+          {
+            "text": "wizard.step.enablingPages"
+          },
+          "Turning on GitHub Pages…"
+        ],
+        [
+          {
+            "text": "wizard.step.waitingPages"
+          },
+          "GitHub is publishing the site. The first time takes a minute or two…"
+        ],
+        [
+          {
+            "text": "wizard.step.dnsApex"
+          },
+          "Last step, at your domain's DNS (Cloudflare, for example): four A records for {domain} to {addresses}, and a CNAME record for www to {account}. With Cloudflare, leave the proxy off (DNS only) until the site opens with https. The site answers on its domain once the records spread, from minutes to a few hours."
+        ],
+        [
+          {
+            "text": "wizard.step.dnsSub"
+          },
+          "Last step, at your domain's DNS (Cloudflare, for example): a CNAME record for {domain} to {account}. With Cloudflare, leave the proxy off (DNS only) until the site opens with https. The site answers on its domain once the record spreads, from minutes to a few hours."
+        ],
+        [
+          {
+            "text": "wizard.error.no_github_client"
+          },
+          "This copy of SeedPage has no GitHub connection set up (SEEDPAGE_GITHUB_CLIENT_ID)."
+        ],
+        [
+          {
+            "text": "wizard.error.access_denied"
+          },
+          "GitHub was not allowed. Try again and choose Authorize."
+        ],
+        [
+          {
+            "text": "wizard.error.expired_token"
+          },
+          "The GitHub code expired. Try again and type the new code."
+        ],
+        [
+          {
+            "text": "wizard.error.pages_failed"
+          },
+          "GitHub Pages could not publish the site. Try again in a few minutes."
+        ],
+        [
+          {
+            "text": "wizard.error.own_domain_path"
+          },
+          "On GitHub Pages your own domain shows the site at its root: write the address in Settings without a path (for example https://example.com)."
+        ],
+        [
+          {
+            "text": "wizard.error.pages_domain_refused"
+          },
+          "GitHub did not accept the domain {domain}: {message}"
+        ],
+        [
+          {
+            "text": "wizard.step.addingLanguage"
+          },
+          "Adding {language} to the site settings…"
+        ],
+        [
+          {
+            "text": "wizard.step.creatingFolder"
+          },
+          "Creating the site on this computer…"
+        ],
+        [
+          {
+            "text": "wizard.step.githubPrivate"
+          },
+          "GitHub asks again: the site's sources go to a private repository, which needs your permission to make private repositories."
+        ],
+        [
+          {
+            "text": "wizard.error.invalid_language"
+          },
+          "That language is not offered."
+        ],
+        [
+          {
+            "text": "wizard.error.main_language"
+          },
+          "That is already the site's main language."
+        ],
+        [
+          {
+            "text": "wizard.error.move_first"
+          },
+          "This site is only on this computer. Move it to GitHub or Google Drive first, from the list of sites."
+        ],
+        [
+          {
+            "text": "wizard.error.invalid_repo"
+          },
+          "That is not a repository name: letters, digits, dots, hyphens and underscores only."
+        ],
+        [
+          {
+            "text": "wizard.error.repo_taken"
+          },
+          "The repository {repo} already exists. Choose another name, or leave it empty for a free one."
+        ],
+        [
+          {
+            "text": "wizard.error.same_repo"
+          },
+          "The two repositories need different names."
+        ],
+        [
+          {
+            "text": "wizard.error.partial"
+          },
+          "GitHub stopped halfway. These repositories were made and are used again when you try once more: {repos}."
+        ],
+        [
+          {
+            "text": "wizard.where.title"
+          },
+          "Put your site online"
+        ],
+        [
+          {
+            "text": "wizard.where.publish"
+          },
+          "Publish now"
+        ],
+        [
+          {
+            "text": "wizard.where.back"
+          },
+          "Back"
+        ],
+        [
+          {
+            "text": "wizard.where.makes.github-pages"
+          },
+          "Publishing puts the site in a public repository of your GitHub, at a github.io address that becomes the site's address, or at your own domain when its settings name one. The first time, GitHub asks you to type a code. The choice is kept when the site is published; you can change it later in the site's settings."
+        ],
+        [
+          {
+            "text": "wizard.where.makes.cloudflare-pages"
+          },
+          "Publishing makes a project in your Cloudflare account and puts the site at a pages.dev address that becomes the site's address. The first time, SeedPage asks for a Cloudflare token, with the steps to make it. The choice is kept when the site is published; you can change it later in the site's settings."
+        ],
+        [
+          {
+            "text": "wizard.host.where"
+          },
+          "Where the site is published"
+        ],
+        [
+          {
+            "text": "wizard.host.github-pages"
+          },
+          "GitHub Pages"
+        ],
+        [
+          {
+            "text": "wizard.host.cloudflare-pages"
+          },
+          "Cloudflare Pages"
+        ],
+        [
+          {
+            "text": "wizard.host.about.github-pages"
+          },
+          "Free. The pages go to a public repository in your GitHub. GitHub Pages does not apply the site's security headers."
+        ],
+        [
+          {
+            "text": "wizard.host.about.cloudflare-pages"
+          },
+          "Free. No repository needed, and the site's security headers apply. Needs a Cloudflare account."
+        ],
+        [
+          {
+            "text": "wizard.token.title"
+          },
+          "Connect SeedPage to Cloudflare"
+        ],
+        [
+          {
+            "text": "wizard.token.why"
+          },
+          "SeedPage publishes with a token you make in your Cloudflare account. It is kept only on this computer and can only publish sites on Cloudflare Pages."
+        ],
+        [
+          {
+            "text": "wizard.token.custom"
+          },
+          "Choose Create Token, then Create Custom Token, and name it SeedPage."
+        ],
+        [
+          {
+            "text": "wizard.token.permission"
+          },
+          "Under Permissions choose Account, Cloudflare Pages, Edit. Leave everything else as it is and create the token."
+        ],
+        [
+          {
+            "text": "wizard.token.paste"
+          },
+          "Copy the token Cloudflare shows and paste it here."
+        ],
+        [
+          {
+            "text": "wizard.token.field"
+          },
+          "Cloudflare token"
+        ],
+        [
+          {
+            "text": "wizard.token.account"
+          },
+          "This token reaches more than one Cloudflare account. Choose the one for your sites:"
+        ],
+        [
+          {
+            "text": "wizard.token.connect"
+          },
+          "Connect"
+        ],
+        [
+          {
+            "text": "wizard.token.open"
+          },
+          "Open this page and sign in to Cloudflare:"
+        ],
+        [
+          {
+            "text": "wizard.live.left"
+          },
+          "The copy on the previous host is still online here; remove it there when you no longer need it:"
+        ],
+        [
+          {
+            "text": "wizard.step.cloudflareProject"
+          },
+          "Creating the project {project} on Cloudflare Pages…"
+        ],
+        [
+          {
+            "text": "wizard.step.cloudflareProjectAgain"
+          },
+          "The project {project} is no longer in your Cloudflare account: making it again under the same name…"
+        ],
+        [
+          {
+            "text": "wizard.step.cloudflareChecking"
+          },
+          "Checking which of the {count} files Cloudflare already has…"
+        ],
+        [
+          {
+            "text": "wizard.step.cloudflareUploading"
+          },
+          "Sending {count} of {total} files to Cloudflare…"
+        ],
+        [
+          {
+            "text": "wizard.step.cloudflareDeploying"
+          },
+          "Cloudflare is publishing the site…"
+        ],
+        [
+          {
+            "text": "wizard.step.cloudflare_headers_rules"
+          },
+          "Warning: the site has {count} header rules and Cloudflare Pages applies at most {max}."
+        ],
+        [
+          {
+            "text": "wizard.step.cloudflare_headers_line"
+          },
+          "Warning: a header line is longer than the {max} characters Cloudflare Pages accepts."
+        ],
+        [
+          {
+            "text": "wizard.step.switched"
+          },
+          "Done: the site now lives on its new host."
+        ],
+        [
+          {
+            "text": "wizard.error.cloudflare_token_needed"
+          },
+          "Cloudflare no longer accepts the token kept on this computer. Paste a new one."
+        ],
+        [
+          {
+            "text": "wizard.error.cloudflare_token_invalid"
+          },
+          "Cloudflare does not recognize this token. Copy it again from Cloudflare and paste it whole."
+        ],
+        [
+          {
+            "text": "wizard.error.cloudflare_permission"
+          },
+          "This token cannot publish on Cloudflare Pages. Make one with the permission Account, Cloudflare Pages, Edit."
+        ],
+        [
+          {
+            "text": "wizard.error.cloudflare_failed"
+          },
+          "Cloudflare refused the publish. Try again in a few minutes."
+        ],
+        [
+          {
+            "text": "wizard.error.cloudflare_too_many_files"
+          },
+          "The site has {count} files and Cloudflare Pages accepts at most {max}. Nothing was sent."
+        ],
+        [
+          {
+            "text": "wizard.error.cloudflare_file_too_big"
+          },
+          "The file {path} is bigger than the {max} Cloudflare Pages accepts. Nothing was sent."
+        ],
+        [
+          {
+            "text": "wizard.error.unknown_host"
+          },
+          "That host is not offered."
+        ]
+      ],
+      "id": "bde412f0d078"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "16670e3f0a3c"
+    }
+  ]
+}

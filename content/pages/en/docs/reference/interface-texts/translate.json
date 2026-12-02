@@ -1,0 +1,202 @@
+{
+  "title": "Translate SeedPage texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "94a1de60049d"
+    },
+    {
+      "h1": "Translate SeedPage texts"
+    },
+    {
+      "p": "The page where a language of SeedPage is translated or corrected."
+    },
+    {
+      "h2": "Translate SeedPage"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.translate.title"
+          },
+          "Translate SeedPage"
+        ],
+        [
+          {
+            "text": "author.translate.intro"
+          },
+          "Every text of SeedPage, one per row: the languages it already speaks on the left, yours on the right. What you type is saved on this computer as you go."
+        ],
+        [
+          {
+            "text": "author.translate.language"
+          },
+          "Language"
+        ],
+        [
+          {
+            "text": "author.translate.code"
+          },
+          "Language code"
+        ],
+        [
+          {
+            "text": "author.translate.new"
+          },
+          "New language…"
+        ],
+        [
+          {
+            "text": "author.translate.open"
+          },
+          "Open"
+        ],
+        [
+          {
+            "text": "author.translate.share"
+          },
+          "Finished? Download the file and send it to the SeedPage project, so everyone gets your language."
+        ],
+        [
+          {
+            "text": "author.translate.guide"
+          },
+          "How to send a translation"
+        ],
+        [
+          {
+            "text": "author.translate.download"
+          },
+          "Download file"
+        ],
+        [
+          {
+            "text": "author.translate.install"
+          },
+          "Use in this SeedPage"
+        ],
+        [
+          {
+            "text": "author.translate.part"
+          },
+          "Part"
+        ],
+        [
+          {
+            "text": "author.translate.allParts"
+          },
+          "All"
+        ],
+        [
+          {
+            "text": "author.translate.find"
+          },
+          "Find text"
+        ],
+        [
+          {
+            "text": "author.translate.onlyMissing"
+          },
+          "Only missing"
+        ],
+        [
+          {
+            "text": "author.translate.onlyProblems"
+          },
+          "Only with problems"
+        ],
+        [
+          {
+            "text": "author.translate.more"
+          },
+          "Show more"
+        ],
+        [
+          {
+            "text": "author.translate.key"
+          },
+          "Key"
+        ],
+        [
+          {
+            "text": "author.translate.optional"
+          },
+          "optional"
+        ],
+        [
+          {
+            "text": "author.translate.copy"
+          },
+          "Copy"
+        ],
+        [
+          {
+            "text": "author.translate.copied"
+          },
+          "Copied"
+        ],
+        [
+          {
+            "text": "author.translate.copyFailed"
+          },
+          "Could not copy: select the text and copy it"
+        ],
+        [
+          {
+            "text": "author.translate.progress"
+          },
+          "{done} of {total} translated"
+        ],
+        [
+          {
+            "text": "author.translate.problems"
+          },
+          "one: {count} with a problem; other: {count} with problems"
+        ],
+        [
+          {
+            "text": "author.translate.notComplete"
+          },
+          "Translate every row and fix the ones marked in red first."
+        ],
+        [
+          {
+            "text": "author.translate.installed"
+          },
+          "{name} is now in this SeedPage. Start SeedPage again to use it."
+        ],
+        [
+          {
+            "text": "author.translate.saved"
+          },
+          "Saved"
+        ],
+        [
+          {
+            "text": "author.translate.loading"
+          },
+          "Loading the texts…"
+        ],
+        [
+          {
+            "text": "author.translate.invalid"
+          },
+          "That is not a language code: use codes such as fr, de or ja."
+        ]
+      ],
+      "id": "629b36bdb1a9"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9751b59fc863"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "title": "Tags texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c12cb91e90b7"
+    },
+    {
+      "h1": "Tags texts"
+    },
+    {
+      "p": "The Tags section."
+    },
+    {
+      "h2": "Tags"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.tags.new"
+          },
+          "New tag"
+        ],
+        [
+          {
+            "text": "author.tags.newUnder"
+          },
+          "New subtag"
+        ],
+        [
+          {
+            "text": "author.tags.under"
+          },
+          "Goes under {parent}: its slug is {parent}/ and this. It cannot change later."
+        ],
+        [
+          {
+            "text": "author.tags.uses"
+          },
+          "Used by {count} page(s), with it or a tag under it"
+        ],
+        [
+          {
+            "text": "author.tags.unused"
+          },
+          "No page has it yet: tick it in a page's properties, under Tags."
+        ],
+        [
+          {
+            "text": "author.tags.edit"
+          },
+          "Edit tag"
+        ],
+        [
+          {
+            "text": "author.tags.title"
+          },
+          "Title"
+        ],
+        [
+          {
+            "text": "author.tags.titleHint"
+          },
+          "Shown where a language has no title of its own."
+        ],
+        [
+          {
+            "text": "author.tags.slug"
+          },
+          "Slug"
+        ],
+        [
+          {
+            "text": "author.tags.slugHint"
+          },
+          "Lowercase, with dashes; a slash puts it under another tag (activity/cycling). It cannot change later."
+        ],
+        [
+          {
+            "text": "author.tags.slugFixed"
+          },
+          "The slug does not change: pages name the tag by it."
+        ],
+        [
+          {
+            "text": "author.tags.perLanguage"
+          },
+          "Title in each language"
+        ],
+        [
+          {
+            "text": "author.tags.translated"
+          },
+          "Translated"
+        ],
+        [
+          {
+            "text": "author.tags.empty"
+          },
+          "No tags yet. Make the first one with New tag."
+        ],
+        [
+          {
+            "text": "author.tags.noSubtags"
+          },
+          "No tags under this one yet. Make one with New subtag."
+        ],
+        [
+          {
+            "text": "author.tags.delete"
+          },
+          "Delete tag"
+        ],
+        [
+          {
+            "text": "author.tags.deleteConfirm"
+          },
+          "{count} tag(s) leave the site, this one and the ones under it. Pages that have them keep the slug, shown as not in the site."
+        ],
+        [
+          {
+            "text": "author.tags.filter"
+          },
+          "Filter tags"
+        ],
+        [
+          {
+            "text": "author.tags.notListed"
+          },
+          "(not in the site's tags)"
+        ],
+        [
+          {
+            "text": "author.tags.pickHint"
+          },
+          "Tick the page's tags. The site's tags are kept in the console, under Tags."
+        ],
+        [
+          {
+            "text": "author.tags.noneYet"
+          },
+          "The site has no tags yet; make them in the console, under Tags."
+        ]
+      ],
+      "id": "0354fad85cff"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "4bd9eba06565"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "title": "Settings texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "ae2d4867ae78"
+    },
+    {
+      "h1": "Settings texts"
+    },
+    {
+      "p": "The Settings section: the site’s settings."
+    },
+    {
+      "h2": "Settings"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.settings.publishing"
+          },
+          "Publishing"
+        ],
+        [
+          {
+            "text": "author.settings.publishing.never"
+          },
+          "This site is not online yet."
+        ],
+        [
+          {
+            "text": "author.settings.publishing.live"
+          },
+          "Published on {host} at {url}"
+        ],
+        [
+          {
+            "text": "author.settings.publishing.choose"
+          },
+          "Choose where to publish"
+        ],
+        [
+          {
+            "text": "author.settings.publishing.change"
+          },
+          "Change where it is published"
+        ],
+        [
+          {
+            "text": "author.settings.publishing.unknown"
+          },
+          "Where the site is published could not be read."
+        ],
+        [
+          {
+            "text": "author.settings.title"
+          },
+          "Settings"
+        ],
+        [
+          {
+            "text": "author.settings.save"
+          },
+          "Save"
+        ],
+        [
+          {
+            "text": "author.settings.openSheet"
+          },
+          "Open in Sheets"
+        ],
+        [
+          {
+            "text": "author.settings.general"
+          },
+          "General"
+        ],
+        [
+          {
+            "text": "author.settings.languages"
+          },
+          "Languages"
+        ],
+        [
+          {
+            "text": "author.settings.look"
+          },
+          "Look"
+        ],
+        [
+          {
+            "text": "author.settings.advanced"
+          },
+          "Advanced"
+        ],
+        [
+          {
+            "text": "author.settings.name"
+          },
+          "Site name"
+        ],
+        [
+          {
+            "text": "author.settings.domain"
+          },
+          "Address where it is published"
+        ],
+        [
+          {
+            "text": "author.settings.domainHint"
+          },
+          "For canonical links, the sitemap and sharing. Your own domain (https://example.com) is kept when publishing on GitHub Pages; empty, the site gets GitHub's address."
+        ],
+        [
+          {
+            "text": "author.settings.title_template"
+          },
+          "Title in the browser tab"
+        ],
+        [
+          {
+            "text": "author.settings.titleTemplateHint"
+          },
+          "{title} is the page, {site} the site. Default: {title} · {site}"
+        ],
+        [
+          {
+            "text": "author.settings.default_language"
+          },
+          "Main language"
+        ],
+        [
+          {
+            "text": "author.settings.defaultLanguageHint"
+          },
+          "A language tag: en, pt-BR, es."
+        ],
+        [
+          {
+            "text": "author.settings.other_languages"
+          },
+          "Other languages"
+        ],
+        [
+          {
+            "text": "author.settings.otherLanguagesHint"
+          },
+          "Each language has its own pages, under its own address (/es/)."
+        ],
+        [
+          {
+            "text": "author.settings.addLanguage"
+          },
+          "Add"
+        ],
+        [
+          {
+            "text": "author.settings.languageTag"
+          },
+          "Language tag"
+        ],
+        [
+          {
+            "text": "author.settings.removeLanguage"
+          },
+          "Remove {name}"
+        ],
+        [
+          {
+            "text": "author.settings.home_page"
+          },
+          "Page the site address opens"
+        ],
+        [
+          {
+            "text": "author.settings.homePageHint"
+          },
+          "In a site with languages, / goes here. Default: the main language’s home."
+        ],
+        [
+          {
+            "text": "author.settings.theme"
+          },
+          "Theme"
+        ],
+        [
+          {
+            "text": "author.settings.logo"
+          },
+          "Logo"
+        ],
+        [
+          {
+            "text": "author.settings.logoHint"
+          },
+          "An image of the assets by name, or an address."
+        ],
+        [
+          {
+            "text": "author.settings.default_og_image"
+          },
+          "Image for link previews"
+        ],
+        [
+          {
+            "text": "author.settings.ogImageHint"
+          },
+          "For pages without their own."
+        ],
+        [
+          {
+            "text": "author.settings.container_mode"
+          },
+          "Container markers"
+        ],
+        [
+          {
+            "text": "author.settings.containerModeHint"
+          },
+          "How every page Doc marks its containers. Change it only before writing pages."
+        ],
+        [
+          {
+            "text": "author.settings.generator"
+          },
+          "Say it is made with SeedPage"
+        ],
+        [
+          {
+            "text": "author.settings.generator.yes"
+          },
+          "Yes"
+        ],
+        [
+          {
+            "text": "author.settings.generator.no"
+          },
+          "No"
+        ],
+        [
+          {
+            "text": "author.settings.generatorHint"
+          },
+          "A tag in each page, unseen by visitors, that tells the tools counting which software makes websites that this one is made with SeedPage."
+        ],
+        [
+          {
+            "text": "author.settings.searchEngines"
+          },
+          "Search engines"
+        ],
+        [
+          {
+            "text": "author.settings.nofollow_links"
+          },
+          "Links not endorsed (nofollow)"
+        ],
+        [
+          {
+            "text": "author.settings.nofollowLinksHint"
+          },
+          "\"external\" for every link that leaves the site, or domains separated by commas. Search engines do not count these links as a recommendation."
+        ],
+        [
+          {
+            "text": "author.settings.sponsored_links"
+          },
+          "Paid links (sponsored)"
+        ],
+        [
+          {
+            "text": "author.settings.sponsoredLinksHint"
+          },
+          "Domains separated by commas: affiliates, sponsors, partner shops. Search engines are told these links are paid."
+        ],
+        [
+          {
+            "text": "author.settings.mode.simple"
+          },
+          "Simple (markers only)"
+        ],
+        [
+          {
+            "text": "author.settings.mode.nested"
+          },
+          "Nested (each marker closed)"
+        ],
+        [
+          {
+            "text": "author.settings.languageLeaving"
+          },
+          "{name} has {count} pages, which stop being published (nothing is deleted)."
+        ]
+      ],
+      "id": "68d7a1075180"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "ea46c2b4fec2"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "title": "Interface texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "09d74b0c0ef2"
+    },
+    {
+      "h1": "Interface texts"
+    },
+    {
+      "p": "SeedPage’s screens show their texts in the language chosen in the user menu. Each text has a key; translators work by key on the Translate SeedPage page of the list of sites. Words in braces, such as {count}, are filled in on the screen."
+    },
+    {
+      "h2": "Screens"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "List of sites texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Flist-of-sites.json"
+          },
+          ": The first screen of SeedPage: your sites, new sites, signing in."
+        ],
+        [
+          {
+            "link": "Setup wizard texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fsetup-wizard.json"
+          },
+          ": The steps that make a new site: starter, name, languages, where it lives and where it is published."
+        ],
+        [
+          {
+            "link": "Console texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fconsole.json"
+          },
+          ": The console’s frame: sections, folders, toolbar, user menu."
+        ],
+        [
+          {
+            "link": "Page editor texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fpage-editor.json"
+          },
+          ": Editing a page: modes, devices, the palette, component dialogs, layout, images, links and page properties."
+        ],
+        [
+          {
+            "link": "Templates texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Ftemplates.json"
+          },
+          ": The Templates section and the template editor."
+        ],
+        [
+          {
+            "link": "Fragments texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Ffragments.json"
+          },
+          ": The Fragments section."
+        ],
+        [
+          {
+            "link": "Tags texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Ftags.json"
+          },
+          ": The Tags section."
+        ],
+        [
+          {
+            "link": "Assets texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fassets.json"
+          },
+          ": The Assets section."
+        ],
+        [
+          {
+            "link": "Content texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fcontent.json"
+          },
+          ": The Content section: content models and their items."
+        ],
+        [
+          {
+            "link": "Data texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fdata.json"
+          },
+          ": The Data section: tables of data and their columns."
+        ],
+        [
+          {
+            "link": "Settings texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fsettings.json"
+          },
+          ": The Settings section: the site’s settings."
+        ],
+        [
+          {
+            "link": "Publishing texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fpublishing.json"
+          },
+          ": Publishing the site and keeping it in step with its store."
+        ],
+        [
+          {
+            "link": "AI texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fai.json"
+          },
+          ": The AI section: the chat and the agents that connect to SeedPage."
+        ],
+        [
+          {
+            "link": "Translate SeedPage texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Ftranslate.json"
+          },
+          ": The page where a language of SeedPage is translated or corrected."
+        ],
+        [
+          {
+            "link": "Messages and errors texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Fmessages.json"
+          },
+          ": Messages any screen can show: waiting, saved, confirmations and errors."
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8e16fbe46b55"
+    }
+  ]
+}

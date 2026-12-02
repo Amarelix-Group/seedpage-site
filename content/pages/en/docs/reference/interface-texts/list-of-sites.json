@@ -1,0 +1,550 @@
+{
+  "title": "List of sites texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "396089639eed"
+    },
+    {
+      "h1": "List of sites texts"
+    },
+    {
+      "p": "The first screen of SeedPage: your sites, new sites, signing in."
+    },
+    {
+      "h2": "List of sites"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.hub.title"
+          },
+          "Sites"
+        ],
+        [
+          {
+            "text": "author.hub.create"
+          },
+          "Create site"
+        ],
+        [
+          {
+            "text": "author.hub.site"
+          },
+          "Site"
+        ],
+        [
+          {
+            "text": "author.hub.where"
+          },
+          "Kept in"
+        ],
+        [
+          {
+            "text": "author.hub.googleDrive"
+          },
+          "Google Drive"
+        ],
+        [
+          {
+            "text": "author.hub.github"
+          },
+          "GitHub"
+        ],
+        [
+          {
+            "text": "author.hub.thisComputer"
+          },
+          "This computer"
+        ],
+        [
+          {
+            "text": "author.hub.live"
+          },
+          "Published at"
+        ],
+        [
+          {
+            "text": "author.hub.none"
+          },
+          "No site yet. Create one from a starter."
+        ],
+        [
+          {
+            "text": "author.hub.signIn"
+          },
+          "Sign in with Google"
+        ],
+        [
+          {
+            "text": "author.hub.signedOut"
+          },
+          "Google no longer accepts the sign-in of {email}: it expired or was removed. Sign in again to open the sites."
+        ],
+        [
+          {
+            "text": "author.hub.notSignedIn"
+          },
+          "You are not signed in to Google. Sign in to open the sites."
+        ],
+        [
+          {
+            "text": "author.hub.signInElsewhere"
+          },
+          "Google no longer accepts SeedPage's sign-in. Sign in again on this computer (npm run google -- login), then open the site."
+        ],
+        [
+          {
+            "text": "author.hub.signingIn"
+          },
+          "Finish signing in on Google's page, in your browser…"
+        ],
+        [
+          {
+            "text": "author.hub.signedIn"
+          },
+          "Signed in as {email}."
+        ],
+        [
+          {
+            "text": "author.hub.signInFailed"
+          },
+          "The sign-in did not finish. Try again."
+        ],
+        [
+          {
+            "text": "author.hub.path"
+          },
+          "Where you are"
+        ],
+        [
+          {
+            "text": "author.hub.add"
+          },
+          "Add existing site"
+        ],
+        [
+          {
+            "text": "author.hub.addFolder"
+          },
+          "Link to the site's folder in Drive, or its full path on this computer"
+        ],
+        [
+          {
+            "text": "author.hub.addHint"
+          },
+          "Open the site's folder in Google Drive and copy the address from the browser, or paste the full path of a site folder on this computer. It must hold conf and content."
+        ],
+        [
+          {
+            "text": "author.hub.adding"
+          },
+          "Checking the folder…"
+        ],
+        [
+          {
+            "text": "author.hub.added"
+          },
+          "{name} is in the list."
+        ],
+        [
+          {
+            "text": "author.hub.remove"
+          },
+          "Remove site"
+        ],
+        [
+          {
+            "text": "author.hub.removeTitle"
+          },
+          "Remove {name}"
+        ],
+        [
+          {
+            "text": "author.hub.removeList"
+          },
+          "Only take it out of the list"
+        ],
+        [
+          {
+            "text": "author.hub.removeListHint"
+          },
+          "Its files stay where they are; add it again with Add existing site."
+        ],
+        [
+          {
+            "text": "author.hub.removeDelete"
+          },
+          "Delete the site"
+        ],
+        [
+          {
+            "text": "author.hub.removeDeleteHint.drive"
+          },
+          "Its folder goes to Google Drive's trash. For {days} days you can restore it from Deleted sites below."
+        ],
+        [
+          {
+            "text": "author.hub.removeDeleteHint.git"
+          },
+          "Its folder on this computer goes to SeedPage's trash and its GitHub repository stays as it is. For {days} days you can restore it; Delete now also deletes the repository."
+        ],
+        [
+          {
+            "text": "author.hub.removeDeleteHint.folder"
+          },
+          "Its folder on this computer goes to SeedPage's trash. For {days} days you can restore it from Deleted sites below."
+        ],
+        [
+          {
+            "text": "author.hub.working"
+          },
+          "Working…"
+        ],
+        [
+          {
+            "text": "author.hub.step.trashingFolder"
+          },
+          "Moving the site's folder to the trash…"
+        ],
+        [
+          {
+            "text": "author.hub.step.trashingDrive"
+          },
+          "Moving the site's folder to Google Drive's trash…"
+        ],
+        [
+          {
+            "text": "author.hub.step.restoringDrive"
+          },
+          "Bringing the site's folder back from Google Drive's trash…"
+        ],
+        [
+          {
+            "text": "author.hub.step.deletingRepo"
+          },
+          "Deleting the repository {repo} on GitHub…"
+        ],
+        [
+          {
+            "text": "author.hub.step.deletingDrive"
+          },
+          "Deleting the site's folder from Google Drive…"
+        ],
+        [
+          {
+            "text": "author.hub.step.githubCode"
+          },
+          "On the GitHub page that opened, type the code {code} and allow SeedPage to delete the repository."
+        ],
+        [
+          {
+            "text": "author.hub.step.convertingSite"
+          },
+          "Reading the site's folder…"
+        ],
+        [
+          {
+            "text": "author.hub.step.signIn"
+          },
+          "Finish signing in on Google's page, in your browser…"
+        ],
+        [
+          {
+            "text": "author.hub.step.creating"
+          },
+          "Creating the site in Google Drive…"
+        ],
+        [
+          {
+            "text": "author.hub.step.created"
+          },
+          "The site is in Google Drive."
+        ],
+        [
+          {
+            "text": "author.hub.step.creatingRepo"
+          },
+          "Creating the repository {repo} on GitHub…"
+        ],
+        [
+          {
+            "text": "author.hub.step.githubPrivate"
+          },
+          "GitHub asks again: the site's sources go to a private repository."
+        ],
+        [
+          {
+            "text": "author.hub.step.githubCodeMove"
+          },
+          "On the GitHub page that opened, type the code {code} and allow SeedPage."
+        ],
+        [
+          {
+            "text": "author.hub.step.movingHistory"
+          },
+          "Sending the site and its history to GitHub…"
+        ],
+        [
+          {
+            "text": "author.hub.removed"
+          },
+          "{name} is out of the list."
+        ],
+        [
+          {
+            "text": "author.hub.deleted"
+          },
+          "{name} was deleted. You can restore it from Deleted sites."
+        ],
+        [
+          {
+            "text": "author.hub.removedTitle"
+          },
+          "Deleted sites"
+        ],
+        [
+          {
+            "text": "author.hub.removedHint"
+          },
+          "Kept for 30 days after they are deleted, then gone."
+        ],
+        [
+          {
+            "text": "author.hub.daysLeft"
+          },
+          "one: {count} day left to restore; other: {count} days left to restore"
+        ],
+        [
+          {
+            "text": "author.hub.restore"
+          },
+          "Restore"
+        ],
+        [
+          {
+            "text": "author.hub.restored"
+          },
+          "{name} is back in the list."
+        ],
+        [
+          {
+            "text": "author.hub.purge"
+          },
+          "Delete now"
+        ],
+        [
+          {
+            "text": "author.hub.purgeTitle"
+          },
+          "Delete {name} for good"
+        ],
+        [
+          {
+            "text": "author.hub.purgeText.drive"
+          },
+          "The site's folder is deleted from Google Drive, with every page, image and setting in it. This cannot be undone."
+        ],
+        [
+          {
+            "text": "author.hub.purgeText.git"
+          },
+          "The site's repository is deleted on GitHub (GitHub asks for a code) and its copy on this computer too. This cannot be undone from SeedPage."
+        ],
+        [
+          {
+            "text": "author.hub.purgeText.folder"
+          },
+          "The site's folder is deleted from this computer. This cannot be undone."
+        ],
+        [
+          {
+            "text": "author.hub.purged"
+          },
+          "{name} was deleted for good."
+        ],
+        [
+          {
+            "text": "author.hub.back"
+          },
+          "All sites"
+        ],
+        [
+          {
+            "text": "author.hub.running"
+          },
+          "SeedPage running"
+        ],
+        [
+          {
+            "text": "author.hub.shutdown"
+          },
+          "Shut down"
+        ],
+        [
+          {
+            "text": "author.hub.shutdownConfirm"
+          },
+          "Shut down SeedPage on this computer? Its pages stop opening until it is started again."
+        ],
+        [
+          {
+            "text": "author.hub.stoppedTitle"
+          },
+          "SeedPage is shut down"
+        ],
+        [
+          {
+            "text": "author.hub.stoppedText"
+          },
+          "You can close this tab. To use it again, start SeedPage on this computer."
+        ],
+        [
+          {
+            "text": "author.hub.githubPrivate"
+          },
+          "GitHub, private sources"
+        ],
+        [
+          {
+            "text": "author.hub.pagesRepo"
+          },
+          "published pages"
+        ],
+        [
+          {
+            "text": "author.hub.move"
+          },
+          "Move"
+        ],
+        [
+          {
+            "text": "author.hub.moveTitle"
+          },
+          "Move {name}"
+        ],
+        [
+          {
+            "text": "author.hub.moveGit"
+          },
+          "To GitHub"
+        ],
+        [
+          {
+            "text": "author.hub.moveGitHint"
+          },
+          "The site stays in its folder here, with its whole history, kept in sync with GitHub, where it is published."
+        ],
+        [
+          {
+            "text": "author.hub.moveDrive"
+          },
+          "To Google Drive"
+        ],
+        [
+          {
+            "text": "author.hub.moveDriveHint"
+          },
+          "Its pages become Google Docs and its settings Google Sheets in your Drive. The folder here goes to the trash, where you can restore it for 30 days."
+        ],
+        [
+          {
+            "text": "author.hub.visibilityPrivate"
+          },
+          "Private sources"
+        ],
+        [
+          {
+            "text": "author.hub.visibilityPrivateHint"
+          },
+          "Two repositories: the sources private (pages, settings, drafts, images, history), only the published pages public. GitHub Pages on a free plan publishes only from public repositories, so the pages need one of their own."
+        ],
+        [
+          {
+            "text": "author.hub.visibilityPublic"
+          },
+          "Everything public"
+        ],
+        [
+          {
+            "text": "author.hub.visibilityPublicHint"
+          },
+          "One public repository with the sources and the published pages together. Anyone can see drafts and settings."
+        ],
+        [
+          {
+            "text": "author.hub.owner"
+          },
+          "GitHub organization (optional)"
+        ],
+        [
+          {
+            "text": "author.hub.ownerHint"
+          },
+          "Leave it empty to make the repositories in your own account."
+        ],
+        [
+          {
+            "text": "author.hub.sourcesRepo"
+          },
+          "Sources repository"
+        ],
+        [
+          {
+            "text": "author.hub.repoAuto"
+          },
+          "Leave it empty and SeedPage picks a free name from the site's name."
+        ],
+        [
+          {
+            "text": "author.hub.pagesRepoField"
+          },
+          "Public repository (published pages)"
+        ],
+        [
+          {
+            "text": "author.hub.pagesRepoHint"
+          },
+          "Its name is in the site's address: owner.github.io/name."
+        ],
+        [
+          {
+            "text": "author.hub.movedGit"
+          },
+          "{name} is on GitHub now."
+        ],
+        [
+          {
+            "text": "author.hub.movedDrive"
+          },
+          "{name} is in Google Drive now."
+        ],
+        [
+          {
+            "text": "author.hub.host.github-pages"
+          },
+          "on GitHub Pages"
+        ],
+        [
+          {
+            "text": "author.hub.host.cloudflare-pages"
+          },
+          "on Cloudflare Pages"
+        ]
+      ],
+      "id": "ae127bf1bc89"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "c0b8630b7f2a"
+    }
+  ]
+}

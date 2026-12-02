@@ -58,6 +58,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fvisitor-texts.json"
           },
           ": Every text SeedPage writes on published pages for visitors, by component, in English."
+        ],
+        [
+          {
+            "link": "Interface texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Findex.json"
+          },
+          ": Every text of SeedPage’s own screens, screen by screen: to find a button by its words, or to translate SeedPage."
         ]
       ]
     },

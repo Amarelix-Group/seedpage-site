@@ -1,0 +1,731 @@
+{
+  "title": "Content texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "18115819c988"
+    },
+    {
+      "h1": "Content texts"
+    },
+    {
+      "p": "The Content section: content models and their items."
+    },
+    {
+      "h2": "Items"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.content.title"
+          },
+          "Content"
+        ],
+        [
+          {
+            "text": "author.content.about"
+          },
+          "Content with fixed fields, like news, events or jobs. Each item is written in a form and can have its own page."
+        ],
+        [
+          {
+            "text": "author.content.create"
+          },
+          "New"
+        ],
+        [
+          {
+            "text": "author.content.remove"
+          },
+          "Delete"
+        ],
+        [
+          {
+            "text": "author.content.preview"
+          },
+          "See its page"
+        ],
+        [
+          {
+            "text": "author.content.search"
+          },
+          "Find an item"
+        ],
+        [
+          {
+            "text": "author.content.noPage"
+          },
+          "no page here"
+        ],
+        [
+          {
+            "text": "author.content.editPage"
+          },
+          "Edit its page"
+        ],
+        [
+          {
+            "text": "author.content.empty"
+          },
+          "No items yet. Choose New to write the first one."
+        ],
+        [
+          {
+            "text": "author.content.pick"
+          },
+          "Choose an item on the left, or New to write one. Its page is made from its type's template."
+        ],
+        [
+          {
+            "text": "author.content.none"
+          },
+          "This site has no content types yet. Whoever builds the site creates them here, with the advanced options turned on in Settings."
+        ],
+        [
+          {
+            "text": "author.content.name"
+          },
+          "Name (it makes the address)"
+        ],
+        [
+          {
+            "text": "author.content.folder"
+          },
+          "Folder"
+        ],
+        [
+          {
+            "text": "author.content.folderHint"
+          },
+          "A group, like 2027 or festival/jazz"
+        ],
+        [
+          {
+            "text": "author.content.new"
+          },
+          "New {model}"
+        ],
+        [
+          {
+            "text": "author.content.linkText"
+          },
+          "Text"
+        ],
+        [
+          {
+            "text": "author.content.linkAddress"
+          },
+          "Address"
+        ],
+        [
+          {
+            "text": "author.content.docImage"
+          },
+          "The image in the document"
+        ],
+        [
+          {
+            "text": "author.content.yes"
+          },
+          "Yes"
+        ],
+        [
+          {
+            "text": "author.content.no"
+          },
+          "No"
+        ],
+        [
+          {
+            "text": "author.content.unsaved"
+          },
+          "This item has changes that are not saved. Leave it without saving them?"
+        ],
+        [
+          {
+            "text": "author.content.fix"
+          },
+          "Check the field \"{field}\" first."
+        ],
+        [
+          {
+            "text": "author.content.refused"
+          },
+          "The field \"{field}\" needs a valid value."
+        ],
+        [
+          {
+            "text": "author.content.removeTitle"
+          },
+          "Delete this item?"
+        ],
+        [
+          {
+            "text": "author.content.removeText"
+          },
+          "\"{name}\" goes to the trash, where it can be brought back. Its page leaves the site at the next publish."
+        ],
+        [
+          {
+            "text": "author.content.error.required"
+          },
+          "This field is required."
+        ],
+        [
+          {
+            "text": "author.content.error.date"
+          },
+          "Write a date, as 2027-03-14."
+        ],
+        [
+          {
+            "text": "author.content.error.datetime"
+          },
+          "Write a date and time, as 2027-03-14 20:00."
+        ],
+        [
+          {
+            "text": "author.content.error.number"
+          },
+          "Write a number, as 25 or 12,50."
+        ],
+        [
+          {
+            "text": "author.content.error.boolean"
+          },
+          "Choose yes or no."
+        ],
+        [
+          {
+            "text": "author.content.error.option"
+          },
+          "Choose one of the options."
+        ],
+        [
+          {
+            "text": "author.content.error.item"
+          },
+          "Choose one of the items."
+        ],
+        [
+          {
+            "text": "author.content.noneAdvanced"
+          },
+          "This site has no content types yet. Choose New type to define one: an event, a news item, a job. Its fields make the form, its template makes the pages."
+        ]
+      ],
+      "id": "33fc1943f623"
+    },
+    {
+      "h2": "Content models"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.model.create"
+          },
+          "New type"
+        ],
+        [
+          {
+            "text": "author.model.editShort"
+          },
+          "Edit type"
+        ],
+        [
+          {
+            "text": "author.model.new"
+          },
+          "New content type"
+        ],
+        [
+          {
+            "text": "author.model.edit"
+          },
+          "Content type: {model}"
+        ],
+        [
+          {
+            "text": "author.model.general"
+          },
+          "The type"
+        ],
+        [
+          {
+            "text": "author.model.name"
+          },
+          "Name"
+        ],
+        [
+          {
+            "text": "author.model.nameHint"
+          },
+          "Lowercase letters, digits and hyphens. It names the folder of its items and cannot change later."
+        ],
+        [
+          {
+            "text": "author.model.label"
+          },
+          "Label"
+        ],
+        [
+          {
+            "text": "author.model.labelIn"
+          },
+          "Label in {language}"
+        ],
+        [
+          {
+            "text": "author.model.template"
+          },
+          "Template of its pages"
+        ],
+        [
+          {
+            "text": "author.model.templateHint"
+          },
+          "Every page of this type is laid out by this template. In it, each locked component says which fields it shows."
+        ],
+        [
+          {
+            "text": "author.model.ownTemplate"
+          },
+          "Its own template (shows its fields)"
+        ],
+        [
+          {
+            "text": "author.model.ownTemplateHint"
+          },
+          "Its own template is made from the site's page template, with the title, picture, description and the other fields already placed. Change it later in Templates."
+        ],
+        [
+          {
+            "text": "author.model.savedOwnTemplate"
+          },
+          "Saved. Its pages use the new template \"{template}\", which you can change in Templates."
+        ],
+        [
+          {
+            "text": "author.model.fields"
+          },
+          "Fields"
+        ],
+        [
+          {
+            "text": "author.model.fieldLabel"
+          },
+          "Label"
+        ],
+        [
+          {
+            "text": "author.model.fieldName"
+          },
+          "Name"
+        ],
+        [
+          {
+            "text": "author.model.fieldType"
+          },
+          "Type"
+        ],
+        [
+          {
+            "text": "author.model.renamed"
+          },
+          "Renamed from {from}: its items follow."
+        ],
+        [
+          {
+            "text": "author.model.options"
+          },
+          "Choices"
+        ],
+        [
+          {
+            "text": "author.model.optionsHint"
+          },
+          "jazz, blues, rock"
+        ],
+        [
+          {
+            "text": "author.model.required"
+          },
+          "Required"
+        ],
+        [
+          {
+            "text": "author.model.translated"
+          },
+          "Translated"
+        ],
+        [
+          {
+            "text": "author.model.translatedDefault"
+          },
+          "Default for its type"
+        ],
+        [
+          {
+            "text": "author.model.up"
+          },
+          "Move up"
+        ],
+        [
+          {
+            "text": "author.model.down"
+          },
+          "Move down"
+        ],
+        [
+          {
+            "text": "author.model.removeField"
+          },
+          "Remove"
+        ],
+        [
+          {
+            "text": "author.model.addField"
+          },
+          "Add a field"
+        ],
+        [
+          {
+            "text": "author.model.roles"
+          },
+          "What each field is for"
+        ],
+        [
+          {
+            "text": "author.model.rolesHint"
+          },
+          "Which field gives the page its title, its description, its image, its date and its tags."
+        ],
+        [
+          {
+            "text": "author.model.channels"
+          },
+          "Where the item pages go"
+        ],
+        [
+          {
+            "text": "author.model.channelsHint"
+          },
+          "Each item becomes a page under the page chosen here. One place per site; when the type is on several sites, the one marked as main is the address search engines take."
+        ],
+        [
+          {
+            "text": "author.model.site"
+          },
+          "Site"
+        ],
+        [
+          {
+            "text": "author.model.thisSite"
+          },
+          "this site"
+        ],
+        [
+          {
+            "text": "author.model.parent"
+          },
+          "Item pages go under"
+        ],
+        [
+          {
+            "text": "author.model.parentPath"
+          },
+          "its path on that site, as events"
+        ],
+        [
+          {
+            "text": "author.model.canonical"
+          },
+          "Main address"
+        ],
+        [
+          {
+            "text": "author.model.removeChannel"
+          },
+          "Remove"
+        ],
+        [
+          {
+            "text": "author.model.addChannel"
+          },
+          "Add a place"
+        ],
+        [
+          {
+            "text": "author.model.save"
+          },
+          "Save type"
+        ],
+        [
+          {
+            "text": "author.model.cancel"
+          },
+          "Cancel"
+        ],
+        [
+          {
+            "text": "author.model.delete"
+          },
+          "Delete type"
+        ],
+        [
+          {
+            "text": "author.model.unsaved"
+          },
+          "This content type has changes that are not saved. Leave it without saving them?"
+        ],
+        [
+          {
+            "text": "author.model.impactTitle"
+          },
+          "Change the items written already?"
+        ],
+        [
+          {
+            "text": "author.model.impact.removed"
+          },
+          "{count} item(s) lose the value of \"{field}\"."
+        ],
+        [
+          {
+            "text": "author.model.impact.type"
+          },
+          "{count} item(s) have a value of \"{field}\" that does not fit its new type: it is left out until corrected."
+        ],
+        [
+          {
+            "text": "author.model.impact.required"
+          },
+          "{count} item(s) have no \"{field}\" and get no page until it is filled."
+        ],
+        [
+          {
+            "text": "author.model.savedAllowed"
+          },
+          "Saved. The template {templates} now takes pages of this type."
+        ],
+        [
+          {
+            "text": "author.model.deleteTitle"
+          },
+          "Delete this content type?"
+        ],
+        [
+          {
+            "text": "author.model.deleteText"
+          },
+          "\"{model}\" goes to the trash, where it can be brought back."
+        ],
+        [
+          {
+            "text": "author.model.error.invalid_model_name"
+          },
+          "Give the type a name of lowercase letters, digits and hyphens, starting with a letter."
+        ],
+        [
+          {
+            "text": "author.model.error.model_named_like_component"
+          },
+          "A component has the name \"{model}\". Choose another."
+        ],
+        [
+          {
+            "text": "author.model.error.unknown_model_template"
+          },
+          "Choose the template of its pages."
+        ],
+        [
+          {
+            "text": "author.model.error.model_without_fields"
+          },
+          "Add at least one field."
+        ],
+        [
+          {
+            "text": "author.model.error.invalid_field_name"
+          },
+          "The field name \"{field}\" needs lowercase letters, digits, - or _, starting with a letter."
+        ],
+        [
+          {
+            "text": "author.model.error.duplicate_model_field"
+          },
+          "Two fields are named \"{field}\"."
+        ],
+        [
+          {
+            "text": "author.model.error.unknown_field_type"
+          },
+          "The field \"{field}\" has no type."
+        ],
+        [
+          {
+            "text": "author.model.error.option_without_choices"
+          },
+          "Write the choices of the field \"{field}\"."
+        ],
+        [
+          {
+            "text": "author.model.error.item_field_without_model"
+          },
+          "Choose the type of the items the field \"{field}\" points at."
+        ],
+        [
+          {
+            "text": "author.model.error.duplicate_channel"
+          },
+          "The site {site} has two places. Keep one."
+        ],
+        [
+          {
+            "text": "author.model.error.channel_without_parent"
+          },
+          "Choose the page its pages go under."
+        ],
+        [
+          {
+            "text": "author.model.error.no_canonical_channel"
+          },
+          "Mark one place as the main address."
+        ],
+        [
+          {
+            "text": "author.model.error.model_has_items"
+          },
+          "It still has {count} item(s). Delete or move them first."
+        ],
+        [
+          {
+            "text": "author.model.error.exists"
+          },
+          "A content type of this name exists already."
+        ],
+        [
+          {
+            "text": "author.model.type.text"
+          },
+          "Text"
+        ],
+        [
+          {
+            "text": "author.model.type.richtext"
+          },
+          "Formatted text"
+        ],
+        [
+          {
+            "text": "author.model.type.image"
+          },
+          "Image"
+        ],
+        [
+          {
+            "text": "author.model.type.link"
+          },
+          "Link"
+        ],
+        [
+          {
+            "text": "author.model.type.date"
+          },
+          "Date"
+        ],
+        [
+          {
+            "text": "author.model.type.datetime"
+          },
+          "Date and time"
+        ],
+        [
+          {
+            "text": "author.model.type.number"
+          },
+          "Number"
+        ],
+        [
+          {
+            "text": "author.model.type.boolean"
+          },
+          "Yes or no"
+        ],
+        [
+          {
+            "text": "author.model.type.option"
+          },
+          "Choice"
+        ],
+        [
+          {
+            "text": "author.model.type.tags"
+          },
+          "Tags"
+        ],
+        [
+          {
+            "text": "author.model.type.item"
+          },
+          "Another item"
+        ],
+        [
+          {
+            "text": "author.model.target"
+          },
+          "Of the type"
+        ],
+        [
+          {
+            "text": "author.model.role.title"
+          },
+          "Page title"
+        ],
+        [
+          {
+            "text": "author.model.role.description"
+          },
+          "Description (search engines, lists)"
+        ],
+        [
+          {
+            "text": "author.model.role.image"
+          },
+          "Image (lists, sharing)"
+        ],
+        [
+          {
+            "text": "author.model.role.date"
+          },
+          "Date (lists, sorting)"
+        ],
+        [
+          {
+            "text": "author.model.role.tags"
+          },
+          "Tags"
+        ]
+      ],
+      "id": "de7653ca8f33"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "779cd22e1b08"
+    }
+  ]
+}

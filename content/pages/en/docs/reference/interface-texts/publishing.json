@@ -1,0 +1,647 @@
+{
+  "title": "Publishing texts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "2d79f81fe972"
+    },
+    {
+      "h1": "Publishing texts"
+    },
+    {
+      "p": "Publishing the site and keeping it in step with its store."
+    },
+    {
+      "h2": "Publishing"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.publish.button"
+          },
+          "Publish"
+        ],
+        [
+          {
+            "text": "author.publish.title"
+          },
+          "Publish the site"
+        ],
+        [
+          {
+            "text": "author.publish.live"
+          },
+          "The site is at {url}"
+        ],
+        [
+          {
+            "text": "author.publish.never"
+          },
+          "This site is not online yet."
+        ],
+        [
+          {
+            "text": "author.publish.first"
+          },
+          "Publishing puts the site in a public repository of your GitHub, at a github.io address that becomes the site's address in its settings, or at your own domain when the settings name one. The first time, GitHub asks you to type a code."
+        ],
+        [
+          {
+            "text": "author.publish.again"
+          },
+          "Publishing puts the site online as it is now: every page."
+        ],
+        [
+          {
+            "text": "author.publish.start"
+          },
+          "Publish now"
+        ],
+        [
+          {
+            "text": "author.publish.cancel"
+          },
+          "Cancel"
+        ],
+        [
+          {
+            "text": "author.publish.close"
+          },
+          "Close"
+        ],
+        [
+          {
+            "text": "author.publish.working"
+          },
+          "Publishing…"
+        ],
+        [
+          {
+            "text": "author.publish.done"
+          },
+          "Published. It can take a few minutes to show on the live site."
+        ],
+        [
+          {
+            "text": "author.publish.open"
+          },
+          "Open the site"
+        ],
+        [
+          {
+            "text": "author.publish.retry"
+          },
+          "Try again"
+        ],
+        [
+          {
+            "text": "author.publish.step.signIn"
+          },
+          "Signing in with Google on the page that opened…"
+        ],
+        [
+          {
+            "text": "author.publish.step.githubCode"
+          },
+          "On GitHub's page that opened, type this code and authorize SeedPage:"
+        ],
+        [
+          {
+            "text": "author.publish.step.creatingRepo"
+          },
+          "Creating the repository {repo} on GitHub…"
+        ],
+        [
+          {
+            "text": "author.publish.step.settingAddress"
+          },
+          "Writing the address {url} in the site's settings…"
+        ],
+        [
+          {
+            "text": "author.publish.step.building"
+          },
+          "Building the site…"
+        ],
+        [
+          {
+            "text": "author.publish.step.uploading"
+          },
+          "Sending {count} files to GitHub…"
+        ],
+        [
+          {
+            "text": "author.publish.step.enablingPages"
+          },
+          "Turning on GitHub Pages…"
+        ],
+        [
+          {
+            "text": "author.publish.step.waitingPages"
+          },
+          "GitHub is publishing the site. The first time it takes a minute or two…"
+        ],
+        [
+          {
+            "text": "author.publish.step.dnsApex"
+          },
+          "Last step, at your domain's DNS (Cloudflare, for example): four A records for {domain} to {addresses}, and a CNAME record for www to {account}. With Cloudflare, leave the proxy off (DNS only) until the site opens with https. The site answers on its domain once the records spread, from minutes to a few hours."
+        ],
+        [
+          {
+            "text": "author.publish.step.dnsSub"
+          },
+          "Last step, at your domain's DNS (Cloudflare, for example): a CNAME record for {domain} to {account}. With Cloudflare, leave the proxy off (DNS only) until the site opens with https. The site answers on its domain once the record spreads, from minutes to a few hours."
+        ],
+        [
+          {
+            "text": "author.publish.step.githubPrivate"
+          },
+          "GitHub asks again: the site's sources are in a private repository, which needs your permission to write private repositories."
+        ],
+        [
+          {
+            "text": "author.publish.error.failed"
+          },
+          "The site could not be published. Try again in a moment."
+        ],
+        [
+          {
+            "text": "author.publish.error.busy"
+          },
+          "This site is already being published."
+        ],
+        [
+          {
+            "text": "author.publish.error.no_github_client"
+          },
+          "This copy of SeedPage has no GitHub connection set up (SEEDPAGE_GITHUB_CLIENT_ID)."
+        ],
+        [
+          {
+            "text": "author.publish.error.access_denied"
+          },
+          "GitHub was not authorized. Try again and choose Authorize."
+        ],
+        [
+          {
+            "text": "author.publish.error.expired_token"
+          },
+          "GitHub's code expired. Try again and type the new code."
+        ],
+        [
+          {
+            "text": "author.publish.error.pages_failed"
+          },
+          "GitHub Pages could not publish the site. Try again in a few minutes."
+        ],
+        [
+          {
+            "text": "author.publish.error.own_domain_path"
+          },
+          "On GitHub Pages your own domain shows the site at its root: write the address in Settings without a path (for example https://example.com)."
+        ],
+        [
+          {
+            "text": "author.publish.error.pages_domain_refused"
+          },
+          "GitHub did not accept the domain {domain}: {message}"
+        ],
+        [
+          {
+            "text": "author.publish.error.github_signed_out"
+          },
+          "GitHub no longer accepts this computer's sign-in. Try again: it asks for a new code."
+        ],
+        [
+          {
+            "text": "author.publish.error.github_failed"
+          },
+          "GitHub refused the publish. Try again in a few minutes."
+        ],
+        [
+          {
+            "text": "author.publish.error.not_signed_in"
+          },
+          "You are not signed in with Google on this computer. Sign in from the list of sites and try again."
+        ],
+        [
+          {
+            "text": "author.publish.error.move_first"
+          },
+          "This site is only on this computer. Move it to GitHub or Google Drive first, from the list of sites."
+        ],
+        [
+          {
+            "text": "author.publish.liveOn"
+          },
+          "The site is at {url}, on {host}."
+        ],
+        [
+          {
+            "text": "author.publish.host.github-pages"
+          },
+          "GitHub Pages"
+        ],
+        [
+          {
+            "text": "author.publish.host.cloudflare-pages"
+          },
+          "Cloudflare Pages"
+        ],
+        [
+          {
+            "text": "author.publish.where"
+          },
+          "Where the site is published"
+        ],
+        [
+          {
+            "text": "author.publish.about.github-pages"
+          },
+          "Free. The pages go to a public repository in your GitHub. GitHub Pages does not apply the site's security headers."
+        ],
+        [
+          {
+            "text": "author.publish.about.cloudflare-pages"
+          },
+          "Free. No repository needed, and the site's security headers apply. Needs a Cloudflare account."
+        ],
+        [
+          {
+            "text": "author.publish.firstCloudflare"
+          },
+          "Publishing makes a project in your Cloudflare account and puts the site at a pages.dev address, which becomes the site's address in its settings. The first time, SeedPage asks for a Cloudflare token."
+        ],
+        [
+          {
+            "text": "author.publish.switch"
+          },
+          "The site moves from {from} to {to} and its address changes to the new one. The copy on {from} stays online at its old address until you remove it there."
+        ],
+        [
+          {
+            "text": "author.publish.change"
+          },
+          "Change where it is published"
+        ],
+        [
+          {
+            "text": "author.publish.left"
+          },
+          "The copy on the previous host is still online at {url}. Remove it there when you no longer need it."
+        ],
+        [
+          {
+            "text": "author.publish.forgetToken"
+          },
+          "Forget the Cloudflare token"
+        ],
+        [
+          {
+            "text": "author.publish.token.title"
+          },
+          "Connect SeedPage to Cloudflare"
+        ],
+        [
+          {
+            "text": "author.publish.token.why"
+          },
+          "SeedPage publishes with a token you make in your Cloudflare account. It is kept only on this computer and can only publish sites on Cloudflare Pages."
+        ],
+        [
+          {
+            "text": "author.publish.token.open"
+          },
+          "Open {url} and sign in to Cloudflare."
+        ],
+        [
+          {
+            "text": "author.publish.token.custom"
+          },
+          "Choose Create Token, then Create Custom Token, and name it SeedPage."
+        ],
+        [
+          {
+            "text": "author.publish.token.permission"
+          },
+          "Under Permissions choose Account, Cloudflare Pages, Edit. Leave everything else as it is and create the token."
+        ],
+        [
+          {
+            "text": "author.publish.token.paste"
+          },
+          "Copy the token Cloudflare shows and paste it here."
+        ],
+        [
+          {
+            "text": "author.publish.token.field"
+          },
+          "Cloudflare token"
+        ],
+        [
+          {
+            "text": "author.publish.token.account"
+          },
+          "This token reaches more than one Cloudflare account. Choose the one for your sites:"
+        ],
+        [
+          {
+            "text": "author.publish.token.connect"
+          },
+          "Connect"
+        ],
+        [
+          {
+            "text": "author.publish.step.cloudflareProject"
+          },
+          "Creating the project {project} on Cloudflare Pages…"
+        ],
+        [
+          {
+            "text": "author.publish.step.cloudflareProjectAgain"
+          },
+          "The project {project} is no longer in your Cloudflare account: making it again under the same name…"
+        ],
+        [
+          {
+            "text": "author.publish.step.cloudflareChecking"
+          },
+          "Checking which of the {count} files Cloudflare already has…"
+        ],
+        [
+          {
+            "text": "author.publish.step.cloudflareUploading"
+          },
+          "Sending {count} of {total} files to Cloudflare…"
+        ],
+        [
+          {
+            "text": "author.publish.step.cloudflareDeploying"
+          },
+          "Cloudflare is publishing the site…"
+        ],
+        [
+          {
+            "text": "author.publish.step.cloudflare_headers_rules"
+          },
+          "Warning: the site has {count} header rules and Cloudflare Pages applies at most {max}."
+        ],
+        [
+          {
+            "text": "author.publish.step.cloudflare_headers_line"
+          },
+          "Warning: a header line is longer than the {max} characters Cloudflare Pages accepts."
+        ],
+        [
+          {
+            "text": "author.publish.step.switched"
+          },
+          "Done: the site now lives on its new host."
+        ],
+        [
+          {
+            "text": "author.publish.error.cloudflare_token_needed"
+          },
+          "Cloudflare no longer accepts the token kept on this computer. Paste a new one."
+        ],
+        [
+          {
+            "text": "author.publish.error.cloudflare_token_invalid"
+          },
+          "Cloudflare does not recognize this token. Copy it again from Cloudflare and paste it whole."
+        ],
+        [
+          {
+            "text": "author.publish.error.cloudflare_permission"
+          },
+          "This token cannot publish on Cloudflare Pages. Make one with the permission Account, Cloudflare Pages, Edit."
+        ],
+        [
+          {
+            "text": "author.publish.error.cloudflare_failed"
+          },
+          "Cloudflare refused the publish. Try again in a few minutes."
+        ],
+        [
+          {
+            "text": "author.publish.error.cloudflare_too_many_files"
+          },
+          "The site has {count} files and Cloudflare Pages accepts at most {max}. Nothing was sent."
+        ],
+        [
+          {
+            "text": "author.publish.error.cloudflare_file_too_big"
+          },
+          "The file {path} is bigger than the {max} Cloudflare Pages accepts. Nothing was sent."
+        ],
+        [
+          {
+            "text": "author.publish.error.unknown_host"
+          },
+          "That host is not offered."
+        ]
+      ],
+      "id": "61e0c1f089fd"
+    },
+    {
+      "h2": "Sending changes"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.sync.title"
+          },
+          "Sync with GitHub"
+        ],
+        [
+          {
+            "text": "author.sync.synced"
+          },
+          "Synced"
+        ],
+        [
+          {
+            "text": "author.sync.syncedLong"
+          },
+          "Every change is on GitHub."
+        ],
+        [
+          {
+            "text": "author.sync.ahead"
+          },
+          "one: {count} change not sent; other: {count} changes not sent"
+        ],
+        [
+          {
+            "text": "author.sync.aheadLong"
+          },
+          "one: {count} change is saved on this computer and goes to GitHub in a few seconds.; other: {count} changes are saved on this computer and go to GitHub in a few seconds."
+        ],
+        [
+          {
+            "text": "author.sync.sending"
+          },
+          "Sending…"
+        ],
+        [
+          {
+            "text": "author.sync.sendingLong"
+          },
+          "Sending changes to GitHub and bringing in others'…"
+        ],
+        [
+          {
+            "text": "author.sync.retrying"
+          },
+          "GitHub out of reach"
+        ],
+        [
+          {
+            "text": "author.sync.retryingLong"
+          },
+          "one: GitHub cannot be reached now. {count} change is saved on this computer and is sent as soon as it can be, even after closing SeedPage.; other: GitHub cannot be reached now. {count} changes are saved on this computer and are sent as soon as they can be, even after closing SeedPage."
+        ],
+        [
+          {
+            "text": "author.sync.signIn"
+          },
+          "Sign in to GitHub again"
+        ],
+        [
+          {
+            "text": "author.sync.signInLong"
+          },
+          "GitHub no longer accepts this computer's sign-in. Changes stay saved here; sign in to GitHub again from the list of sites to send them."
+        ],
+        [
+          {
+            "text": "author.sync.mergeFailed"
+          },
+          "Cannot bring in changes"
+        ],
+        [
+          {
+            "text": "author.sync.mergeFailedLong"
+          },
+          "Someone else replaced the same image or file as you. Changes stay saved here; ask a technical person to settle it in the repository."
+        ],
+        [
+          {
+            "text": "author.sync.conflicts"
+          },
+          "one: {count} change to settle; other: {count} changes to settle"
+        ],
+        [
+          {
+            "text": "author.sync.conflictsLong"
+          },
+          "one: You and someone else changed the same thing ({count}). For now the site keeps your version.; other: You and someone else changed the same things ({count}). For now the site keeps your versions."
+        ],
+        [
+          {
+            "text": "author.sync.conflictsHint"
+          },
+          "Compare both versions and keep one."
+        ],
+        [
+          {
+            "text": "author.sync.last"
+          },
+          "Last synced at {time}."
+        ],
+        [
+          {
+            "text": "author.sync.now"
+          },
+          "Sync now"
+        ],
+        [
+          {
+            "text": "author.sync.ours"
+          },
+          "Yours"
+        ],
+        [
+          {
+            "text": "author.sync.theirs"
+          },
+          "Theirs"
+        ],
+        [
+          {
+            "text": "author.sync.removed"
+          },
+          "Removed"
+        ],
+        [
+          {
+            "text": "author.sync.keepOurs"
+          },
+          "Keep yours"
+        ],
+        [
+          {
+            "text": "author.sync.keepTheirs"
+          },
+          "Keep theirs"
+        ],
+        [
+          {
+            "text": "author.sync.failed"
+          },
+          "That did not work. Try again in a moment."
+        ],
+        [
+          {
+            "text": "author.sync.field.value"
+          },
+          "Value"
+        ],
+        [
+          {
+            "text": "author.sync.field.name"
+          },
+          "Component"
+        ],
+        [
+          {
+            "text": "author.sync.field.variants"
+          },
+          "Variants"
+        ],
+        [
+          {
+            "text": "author.sync.field.cell"
+          },
+          "Row {row}, column {column}"
+        ],
+        [
+          {
+            "text": "author.sync.field.named"
+          },
+          "{name}"
+        ]
+      ],
+      "id": "54602622f4fa"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "f122ea45a21c"
+    }
+  ]
+}
