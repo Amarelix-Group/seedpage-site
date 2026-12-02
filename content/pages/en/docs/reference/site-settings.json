@@ -1,0 +1,223 @@
+{
+  "title": "Site settings",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "89962e01b16c"
+    },
+    {
+      "h1": "Site settings"
+    },
+    {
+      "p": "A site’s settings are in the console’s Settings section. They are kept in conf/site: a Sheet on Google Drive, conf/site.json in a folder or Git site, its site tab as rows of key and value. A key SeedPage does not know is ignored with a warning."
+    },
+    {
+      "h2": "General"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "In the console",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "Site name",
+          "The site’s name, as visitors see it in titles and the logo.",
+          "The name of the site’s folder"
+        ],
+        [
+          {
+            "text": "domain"
+          },
+          "Address where it is published",
+          "The address with https, such as https://example.com. A path is not possible.",
+          "The host’s address; no canonical links or sitemap addresses"
+        ],
+        [
+          {
+            "text": "title_template"
+          },
+          "Title in the browser tab",
+          "The browser tab title: {title} is the page, {site} the site.",
+          "{title} · {site}"
+        ]
+      ],
+      "id": "9ee16492f375"
+    },
+    {
+      "h2": "Languages"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "In the console",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "default_language"
+          },
+          "Main language",
+          "A language tag: en, pt-BR, es.",
+          "en"
+        ],
+        [
+          {
+            "text": "other_languages"
+          },
+          "Other languages",
+          "Language tags separated by commas. Each has its own pages under its own address (/es/).",
+          "One language"
+        ],
+        [
+          {
+            "text": "home_page"
+          },
+          "Page the site address opens",
+          "The address the site’s root opens, such as /en/.",
+          "The main language’s home"
+        ]
+      ],
+      "id": "d530c618019c"
+    },
+    {
+      "h2": "Search engines"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "In the console",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "generator"
+          },
+          "Say it is made with SeedPage",
+          "yes or no: a tag in each page that names SeedPage for the tools that count what makes websites.",
+          "yes"
+        ],
+        [
+          {
+            "text": "nofollow_links"
+          },
+          "Links not endorsed (nofollow)",
+          "\"external\" for every link that leaves the site, or domains separated by commas.",
+          "No link marked"
+        ],
+        [
+          {
+            "text": "sponsored_links"
+          },
+          "Paid links (sponsored)",
+          "Domains separated by commas whose links are paid: affiliates, sponsors.",
+          "No link marked"
+        ]
+      ],
+      "id": "411634ba66d8"
+    },
+    {
+      "h2": "Look"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "In the console",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "theme"
+          },
+          "Theme",
+          "The name of a theme: base, clean, seedpage and the others that come with SeedPage, or the site’s own.",
+          "base"
+        ],
+        [
+          {
+            "text": "logo"
+          },
+          "Logo",
+          "An image of the assets by name, or an address.",
+          "The site’s name instead"
+        ],
+        [
+          {
+            "text": "default_og_image"
+          },
+          "Image for link previews",
+          "An image of the assets for link previews of pages without their own.",
+          "No preview image"
+        ]
+      ],
+      "id": "a47028829219"
+    },
+    {
+      "h2": "Advanced (shown with advanced options)"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "In the console",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "container_mode"
+          },
+          "Container markers",
+          "simple (one marker opens each container) or nested (each marker closed with /name). Change it only before writing pages.",
+          "simple"
+        ]
+      ],
+      "id": "4bc2a98bcfd6"
+    },
+    {
+      "h2": "Only in the file"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "In the console",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "item_sources"
+          },
+          "",
+          "Names of other sites built with this one (build-all) whose items this site can list.",
+          "None"
+        ]
+      ],
+      "id": "64d2e075ef5a"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "856960320bad"
+    }
+  ]
+}
