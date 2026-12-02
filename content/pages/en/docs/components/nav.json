@@ -102,6 +102,12 @@
           "No"
         ],
         [
+          "Open submenus (all, or current: only the section of this page)",
+          "open",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
           "Items",
           "items",
           "A list of items",

@@ -150,6 +150,10 @@
         [
           "Striped rows",
           "table (striped)"
+        ],
+        [
+          "Comparison (yes and no as marks)",
+          "table (compare)"
         ]
       ],
       "id": "6373a5aa1d8a"
