@@ -1,0 +1,89 @@
+{
+  "title": "For authors",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "d92faf7acd5d"
+    },
+    {
+      "h1": "For authors"
+    },
+    {
+      "p": "This part is for whoever writes the site: no code, no technical terms you need to know beforehand."
+    },
+    {
+      "h2": "Pages and the page tree"
+    },
+    {
+      "p": "A site is a tree of pages. The console shows it on the left: open a page to edit it, or press New page to add one under the page you are on. A page's place in the tree is its address: the page Team under About is /about/team/."
+    },
+    {
+      "p": "Each page is made from a template, chosen when you create it. The template decides the parts every page shares (header, footer, menus) and the areas where you write."
+    },
+    {
+      "h2": "Components"
+    },
+    {
+      "p": "A page is made only of components: a hero, a text, cards, a gallery, a list of pages and many more. Drag one from the panel into an area of the page, then click it to fill its fields in a dialog. Move it by dragging, or remove it from its toolbar."
+    },
+    {
+      "p": "Many components have styles (called variants): a hero dark or light, cards in a row or in tiles. Pick them in the dialog; the theme decides how each looks."
+    },
+    {
+      "name": "note",
+      "id": "0413e88b5414",
+      "variants": [
+        "tip"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "You never write code. If a component does not do what you need, a developer can add or extend one."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Images and files"
+    },
+    {
+      "p": "Images live in the site's assets. Upload them in the console or pick one in a component's dialog. Always write a short description of each image: it is read to people who cannot see it and helps search engines. SeedPage warns you when one is missing."
+    },
+    {
+      "p": "SeedPage makes every image in the sizes and formats each screen needs. You only upload the original."
+    },
+    {
+      "h2": "Languages"
+    },
+    {
+      "p": "A site can have one language or several. With several, each page has a version per language, under its own address (/en/, /pt-br/, /es/). The console shows which pages still need a translation, and the AI chat can make a first draft for you to review."
+    },
+    {
+      "h2": "Page properties"
+    },
+    {
+      "p": "Each page has properties: its title in search results, a description, a share image, whether it shows in menus, and its date for articles. Open them from the page's toolbar."
+    },
+    {
+      "h2": "Warnings"
+    },
+    {
+      "p": "While you write, SeedPage points out what would hurt the site: two pages with the same title, a page without a description, an image without one, a link to a page that does not exist. Each warning says what to do."
+    },
+    {
+      "h2": "Publishing"
+    },
+    {
+      "p": "Press Publish at the top. SeedPage builds the whole site into plain pages and sends them to GitHub Pages or Cloudflare Pages. What visitors reach are files, so the site is fast and has nothing to break into."
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "b5028bf5948b"
+    }
+  ]
+}

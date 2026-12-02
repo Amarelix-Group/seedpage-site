@@ -1,0 +1,142 @@
+{
+  "title": "AI",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c2438b4bda69"
+    },
+    {
+      "h1": "AI"
+    },
+    {
+      "p": "SeedPage works with AI in two ways: a chat inside the console for whoever edits the site, and an MCP server so the AI agent you already use can work on your sites. In both, the AI changes content and settings, never code, and never publishes on its own."
+    },
+    {
+      "h2": "The chat in the console"
+    },
+    {
+      "p": "Open the console's AI section, pick a provider (Anthropic, OpenAI, Google Gemini or OpenRouter) and paste your own key once; Test and save checks it. Then ask in plain words: \"translate the About page into Spanish\", \"add a page for our new menu\"."
+    },
+    {
+      "p": "The AI reads the site and answers with a plan: the steps in plain words, with Apply and Cancel. Nothing changes until you press Apply."
+    },
+    {
+      "name": "note",
+      "id": "f666865f40b7",
+      "variants": [
+        "tip"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "Your key stays on your computer, readable only by you. It is never sent to the site, to Drive or to the published pages."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Your own agent, through MCP"
+    },
+    {
+      "p": "SeedPage on your computer is also an MCP server. Turn it on in the console's AI section, under the connection for agents: it shows the key and what to paste in each agent (Claude Code, Claude Desktop, Codex, Gemini CLI, Antigravity or any MCP client)."
+    },
+    {
+      "p": "Agents that speak MCP over HTTP use the local address with the key:"
+    },
+    {
+      "name": "code",
+      "id": "946e9cd5ff72",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "POST http://127.0.0.1:<port>/seedpage/mcp"
+            },
+            {
+              "text": "Authorization: Bearer <key>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "HTTP"
+        ]
+      ]
+    },
+    {
+      "p": "Agents that start a local program use the bridge, which relays to the running SeedPage:"
+    },
+    {
+      "name": "code",
+      "id": "6816d51b218e",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"mcpServers\": {"
+            },
+            {
+              "text": "    \"seedpage\": {"
+            },
+            {
+              "text": "      \"command\": \"node\","
+            },
+            {
+              "text": "      \"args\": [\"<seedpage folder>/src/mcp-bridge.js\"],"
+            },
+            {
+              "text": "      \"env\": { \"SEEDPAGE_HOME\": \"<SeedPage home>\" }"
+            },
+            {
+              "text": "    }"
+            },
+            {
+              "text": "  }"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "MCP client configuration"
+        ]
+      ]
+    },
+    {
+      "h2": "What an agent can do"
+    },
+    {
+      "p": "The tools are the console's own operations: list and read sites and pages, create and translate pages, insert, change, move and remove components, set layouts and properties, change site settings, tags, fragments and templates. Agents are told to plan first and wait for your agreement."
+    },
+    {
+      "name": "note",
+      "id": "b7598424d4b3",
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "Only this computer can connect: other hosts and web pages are refused. Every change stays in the site's history (Git or Drive)."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "0dfa6c8321b9"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "De cero a un sitio en línea con SeedPage en unos quince minutos."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/es/docs/tutorial.json"
+    ]
+  ]
+}

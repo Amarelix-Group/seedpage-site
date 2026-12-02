@@ -1,0 +1,346 @@
+{
+  "title": "Catálogo de componentes",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "1725395810de"
+    },
+    {
+      "h1": "Catálogo de componentes"
+    },
+    {
+      "p": "Estos son los componentes que cualquier sitio SeedPage puede usar. Los temas pueden darle estilos propios a cada uno. La biblioteca de componentes los muestra todos en vivo, con sus variantes y la tabla que forma cada uno."
+    },
+    {
+      "p": [
+        {
+          "link": "Abrir la biblioteca de componentes",
+          "href": "https://demo.seedpage.uk/library/components/"
+        }
+      ]
+    },
+    {
+      "h2": "Texto"
+    },
+    {
+      "name": "table",
+      "id": "a3876eac9028",
+      "rows": [
+        [
+          "Componente",
+          "Para qué sirve"
+        ],
+        [
+          {
+            "text": "cta",
+            "href": "https://demo.seedpage.uk/library/components/cta/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "table",
+            "href": "https://demo.seedpage.uk/library/components/table/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "accordion",
+            "href": "https://demo.seedpage.uk/library/components/accordion/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "title",
+            "href": "https://demo.seedpage.uk/library/components/title/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "lead",
+            "href": "https://demo.seedpage.uk/library/components/lead/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "button",
+            "href": "https://demo.seedpage.uk/library/components/button/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "buttons",
+            "href": "https://demo.seedpage.uk/library/components/buttons/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "tabs",
+            "href": "https://demo.seedpage.uk/library/components/tabs/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "toc",
+            "href": "https://demo.seedpage.uk/library/components/toc/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "facts",
+            "href": "https://demo.seedpage.uk/library/components/facts/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "quote",
+            "href": "https://demo.seedpage.uk/library/components/quote/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "code",
+            "href": "https://demo.seedpage.uk/library/components/code/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "note",
+            "href": "https://demo.seedpage.uk/library/components/note/"
+          },
+          ""
+        ]
+      ]
+    },
+    {
+      "h2": "Imágenes y multimedia"
+    },
+    {
+      "name": "table",
+      "id": "a575fe785971",
+      "rows": [
+        [
+          "Componente",
+          "Para qué sirve"
+        ],
+        [
+          {
+            "text": "hero",
+            "href": "https://demo.seedpage.uk/library/components/hero/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "image",
+            "href": "https://demo.seedpage.uk/library/components/image/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "gallery",
+            "href": "https://demo.seedpage.uk/library/components/gallery/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "video",
+            "href": "https://demo.seedpage.uk/library/components/video/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "embed",
+            "href": "https://demo.seedpage.uk/library/components/embed/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "carousel",
+            "href": "https://demo.seedpage.uk/library/components/carousel/"
+          },
+          ""
+        ]
+      ]
+    },
+    {
+      "h2": "Listas"
+    },
+    {
+      "name": "table",
+      "id": "d87298691162",
+      "rows": [
+        [
+          "Componente",
+          "Para qué sirve"
+        ],
+        [
+          {
+            "text": "cards",
+            "href": "https://demo.seedpage.uk/library/components/cards/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "list-pages",
+            "href": "https://demo.seedpage.uk/library/components/list-pages/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "teaser",
+            "href": "https://demo.seedpage.uk/library/components/teaser/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "profile",
+            "href": "https://demo.seedpage.uk/library/components/profile/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "profiles",
+            "href": "https://demo.seedpage.uk/library/components/profiles/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "products",
+            "href": "https://demo.seedpage.uk/library/components/products/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "dishes",
+            "href": "https://demo.seedpage.uk/library/components/dishes/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "schedule",
+            "href": "https://demo.seedpage.uk/library/components/schedule/"
+          },
+          ""
+        ]
+      ]
+    },
+    {
+      "h2": "Navegación"
+    },
+    {
+      "name": "table",
+      "id": "eef0bf8afa87",
+      "rows": [
+        [
+          "Componente",
+          "Para qué sirve"
+        ],
+        [
+          {
+            "text": "search",
+            "href": "https://demo.seedpage.uk/library/components/search/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "site-logo",
+            "href": "https://demo.seedpage.uk/library/components/site-logo/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "nav",
+            "href": "https://demo.seedpage.uk/library/components/nav/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "breadcrumb",
+            "href": "https://demo.seedpage.uk/library/components/breadcrumb/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "language-switcher",
+            "href": "https://demo.seedpage.uk/library/components/language-switcher/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "share",
+            "href": "https://demo.seedpage.uk/library/components/share/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "pager",
+            "href": "https://demo.seedpage.uk/library/components/pager/"
+          },
+          ""
+        ]
+      ]
+    },
+    {
+      "h2": "Layout"
+    },
+    {
+      "name": "table",
+      "id": "51c072ac744f",
+      "rows": [
+        [
+          "Componente",
+          "Para qué sirve"
+        ],
+        [
+          {
+            "text": "columns",
+            "href": "https://demo.seedpage.uk/library/components/columns/"
+          },
+          ""
+        ],
+        [
+          {
+            "text": "separator",
+            "href": "https://demo.seedpage.uk/library/components/separator/"
+          },
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9404d1f5c8d7"
+    }
+  ]
+}

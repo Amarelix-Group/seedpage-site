@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Escrever páginas no SeedPage: a árvore de páginas, componentes, imagens, idiomas, propriedades e publicação."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/pt-br/docs/authors.json"
+    ]
+  ]
+}

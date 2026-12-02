@@ -1,0 +1,149 @@
+{
+  "title": "Para administradores",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "63271bcb5a71"
+    },
+    {
+      "h1": "Para administradores"
+    },
+    {
+      "h2": "Instalação"
+    },
+    {
+      "p": "O SeedPage precisa do Node.js 22 ou mais novo, no macOS, Windows ou Linux. Clone ou baixe, rode npm install uma vez e depois npm start. Ele abre a lista de sites no seu navegador, num endereço que só este computador alcança."
+    },
+    {
+      "name": "code",
+      "id": "d4f0e5ceb9a0",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "git clone https://github.com/concriz-group/seedpage.git"
+            },
+            {
+              "text": "cd seedpage && npm install && npm start"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ]
+    },
+    {
+      "h2": "Onde os sites ficam"
+    },
+    {
+      "ul": [
+        "Neste computador: uma pasta de arquivos legíveis, o melhor para experimentar.",
+        "No GitHub: um repositório, com um commit por mudança; várias pessoas podem editar, e as mudanças feitas em outro lugar são mescladas.",
+        "No Google Drive: as páginas são Google Docs e as configurações são Google Sheets; o compartilhamento do Drive decide quem vê e muda o quê."
+      ]
+    },
+    {
+      "h2": "Acesso ao Google"
+    },
+    {
+      "p": "Cada instalação usa o seu próprio projeto no Google Cloud; nenhum serviço nosso fica entre o SeedPage e o Drive. Uma vez por instalação:"
+    },
+    {
+      "ul": [
+        "No Google Cloud, crie um projeto e ative as APIs do Drive, Docs e Sheets.",
+        "Na tela de consentimento OAuth, escolha Internal no Google Workspace, ou External e depois Publish app numa conta pessoal.",
+        "Crie um cliente OAuth do tipo Desktop app e baixe o arquivo JSON dele."
+      ]
+    },
+    {
+      "name": "code",
+      "id": "b1b22fc900e0",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run google -- client --file ~/Downloads/client_secret.json"
+            },
+            {
+              "text": "npm run google -- login"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ]
+    },
+    {
+      "h2": "Publicação"
+    },
+    {
+      "p": "O SeedPage publica no GitHub Pages ou no Cloudflare Pages, ambos gratuitos para a maioria dos sites. No GitHub, cada pessoa entra uma vez com um código; o SeedPage cria o repositório das páginas publicadas. No Cloudflare, ele pede um token de API com a permissão Cloudflare Pages."
+    },
+    {
+      "h2": "Domínio próprio"
+    },
+    {
+      "p": "Escreva o endereço nas configurações do site (por exemplo https://www.exemplo.com.br) e publique. O SeedPage configura o domínio no GitHub Pages e diz quais registros DNS criar no provedor do seu domínio:"
+    },
+    {
+      "name": "table",
+      "id": "d9a4cedcd83a",
+      "rows": [
+        [
+          "Domínio",
+          "Registro",
+          "Valor"
+        ],
+        [
+          "exemplo.com.br",
+          "A (quatro registros)",
+          "185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153"
+        ],
+        [
+          "www.exemplo.com.br",
+          "CNAME",
+          "<sua-conta>.github.io"
+        ]
+      ]
+    },
+    {
+      "name": "note",
+      "id": "4b759384787f",
+      "variants": [
+        "warning"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "O GitHub emite o certificado HTTPS quando os registros passam a responder, normalmente em menos de uma hora. Até lá o site responde só por http."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Segurança"
+    },
+    {
+      "ul": [
+        "O site publicado é só arquivos: nenhum servidor, banco de dados ou página de login para atacar.",
+        "Toda página leva uma Content Security Policy rígida; scripts vêm só do próprio site.",
+        "O editor roda só no seu computador. Chaves e logins ficam nele, nunca no site."
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8585f31bd28e"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Todos os componentes do SeedPage, para que serve cada um, e um exemplo ao vivo de cada."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/pt-br/docs/components.json"
+    ]
+  ]
+}

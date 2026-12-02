@@ -1,0 +1,142 @@
+{
+  "title": "IA",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "95c03d53d8c6"
+    },
+    {
+      "h1": "IA"
+    },
+    {
+      "p": "SeedPage trabaja con IA de dos maneras: un chat dentro de la consola para quien edita el sitio, y un servidor MCP para que el agente de IA que ya usas trabaje en tus sitios. En ambos, la IA cambia contenido y ajustes, nunca código, y nunca publica por su cuenta."
+    },
+    {
+      "h2": "El chat en la consola"
+    },
+    {
+      "p": "Abre la sección IA de la consola, elige un proveedor (Anthropic, OpenAI, Google Gemini u OpenRouter) y pega tu propia clave una vez; Probar y guardar la comprueba. Luego pide con palabras simples: \"traduce la página Nosotros al español\", \"crea una página para nuestro nuevo menú\"."
+    },
+    {
+      "p": "La IA lee el sitio y responde con un plan: los pasos en palabras simples, con Aplicar y Cancelar. Nada cambia hasta que pulsas Aplicar."
+    },
+    {
+      "name": "note",
+      "id": "60f1c5737b04",
+      "variants": [
+        "tip"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "Tu clave se queda en tu computadora, legible solo por ti. Nunca se envía al sitio, a Drive ni a las páginas publicadas."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Tu propio agente, por MCP"
+    },
+    {
+      "p": "SeedPage en tu computadora también es un servidor MCP. Actívalo en la sección IA de la consola, en la conexión para agentes: muestra la clave y lo que hay que pegar en cada agente (Claude Code, Claude Desktop, Codex, Gemini CLI, Antigravity o cualquier cliente MCP)."
+    },
+    {
+      "p": "Los agentes que hablan MCP por HTTP usan la dirección local con la clave:"
+    },
+    {
+      "name": "code",
+      "id": "e91ff6e08d69",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "POST http://127.0.0.1:<puerto>/seedpage/mcp"
+            },
+            {
+              "text": "Authorization: Bearer <clave>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "HTTP"
+        ]
+      ]
+    },
+    {
+      "p": "Los agentes que inician un programa local usan el puente, que reenvía al SeedPage en ejecución:"
+    },
+    {
+      "name": "code",
+      "id": "c61430f4be63",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"mcpServers\": {"
+            },
+            {
+              "text": "    \"seedpage\": {"
+            },
+            {
+              "text": "      \"command\": \"node\","
+            },
+            {
+              "text": "      \"args\": [\"<carpeta de seedpage>/src/mcp-bridge.js\"],"
+            },
+            {
+              "text": "      \"env\": { \"SEEDPAGE_HOME\": \"<carpeta de datos de SeedPage>\" }"
+            },
+            {
+              "text": "    }"
+            },
+            {
+              "text": "  }"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Configuración del cliente MCP"
+        ]
+      ]
+    },
+    {
+      "h2": "Qué puede hacer un agente"
+    },
+    {
+      "p": "Las herramientas son las propias operaciones de la consola: listar y leer sitios y páginas, crear y traducir páginas, insertar, cambiar, mover y quitar componentes, definir layouts y propiedades, cambiar ajustes del sitio, etiquetas, fragmentos y plantillas. Se indica a los agentes que planifiquen primero y esperen tu acuerdo."
+    },
+    {
+      "name": "note",
+      "id": "c1bc6c4fb8d5",
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "Solo esta computadora puede conectarse: otras direcciones y páginas web se rechazan. Todo cambio queda en el historial del sitio (Git o Drive)."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "27c35a0dba0b"
+    }
+  ]
+}

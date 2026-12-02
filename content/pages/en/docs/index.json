@@ -1,0 +1,136 @@
+{
+  "title": "Documentation",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "333fd3bc801b"
+    },
+    {
+      "h1": "Documentation"
+    },
+    {
+      "p": "Everything about SeedPage, from writing your first page to building your own components. Pick where to start."
+    },
+    {
+      "h2": "Where to start"
+    },
+    {
+      "name": "cards",
+      "id": "8ff98cb0acb5",
+      "rows": [
+        [
+          "",
+          [
+            {
+              "text": "Tutorial: your first site",
+              "bold": true
+            },
+            {
+              "text": "From nothing to a site online in about fifteen minutes, step by step."
+            }
+          ],
+          {
+            "text": "Open",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "For authors",
+              "bold": true
+            },
+            {
+              "text": "Pages, components, images, languages and publishing, in the editor."
+            }
+          ],
+          {
+            "text": "Open",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fauthors.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "Component catalog",
+              "bold": true
+            },
+            {
+              "text": "Every component SeedPage brings, what it is for and how it looks."
+            }
+          ],
+          {
+            "text": "Open",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "For developers",
+              "bold": true
+            },
+            {
+              "text": "How a site is made: templates, containers, layout, components and themes."
+            }
+          ],
+          {
+            "text": "Open",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "For administrators",
+              "bold": true
+            },
+            {
+              "text": "Installing SeedPage, where sites live, Google and GitHub access, your own domain."
+            }
+          ],
+          {
+            "text": "Open",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fadmins.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "AI",
+              "bold": true
+            },
+            {
+              "text": "The AI chat in the console, and connecting your own AI agent through MCP."
+            }
+          ],
+          {
+            "text": "Open",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai.json"
+          }
+        ]
+      ]
+    },
+    {
+      "p": [
+        "SeedPage is open source under the MIT license. Found something wrong or missing here? ",
+        {
+          "link": "Tell us in Discussions",
+          "href": "https://github.com/concriz-group/seedpage/discussions"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "1cea54cd2eda"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "title": "For administrators",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "e22e7aaae3ee"
+    },
+    {
+      "h1": "For administrators"
+    },
+    {
+      "h2": "Installing"
+    },
+    {
+      "p": "SeedPage needs Node.js 22 or newer on macOS, Windows or Linux. Clone or download it, run npm install once, then npm start. It opens the list of sites in your browser, at an address only this computer can reach."
+    },
+    {
+      "name": "code",
+      "id": "6f4439aa8d27",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "git clone https://github.com/concriz-group/seedpage.git"
+            },
+            {
+              "text": "cd seedpage && npm install && npm start"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ]
+    },
+    {
+      "h2": "Where sites are kept"
+    },
+    {
+      "ul": [
+        "On this computer: a folder of readable files, best to try.",
+        "On GitHub: a repository, with a commit per change; several people can edit, and changes made elsewhere are merged.",
+        "On Google Drive: pages are Google Docs and settings are Google Sheets; Drive's sharing decides who can see and change what."
+      ]
+    },
+    {
+      "h2": "Google access"
+    },
+    {
+      "p": "Each installation uses its own Google Cloud project; no service of ours sits between SeedPage and Drive. Once per installation:"
+    },
+    {
+      "ul": [
+        "In Google Cloud, create a project and enable the Drive, Docs and Sheets APIs.",
+        "On the OAuth consent screen choose Internal on Google Workspace, or External and then Publish app on a personal account.",
+        "Create an OAuth client of type Desktop app and download its JSON file."
+      ]
+    },
+    {
+      "name": "code",
+      "id": "76e0b2da605c",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run google -- client --file ~/Downloads/client_secret.json"
+            },
+            {
+              "text": "npm run google -- login"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ]
+    },
+    {
+      "h2": "Publishing"
+    },
+    {
+      "p": "SeedPage publishes to GitHub Pages or Cloudflare Pages, both free for most sites. For GitHub, each person signs in once with a code; SeedPage creates the repository for the published pages. For Cloudflare, it asks for an API token with the Cloudflare Pages permission."
+    },
+    {
+      "h2": "Your own domain"
+    },
+    {
+      "p": "Write the address in the site settings (for example https://www.example.com) and publish. SeedPage sets it on GitHub Pages and says which DNS records to create at your domain's provider:"
+    },
+    {
+      "name": "table",
+      "id": "26f90fe590dc",
+      "rows": [
+        [
+          "Domain",
+          "Record",
+          "Value"
+        ],
+        [
+          "example.com",
+          "A (four records)",
+          "185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153"
+        ],
+        [
+          "www.example.com",
+          "CNAME",
+          "<your-account>.github.io"
+        ]
+      ]
+    },
+    {
+      "name": "note",
+      "id": "89e355a8f8fa",
+      "variants": [
+        "warning"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "GitHub issues the HTTPS certificate once the records resolve, usually within an hour. Until then the site answers over http only."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Security"
+    },
+    {
+      "ul": [
+        "The published site is only files: no server, database or login page to attack.",
+        "Every page carries a strict Content Security Policy; scripts come only from the site itself.",
+        "The editor runs only on your computer. Keys and sign-ins are kept on it, never in the site."
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "5a4059ca0356"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "docs-menu",
+  "content": [
+    {
+      "name": "nav",
+      "variants": [
+        "side"
+      ],
+      "id": "b253671cbda5",
+      "rows": [
+        [
+          "order",
+          "manual"
+        ],
+        [
+          "depth",
+          "0"
+        ],
+        [
+          "items",
+          [
+            {
+              "text": "Documentação",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fdocs%2Findex.json"
+            },
+            {
+              "text": "Tutorial: seu primeiro site",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fdocs%2Ftutorial.json"
+            },
+            {
+              "text": "Para autores",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fdocs%2Fauthors.json"
+            },
+            {
+              "text": "Catálogo de componentes",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fdocs%2Fcomponents.json"
+            },
+            {
+              "text": "Para desenvolvedores",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fdocs%2Fdevelopers.json"
+            },
+            {
+              "text": "Para administradores",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fdocs%2Fadmins.json"
+            },
+            {
+              "text": "IA",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fpt-br%2Fdocs%2Fai.json"
+            }
+          ]
+        ]
+      ]
+    }
+  ]
+}

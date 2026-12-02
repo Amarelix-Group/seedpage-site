@@ -1,0 +1,317 @@
+{
+  "title": "Para desenvolvedores",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "1c0dae830c79"
+    },
+    {
+      "h1": "Para desenvolvedores"
+    },
+    {
+      "p": "O SeedPage é um CMS cuja saída é HTML estático. Não há servidor na hora do acesso: o site é gerado a partir das páginas e configurações, e os arquivos são servidos por uma CDN. Esta página explica o modelo; o código está no GitHub."
+    },
+    {
+      "h2": "Onde um site fica"
+    },
+    {
+      "p": "Um site é uma pasta de arquivos legíveis, um repositório no GitHub ou uma pasta no Google Drive, por trás de uma única interface de armazenamento. Numa pasta ou repositório, as páginas são arquivos JSON e as configurações são tabelas em JSON; no Drive, as páginas são Google Docs e as configurações são Google Sheets."
+    },
+    {
+      "name": "code",
+      "id": "c5c9affabbf0",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "conf/                  administradores do site"
+            },
+            {
+              "text": "  site                 configurações do site"
+            },
+            {
+              "text": "  policies             que componentes cada container aceita"
+            },
+            {
+              "text": "  resources            CSS e JS externos, e onde cada um carrega"
+            },
+            {
+              "text": "  templates/           um por template: template, structure, layout"
+            },
+            {
+              "text": "content/               editores"
+            },
+            {
+              "text": "  pages/               a árvore de páginas (index = a página da própria pasta)"
+            },
+            {
+              "text": "  page-settings/       propriedades e layout de cada página"
+            },
+            {
+              "text": "  fragments/           partes compartilhadas (cabeçalho, rodapé)"
+            },
+            {
+              "text": "  assets/              imagens e arquivos"
+            },
+            {
+              "text": "  data/                coleções"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Pasta do site"
+        ]
+      ]
+    },
+    {
+      "h2": "Templates e containers"
+    },
+    {
+      "p": "Um template emoldura todas as páginas feitas a partir dele. A estrutura lista componentes na ordem da tela: os travados são iguais em todas as páginas (um fragmento de cabeçalho, um breadcrumb); os containers marcados como editáveis são as áreas onde cada página põe os próprios componentes, como os containers destravados do AEM. A coluna parent coloca um componente dentro de um container."
+    },
+    {
+      "name": "code",
+      "id": "bf0ba1873db1",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "component_id | component_type | parent | editable | element | fragment"
+            },
+            {
+              "text": "header       | fragment       |        |          | header  | header"
+            },
+            {
+              "text": "body         | container      |        |          | div     |"
+            },
+            {
+              "text": "menu         | fragment       | body   |          | aside   | docs-menu"
+            },
+            {
+              "text": "main         | container      | body   | yes      | main    |"
+            },
+            {
+              "text": "footer       | fragment       |        |          | footer  | footer"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Estrutura do template"
+        ]
+      ]
+    },
+    {
+      "p": "As policies dizem que componentes um container aceita, compartilhadas por todos os templates que as citam. Uma página só tem componentes; o título dela é o primeiro título da página."
+    },
+    {
+      "h2": "Layout e breakpoints"
+    },
+    {
+      "p": "Todo componente ocupa 12 colunas por padrão. Larguras, deslocamentos e breakpoints escondidos ficam por componente no layout da página ou do template, e são editados no modo Layout do editor, num celular, tablet ou desktop simulado. O estilo de um componente organiza o que está dentro da caixa dele; o layout decide a largura da caixa."
+    },
+    {
+      "p": "O grid segue o framework CSS do tema, com os breakpoints dele:"
+    },
+    {
+      "name": "table",
+      "id": "4096d64ac514",
+      "rows": [
+        [
+          "Breakpoint",
+          "Bootstrap",
+          "Tailwind"
+        ],
+        [
+          "sm",
+          "576 px",
+          "640 px"
+        ],
+        [
+          "md",
+          "768 px",
+          "768 px"
+        ],
+        [
+          "lg",
+          "992 px",
+          "1024 px"
+        ],
+        [
+          "xl",
+          "1200 px",
+          "1280 px"
+        ],
+        [
+          "xxl / 2xl",
+          "1400 px",
+          "1536 px"
+        ]
+      ]
+    },
+    {
+      "h2": "Componentes"
+    },
+    {
+      "p": "Cada componente é uma pasta: os campos, a marcação em Liquid, o CSS e, quando precisa, um pequeno script que o melhora no navegador. Os nomes de classe seguem uma convenção, para os temas poderem contar com eles: nome, nome__parte, nome--variante."
+    },
+    {
+      "name": "code",
+      "id": "9fdba800c659",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "components/teaser/"
+            },
+            {
+              "text": "  component.json   campos, variantes, \"extends\""
+            },
+            {
+              "text": "  teaser.liquid    a marcação"
+            },
+            {
+              "text": "  title.liquid     uma parte dela"
+            },
+            {
+              "text": "  teaser.css       estilos"
+            },
+            {
+              "text": "  teaser.js        melhoria opcional no navegador"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Pasta de um componente"
+        ]
+      ]
+    },
+    {
+      "p": "Os componentes vêm em camadas: o núcleo do SeedPage, depois bibliotecas e temas (o \"commons\" compartilhado de uma empresa, por exemplo), depois o conf/components/ do próprio site. Uma camada de cima substitui um arquivo da de baixo, e \"extends\" herda todos os arquivos de outro componente e substitui só alguns, como o resource super type do AEM."
+    },
+    {
+      "name": "code",
+      "id": "42db976afa63",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"extends\": \"teaser\","
+            },
+            {
+              "text": "  \"variants\": [\"featured\"]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "conf/components/trip-teaser/component.json"
+        ]
+      ]
+    },
+    {
+      "name": "note",
+      "id": "afefc8677083",
+      "variants": [
+        "warning"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "Templates Liquid não executam código: a saída é escapada e filtrada, e o Drive nunca fornece scripts."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Temas"
+    },
+    {
+      "p": "Um tema é uma pasta com um manifesto theme.json: tokens de design (cores, fontes, espaçamentos), as variantes que ele acrescenta aos componentes, o grid e as folhas de estilo. Um tema pode estender outro e mudar só o que é diferente."
+    },
+    {
+      "name": "code",
+      "id": "902efe4ffaf6",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"meu-tema\","
+            },
+            {
+              "text": "  \"extends\": \"clean\","
+            },
+            {
+              "text": "  \"tokens\": { \"color-primary\": \"#13733e\" },"
+            },
+            {
+              "text": "  \"styles\": [{ \"id\": \"main\", \"src\": \"css/main.css\" }]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "themes/meu-tema/theme.json"
+        ]
+      ]
+    },
+    {
+      "h2": "O build"
+    },
+    {
+      "p": "O build lê o site, monta cada página a partir do template, dos componentes e do layout, renderiza os componentes e grava arquivos estáticos: páginas HTML com imagens responsivas, um sitemap, o robots.txt, dados estruturados e uma Content Security Policy rígida. Só o que mudou é gerado de novo."
+    },
+    {
+      "name": "code",
+      "id": "4dcf2bea125c",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm test               # testes, sem rede"
+            },
+            {
+              "text": "npm run build:demo     # o site de demonstração em ./dist"
+            },
+            {
+              "text": "npm run library -- --theme base --out dist/library"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8131df9572dc"
+    }
+  ]
+}

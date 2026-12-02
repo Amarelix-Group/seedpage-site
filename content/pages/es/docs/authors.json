@@ -1,0 +1,89 @@
+{
+  "title": "Para autores",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "8e625b4dafa9"
+    },
+    {
+      "h1": "Para autores"
+    },
+    {
+      "p": "Esta parte es para quien escribe el sitio: sin código y sin términos técnicos que tengas que saber antes."
+    },
+    {
+      "h2": "Páginas y el árbol de páginas"
+    },
+    {
+      "p": "Un sitio es un árbol de páginas. La consola lo muestra a la izquierda: abre una página para editarla, o pulsa Nueva página para crear una dentro de la página en la que estás. El lugar de una página en el árbol es su dirección: la página Equipo dentro de Nosotros está en /nosotros/equipo/."
+    },
+    {
+      "p": "Cada página se hace a partir de una plantilla, elegida al crearla. La plantilla decide las partes que comparten todas las páginas (encabezado, pie, menús) y las áreas donde escribes."
+    },
+    {
+      "h2": "Componentes"
+    },
+    {
+      "p": "Una página está hecha solo de componentes: un hero, un texto, tarjetas, una galería, una lista de páginas y muchos más. Arrastra uno del panel a un área de la página y haz clic en él para llenar sus campos en una ventana. Muévelo arrastrando o quítalo desde su barra de herramientas."
+    },
+    {
+      "p": "Muchos componentes tienen estilos (variantes): un hero oscuro o claro, tarjetas en fila o en bloques. Elígelos en la ventana del componente; el tema decide cómo se ve cada uno."
+    },
+    {
+      "name": "note",
+      "id": "2254d39519ff",
+      "variants": [
+        "tip"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "Nunca escribes código. Si un componente no hace lo que necesitas, un desarrollador puede crear o extender uno."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Imágenes y archivos"
+    },
+    {
+      "p": "Las imágenes viven en los archivos del sitio. Súbelas desde la consola o elige una en la ventana de un componente. Escribe siempre una descripción breve de cada imagen: se lee a quien no puede verla y ayuda a los buscadores. SeedPage avisa cuando falta una."
+    },
+    {
+      "p": "SeedPage genera cada imagen en los tamaños y formatos que necesita cada pantalla. Tú solo subes la original."
+    },
+    {
+      "h2": "Idiomas"
+    },
+    {
+      "p": "Un sitio puede tener un idioma o varios. Con varios, cada página tiene una versión por idioma, en su propia dirección (/en/, /pt-br/, /es/). La consola muestra qué páginas aún necesitan traducción, y el chat de IA puede hacer un primer borrador para que lo revises."
+    },
+    {
+      "h2": "Propiedades de la página"
+    },
+    {
+      "p": "Cada página tiene propiedades: su título en los resultados de búsqueda, una descripción, una imagen para compartir, si aparece en los menús y, en los artículos, su fecha. Ábrelas desde la barra de herramientas de la página."
+    },
+    {
+      "h2": "Avisos"
+    },
+    {
+      "p": "Mientras escribes, SeedPage señala lo que perjudicaría al sitio: dos páginas con el mismo título, una página sin descripción, una imagen sin descripción, un enlace a una página que no existe. Cada aviso dice qué hacer."
+    },
+    {
+      "h2": "Publicar"
+    },
+    {
+      "p": "Pulsa Publicar arriba. SeedPage genera todo el sitio como páginas simples y las envía a GitHub Pages o Cloudflare Pages. Lo que reciben los visitantes son archivos, así que el sitio es rápido y no tiene por dónde ser atacado."
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9449e4451471"
+    }
+  ]
+}

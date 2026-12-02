@@ -6,11 +6,7 @@
     ],
     [
       "description",
-      "SeedPage hace sitios web que son solo archivos: nada que atacar, nada que actualizar, ninguna factura de alojamiento. Edita en el navegador y publica en GitHub Pages o Cloudflare Pages."
-    ],
-    [
-      "title",
-      "Sitios web sin servidor"
+      "SeedPage hace sitios que son solo archivos: nada que atacar ni actualizar, sin costo de alojamiento. Edita en el navegador y publica en GitHub o Cloudflare."
     ],
     [
       "doc_id",

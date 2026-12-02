@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Instalar SeedPage, dónde se guardan los sitios, acceso a Google y GitHub, publicación, dominio propio y seguridad."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/es/docs/admins.json"
+    ]
+  ]
+}

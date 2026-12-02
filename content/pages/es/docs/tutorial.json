@@ -1,0 +1,152 @@
+{
+  "title": "Tutorial: tu primer sitio",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "cac370ccb96e"
+    },
+    {
+      "h1": "Tutorial: tu primer sitio"
+    },
+    {
+      "p": "Vas a instalar SeedPage, crear un sitio a partir de una plantilla de inicio, cambiar su página principal y ponerlo en línea en GitHub Pages. Necesitas una computadora con macOS, Windows o Linux y, para el último paso, una cuenta gratuita de GitHub."
+    },
+    {
+      "h2": "Instala Node.js"
+    },
+    {
+      "p": "SeedPage funciona con Node.js 22 o más reciente. Descárgalo de nodejs.org e instálalo. Para comprobarlo, abre una terminal y ejecuta:"
+    },
+    {
+      "name": "code",
+      "id": "2c1a5ecb0c64",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "node --version"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ]
+    },
+    {
+      "h2": "Descarga SeedPage y ábrelo"
+    },
+    {
+      "name": "code",
+      "id": "03236c08e0a9",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "git clone https://github.com/concriz-group/seedpage.git"
+            },
+            {
+              "text": "cd seedpage"
+            },
+            {
+              "text": "npm install"
+            },
+            {
+              "text": "npm start"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ]
+    },
+    {
+      "p": "SeedPage abre la lista de sitios en tu navegador. En macOS, Windows y Linux también puedes hacer doble clic en start.command, start.bat o start.sh en su carpeta."
+    },
+    {
+      "name": "note",
+      "id": "7012e259435f",
+      "variants": [
+        "tip"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "SeedPage funciona solo en tu computadora. Nadie más llega al editor: no hay página de inicio de sesión en internet."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Crea un sitio desde una plantilla"
+    },
+    {
+      "p": "Pulsa Crear sitio y elige una plantilla: restaurante, tienda, blog, portafolio y más. Dale al sitio un nombre y sus idiomas, elige un color y dónde vive. \"Solo en esta computadora\" es lo más rápido para probar; GitHub o Google Drive lo guardan seguro y permiten que otras personas también lo editen."
+    },
+    {
+      "h2": "Cambia la página principal"
+    },
+    {
+      "p": "Abre el sitio y luego su página principal. Haz clic en un componente para cambiar textos e imágenes; arrastra nuevos componentes del panel de la izquierda a la página. Cada cambio se guarda al instante, y la vista previa muestra la página como la verán los visitantes."
+    },
+    {
+      "h2": "Ponlo en línea"
+    },
+    {
+      "p": "Pulsa Publicar y elige GitHub Pages. La primera vez, SeedPage te pide entrar en GitHub con un código, dice lo que va a crear (un repositorio y una dirección github.io) y espera tu sí. Un minuto después el sitio está en línea."
+    },
+    {
+      "name": "note",
+      "id": "49870f1ff72b",
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "Después de la primera vez, publicar de nuevo es un clic."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Siguientes pasos"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Conoce el editor",
+            "href": "/es/docs/authors/"
+          }
+        ],
+        [
+          {
+            "link": "Mira todos los componentes",
+            "href": "/es/docs/components/"
+          }
+        ],
+        [
+          {
+            "link": "Usa tu propio dominio",
+            "href": "/es/docs/admins/"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8374efcf45c2"
+    }
+  ]
+}

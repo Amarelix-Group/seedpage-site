@@ -115,6 +115,26 @@
       ]
     },
     {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "id": "inspireden",
+      "rows": [
+        [
+          [
+            {
+              "text": "Ideas we learned from"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "p": "SeedPage borrows ideas from Adobe Experience Manager, Adobe Edge Delivery Services and OpenText: pages built from components, templates and layouts, authoring in documents, static delivery from a CDN. It is an independent project: no code, design or trademark of theirs is used, and it has no affiliation with Adobe or OpenText."
+    },
+    {
       "name": "/main",
       "id": "0414927b925b",
       "rows": []

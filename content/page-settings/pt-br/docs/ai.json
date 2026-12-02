@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "O chat de IA no console do SeedPage e como ligar o seu próprio agente de IA (Claude, Codex, Gemini e outros) pelo MCP."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/pt-br/docs/ai.json"
+    ]
+  ]
+}

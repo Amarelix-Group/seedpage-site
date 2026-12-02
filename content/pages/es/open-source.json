@@ -115,6 +115,26 @@
       ]
     },
     {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "id": "inspiredes",
+      "rows": [
+        [
+          [
+            {
+              "text": "Ideas que nos inspiraron"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "p": "SeedPage toma ideas de Adobe Experience Manager, Adobe Edge Delivery Services y OpenText: páginas hechas de componentes, plantillas y layouts, escritura en documentos, entrega estática desde una CDN. Es un proyecto independiente: no usa código, diseño ni marcas de ellos, y no tiene vínculo con Adobe ni con OpenText."
+    },
+    {
       "name": "/main",
       "id": "0414927b925b",
       "rows": []

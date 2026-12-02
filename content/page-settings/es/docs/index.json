@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Cómo funciona SeedPage y cómo usarlo: para autores, desarrolladores y administradores, con IA y el catálogo de componentes."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/es/docs/index.json"
+    ]
+  ]
+}

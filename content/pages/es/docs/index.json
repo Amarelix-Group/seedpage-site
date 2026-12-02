@@ -1,0 +1,136 @@
+{
+  "title": "Documentación",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "66bdb5a82ed7"
+    },
+    {
+      "h1": "Documentación"
+    },
+    {
+      "p": "Todo sobre SeedPage, desde escribir tu primera página hasta crear tus propios componentes. Elige por dónde empezar."
+    },
+    {
+      "h2": "Por dónde empezar"
+    },
+    {
+      "name": "cards",
+      "id": "f437e4e46923",
+      "rows": [
+        [
+          "",
+          [
+            {
+              "text": "Tutorial: tu primer sitio",
+              "bold": true
+            },
+            {
+              "text": "De cero a un sitio en línea en unos quince minutos, paso a paso."
+            }
+          ],
+          {
+            "text": "Abrir",
+            "href": "cms-ref:content%2Fpages%2Fes%2Fdocs%2Ftutorial.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "Para autores",
+              "bold": true
+            },
+            {
+              "text": "Páginas, componentes, imágenes, idiomas y publicación, en el editor."
+            }
+          ],
+          {
+            "text": "Abrir",
+            "href": "cms-ref:content%2Fpages%2Fes%2Fdocs%2Fauthors.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "Catálogo de componentes",
+              "bold": true
+            },
+            {
+              "text": "Todos los componentes de SeedPage, para qué sirve cada uno y cómo se ve."
+            }
+          ],
+          {
+            "text": "Abrir",
+            "href": "cms-ref:content%2Fpages%2Fes%2Fdocs%2Fcomponents.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "Para desarrolladores",
+              "bold": true
+            },
+            {
+              "text": "Cómo se hace un sitio: plantillas, contenedores, layout, componentes y temas."
+            }
+          ],
+          {
+            "text": "Abrir",
+            "href": "cms-ref:content%2Fpages%2Fes%2Fdocs%2Fdevelopers.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "Para administradores",
+              "bold": true
+            },
+            {
+              "text": "Instalar SeedPage, dónde viven los sitios, acceso a Google y GitHub, dominio propio."
+            }
+          ],
+          {
+            "text": "Abrir",
+            "href": "cms-ref:content%2Fpages%2Fes%2Fdocs%2Fadmins.json"
+          }
+        ],
+        [
+          "",
+          [
+            {
+              "text": "IA",
+              "bold": true
+            },
+            {
+              "text": "El chat de IA en la consola y cómo conectar tu propio agente de IA por MCP."
+            }
+          ],
+          {
+            "text": "Abrir",
+            "href": "cms-ref:content%2Fpages%2Fes%2Fdocs%2Fai.json"
+          }
+        ]
+      ]
+    },
+    {
+      "p": [
+        "SeedPage es código abierto bajo la licencia MIT. ¿Encontraste algo mal o que falta? ",
+        {
+          "link": "Cuéntanos en Discussions",
+          "href": "https://github.com/concriz-group/seedpage/discussions"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9e20236542f8"
+    }
+  ]
+}

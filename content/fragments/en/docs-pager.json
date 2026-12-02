@@ -1,0 +1,59 @@
+{
+  "title": "docs-pager",
+  "content": [
+    {
+      "name": "pager",
+      "id": "bbaa85cee112",
+      "rows": [
+        [
+          "order",
+          "manual"
+        ],
+        [
+          "depth",
+          "0"
+        ],
+        [
+          "items",
+          [
+            {
+              "text": "Documentation",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Findex.json"
+            },
+            {
+              "text": "Tutorial: your first site",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+            },
+            {
+              "text": "For authors",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fauthors.json"
+            },
+            {
+              "text": "Component catalog",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents.json"
+            },
+            {
+              "text": "For developers",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers.json"
+            },
+            {
+              "text": "For administrators",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fadmins.json"
+            },
+            {
+              "text": "AI",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai.json"
+            }
+          ]
+        ]
+      ]
+    }
+  ]
+}

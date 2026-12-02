@@ -1,0 +1,317 @@
+{
+  "title": "Para desarrolladores",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "e864a3cddf46"
+    },
+    {
+      "h1": "Para desarrolladores"
+    },
+    {
+      "p": "SeedPage es un CMS cuyo resultado es HTML estático. No hay servidor en el momento de la visita: el sitio se genera a partir de sus páginas y ajustes, y una CDN sirve los archivos. Esta página explica el modelo; el código está en GitHub."
+    },
+    {
+      "h2": "Dónde vive un sitio"
+    },
+    {
+      "p": "Un sitio es una carpeta de archivos legibles, un repositorio en GitHub o una carpeta en Google Drive, detrás de una sola interfaz de almacenamiento. En una carpeta o repositorio, las páginas son archivos JSON y los ajustes son tablas en JSON; en Drive, las páginas son Google Docs y los ajustes son Google Sheets."
+    },
+    {
+      "name": "code",
+      "id": "57d742a79adf",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "conf/                  administradores del sitio"
+            },
+            {
+              "text": "  site                 ajustes del sitio"
+            },
+            {
+              "text": "  policies             qué componentes acepta cada contenedor"
+            },
+            {
+              "text": "  resources            CSS y JS externos, y dónde carga cada uno"
+            },
+            {
+              "text": "  templates/           uno por plantilla: template, structure, layout"
+            },
+            {
+              "text": "content/               editores"
+            },
+            {
+              "text": "  pages/               el árbol de páginas (index = la página de la carpeta)"
+            },
+            {
+              "text": "  page-settings/       propiedades y layout de cada página"
+            },
+            {
+              "text": "  fragments/           piezas compartidas (encabezado, pie)"
+            },
+            {
+              "text": "  assets/              imágenes y archivos"
+            },
+            {
+              "text": "  data/                colecciones"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Carpeta del sitio"
+        ]
+      ]
+    },
+    {
+      "h2": "Plantillas y contenedores"
+    },
+    {
+      "p": "Una plantilla enmarca todas las páginas hechas a partir de ella. Su estructura lista componentes en el orden de la pantalla: los bloqueados son iguales en todas las páginas (un fragmento de encabezado, un breadcrumb); los contenedores marcados como editables son las áreas donde cada página pone sus propios componentes, como los contenedores desbloqueados de AEM. La columna parent pone un componente dentro de un contenedor."
+    },
+    {
+      "name": "code",
+      "id": "aee32bd27e19",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "component_id | component_type | parent | editable | element | fragment"
+            },
+            {
+              "text": "header       | fragment       |        |          | header  | header"
+            },
+            {
+              "text": "body         | container      |        |          | div     |"
+            },
+            {
+              "text": "menu         | fragment       | body   |          | aside   | docs-menu"
+            },
+            {
+              "text": "main         | container      | body   | yes      | main    |"
+            },
+            {
+              "text": "footer       | fragment       |        |          | footer  | footer"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Estructura de la plantilla"
+        ]
+      ]
+    },
+    {
+      "p": "Las policies dicen qué componentes acepta un contenedor, compartidas por todas las plantillas que las nombran. Una página solo tiene componentes; su título es su primer encabezado."
+    },
+    {
+      "h2": "Layout y breakpoints"
+    },
+    {
+      "p": "Todo componente ocupa 12 columnas por defecto. Anchos, desplazamientos y breakpoints ocultos se guardan por componente en el layout de la página o de la plantilla, y se editan en el modo Layout del editor, en un teléfono, tableta o escritorio emulado. El estilo de un componente ordena lo que hay dentro de su caja; el layout decide el ancho de la caja."
+    },
+    {
+      "p": "La cuadrícula sigue el framework CSS del tema, con sus breakpoints:"
+    },
+    {
+      "name": "table",
+      "id": "73f8da3fccf8",
+      "rows": [
+        [
+          "Breakpoint",
+          "Bootstrap",
+          "Tailwind"
+        ],
+        [
+          "sm",
+          "576 px",
+          "640 px"
+        ],
+        [
+          "md",
+          "768 px",
+          "768 px"
+        ],
+        [
+          "lg",
+          "992 px",
+          "1024 px"
+        ],
+        [
+          "xl",
+          "1200 px",
+          "1280 px"
+        ],
+        [
+          "xxl / 2xl",
+          "1400 px",
+          "1536 px"
+        ]
+      ]
+    },
+    {
+      "h2": "Componentes"
+    },
+    {
+      "p": "Cada componente es una carpeta: sus campos, su marcado en Liquid, su CSS y, cuando lo necesita, un pequeño script que lo mejora en el navegador. Los nombres de clase siguen una convención, para que los temas puedan contar con ellos: nombre, nombre__parte, nombre--variante."
+    },
+    {
+      "name": "code",
+      "id": "c8398e9a0805",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "components/teaser/"
+            },
+            {
+              "text": "  component.json   campos, variantes, \"extends\""
+            },
+            {
+              "text": "  teaser.liquid    el marcado"
+            },
+            {
+              "text": "  title.liquid     una parte de él"
+            },
+            {
+              "text": "  teaser.css       estilos"
+            },
+            {
+              "text": "  teaser.js        mejora opcional en el navegador"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Carpeta de un componente"
+        ]
+      ]
+    },
+    {
+      "p": "Los componentes vienen en capas: el núcleo de SeedPage, luego bibliotecas y temas (el \"commons\" compartido de una empresa, por ejemplo), luego el conf/components/ del propio sitio. Una capa superior reemplaza un archivo de una inferior, y \"extends\" hereda todos los archivos de otro componente y reemplaza solo algunos, como el resource super type de AEM."
+    },
+    {
+      "name": "code",
+      "id": "fd2a597f6327",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"extends\": \"teaser\","
+            },
+            {
+              "text": "  \"variants\": [\"featured\"]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "conf/components/trip-teaser/component.json"
+        ]
+      ]
+    },
+    {
+      "name": "note",
+      "id": "47f964dad616",
+      "variants": [
+        "warning"
+      ],
+      "rows": [
+        [
+          "text",
+          [
+            {
+              "text": "Las plantillas Liquid no ejecutan código: su salida se escapa y se filtra, y Drive nunca aporta scripts."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "h2": "Temas"
+    },
+    {
+      "p": "Un tema es una carpeta con un manifiesto theme.json: tokens de diseño (colores, fuentes, espaciados), las variantes que añade a los componentes, su cuadrícula y sus hojas de estilo. Un tema puede extender otro y cambiar solo lo que difiere."
+    },
+    {
+      "name": "code",
+      "id": "5cdbfe0eb67a",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"mi-tema\","
+            },
+            {
+              "text": "  \"extends\": \"clean\","
+            },
+            {
+              "text": "  \"tokens\": { \"color-primary\": \"#13733e\" },"
+            },
+            {
+              "text": "  \"styles\": [{ \"id\": \"main\", \"src\": \"css/main.css\" }]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "themes/mi-tema/theme.json"
+        ]
+      ]
+    },
+    {
+      "h2": "El build"
+    },
+    {
+      "p": "El build lee el sitio, compone cada página a partir de su plantilla, sus componentes y su layout, renderiza los componentes y escribe archivos estáticos: páginas HTML con imágenes adaptables, un sitemap, robots.txt, datos estructurados y una Content Security Policy estricta. Solo se vuelve a generar lo que cambió."
+    },
+    {
+      "name": "code",
+      "id": "3dfd44057fcd",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm test               # pruebas, sin red"
+            },
+            {
+              "text": "npm run build:demo     # el sitio de demostración en ./dist"
+            },
+            {
+              "text": "npm run library -- --theme base --out dist/library"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "117098d356fd"
+    }
+  ]
+}

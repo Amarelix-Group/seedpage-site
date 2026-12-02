@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Cómo se hace un sitio SeedPage: almacenamiento, plantillas, contenedores, layout y breakpoints, componentes, temas y el build."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/es/docs/developers.json"
+    ]
+  ]
+}
