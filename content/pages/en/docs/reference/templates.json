@@ -1,0 +1,285 @@
+{
+  "title": "Template columns",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "4a4d154d28e9"
+    },
+    {
+      "h1": "Template columns"
+    },
+    {
+      "p": "A template is kept in conf/templates: a Sheet per template on Google Drive, a JSON file per template in a folder or Git site. It has three tabs. The console’s Templates section writes them for you; this page is for reading or writing them by hand."
+    },
+    {
+      "h2": "The template tab"
+    },
+    {
+      "p": "Rows of key and value."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "label"
+          },
+          "The name authors see when they pick a template.",
+          "The template’s file name"
+        ],
+        [
+          {
+            "text": "allowed_models"
+          },
+          "Content models, separated by commas, whose items may be children of pages made from this template.",
+          "None"
+        ]
+      ],
+      "id": "05323654ac5d"
+    },
+    {
+      "h2": "The structure tab"
+    },
+    {
+      "p": "One row per component, in screen order. Its components are locked: the same on every page, changed only here. A container marked editable is where each page writes its own components."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Column",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "component_id"
+          },
+          "A name for the row: lowercase letters, digits and hyphens, starting with a letter. It must be unique in the template.",
+          "The row is skipped with a warning"
+        ],
+        [
+          {
+            "text": "component_type"
+          },
+          "container, fragment or the name of a component (hero, text, nav...).",
+          "The row is skipped with a warning"
+        ],
+        [
+          {
+            "text": "parent"
+          },
+          "The component_id of a container this row goes inside.",
+          "At the top of the page"
+        ],
+        [
+          {
+            "text": "editable"
+          },
+          "yes on a container that pages write into. Only containers can be editable.",
+          "Locked"
+        ],
+        [
+          {
+            "text": "policy"
+          },
+          "The name of a row of conf/policies: the components authors may add to this container.",
+          "Any component"
+        ],
+        [
+          {
+            "text": "element"
+          },
+          "The HTML element the container is written as: div, section, article, aside, nav, main, header, footer.",
+          "div"
+        ],
+        [
+          {
+            "text": "fragment"
+          },
+          "For a fragment row: the name of the fragment it shows.",
+          "Required for a fragment"
+        ],
+        [
+          {
+            "text": "variants"
+          },
+          "Variants of the component, separated by commas.",
+          "None"
+        ],
+        [
+          {
+            "text": "fields"
+          },
+          "On a content model’s detail pages: the item fields this locked component shows.",
+          "None"
+        ]
+      ],
+      "id": "ef430ce1a03a"
+    },
+    {
+      "h2": "The layout tab"
+    },
+    {
+      "p": "One row per component of the structure that needs more than the defaults. A row left out spans the full 12 columns. Pages and fragments have a layout tab of the same shape in their settings."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Column",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "component_id"
+          },
+          "The component_id of a structure row.",
+          "The row is ignored"
+        ],
+        [
+          {
+            "text": "component_type"
+          },
+          "The row’s type, repeated only to make the tab easier to read.",
+          "Nothing changes"
+        ],
+        [
+          {
+            "text": "a breakpoint (sm, md, lg...)"
+          },
+          "How many of the 12 columns the component spans from that width up: 1 to 12.",
+          "The span of the smaller breakpoint, else 12"
+        ],
+        [
+          {
+            "text": "offset"
+          },
+          "Columns left empty before the component, per breakpoint: md:1, lg:2. From 0 to 11.",
+          "None"
+        ],
+        [
+          {
+            "text": "hidden"
+          },
+          "Breakpoints at which the component is not shown, separated by commas.",
+          "Shown everywhere"
+        ],
+        [
+          {
+            "text": "element_id"
+          },
+          "An id for the element, for links to a part of the page: letters, digits, - and _.",
+          "None"
+        ],
+        [
+          {
+            "text": "custom_class"
+          },
+          "Class names of the theme, separated by spaces.",
+          "None"
+        ],
+        [
+          {
+            "text": "element"
+          },
+          "The HTML element, as in the structure tab.",
+          "The structure’s, else div"
+        ],
+        [
+          {
+            "text": "background"
+          },
+          "A background the theme names, such as surface. It becomes the class --bg-<name>.",
+          "None"
+        ],
+        [
+          {
+            "text": "width"
+          },
+          "content, band, full: content stays at the reading width, band runs edge to edge with its content at the reading width, full runs edge to edge.",
+          "content"
+        ]
+      ],
+      "id": "aa03ca1f3c3f"
+    },
+    {
+      "h2": "Breakpoints"
+    },
+    {
+      "p": "The breakpoint columns of the layout tab come from the theme’s grid. Each starts at a screen width in pixels; a theme can move them."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Breakpoint",
+          "Bootstrap grid",
+          "Tailwind grid"
+        ],
+        [
+          {
+            "text": "base"
+          },
+          "0px",
+          "0px"
+        ],
+        [
+          {
+            "text": "sm"
+          },
+          "576px",
+          "640px"
+        ],
+        [
+          {
+            "text": "md"
+          },
+          "768px",
+          "768px"
+        ],
+        [
+          {
+            "text": "lg"
+          },
+          "992px",
+          "1024px"
+        ],
+        [
+          {
+            "text": "xl"
+          },
+          "1200px",
+          "1280px"
+        ],
+        [
+          {
+            "text": "xxl"
+          },
+          "1400px",
+          ""
+        ],
+        [
+          {
+            "text": "2xl"
+          },
+          "",
+          "1536px"
+        ]
+      ],
+      "id": "f68e1e5a94b7"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "21a46311a979"
+    }
+  ]
+}

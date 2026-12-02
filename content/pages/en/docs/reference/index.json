@@ -33,6 +33,13 @@
         ],
         [
           {
+            "link": "Template columns",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ftemplates.json"
+          },
+          ": The tabs of a template: its label, its structure and its layout, column by column."
+        ],
+        [
+          {
             "link": "Warnings",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
           },
