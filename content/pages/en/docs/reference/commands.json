@@ -1,0 +1,675 @@
+{
+  "title": "Commands",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "686540149eaf"
+    },
+    {
+      "h1": "Commands"
+    },
+    {
+      "p": "SeedPage’s commands run in a terminal, in the folder where SeedPage is installed, as npm run <command>, with the options after --: npm run build -- --root <folderId> --out dist. npm start and npm test need no run. Most people only ever use npm start; the others are for sites kept in Google Drive, for publishing from CI and for working on SeedPage itself."
+    },
+    {
+      "h2": "Using SeedPage"
+    },
+    {
+      "h3": "npm run start"
+    },
+    {
+      "p": "Starts SeedPage on this computer and opens the list of sites in the browser. Keep its window open; Ctrl+C or Shut down in the list of sites stops it."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm start [-- --locale <tag>] [--no-open]"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  --locale <tag>   language of these messages (default: LANG, then en)"
+            },
+            {
+              "text": "  --no-open        do not open the browser"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "6b156e6ba31e"
+    },
+    {
+      "h3": "npm run wizard"
+    },
+    {
+      "p": "The setup wizard alone, in the browser. npm start shows the same wizard from the list of sites."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run wizard [-- --port <n>] [--locale <tag>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "fd899da7a613"
+    },
+    {
+      "h3": "npm run google"
+    },
+    {
+      "p": "Google access from the terminal: keep your OAuth client, sign in, make a starter site in your Drive, put a Drive site online."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "usage: google-access.js client --file <json> | login | create --starter <name> | online --root <id> | status"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  client --file <json>    keep the \"Desktop app\" OAuth client you downloaded from your own Google Cloud project"
+            },
+            {
+              "text": "  login                   sign in with your Google account: SeedPage reads and writes your sites as you"
+            },
+            {
+              "text": "  status                  how SeedPage reaches Google Drive here"
+            },
+            {
+              "text": "  create --starter <name> [--name \"<site name>\"] [--language pt-BR] [--also en] [--parent <folderId>]"
+            },
+            {
+              "text": "                          make a starter site in your Drive"
+            },
+            {
+              "text": "  online --root <id>      put the site on GitHub Pages, or publish it again"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "42289cbcad47"
+    },
+    {
+      "h3": "npm run migrate"
+    },
+    {
+      "p": "Converts a Drive site made before the current site model, in place."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "usage: npm run migrate -- --root <folderId> [--locale <tag>]"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Converts a site made before the core model (site.config, template Docs, metadata tables) in place, with your Google sign-in."
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "ee52c3f60cce"
+    },
+    {
+      "h3": "npm run author:demo"
+    },
+    {
+      "p": "The console and editors on a demo site kept in memory, or on a starter written to a temporary folder. Nothing reaches Google; changes last while it runs."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run author:demo [-- --port <n>] [--starter <name>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "f6aa1c98f46a"
+    },
+    {
+      "h2": "Building and publishing sites"
+    },
+    {
+      "h3": "npm run build"
+    },
+    {
+      "p": "Builds one site from Google Drive (or the demo site) into a folder, and can publish that folder with git or keep watching Drive."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "usage: build-site.js --demo | --root <folderId> [options]"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  --out <dir>      output directory (default: dist)"
+            },
+            {
+              "text": "  --force          ignore the cache and rebuild everything"
+            },
+            {
+              "text": "  --no-images      skip image processing"
+            },
+            {
+              "text": "  --watch [sec]    watch Drive and rebuild (default: 60s)"
+            },
+            {
+              "text": "  --publish        commit + push the output directory"
+            },
+            {
+              "text": "  --branch <name>  publish branch (default: main)"
+            },
+            {
+              "text": "  --dry-run        with --publish, show what would happen"
+            },
+            {
+              "text": "  --credentials <file>  a service account key file (CI publishing)"
+            },
+            {
+              "text": "  --cache <dir>    keep the Docs and Sheets read there; read again only what changed"
+            },
+            {
+              "text": "  --locale <tag>   language of these messages (default: LANG, then en)"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "af6f0aaff077"
+    },
+    {
+      "h3": "npm run build:demo"
+    },
+    {
+      "p": "Builds the demo site, on a fake Drive in memory, into dist."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run build:demo"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "11bd4e217293"
+    },
+    {
+      "h3": "npm run build:all"
+    },
+    {
+      "p": "Builds several Drive sites listed in a JSON file ({\"sites\": [{\"name\", \"root\", \"out\"}]})."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "usage: build-all.js [--locale <tag>] <sites.json>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "4e5d7b19f344"
+    },
+    {
+      "h3": "npm run serve"
+    },
+    {
+      "p": "The service behind npm start without opening anything: previews kept up to date, the console, publishing and the MCP server. Its settings come from environment variables."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "SEEDPAGE_SITES_FILE=sites.json npm run serve"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "489bb6e85768"
+    },
+    {
+      "h3": "npm run serve:local"
+    },
+    {
+      "p": "Starts that service with the settings of a file (created with defaults the first time) and the GitHub token of the GitHub CLI."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run serve:local [-- <settings file>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "5a6c4bcc9729"
+    },
+    {
+      "h2": "SeedPage’s own sites"
+    },
+    {
+      "h3": "npm run library"
+    },
+    {
+      "p": "Builds the component library: every component, with every variant, in a theme."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "usage: build-library.js [--theme <name>] [--out <dir>] [--locale <tag>] [--address <url>]"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  --theme <name>   theme to render the components with (default: base)"
+            },
+            {
+              "text": "  --out <dir>      output directory (default: dist/library)"
+            },
+            {
+              "text": "  --locale <tag>   language of the library and of these messages (default: LANG, then en)"
+            },
+            {
+              "text": "  --address <url>  its public address, a path allowed (default: https://example.com)"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "2813ef7aaa9b"
+    },
+    {
+      "h3": "npm run starters"
+    },
+    {
+      "p": "Builds the gallery of starter sites, with a demo of each."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "usage: build-starters.js [--out <dir>] [--address <url>] [--demos <domain>] [--locale <tag>]"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  --out <dir>      output directory (default: dist/starters)"
+            },
+            {
+              "text": "  --address <url>  where the gallery is served (demos at <url>/<starter>/)"
+            },
+            {
+              "text": "  --demos <domain> only the gallery, its cards to each starter's demo at <name>.<domain>"
+            },
+            {
+              "text": "  --locale <tag>   language of these messages (default: LANG, then en)"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "08c89765f925"
+    },
+    {
+      "h3": "npm run starter-repos"
+    },
+    {
+      "p": "Writes a repository per starter site, ready to be published as a GitHub template."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "usage: build-starter-repos.js --out <dir> [--locale <tag>]"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  --out <dir>      where each starter's repository is written (seedpage-starter-<name>)"
+            },
+            {
+              "text": "  --locale <tag>   language of these messages (default: LANG, then en)"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "a54f7f92d03e"
+    },
+    {
+      "h3": "npm run thumbs"
+    },
+    {
+      "p": "Takes the pictures of each starter that the setup wizard shows. Needs Chrome."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run thumbs [-- --only <starter>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "359485552cf8"
+    },
+    {
+      "h3": "npm run docs"
+    },
+    {
+      "p": "Writes the generated pages of this documentation (components and reference) into a folder site."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run docs -- --out <site folder> [--library <address of the component library>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "7630aaea821f"
+    },
+    {
+      "h3": "npm run docs:shots"
+    },
+    {
+      "p": "Takes the documentation’s screenshots of the console, with numbered marks. Needs Chrome."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run docs:shots -- --out <folder> [--only <screen>] [--starter <name>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "d50551925b10"
+    },
+    {
+      "h3": "npm run check-links"
+    },
+    {
+      "p": "Checks every link of a built site: pages that exist and parts of pages that exist. Fails when one is broken."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run check-links -- <built folder> [--origin https://example.com]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "4cabb94f6645"
+    },
+    {
+      "h3": "npm run lighthouse"
+    },
+    {
+      "p": "Builds the starter sites and measures their pages with Lighthouse. Fails under 100 in any category."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run lighthouse [-- --out <folder>] [--only <starter>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "a0499db078b7"
+    },
+    {
+      "h3": "npm run preview"
+    },
+    {
+      "p": "Writes one page of the demo site as a single HTML file, to look at."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run preview [-- <path>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "52cfc5018c86"
+    },
+    {
+      "h2": "Working on SeedPage"
+    },
+    {
+      "h3": "npm run test"
+    },
+    {
+      "p": "Runs every test. No network."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm test"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "c591f521def3"
+    },
+    {
+      "h3": "npm run test:coverage"
+    },
+    {
+      "p": "Runs every test and fails when lines, functions or branches covered fall under 90%. Run it before every commit."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run test:coverage"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "cc1e9f0c65ea"
+    },
+    {
+      "h3": "npm run bench:build"
+    },
+    {
+      "p": "Times four builds of a generated site, on a folder and on a fake Drive."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run bench:build [-- --pages <n>] [--reads-per-minute <n>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "febd1d64a7a0"
+    },
+    {
+      "h2": "For agents"
+    },
+    {
+      "p": "node src/mcp-bridge.js is the MCP server for agents that start a command, such as Claude Desktop. It needs SeedPage running and SEEDPAGE_HOME set to SeedPage’s home folder; the AI section of the console shows the configuration to paste into each agent."
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "3b4bd1ce2881"
+    }
+  ]
+}

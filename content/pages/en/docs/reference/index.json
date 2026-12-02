@@ -72,6 +72,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fkeyboard-shortcuts.json"
           },
           ": The keys SeedPage’s screens answer to, screen by screen."
+        ],
+        [
+          {
+            "link": "Commands",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fcommands.json"
+          },
+          ": Every command that comes with SeedPage: what it does and its options."
         ]
       ]
     },
