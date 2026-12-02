@@ -79,6 +79,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fcommands.json"
           },
           ": Every command that comes with SeedPage: what it does and its options."
+        ],
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          },
+          ": The tools SeedPage offers AI agents over MCP: what each does and the arguments it takes."
         ]
       ]
     },

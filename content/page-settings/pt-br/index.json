@@ -11,6 +11,10 @@
     [
       "doc_id",
       "content/pages/pt-br/index.json"
+    ],
+    [
+      "og_image",
+      "share-pt-br.png"
     ]
   ],
   "layout": [

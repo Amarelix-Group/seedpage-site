@@ -1,0 +1,1687 @@
+{
+  "title": "MCP tools",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "80ea3c636d40"
+    },
+    {
+      "h1": "MCP tools"
+    },
+    {
+      "p": "SeedPage is an MCP server: an AI agent you already use (Claude, Codex, Gemini, Antigravity and others) can read and change your sites from its own chat, with the same rules as the editor. Turn it on in the console’s AI section, which makes a key and shows the configuration to paste into each agent. It answers only on this computer, only while SeedPage runs and only while it is on."
+    },
+    {
+      "h2": "How agents connect"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Way",
+          "What to configure"
+        ],
+        [
+          "By command",
+          "node src/mcp-bridge.js with SEEDPAGE_HOME set to SeedPage’s home folder. The bridge reads the port and the key each time, so a new key needs no new configuration."
+        ],
+        [
+          "By address",
+          "POST to /seedpage/mcp on this computer’s address and SeedPage’s port, with the key as Authorization: Bearer <key> (Streamable HTTP, JSON answers). A request from a web page is refused."
+        ]
+      ],
+      "id": "6e86f8d9ebbc"
+    },
+    {
+      "h2": "The tools"
+    },
+    {
+      "p": "Every tool but list_sites takes the site’s name. Tools that delete tell the agent to ask you first; every change is kept in the site’s history."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Tool",
+          "Kind",
+          "What it does"
+        ],
+        [
+          {
+            "link": "list_sites",
+            "href": "#list-sites"
+          },
+          "Reads",
+          "Lists the sites in SeedPage by name."
+        ],
+        [
+          {
+            "link": "get_site",
+            "href": "#get-site"
+          },
+          "Reads",
+          "A site's outline: languages, breakpoints, pages (address, title, template, language), pages not translated yet, templates with the components each container allows, the components with their fields and variants, fragments, tags and image assets. Also the content types (fields with their types, the pages their items go under) and their items (id, title, type, group folder, language, page address)."
+        ],
+        [
+          {
+            "link": "get_page",
+            "href": "#get-page"
+          },
+          "Reads",
+          "A page (or fragment:<key>): its title, template, properties, layout, and its containers with their components (id, type, variants, fields, items, options)."
+        ],
+        [
+          {
+            "link": "create_page",
+            "href": "#create-page"
+          },
+          "Changes",
+          "Creates a page under another, with a template and a title."
+        ],
+        [
+          {
+            "link": "translate_page",
+            "href": "#translate-page"
+          },
+          "Changes",
+          "Makes the page in another language at the same place of its tree, as a copy to translate there. The page above it must exist in that language."
+        ],
+        [
+          {
+            "link": "insert_component",
+            "href": "#insert-component"
+          },
+          "Changes",
+          "Puts a component into a container of a page at a position, with its fields; without fields it gets its example content."
+        ],
+        [
+          {
+            "link": "update_component",
+            "href": "#update-component"
+          },
+          "Changes",
+          "Changes a component's fields, items, options or variants; what is not sent keeps its value."
+        ],
+        [
+          {
+            "link": "update_text",
+            "href": "#update-text"
+          },
+          "Changes",
+          "Changes a text between components (its id from get_page), written whole: a line per paragraph, \"# \" and \"## \" headings, \"- \" bullets."
+        ],
+        [
+          {
+            "link": "move_component",
+            "href": "#move-component"
+          },
+          "Changes",
+          "Moves a component to a position of a container of the same page."
+        ],
+        [
+          {
+            "link": "set_layout",
+            "href": "#set-layout"
+          },
+          "Changes",
+          "Sets how many of the 12 columns a component takes per screen size."
+        ],
+        [
+          {
+            "link": "set_properties",
+            "href": "#set-properties"
+          },
+          "Changes",
+          "Changes a page's properties (description, tags, template, navigation and so on)."
+        ],
+        [
+          {
+            "link": "get_template",
+            "href": "#get-template"
+          },
+          "Reads",
+          "A template's structure (its containers and fixed components, with id, type, editable, policy, variants) and layout."
+        ],
+        [
+          {
+            "link": "move_page",
+            "href": "#move-page"
+          },
+          "Changes",
+          "Moves or renames a page: it goes under another page with a new name. Not for a page with pages under it."
+        ],
+        [
+          {
+            "link": "set_site_settings",
+            "href": "#set-site-settings"
+          },
+          "Changes",
+          "Changes the site's settings (name, domain, languages, theme, logo, title template, default sharing image, container mode, home page)."
+        ],
+        [
+          {
+            "link": "save_tag",
+            "href": "#save-tag"
+          },
+          "Changes",
+          "Adds a tag or changes its title and its titles per language."
+        ],
+        [
+          {
+            "link": "save_policy",
+            "href": "#save-policy"
+          },
+          "Changes",
+          "Creates or changes a policy: the list of components a container with it takes. Set it on a template's container with set_template_container."
+        ],
+        [
+          {
+            "link": "create_fragment",
+            "href": "#create-fragment"
+          },
+          "Changes",
+          "Creates an empty fragment (a piece of content reused on pages, like a footer); fill it as a page with the address fragment:<key>."
+        ],
+        [
+          {
+            "link": "set_template_container",
+            "href": "#set-template-container"
+          },
+          "Changes",
+          "Sets which components a container of a template allows (by an existing policy from get_site) or its variants."
+        ],
+        [
+          {
+            "link": "set_template_layout",
+            "href": "#set-template-layout"
+          },
+          "Changes",
+          "Sets how many of the 12 columns a component of a template takes per screen size."
+        ],
+        [
+          {
+            "link": "get_item",
+            "href": "#get-item"
+          },
+          "Reads",
+          "A content item (an event, a news story...): its type, group folder, language, page address and its values by field name."
+        ],
+        [
+          {
+            "link": "create_item",
+            "href": "#create-item"
+          },
+          "Changes",
+          "Creates an item of a content type in a group folder, with its values; its page appears under the type's parent page at the next build. Values are checked against the type."
+        ],
+        [
+          {
+            "link": "update_item",
+            "href": "#update-item"
+          },
+          "Changes",
+          "Changes an item's values; the fields not sent keep theirs. Values are checked against the type."
+        ],
+        [
+          {
+            "link": "translate_item",
+            "href": "#translate-item"
+          },
+          "Changes",
+          "Makes the item in another language of the site, as a copy to translate there with update_item."
+        ],
+        [
+          {
+            "link": "move_item",
+            "href": "#move-item"
+          },
+          "Changes",
+          "Moves an item to another group folder of its type (e.g. from 2026 to 2027). Its address stays."
+        ],
+        [
+          {
+            "link": "remove_component",
+            "href": "#remove-component"
+          },
+          "Deletes",
+          "Removes a component from a page. Destructive: ask the person first."
+        ],
+        [
+          {
+            "link": "delete_page",
+            "href": "#delete-page"
+          },
+          "Deletes",
+          "Moves a page and its settings to the trash (Google Drive's, or the site folder's). Destructive: ask the person first."
+        ],
+        [
+          {
+            "link": "delete_item",
+            "href": "#delete-item"
+          },
+          "Deletes",
+          "Moves an item to the trash; its page leaves the site at the next build. Destructive: ask the person first."
+        ],
+        [
+          {
+            "link": "delete_tag",
+            "href": "#delete-tag"
+          },
+          "Deletes",
+          "Removes a tag and the tags under it from the site's list; pages keep naming it. Destructive: ask the person first."
+        ]
+      ],
+      "id": "6c3ead4904fe"
+    },
+    {
+      "h3": "list_sites"
+    },
+    {
+      "p": "Lists the sites in SeedPage by name."
+    },
+    {
+      "h3": "get_site"
+    },
+    {
+      "p": "A site's outline: languages, breakpoints, pages (address, title, template, language), pages not translated yet, templates with the components each container allows, the components with their fields and variants, fragments, tags and image assets. Also the content types (fields with their types, the pages their items go under) and their items (id, title, type, group folder, language, page address)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ]
+      ],
+      "id": "fbafe8515b27"
+    },
+    {
+      "h3": "get_page"
+    },
+    {
+      "p": "A page (or fragment:<key>): its title, template, properties, layout, and its containers with their components (id, type, variants, fields, items, options)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ]
+      ],
+      "id": "82d1e1a8a78b"
+    },
+    {
+      "h3": "create_page"
+    },
+    {
+      "p": "Creates a page under another, with a template and a title."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "parent"
+          },
+          "string",
+          "Yes",
+          "The address of the page it goes under"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "string",
+          "Yes",
+          "Its name, which makes its address"
+        ],
+        [
+          {
+            "text": "template"
+          },
+          "string",
+          "Yes",
+          "A template name from get_site"
+        ],
+        [
+          {
+            "text": "title"
+          },
+          "string",
+          "No",
+          "Its title (Heading 1)"
+        ]
+      ],
+      "id": "8c4f6fce836a"
+    },
+    {
+      "h3": "translate_page"
+    },
+    {
+      "p": "Makes the page in another language at the same place of its tree, as a copy to translate there. The page above it must exist in that language."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "language"
+          },
+          "string",
+          "Yes",
+          "The language tag to make it in, e.g. es"
+        ]
+      ],
+      "id": "9eeb475016d7"
+    },
+    {
+      "h3": "insert_component"
+    },
+    {
+      "p": "Puts a component into a container of a page at a position, with its fields; without fields it gets its example content."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "container"
+          },
+          "string",
+          "Yes",
+          "A container of the page"
+        ],
+        [
+          {
+            "text": "index"
+          },
+          "integer",
+          "No",
+          "Its position in the container, 0 first (default)"
+        ],
+        [
+          {
+            "text": "type"
+          },
+          "string",
+          "Yes",
+          "A component name from get_site"
+        ],
+        [
+          {
+            "text": "variants"
+          },
+          "list of string",
+          "No",
+          "Variant names of the component, from get_site; an empty list for none"
+        ],
+        [
+          {
+            "text": "fields"
+          },
+          "object",
+          "No",
+          "Field values by name. Text: lines, with \"# \" headings, \"- \" bullets, **bold** or [text](url) per whole line. Link: { text, href } or a page address. Image: { asset: \"<asset path>\" }."
+        ],
+        [
+          {
+            "text": "items"
+          },
+          "list of object",
+          "No",
+          "The repeated items of a list component, each an object of its item fields"
+        ],
+        [
+          {
+            "text": "options"
+          },
+          "object",
+          "No",
+          "Option values by name"
+        ]
+      ],
+      "id": "bf55a8bf8561"
+    },
+    {
+      "h3": "update_component"
+    },
+    {
+      "p": "Changes a component's fields, items, options or variants; what is not sent keeps its value."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "The component's id, from get_page"
+        ],
+        [
+          {
+            "text": "variants"
+          },
+          "list of string",
+          "No",
+          "Variant names of the component, from get_site; an empty list for none"
+        ],
+        [
+          {
+            "text": "fields"
+          },
+          "object",
+          "No",
+          "Field values by name. Text: lines, with \"# \" headings, \"- \" bullets, **bold** or [text](url) per whole line. Link: { text, href } or a page address. Image: { asset: \"<asset path>\" }."
+        ],
+        [
+          {
+            "text": "items"
+          },
+          "list of object",
+          "No",
+          "The repeated items of a list component, each an object of its item fields"
+        ],
+        [
+          {
+            "text": "options"
+          },
+          "object",
+          "No",
+          "Option values by name"
+        ]
+      ],
+      "id": "96bfe64052d4"
+    },
+    {
+      "h3": "update_text"
+    },
+    {
+      "p": "Changes a text between components (its id from get_page), written whole: a line per paragraph, \"# \" and \"## \" headings, \"- \" bullets."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "The text's id, from get_page"
+        ],
+        [
+          {
+            "text": "text"
+          },
+          "string",
+          "Yes",
+          "The whole text: a line per paragraph; \"# \", \"## \" headings, \"- \" bullets, **bold** or [text](url) per whole line"
+        ]
+      ],
+      "id": "8ed0a47bf4bd"
+    },
+    {
+      "h3": "move_component"
+    },
+    {
+      "p": "Moves a component to a position of a container of the same page."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "The component's id"
+        ],
+        [
+          {
+            "text": "container"
+          },
+          "string",
+          "Yes",
+          "The container it goes into"
+        ],
+        [
+          {
+            "text": "index"
+          },
+          "integer",
+          "No",
+          "Its position in that container, 0 first (default)"
+        ]
+      ],
+      "id": "c2b7181a8320"
+    },
+    {
+      "h3": "set_layout"
+    },
+    {
+      "p": "Sets how many of the 12 columns a component takes per screen size."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "The component's id"
+        ],
+        [
+          {
+            "text": "spans"
+          },
+          "object",
+          "Yes",
+          "Columns (1-12) per screen size, by breakpoint name from get_site, e.g. { \"md\": 6 }"
+        ]
+      ],
+      "id": "7b793033c002"
+    },
+    {
+      "h3": "set_properties"
+    },
+    {
+      "p": "Changes a page's properties (description, tags, template, navigation and so on)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "values"
+          },
+          "object",
+          "Yes",
+          "Property values by key (title, description, tags, template, ...); an empty value removes the key"
+        ]
+      ],
+      "id": "c0f9a0eef380"
+    },
+    {
+      "h3": "get_template"
+    },
+    {
+      "p": "A template's structure (its containers and fixed components, with id, type, editable, policy, variants) and layout."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "string",
+          "Yes",
+          "A template name from get_site"
+        ]
+      ],
+      "id": "dd50db8fdc7c"
+    },
+    {
+      "h3": "move_page"
+    },
+    {
+      "p": "Moves or renames a page: it goes under another page with a new name. Not for a page with pages under it."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "parent"
+          },
+          "string",
+          "Yes",
+          "The address of the page it goes under"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "string",
+          "Yes",
+          "Its new name, which makes its address"
+        ]
+      ],
+      "id": "460725227eb8"
+    },
+    {
+      "h3": "set_site_settings"
+    },
+    {
+      "p": "Changes the site's settings (name, domain, languages, theme, logo, title template, default sharing image, container mode, home page)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "values"
+          },
+          "object",
+          "Yes",
+          "Site settings by key (name, domain, default_language, other_languages, theme, logo, title_template, default_og_image, container_mode, home_page); an empty value goes back to the default"
+        ]
+      ],
+      "id": "0d5fb9f5ba22"
+    },
+    {
+      "h3": "save_tag"
+    },
+    {
+      "p": "Adds a tag or changes its title and its titles per language."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "key"
+          },
+          "string",
+          "Yes",
+          "The tag's slug, e.g. hiking or region/peru"
+        ],
+        [
+          {
+            "text": "title"
+          },
+          "string",
+          "No",
+          "Its title"
+        ],
+        [
+          {
+            "text": "titles"
+          },
+          "object",
+          "No",
+          "Its title per language tag, e.g. { \"pt-BR\": \"Trilhas\" }"
+        ],
+        [
+          {
+            "text": "created"
+          },
+          "boolean",
+          "No",
+          "true for a new tag: refused when it exists"
+        ]
+      ],
+      "id": "c9ad0cc924dd"
+    },
+    {
+      "h3": "save_policy"
+    },
+    {
+      "p": "Creates or changes a policy: the list of components a container with it takes. Set it on a template's container with set_template_container."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "string",
+          "Yes",
+          "The policy's name; one with this name is replaced"
+        ],
+        [
+          {
+            "text": "allowed"
+          },
+          "list of string",
+          "Yes",
+          "The component names a container with this policy takes"
+        ]
+      ],
+      "id": "e9b8863e6566"
+    },
+    {
+      "h3": "create_fragment"
+    },
+    {
+      "p": "Creates an empty fragment (a piece of content reused on pages, like a footer); fill it as a page with the address fragment:<key>."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "folder"
+          },
+          "string",
+          "No",
+          "A folder of fragments, empty for the top"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "string",
+          "Yes",
+          "Its name, which makes its key"
+        ]
+      ],
+      "id": "38abded0464c"
+    },
+    {
+      "h3": "set_template_container"
+    },
+    {
+      "p": "Sets which components a container of a template allows (by an existing policy from get_site) or its variants."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "string",
+          "Yes",
+          "A template name from get_site"
+        ],
+        [
+          {
+            "text": "container"
+          },
+          "string",
+          "Yes",
+          "One of its editable containers"
+        ],
+        [
+          {
+            "text": "policy"
+          },
+          "string",
+          "No",
+          "A policy name from get_site (the components it allows); empty: any component"
+        ],
+        [
+          {
+            "text": "variants"
+          },
+          "list of string",
+          "No",
+          "Variant names of the component, from get_site; an empty list for none"
+        ]
+      ],
+      "id": "c9afe308ef51"
+    },
+    {
+      "h3": "set_template_layout"
+    },
+    {
+      "p": "Sets how many of the 12 columns a component of a template takes per screen size."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "string",
+          "Yes",
+          "A template name"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "A component of its structure"
+        ],
+        [
+          {
+            "text": "spans"
+          },
+          "object",
+          "Yes",
+          "Columns (1-12) per breakpoint name"
+        ]
+      ],
+      "id": "d198dc05800c"
+    },
+    {
+      "h3": "get_item"
+    },
+    {
+      "p": "A content item (an event, a news story...): its type, group folder, language, page address and its values by field name."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "An item's id, from get_site"
+        ]
+      ],
+      "id": "6715c6ae89cc"
+    },
+    {
+      "h3": "create_item"
+    },
+    {
+      "p": "Creates an item of a content type in a group folder, with its values; its page appears under the type's parent page at the next build. Values are checked against the type."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "model"
+          },
+          "string",
+          "Yes",
+          "A content type name from get_site"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "string",
+          "Yes",
+          "Its name, which makes its address"
+        ],
+        [
+          {
+            "text": "folder"
+          },
+          "string",
+          "No",
+          "A group folder of the type, e.g. 2027, empty for the top"
+        ],
+        [
+          {
+            "text": "language"
+          },
+          "string",
+          "No",
+          "The language tag it is written in (sites with several languages); the main one by default"
+        ],
+        [
+          {
+            "text": "values"
+          },
+          "object",
+          "No",
+          "Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with \"# \" headings, \"- \" bullets, **bold** or [text](url) per whole line. Link: { text, href } or an address. Picture: { asset: \"<asset path>\" }. A field left out keeps its value."
+        ]
+      ],
+      "id": "1469f9b43747"
+    },
+    {
+      "h3": "update_item"
+    },
+    {
+      "p": "Changes an item's values; the fields not sent keep theirs. Values are checked against the type."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "An item's id, from get_site"
+        ],
+        [
+          {
+            "text": "values"
+          },
+          "object",
+          "Yes",
+          "Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with \"# \" headings, \"- \" bullets, **bold** or [text](url) per whole line. Link: { text, href } or an address. Picture: { asset: \"<asset path>\" }. A field left out keeps its value."
+        ]
+      ],
+      "id": "ed43e93d825f"
+    },
+    {
+      "h3": "translate_item"
+    },
+    {
+      "p": "Makes the item in another language of the site, as a copy to translate there with update_item."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "An item's id"
+        ],
+        [
+          {
+            "text": "language"
+          },
+          "string",
+          "Yes",
+          "The language tag to make it in, e.g. pt-BR"
+        ]
+      ],
+      "id": "935489a1d44d"
+    },
+    {
+      "h3": "move_item"
+    },
+    {
+      "p": "Moves an item to another group folder of its type (e.g. from 2026 to 2027). Its address stays."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "An item's id"
+        ],
+        [
+          {
+            "text": "folder"
+          },
+          "string",
+          "Yes",
+          "The group folder it goes to, empty for the top"
+        ]
+      ],
+      "id": "d9f04685e433"
+    },
+    {
+      "h3": "remove_component"
+    },
+    {
+      "p": "Removes a component from a page. Destructive: ask the person first."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "The component's id"
+        ]
+      ],
+      "id": "11b80fc2f232"
+    },
+    {
+      "h3": "delete_page"
+    },
+    {
+      "p": "Moves a page and its settings to the trash (Google Drive's, or the site folder's). Destructive: ask the person first."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "address"
+          },
+          "string",
+          "Yes",
+          "A page address, e.g. /en/about/, or fragment:<key> for a fragment"
+        ]
+      ],
+      "id": "bbda25917187"
+    },
+    {
+      "h3": "delete_item"
+    },
+    {
+      "p": "Moves an item to the trash; its page leaves the site at the next build. Destructive: ask the person first."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "id"
+          },
+          "string",
+          "Yes",
+          "An item's id"
+        ]
+      ],
+      "id": "f1c425289489"
+    },
+    {
+      "h3": "delete_tag"
+    },
+    {
+      "p": "Removes a tag and the tags under it from the site's list; pages keep naming it. Destructive: ask the person first."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Argument",
+          "Type",
+          "Required",
+          "What it is"
+        ],
+        [
+          {
+            "text": "site"
+          },
+          "string",
+          "Yes",
+          "The site's name, from list_sites"
+        ],
+        [
+          {
+            "text": "key"
+          },
+          "string",
+          "Yes",
+          "The tag's slug; the tags under it go too"
+        ]
+      ],
+      "id": "3392e113da29"
+    },
+    {
+      "h2": "Refusals"
+    },
+    {
+      "p": "When SeedPage refuses a call, the agent is told why and what to do, with a code:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What the agent is told"
+        ],
+        [
+          {
+            "text": "unknown_policy"
+          },
+          "There is no policy with that name; get_site lists the policies and the components each allows."
+        ],
+        [
+          {
+            "text": "failed"
+          },
+          "SeedPage could not do it:"
+        ],
+        [
+          {
+            "text": "signed_out"
+          },
+          "Google no longer accepts SeedPage's sign-in. Ask the person to sign in again in SeedPage's list of sites."
+        ],
+        [
+          {
+            "text": "unknown_site"
+          },
+          "There is no site with that name; call list_sites."
+        ],
+        [
+          {
+            "text": "not_found"
+          },
+          "That page, component or container is not there; read the site or the page again."
+        ],
+        [
+          {
+            "text": "not_allowed"
+          },
+          "That container does not allow this component; get_site lists what each container allows."
+        ],
+        [
+          {
+            "text": "exists"
+          },
+          "There is already a page at that address."
+        ],
+        [
+          {
+            "text": "has_children"
+          },
+          "That page has pages under it: move or delete them first."
+        ],
+        [
+          {
+            "text": "missing_parent"
+          },
+          "The page above it does not exist yet: create or translate that one first."
+        ],
+        [
+          {
+            "text": "invalid_name"
+          },
+          "A page name needs letters or digits."
+        ],
+        [
+          {
+            "text": "unknown_component"
+          },
+          "There is no such component on this site; get_site lists them."
+        ],
+        [
+          {
+            "text": "read_only"
+          },
+          "This site can be read but not written by SeedPage."
+        ],
+        [
+          {
+            "text": "invalid_setting"
+          },
+          "That property cannot take this value."
+        ],
+        [
+          {
+            "text": "unknown_field"
+          },
+          "The component has no field or option with that name; get_site lists its fields."
+        ],
+        [
+          {
+            "text": "unknown_asset"
+          },
+          "There is no image asset at that path; get_site lists them."
+        ],
+        [
+          {
+            "text": "invalid_value"
+          },
+          "That value cannot go in this field: send text, { text, href } or { asset }."
+        ],
+        [
+          {
+            "text": "invalid_span"
+          },
+          "A span is a whole number from 1 to 12, by a breakpoint name from get_site."
+        ],
+        [
+          {
+            "text": "not_a_component"
+          },
+          "That is text between components: change it with update_text, not with the component tools."
+        ],
+        [
+          {
+            "text": "item_missing_required"
+          },
+          "A required field of the item is empty; get_site lists the type's fields."
+        ],
+        [
+          {
+            "text": "invalid_item_value"
+          },
+          "A value does not fit its field: dates as YYYY-MM-DD, date and time as YYYY-MM-DDTHH:MM, numbers as digits, yes/no, a choice from the field's options, another item by its name (get_site lists the items)."
+        ]
+      ],
+      "id": "0bb6c86e5fc7"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "89bac953746e"
+    }
+  ]
+}

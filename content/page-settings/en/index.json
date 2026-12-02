@@ -11,6 +11,10 @@
     [
       "doc_id",
       "content/pages/en/index.json"
+    ],
+    [
+      "og_image",
+      "share-en.png"
     ]
   ],
   "layout": [
