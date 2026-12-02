@@ -54,6 +54,11 @@
               "text": "AI",
               "bullet": true,
               "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai.json"
+            },
+            {
+              "text": "Reference",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Findex.json"
             }
           ]
         ]

@@ -1,0 +1,35 @@
+{
+  "title": "Reference",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "95a264db4a42"
+    },
+    {
+      "h1": "Reference"
+    },
+    {
+      "p": "Lists SeedPage writes from itself, so they always match the version you run."
+    },
+    {
+      "h2": "In this section"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          },
+          ": Every warning SeedPage can show while editing or building a site, and what to do about it."
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "beedaf41293e"
+    }
+  ]
+}
