@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field kinds · SeedPage</title>
+  <meta name="description" content="The kinds of a component’s fields and the types of a content model’s fields: what each takes and how it is read.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/reference/field-kinds/">
+  <meta property="og:title" content="Field kinds">
+  <meta property="og:description" content="The kinds of a component’s fields and the types of a content model’s fields: what each takes and how it is read.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/reference/field-kinds/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/bee82e1f5f61-1600.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Reference","item":"https://seedpage.uk/en/docs/reference/"},{"@type":"ListItem","position":4,"name":"Field kinds","item":"https://seedpage.uk/en/docs/reference/field-kinds/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/" aria-current="page">Field kinds</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/page-properties/">Page properties</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/site-settings/">Site settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/templates/">Template columns</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/warnings/">Warnings</a></li>
+                  </ul></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/reference/">Reference</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Field kinds</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Field kinds</h1><p>Every field has a kind. In a component it decides the editor of the component’s dialog and what the cell of its Doc table holds. In a content model it decides how each item’s value is read.</p><h2 id="in-a-component">In a component</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Kind</p></th><th scope="col"><p>In the dialog</p></th><th scope="col"><p>In the Doc table</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>text</p></td><td><p>A one-line box.</p></td><td><p>Plain text.</p></td></tr>
+                            <tr><td><p>richtext</p></td><td><p>A box where each line is a paragraph: ## starts a heading, - a bullet, [text](address) is a link, **text** is bold. A field that starts with a title shows the title in a box of its own.</p></td><td><p>Formatted text: headings, lists, links, bold.</p></td></tr>
+                            <tr><td><p>option</p></td><td><p>A one-line box, or a list to pick from when the field takes its values from the site (its folders, tags or content models).</p></td><td><p>The value as plain text.</p></td></tr>
+                            <tr><td><p>link</p></td><td><p>Its text and its address, with a button to pick a page of the site.</p></td><td><p>The text, linked to the address.</p></td></tr>
+                            <tr><td><p>image</p></td><td><p>The image, with buttons to choose one from the assets, give an address or remove it.</p></td><td><p>An image placed in the cell, or the name of an asset.</p></td></tr>
+                            <tr><td><p>code</p></td><td><p>A box that keeps the text exactly as written, spaces and all.</p></td><td><p>One paragraph per line.</p></td></tr>
+                            <tr><td><p>list</p></td><td><p>One item a line: [text](address), a page by its address (/en/about/) or a web address.</p></td><td><p>One paragraph per item.</p></td></tr>
+                            <tr><td><p>choice</p></td><td><p>A list of the component’s own choices.</p></td><td><p>The choice as plain text.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="in-a-content-model">In a content model</h2><p>The type column of a model’s fields tab. A value that is not of its type shows a warning, and the console’s form refuses it.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Type</p></th><th scope="col"><p>What to write</p></th><th scope="col"><p>Read as</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>text</p></td><td><p>Any text.</p></td><td><p>The text.</p></td></tr>
+                            <tr><td><p>richtext</p></td><td><p>Formatted text: headings, lists, links, bold.</p></td><td><p>HTML in lists and data files.</p></td></tr>
+                            <tr><td><p>image</p></td><td><p>An image, or the name of an asset.</p></td><td><p>Its address.</p></td></tr>
+                            <tr><td><p>link</p></td><td><p>A link, or an address that starts with /, http:// or https://.</p></td><td><p>Its address.</p></td></tr>
+                            <tr><td><p>date</p></td><td><p>A date as year-month-day: 2026-12-02.</p></td><td><p>The same.</p></td></tr>
+                            <tr><td><p>datetime</p></td><td><p>A date and a time: 2026-12-02 18:30. A date alone is midnight.</p></td><td><p>2026-12-02T18:30.</p></td></tr>
+                            <tr><td><p>number</p></td><td><p>Digits, with a point or a comma before the decimals.</p></td><td><p>A number.</p></td></tr>
+                            <tr><td><p>boolean</p></td><td><p>yes, true, x or 1 (also sim, sí, oui, ja); no, false, 0 or nothing.</p></td><td><p>true or false.</p></td></tr>
+                            <tr><td><p>option</p></td><td><p>One of the field’s options, in any case.</p></td><td><p>The option as the model writes it.</p></td></tr>
+                            <tr><td><p>tags</p></td><td><p>Names separated by commas.</p></td><td><p>A list of names.</p></td></tr>
+                            <tr><td><p>item</p></td><td><p>The name of an item of the model the options column names, or a link to its page.</p></td><td><p>The item’s name.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>A model’s fields tab</h3></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Column</p></th><th scope="col"><p>What to write</p></th><th scope="col"><p>When empty</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>name</p></td><td><p>Lowercase letters, digits, - and _, starting with a letter. Unique in the model.</p></td><td><p>The row is skipped with a warning</p></td></tr>
+                            <tr><td><p>type</p></td><td><p>One of the types above.</p></td><td><p>text</p></td></tr>
+                            <tr><td><p>label</p></td><td><p>The name authors see in the form.</p></td><td><p>The field’s name</p></td></tr>
+                            <tr><td><p>label:&lt;language&gt;</p></td><td><p>The label in that language, such as label:pt-BR.</p></td><td><p>The label</p></td></tr>
+                            <tr><td><p>required</p></td><td><p>yes when an item cannot be saved without it.</p></td><td><p>Not required</p></td></tr>
+                            <tr><td><p>translated</p></td><td><p>yes when each language has its own value; no when one value serves all.</p></td><td><p>yes for text, richtext, image and link; no for the others</p></td></tr>
+                            <tr><td><p>options</p></td><td><p>For option: the choices, separated by commas. For item: the name of the other model.</p></td><td><p>Required for option and item</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="in-a-component-s-code">In a component’s code</h2><p>A component module lists its fields in fields: an object per field. Developers write these; the dialog and this documentation read them.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Attribute, as written</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>name: &#39;text&#39;</p></td><td><p>The field’s key in a Doc table row and in the values the component gets. Its label is the text component.field.&lt;name&gt; of each language.</p></td></tr>
+                            <tr><td><p>kind: &#39;richtext&#39;</p></td><td><p>One of the kinds above.</p></td></tr>
+                            <tr><td><p>required: true</p></td><td><p>Listed as required here and in the component library. The component decides what an empty value does, usually a warning.</p></td></tr>
+                            <tr><td><p>title: 2</p></td><td><p>For richtext: true, or a heading level from 1 to 6, when the text starts with a title. The dialog shows the title apart.</p></td></tr>
+                            <tr><td><p>choices: [&#39;a&#39;, &#39;b&#39;]</p></td><td><p>For choice: the values offered.</p></td></tr>
+                            <tr><td><p>source: &#39;tags&#39;</p></td><td><p>folders, tags or models: the dialog offers the site’s own.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/reference/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Reference</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/reference/page-properties/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Page properties</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#in-a-component">In a component</a></li>
+            <li class="toc__item"><a class="toc__link" href="#in-a-content-model">In a content model</a></li>
+            <li class="toc__item"><a class="toc__link" href="#in-a-component-s-code">In a component’s code</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
