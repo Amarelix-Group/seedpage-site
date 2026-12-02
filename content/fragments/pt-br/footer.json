@@ -39,6 +39,14 @@
               "bold": true
             },
             {
+              "text": "SeedPage no GitHub",
+              "href": "https://github.com/concriz-group/seedpage"
+            },
+            {
+              "text": "Comunidade",
+              "href": "https://github.com/concriz-group/seedpage/discussions"
+            },
+            {
               "text": "Este site no GitHub",
               "href": "https://github.com/concriz-group/seedpage-site"
             }

@@ -65,7 +65,11 @@
         [
           [
             {
-              "text": "O código do SeedPage abre para todos no lançamento. Até lá, quem está testando recebe a pasta com a equipe."
+              "text": "Baixe do GitHub, ou clone: git clone https://github.com/concriz-group/seedpage.git, depois npm install na pasta."
+            },
+            {
+              "text": "SeedPage no GitHub",
+              "href": "https://github.com/concriz-group/seedpage"
             }
           ]
         ]

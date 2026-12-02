@@ -34,7 +34,19 @@
               "bold": true
             },
             {
-              "text": "SeedPage's code opens to everyone at launch. Until then it is reviewed in private, so that what opens is ready to be read, used and changed."
+              "text": "SeedPage is open source under the MIT License: use it, change it and share it, for any site, at no cost. Questions, ideas and the sites you made go to Discussions."
+            },
+            {
+              "text": "SeedPage on GitHub",
+              "href": "https://github.com/concriz-group/seedpage"
+            },
+            {
+              "text": "Discussions",
+              "href": "https://github.com/concriz-group/seedpage/discussions"
+            },
+            {
+              "text": "MIT License",
+              "href": "https://github.com/concriz-group/seedpage/blob/main/LICENSE"
             }
           ]
         ]

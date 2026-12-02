@@ -65,7 +65,11 @@
         [
           [
             {
-              "text": "El código de SeedPage se abre a todos en el lanzamiento. Hasta entonces, quienes lo prueban reciben su carpeta del equipo."
+              "text": "Descárgalo de GitHub, o clónalo: git clone https://github.com/concriz-group/seedpage.git, y luego npm install en su carpeta."
+            },
+            {
+              "text": "SeedPage en GitHub",
+              "href": "https://github.com/concriz-group/seedpage"
             }
           ]
         ]
