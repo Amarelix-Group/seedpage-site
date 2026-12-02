@@ -2,6 +2,11 @@
   "title": "docs-menu",
   "content": [
     {
+      "name": "search",
+      "id": "5e7c0a1d2b93",
+      "rows": []
+    },
+    {
       "name": "nav",
       "variants": [
         "side"
@@ -14,7 +19,11 @@
         ],
         [
           "depth",
-          "0"
+          "1"
+        ],
+        [
+          "open",
+          "current"
         ],
         [
           "items",
