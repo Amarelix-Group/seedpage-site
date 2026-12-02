@@ -1,0 +1,114 @@
+{
+  "title": "Page properties",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "a657bf113b6b"
+    },
+    {
+      "h1": "Page properties"
+    },
+    {
+      "p": "A page’s properties are in its Properties dialog, from the Pages section or the editor. They are kept beside the page, in content/page-settings: a Sheet on Google Drive, a JSON file in a folder or Git site, its properties tab as rows of key and value. A fragment has the same, in content/fragment-settings. A key SeedPage does not know is ignored with a warning."
+    },
+    {
+      "h2": "Page properties"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "In the dialog",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "template"
+          },
+          "Template",
+          "The name of a template of the site (conf/templates), such as page or article.",
+          "page"
+        ],
+        [
+          {
+            "text": "description"
+          },
+          "Description",
+          "One or two sentences that say what the page is about; about 155 characters at most.",
+          "No description (a warning asks for one)"
+        ],
+        [
+          {
+            "text": "date"
+          },
+          "Date",
+          "The content’s own date, written YYYY-MM-DD: an article’s or an event’s. Lists sort by it.",
+          "The page’s last change"
+        ],
+        [
+          {
+            "text": "tags"
+          },
+          "Tags",
+          "Tags separated by commas, as their slugs in the tags list. Lists can filter by them.",
+          "No tags"
+        ],
+        [
+          {
+            "text": "noindex"
+          },
+          "Hide from search engines",
+          "yes to ask search engines not to list the page. It stays published and linked.",
+          "no"
+        ],
+        [
+          {
+            "text": "canonical"
+          },
+          "Canonical address",
+          "The address of the page this one repeats, when it does; search engines count that one.",
+          "The page’s own address"
+        ],
+        [
+          {
+            "text": "og_image"
+          },
+          "Image for link previews (og:image)",
+          "A file of content/assets or an https address, shown when the page is shared.",
+          "The page’s first image, else the site’s preview image"
+        ],
+        [
+          {
+            "text": "hide_in_navigation"
+          },
+          "Hide in navigation",
+          "yes to leave the page out of menus. It stays published.",
+          "no"
+        ],
+        [
+          {
+            "text": "doc_id"
+          },
+          "",
+          "Written by SeedPage: which page file or Doc these properties belong to. Do not change it.",
+          "Found by the page’s name"
+        ]
+      ],
+      "id": "5c275d841bfd"
+    },
+    {
+      "h2": "Your own meta tags"
+    },
+    {
+      "p": "A key that starts with meta- becomes a meta tag of the page’s head: meta-author with the value Ana Ruiz gives <meta name=\"author\" content=\"Ana Ruiz\">. Use it for tags SeedPage does not write itself, such as a site verification."
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "308f4fdd9589"
+    }
+  ]
+}

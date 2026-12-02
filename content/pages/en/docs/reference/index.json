@@ -26,6 +26,13 @@
         ],
         [
           {
+            "link": "Page properties",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+          },
+          ": Every property of a page: what it does, what to write and what it is when left empty."
+        ],
+        [
+          {
             "link": "Warnings",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
           },
