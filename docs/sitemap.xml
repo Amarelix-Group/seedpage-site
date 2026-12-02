@@ -191,6 +191,14 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/"/>
   </url>
   <url>
+    <loc>https://seedpage.uk/en/docs/reference/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/reference/warnings/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://seedpage.uk/en/docs/tutorial/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
