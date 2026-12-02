@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commands · SeedPage</title>
+  <meta name="description" content="Every command that comes with SeedPage: what it does and its options.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/reference/commands/">
+  <meta property="og:title" content="Commands">
+  <meta property="og:description" content="Every command that comes with SeedPage: what it does and its options.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/reference/commands/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/bee82e1f5f61-1600.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Reference","item":"https://seedpage.uk/en/docs/reference/"},{"@type":"ListItem","position":4,"name":"Commands","item":"https://seedpage.uk/en/docs/reference/commands/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/commands/" aria-current="page">Commands</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/keyboard-shortcuts/">Keyboard shortcuts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/page-properties/">Page properties</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/site-settings/">Site settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/templates/">Template columns</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/visitor-texts/">Visitor texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/warnings/">Warnings</a></li>
+                  </ul></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/reference/">Reference</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Commands</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Commands</h1><p>SeedPage’s commands run in a terminal, in the folder where SeedPage is installed, as npm run &lt;command&gt;, with the options after --: npm run build -- --root &lt;folderId&gt; --out dist. npm start and npm test need no run. Most people only ever use npm start; the others are for sites kept in Google Drive, for publishing from CI and for working on SeedPage itself.</p><h2 id="using-seedpage">Using SeedPage</h2><h3>npm run start</h3><p>Starts SeedPage on this computer and opens the list of sites in the browser. Keep its window open; Ctrl+C or Shut down in the list of sites stops it.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm start [-- <span class="code__keyword">--locale</span> &lt;tag&gt;] [--no-open]
+  <span class="code__keyword">--locale</span> &lt;tag&gt;   language of these messages (default: LANG, then en)
+  <span class="code__keyword">--no-open</span>        do not open the browser</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run wizard</h3><p>The setup wizard alone, in the browser. npm start shows the same wizard from the list of sites.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run wizard [-- <span class="code__keyword">--port</span> &lt;n&gt;] [--locale &lt;tag&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run google</h3><p>Google access from the terminal: keep your OAuth client, sign in, make a starter site in your Drive, put a Drive site online.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: google-access.js client <span class="code__keyword">--file</span> &lt;json&gt; | login | create <span class="code__keyword">--starter</span> &lt;name&gt; | online <span class="code__keyword">--root</span> &lt;id&gt; | status
+  client <span class="code__keyword">--file</span> &lt;json&gt;    keep the <span class="code__string">&quot;Desktop app&quot;</span> OAuth client you downloaded from your own Google Cloud project
+  login                   sign in with your Google account: SeedPage reads and writes your sites as you
+  status                  how SeedPage reaches Google Drive here
+  create <span class="code__keyword">--starter</span> &lt;name&gt; [--name <span class="code__string">&quot;&lt;site name&gt;&quot;</span>] [--language pt-BR] [--also en] [--parent &lt;folderId&gt;]
+                          make a starter site in your Drive
+  online <span class="code__keyword">--root</span> &lt;id&gt;      put the site on GitHub Pages, or publish it again</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run migrate</h3><p>Converts a Drive site made before the current site model, in place.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: npm run migrate -- <span class="code__keyword">--root</span> &lt;folderId&gt; [--locale &lt;tag&gt;]
+Converts a site made before the core model (site.config, template Docs, metadata tables) in place, with your Google sign-in.</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run author:demo</h3><p>The console and editors on a demo site kept in memory, or on a starter written to a temporary folder. Nothing reaches Google; changes last while it runs.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run author:demo [-- <span class="code__keyword">--port</span> &lt;n&gt;] [--starter &lt;name&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="building-and-publishing-sites">Building and publishing sites</h2><h3>npm run build</h3><p>Builds one site from Google Drive (or the demo site) into a folder, and can publish that folder with git or keep watching Drive.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-site.js <span class="code__keyword">--demo</span> | <span class="code__keyword">--root</span> &lt;folderId&gt; [options]
+  <span class="code__keyword">--out</span> &lt;dir&gt;      output directory (default: dist)
+  <span class="code__keyword">--force</span>          ignore the cache and rebuild everything
+  <span class="code__keyword">--no-images</span>      skip image processing
+  <span class="code__keyword">--watch</span> [sec]    watch Drive and rebuild (default: 60s)
+  <span class="code__keyword">--publish</span>        commit + push the output directory
+  <span class="code__keyword">--branch</span> &lt;name&gt;  publish branch (default: main)
+  <span class="code__keyword">--dry-run</span>        with <span class="code__keyword">--publish</span>, show what would happen
+  <span class="code__keyword">--credentials</span> &lt;file&gt;  a service account key file (CI publishing)
+  <span class="code__keyword">--cache</span> &lt;dir&gt;    keep the Docs and Sheets read there; read again only what changed
+  <span class="code__keyword">--locale</span> &lt;tag&gt;   language of these messages (default: LANG, then en)</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run build:demo</h3><p>Builds the demo site, on a fake Drive in memory, into dist.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run build:demo</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run build:all</h3><p>Builds several Drive sites listed in a JSON file ({&quot;sites&quot;: [{&quot;name&quot;, &quot;root&quot;, &quot;out&quot;}]}).</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-all.js [--locale &lt;tag&gt;] &lt;sites.json&gt;</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run serve</h3><p>The service behind npm start without opening anything: previews kept up to date, the console, publishing and the MCP server. Its settings come from environment variables.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">SEEDPAGE_SITES_FILE=sites.json npm run serve</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run serve:local</h3><p>Starts that service with the settings of a file (created with defaults the first time) and the GitHub token of the GitHub CLI.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run serve:local [-- &lt;settings file&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="seedpage-s-own-sites">SeedPage’s own sites</h2><h3>npm run library</h3><p>Builds the component library: every component, with every variant, in a theme.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-library.js [--theme &lt;name&gt;] [--out &lt;dir&gt;] [--locale &lt;tag&gt;] [--address &lt;url&gt;]
+  <span class="code__keyword">--theme</span> &lt;name&gt;   theme to render the components with (default: base)
+  <span class="code__keyword">--out</span> &lt;dir&gt;      output directory (default: dist/library)
+  <span class="code__keyword">--locale</span> &lt;tag&gt;   language of the library and of these messages (default: LANG, then en)
+  <span class="code__keyword">--address</span> &lt;url&gt;  its public address, a path allowed (default: https://example.com)</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run starters</h3><p>Builds the gallery of starter sites, with a demo of each.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-starters.js [--out &lt;dir&gt;] [--address &lt;url&gt;] [--demos &lt;domain&gt;] [--locale &lt;tag&gt;]
+  <span class="code__keyword">--out</span> &lt;dir&gt;      output directory (default: dist/starters)
+  <span class="code__keyword">--address</span> &lt;url&gt;  where the gallery is served (demos at &lt;url&gt;/&lt;starter&gt;/)
+  <span class="code__keyword">--demos</span> &lt;domain&gt; only the gallery, its cards to each starter&#39;s demo at &lt;name&gt;.&lt;domain&gt;
+  <span class="code__keyword">--locale</span> &lt;tag&gt;   language of these messages (default: LANG, then en)</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run starter-repos</h3><p>Writes a repository per starter site, ready to be published as a GitHub template.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-starter-repos.js <span class="code__keyword">--out</span> &lt;dir&gt; [--locale &lt;tag&gt;]
+  <span class="code__keyword">--out</span> &lt;dir&gt;      where each starter&#39;s repository is written (seedpage-starter-&lt;name&gt;)
+  <span class="code__keyword">--locale</span> &lt;tag&gt;   language of these messages (default: LANG, then en)</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run thumbs</h3><p>Takes the pictures of each starter that the setup wizard shows. Needs Chrome.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run thumbs [-- <span class="code__keyword">--only</span> &lt;starter&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run docs</h3><p>Writes the generated pages of this documentation (components and reference) into a folder site.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run docs -- <span class="code__keyword">--out</span> &lt;site folder&gt; [--library &lt;address of the component library&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run docs:shots</h3><p>Takes the documentation’s screenshots of the console, with numbered marks. Needs Chrome.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run docs:shots -- <span class="code__keyword">--out</span> &lt;folder&gt; [--only &lt;screen&gt;] [--starter &lt;name&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run check-links</h3><p>Checks every link of a built site: pages that exist and parts of pages that exist. Fails when one is broken.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run check-links -- &lt;built folder&gt; [--origin https://example.com]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run lighthouse</h3><p>Builds the starter sites and measures their pages with Lighthouse. Fails under 100 in any category.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run lighthouse [-- <span class="code__keyword">--out</span> &lt;folder&gt;] [--only &lt;starter&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run preview</h3><p>Writes one page of the demo site as a single HTML file, to look at.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run preview [-- &lt;path&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="working-on-seedpage">Working on SeedPage</h2><h3>npm run test</h3><p>Runs every test. No network.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm test</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run test:coverage</h3><p>Runs every test and fails when lines, functions or branches covered fall under 90%. Run it before every commit.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run test:coverage</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3>npm run bench:build</h3><p>Times four builds of a generated site, on a folder and on a fake Drive.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run bench:build [-- <span class="code__keyword">--pages</span> &lt;n&gt;] [--reads-per-minute &lt;n&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="for-agents">For agents</h2><p>node src/mcp-bridge.js is the MCP server for agents that start a command, such as Claude Desktop. It needs SeedPage running and SEEDPAGE_HOME set to SeedPage’s home folder; the AI section of the console shows the configuration to paste into each agent.</p></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/reference/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Reference</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/reference/field-kinds/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Field kinds</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#using-seedpage">Using SeedPage</a></li>
+            <li class="toc__item"><a class="toc__link" href="#building-and-publishing-sites">Building and publishing sites</a></li>
+            <li class="toc__item"><a class="toc__link" href="#seedpage-s-own-sites">SeedPage’s own sites</a></li>
+            <li class="toc__item"><a class="toc__link" href="#working-on-seedpage">Working on SeedPage</a></li>
+            <li class="toc__item"><a class="toc__link" href="#for-agents">For agents</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
