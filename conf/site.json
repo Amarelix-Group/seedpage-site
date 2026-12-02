@@ -9,6 +9,10 @@
       "SeedPage"
     ],
     [
+      "domain",
+      "https://seedpage.uk"
+    ],
+    [
       "title_template",
       "{title} · {site}"
     ],
