@@ -13,7 +13,9 @@
   <meta property="og:url" content="https://seedpage.uk/en/docs/reference/commands/">
   <meta property="og:site_name" content="SeedPage">
   <meta property="og:locale" content="en">
-  <meta property="og:image" content="https://seedpage.uk/assets/img/bee82e1f5f61-1600.webp">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="generator" content="SeedPage">
   <link rel="icon" href="/favicon.png" type="image/png">
@@ -89,6 +91,7 @@
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/keyboard-shortcuts/">Keyboard shortcuts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/mcp-tools/">MCP tools</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/page-properties/">Page properties</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/site-settings/">Site settings</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/templates/">Template columns</a></li>
@@ -119,7 +122,7 @@
                   <main class="container container-main">
                     <div class="row">
                       <div class="col-12">
-                        <div class="text"><h1>Commands</h1><p>SeedPage’s commands run in a terminal, in the folder where SeedPage is installed, as npm run &lt;command&gt;, with the options after --: npm run build -- --root &lt;folderId&gt; --out dist. npm start and npm test need no run. Most people only ever use npm start; the others are for sites kept in Google Drive, for publishing from CI and for working on SeedPage itself.</p><h2 id="using-seedpage">Using SeedPage</h2><h3>npm run start</h3><p>Starts SeedPage on this computer and opens the list of sites in the browser. Keep its window open; Ctrl+C or Shut down in the list of sites stops it.</p></div>
+                        <div class="text"><h1>Commands</h1><p>SeedPage’s commands run in a terminal, in the folder where SeedPage is installed, as npm run &lt;command&gt;, with the options after --: npm run build -- --root &lt;folderId&gt; --out dist. npm start and npm test need no run. Most people only ever use npm start; the others are for sites kept in Google Drive, for publishing from CI and for working on SeedPage itself.</p><h2 id="using-seedpage">Using SeedPage</h2><h3 id="npm-run-start">npm run start</h3><p>Starts SeedPage on this computer and opens the list of sites in the browser. Keep its window open; Ctrl+C or Shut down in the list of sites stops it.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -131,7 +134,7 @@
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run wizard</h3><p>The setup wizard alone, in the browser. npm start shows the same wizard from the list of sites.</p></div>
+                        <div class="text"><h3 id="npm-run-wizard">npm run wizard</h3><p>The setup wizard alone, in the browser. npm start shows the same wizard from the list of sites.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -141,7 +144,7 @@
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run google</h3><p>Google access from the terminal: keep your OAuth client, sign in, make a starter site in your Drive, put a Drive site online.</p></div>
+                        <div class="text"><h3 id="npm-run-google">npm run google</h3><p>Google access from the terminal: keep your OAuth client, sign in, make a starter site in your Drive, put a Drive site online.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -157,7 +160,7 @@
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run migrate</h3><p>Converts a Drive site made before the current site model, in place.</p></div>
+                        <div class="text"><h3 id="npm-run-migrate">npm run migrate</h3><p>Converts a Drive site made before the current site model, in place.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -168,7 +171,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run author:demo</h3><p>The console and editors on a demo site kept in memory, or on a starter written to a temporary folder. Nothing reaches Google; changes last while it runs.</p></div>
+                        <div class="text"><h3 id="npm-run-author-demo">npm run author:demo</h3><p>The console and editors on a demo site kept in memory, or on a starter written to a temporary folder. Nothing reaches Google; changes last while it runs.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -178,7 +181,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h2 id="building-and-publishing-sites">Building and publishing sites</h2><h3>npm run build</h3><p>Builds one site from Google Drive (or the demo site) into a folder, and can publish that folder with git or keep watching Drive.</p></div>
+                        <div class="text"><h2 id="building-and-publishing-sites">Building and publishing sites</h2><h3 id="npm-run-build">npm run build</h3><p>Builds one site from Google Drive (or the demo site) into a folder, and can publish that folder with git or keep watching Drive.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -198,7 +201,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run build:demo</h3><p>Builds the demo site, on a fake Drive in memory, into dist.</p></div>
+                        <div class="text"><h3 id="npm-run-build-demo">npm run build:demo</h3><p>Builds the demo site, on a fake Drive in memory, into dist.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -208,7 +211,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run build:all</h3><p>Builds several Drive sites listed in a JSON file ({&quot;sites&quot;: [{&quot;name&quot;, &quot;root&quot;, &quot;out&quot;}]}).</p></div>
+                        <div class="text"><h3 id="npm-run-build-all">npm run build:all</h3><p>Builds several Drive sites listed in a JSON file ({&quot;sites&quot;: [{&quot;name&quot;, &quot;root&quot;, &quot;out&quot;}]}).</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -218,7 +221,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run serve</h3><p>The service behind npm start without opening anything: previews kept up to date, the console, publishing and the MCP server. Its settings come from environment variables.</p></div>
+                        <div class="text"><h3 id="npm-run-serve">npm run serve</h3><p>The service behind npm start without opening anything: previews kept up to date, the console, publishing and the MCP server. Its settings come from environment variables.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -228,7 +231,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run serve:local</h3><p>Starts that service with the settings of a file (created with defaults the first time) and the GitHub token of the GitHub CLI.</p></div>
+                        <div class="text"><h3 id="npm-run-serve-local">npm run serve:local</h3><p>Starts that service with the settings of a file (created with defaults the first time) and the GitHub token of the GitHub CLI.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -238,7 +241,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h2 id="seedpage-s-own-sites">SeedPage’s own sites</h2><h3>npm run library</h3><p>Builds the component library: every component, with every variant, in a theme.</p></div>
+                        <div class="text"><h2 id="seedpage-s-own-sites">SeedPage’s own sites</h2><h3 id="npm-run-library">npm run library</h3><p>Builds the component library: every component, with every variant, in a theme.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -252,7 +255,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run starters</h3><p>Builds the gallery of starter sites, with a demo of each.</p></div>
+                        <div class="text"><h3 id="npm-run-starters">npm run starters</h3><p>Builds the gallery of starter sites, with a demo of each.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -266,7 +269,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run starter-repos</h3><p>Writes a repository per starter site, ready to be published as a GitHub template.</p></div>
+                        <div class="text"><h3 id="npm-run-starter-repos">npm run starter-repos</h3><p>Writes a repository per starter site, ready to be published as a GitHub template.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -278,7 +281,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run thumbs</h3><p>Takes the pictures of each starter that the setup wizard shows. Needs Chrome.</p></div>
+                        <div class="text"><h3 id="npm-run-thumbs">npm run thumbs</h3><p>Takes the pictures of each starter that the setup wizard shows. Needs Chrome.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -288,7 +291,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run docs</h3><p>Writes the generated pages of this documentation (components and reference) into a folder site.</p></div>
+                        <div class="text"><h3 id="npm-run-docs">npm run docs</h3><p>Writes the generated pages of this documentation (components and reference) into a folder site.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -298,7 +301,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run docs:shots</h3><p>Takes the documentation’s screenshots of the console, with numbered marks. Needs Chrome.</p></div>
+                        <div class="text"><h3 id="npm-run-docs-shots">npm run docs:shots</h3><p>Takes the documentation’s screenshots of the console, with numbered marks. Needs Chrome.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -308,7 +311,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run check-links</h3><p>Checks every link of a built site: pages that exist and parts of pages that exist. Fails when one is broken.</p></div>
+                        <div class="text"><h3 id="npm-run-check-links">npm run check-links</h3><p>Checks every link of a built site: pages that exist and parts of pages that exist. Fails when one is broken.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -318,7 +321,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run lighthouse</h3><p>Builds the starter sites and measures their pages with Lighthouse. Fails under 100 in any category.</p></div>
+                        <div class="text"><h3 id="npm-run-lighthouse">npm run lighthouse</h3><p>Builds the starter sites and measures their pages with Lighthouse. Fails under 100 in any category.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -328,7 +331,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run preview</h3><p>Writes one page of the demo site as a single HTML file, to look at.</p></div>
+                        <div class="text"><h3 id="npm-run-preview">npm run preview</h3><p>Writes one page of the demo site as a single HTML file, to look at.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -338,7 +341,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h2 id="working-on-seedpage">Working on SeedPage</h2><h3>npm run test</h3><p>Runs every test. No network.</p></div>
+                        <div class="text"><h2 id="working-on-seedpage">Working on SeedPage</h2><h3 id="npm-run-test">npm run test</h3><p>Runs every test. No network.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -348,7 +351,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run test:coverage</h3><p>Runs every test and fails when lines, functions or branches covered fall under 90%. Run it before every commit.</p></div>
+                        <div class="text"><h3 id="npm-run-test-coverage">npm run test:coverage</h3><p>Runs every test and fails when lines, functions or branches covered fall under 90%. Run it before every commit.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -358,7 +361,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3>npm run bench:build</h3><p>Times four builds of a generated site, on a folder and on a fake Drive.</p></div>
+                        <div class="text"><h3 id="npm-run-bench-build">npm run bench:build</h3><p>Times four builds of a generated site, on a folder and on a fake Drive.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
