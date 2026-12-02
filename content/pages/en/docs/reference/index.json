@@ -65,6 +65,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Findex.json"
           },
           ": Every text of SeedPage’s own screens, screen by screen: to find a button by its words, or to translate SeedPage."
+        ],
+        [
+          {
+            "link": "Keyboard shortcuts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fkeyboard-shortcuts.json"
+          },
+          ": The keys SeedPage’s screens answer to, screen by screen."
         ]
       ]
     },
