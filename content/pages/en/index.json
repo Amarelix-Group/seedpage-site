@@ -25,7 +25,7 @@
           },
           [
             {
-              "text": "The safest server is the one you don't have.",
+              "text": "Another week, another hacked website. Not yours.",
               "style": "HEADING_1"
             },
             {
@@ -231,7 +231,7 @@
           "title",
           [
             {
-              "text": "Your website shouldn't need a security team."
+              "text": "Big company or small, less to defend."
             }
           ]
         ],
@@ -239,7 +239,7 @@
           "text",
           [
             {
-              "text": "Big company or small, a site made of files takes work off the people who keep you safe: no web server or CMS to harden, no firewall rules (WAF) to tune against injection attacks, no login to defend from bots. GitHub Pages and Cloudflare Pages serve it from global networks built to absorb traffic floods (DDoS). Your security team can spend its time on what only it can protect."
+              "text": "A site made of files takes work off the people who keep you safe: no web server or CMS to harden, no firewall rules (WAF) to tune against injection attacks, no login to defend from bots. GitHub Pages and Cloudflare Pages serve it from global networks built to absorb traffic floods (DDoS). Your security team can spend its time on what only it can protect."
             }
           ]
         ]

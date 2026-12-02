@@ -25,7 +25,7 @@
           },
           [
             {
-              "text": "O servidor mais seguro é o que você não tem.",
+              "text": "Mais uma semana, mais um site invadido. Não o seu.",
               "style": "HEADING_1"
             },
             {
@@ -231,7 +231,7 @@
           "title",
           [
             {
-              "text": "Seu site não deveria precisar de uma equipe de segurança."
+              "text": "Empresa grande ou pequena, menos para defender."
             }
           ]
         ],
@@ -239,7 +239,7 @@
           "text",
           [
             {
-              "text": "Empresa grande ou pequena, um site feito de arquivos tira trabalho de quem cuida da sua segurança: nenhum servidor web ou CMS para blindar, nenhuma regra de firewall (WAF) para ajustar contra ataques de injeção, nenhum login para defender de robôs. O GitHub Pages e o Cloudflare Pages servem o site de redes globais feitas para absorver ataques de tráfego (DDoS). Sua equipe de segurança pode cuidar do que só ela pode proteger."
+              "text": "Um site feito de arquivos tira trabalho de quem cuida da sua segurança: nenhum servidor web ou CMS para blindar, nenhuma regra de firewall (WAF) para ajustar contra ataques de injeção, nenhum login para defender de robôs. O GitHub Pages e o Cloudflare Pages servem o site de redes globais feitas para absorver ataques de tráfego (DDoS). Sua equipe de segurança pode cuidar do que só ela pode proteger."
             }
           ]
         ]
