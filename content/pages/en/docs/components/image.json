@@ -13,6 +13,49 @@
       "p": "One image with an optional caption."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "One image in the text, with an optional caption: a photo, a chart, a screenshot."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Several images together (use gallery) and images that lead to another page (use teaser or cards)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Describe what the image shows for someone who cannot see it; the caption is shown to everyone. SeedPage makes the sizes and formats each screen needs and loads the image when it comes into view."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Gallery",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fgallery.json"
+          }
+        ],
+        [
+          {
+            "link": "Teaser",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fteaser.json"
+          }
+        ],
+        [
+          {
+            "link": "Video",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fvideo.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -53,7 +96,7 @@
           "No"
         ]
       ],
-      "id": "9e9a9dcfd742"
+      "id": "5778f4d695a1"
     },
     {
       "h2": "Variants"
@@ -78,7 +121,7 @@
           "Morning on the lake"
         ]
       ],
-      "id": "019cf6d4ed01"
+      "id": "db48490c8a77"
     },
     {
       "h2": "In a page file"
@@ -132,7 +175,7 @@
           "JSON"
         ]
       ],
-      "id": "5778f4d695a1"
+      "id": "94814764607b"
     },
     {
       "name": "/main",

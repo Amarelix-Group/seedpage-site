@@ -13,6 +13,49 @@
       "p": "Several links shown as buttons in a row."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Two or three actions of similar weight in a row: shop and contact, the app stores, download links."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "A single action (use button) or a long list of links (use a nav or a list)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A list of links, each with its own visible text; the row wraps on small screens instead of shrinking the text."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Button",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbutton.json"
+          }
+        ],
+        [
+          {
+            "link": "Call to action",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcta.json"
+          }
+        ],
+        [
+          {
+            "link": "Share",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fshare.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "Yes"
         ]
       ],
-      "id": "a7d523d9c44b"
+      "id": "4e7fb2522c0e"
     },
     {
       "h2": "Variants"
@@ -72,7 +115,7 @@
           "Ask a question (https://example.com/contact/)"
         ]
       ],
-      "id": "81b358f2ea1a"
+      "id": "46fa81061491"
     },
     {
       "h2": "In a page file"
@@ -138,7 +181,7 @@
           "JSON"
         ]
       ],
-      "id": "4e7fb2522c0e"
+      "id": "3b98231e0856"
     },
     {
       "name": "/main",

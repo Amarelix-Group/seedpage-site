@@ -13,6 +13,49 @@
       "p": "One link shown as a button."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "The one action that matters most in a part of a page: book, buy, download, read on."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Links inside a sentence (write them in the text) and several actions side by side (use buttons). Two buttons of the same weight make neither stand out."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A real link with visible text that says where it goes. Write \"Book a table\", not \"Click here\"."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Buttons",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbuttons.json"
+          }
+        ],
+        [
+          {
+            "link": "Call to action",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcta.json"
+          }
+        ],
+        [
+          {
+            "link": "Hero",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fhero.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "Yes"
         ]
       ],
-      "id": "3d8acf091699"
+      "id": "b9dd19a0f18c"
     },
     {
       "h2": "Variants"
@@ -71,7 +114,7 @@
           "Book now (https://example.com/book/)"
         ]
       ],
-      "id": "1f907f27e7e6"
+      "id": "1f1c32b2ca62"
     },
     {
       "h2": "In a page file"
@@ -125,7 +168,7 @@
           "JSON"
         ]
       ],
-      "id": "b9dd19a0f18c"
+      "id": "aaacc436b5fa"
     },
     {
       "name": "/main",

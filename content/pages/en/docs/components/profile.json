@@ -13,6 +13,49 @@
       "p": "A person: photo, name, roles and links."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "One person with photo, name, roles and links: the author of a page, the owner of a business. Kept in a fragment, it can be reused on many pages."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Groups of people (use profiles) and quotes from clients (use quote)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "The photo is described by the person's name; links say where they go."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Profiles",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fprofiles.json"
+          }
+        ],
+        [
+          {
+            "link": "Quote",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fquote.json"
+          }
+        ],
+        [
+          {
+            "link": "Teaser",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fteaser.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -65,7 +108,7 @@
           "No"
         ]
       ],
-      "id": "bbcc71c66364"
+      "id": "861fda303bb8"
     },
     {
       "h2": "Variants"
@@ -98,7 +141,7 @@
           "Mountain guide"
         ]
       ],
-      "id": "3b6acc0d862e"
+      "id": "3ee42bacc5d3"
     },
     {
       "h2": "In a page file"
@@ -176,7 +219,7 @@
           "JSON"
         ]
       ],
-      "id": "861fda303bb8"
+      "id": "ca46d85d418e"
     },
     {
       "name": "/main",

@@ -13,6 +13,49 @@
       "p": "Links to this page in the site's other languages; put it in the header."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Sites in more than one language, usually in the header fragment, so visitors move to the same page in their language."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Sites in one language: it shows nothing there."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Each link is named in its own language and marked with that language, so screen readers pronounce it right; the current language is marked as current."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navigation",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnav.json"
+          }
+        ],
+        [
+          {
+            "link": "Logo",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fsite-logo.json"
+          }
+        ],
+        [
+          {
+            "link": "Search",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fsearch.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -49,7 +92,7 @@
           "language-switcher (short)"
         ]
       ],
-      "id": "abc05040c75f"
+      "id": "3cf607dec70a"
     },
     {
       "h2": "In Google Docs"
@@ -64,7 +107,7 @@
           "language-switcher"
         ]
       ],
-      "id": "0bf2d1d347b8"
+      "id": "811a062ea5af"
     },
     {
       "h2": "In a page file"
@@ -106,7 +149,7 @@
           "JSON"
         ]
       ],
-      "id": "7de233871d91"
+      "id": "7c644b41e0c5"
     },
     {
       "name": "/main",

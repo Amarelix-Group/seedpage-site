@@ -13,6 +13,49 @@
       "p": "A heading; the variant sets its level."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A heading where the text between components is not enough, with its level set by the variant."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Headings in the running text, which you write as headings directly. Keep one main heading per page and do not skip levels."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A real heading of the level you choose, so the page's outline, the table of contents and screen readers' heading lists stay right."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Lead",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flead.json"
+          }
+        ],
+        [
+          {
+            "link": "Table of contents",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftoc.json"
+          }
+        ],
+        [
+          {
+            "link": "Separator",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fseparator.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "Yes"
         ]
       ],
-      "id": "50a8e2a4d875"
+      "id": "aaeb2bcdceee"
     },
     {
       "h2": "Variants"
@@ -75,7 +118,7 @@
           "title (3)"
         ]
       ],
-      "id": "bffb1d1170d4"
+      "id": "2f6e8fd0e437"
     },
     {
       "h2": "In Google Docs"
@@ -93,7 +136,7 @@
           "Our adventures"
         ]
       ],
-      "id": "c44e94a81948"
+      "id": "6beae60aeddb"
     },
     {
       "h2": "In a page file"
@@ -147,7 +190,7 @@
           "JSON"
         ]
       ],
-      "id": "8b19c34e0d95"
+      "id": "f4578f443ba1"
     },
     {
       "name": "/main",

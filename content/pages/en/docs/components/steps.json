@@ -13,6 +13,49 @@
       "p": "Numbered steps of a procedure, each with what to do and an optional screenshot."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Procedures read in order: how to install, how to publish, how to book. Each step has a title, what to do and an optional screenshot."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Lists whose order does not matter (write a list in the text) and a single instruction."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "An ordered list, so screen readers say the step's number and how many there are; the large numbers are drawn by the theme and are not read twice."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Note",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnote.json"
+          }
+        ],
+        [
+          {
+            "link": "Code",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcode.json"
+          }
+        ],
+        [
+          {
+            "link": "Previous and next",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fpager.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -59,7 +102,7 @@
           "No"
         ]
       ],
-      "id": "7d5f41eb7dcf"
+      "id": "f385b9330f9f"
     },
     {
       "h2": "Variants"
@@ -88,7 +131,7 @@
           "Choose Publish at the top, then Publish again."
         ]
       ],
-      "id": "04de3f3edd30"
+      "id": "33edf6cbf776"
     },
     {
       "h2": "In a page file"
@@ -148,7 +191,7 @@
           "JSON"
         ]
       ],
-      "id": "f385b9330f9f"
+      "id": "0f394dc1426f"
     },
     {
       "name": "/main",

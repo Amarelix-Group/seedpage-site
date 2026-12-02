@@ -13,6 +13,49 @@
       "p": "Links to the previous and next page of a guide, in the order of its menu."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "The previous and next page of a guide or a tutorial, at the end of each page, in the order of the guide's menu."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Pages that are not read in order, and long lists of pages (use list-pages)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A navigation landmark with two links marked as previous and next; each says which page it leads to."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navigation",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnav.json"
+          }
+        ],
+        [
+          {
+            "link": "Breadcrumb",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbreadcrumb.json"
+          }
+        ],
+        [
+          {
+            "link": "Steps",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fsteps.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -59,7 +102,7 @@
           "No"
         ]
       ],
-      "id": "80de20c2214f"
+      "id": "8b384b3fe26c"
     },
     {
       "h2": "Variants"
@@ -80,7 +123,7 @@
           "pager"
         ]
       ],
-      "id": "e4ff4549349b"
+      "id": "fc9472f8489b"
     },
     {
       "h2": "In a page file"
@@ -113,7 +156,7 @@
           "JSON"
         ]
       ],
-      "id": "8b384b3fe26c"
+      "id": "70aa26def60b"
     },
     {
       "name": "/main",

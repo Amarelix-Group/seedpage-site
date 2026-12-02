@@ -13,6 +13,49 @@
       "p": "What someone said, with their name, what they do and their photo: a client, a review, the press."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "What someone said, with their name, what they do and their photo: a client's review, a line from the press."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Quotes inside a paragraph (write them in the text) and long testimonials."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "The words are a block quote and the person is its caption, so screen readers read who said it right after it. Describe the photo by the person's name."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Profile",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fprofile.json"
+          }
+        ],
+        [
+          {
+            "link": "Carousel",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcarousel.json"
+          }
+        ],
+        [
+          {
+            "link": "Call to action",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcta.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -65,7 +108,7 @@
           "No"
         ]
       ],
-      "id": "2155e44d7fec"
+      "id": "7f740116c03f"
     },
     {
       "h2": "Variants"
@@ -102,7 +145,7 @@
           "[Image]"
         ]
       ],
-      "id": "2f68973f6adc"
+      "id": "9d09bca6c2fe"
     },
     {
       "h2": "In a page file"
@@ -192,7 +235,7 @@
           "JSON"
         ]
       ],
-      "id": "7f740116c03f"
+      "id": "aa7b7ba835b9"
     },
     {
       "name": "/main",

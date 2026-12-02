@@ -13,6 +13,49 @@
       "p": "A table of contents built from the page's headings."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Long pages, so readers see the parts and jump to one: guides, policies, documentation."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Short pages with one or two headings; SeedPage warns when the table would be empty."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A navigation landmark of links to the page's headings, which get stable addresses. The deep variant also lists the third level."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Title",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftitle.json"
+          }
+        ],
+        [
+          {
+            "link": "Navigation",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnav.json"
+          }
+        ],
+        [
+          {
+            "link": "Breadcrumb",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbreadcrumb.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -49,7 +92,7 @@
           "toc (deep)"
         ]
       ],
-      "id": "f9c5c0f6f94e"
+      "id": "a2c13aa49744"
     },
     {
       "h2": "In Google Docs"
@@ -64,7 +107,7 @@
           "toc"
         ]
       ],
-      "id": "3d5d2a6e19ab"
+      "id": "16b20eed7a7a"
     },
     {
       "h2": "In a page file"
@@ -106,7 +149,7 @@
           "JSON"
         ]
       ],
-      "id": "7b1bed0fc15b"
+      "id": "663b0156f7e7"
     },
     {
       "name": "/main",

@@ -13,6 +13,49 @@
       "p": "The site's logo, leading to the home page; it shows the logo of the site settings"
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "The site's logo in the header, leading to the home page. It shows the logo of the site settings, so it changes everywhere at once."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Other images in the content (use image)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A link named by the site's name, with the logo's description; the with-name variant also writes the name next to the logo."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navigation",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnav.json"
+          }
+        ],
+        [
+          {
+            "link": "Language switcher",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flanguage-switcher.json"
+          }
+        ],
+        [
+          {
+            "link": "Image",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fimage.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "No"
         ]
       ],
-      "id": "56e13ecfca32"
+      "id": "15354008607f"
     },
     {
       "h2": "Variants"
@@ -67,7 +110,7 @@
           "site-logo (with-name)"
         ]
       ],
-      "id": "b70360dd3850"
+      "id": "61fbf845d13b"
     },
     {
       "h2": "In Google Docs"
@@ -82,7 +125,7 @@
           "site-logo"
         ]
       ],
-      "id": "1707cd0fb2cb"
+      "id": "a0ed14ad3550"
     },
     {
       "h2": "In a page file"
@@ -124,7 +167,7 @@
           "JSON"
         ]
       ],
-      "id": "0bd36c42232a"
+      "id": "31f5fa9173e2"
     },
     {
       "name": "/main",

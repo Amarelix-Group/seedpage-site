@@ -13,6 +13,49 @@
       "p": "Content from an allowed service, such as a Google map."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Content from an allowed service that has no component of its own, such as a Google map of the place."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Videos (the video component loads faster) and services that are not on the allowed list, which SeedPage refuses for the visitors' safety."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "The frame is named by its title, which screen readers announce; write what it shows (\"Map of the shop on Rua Augusta\")."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Video",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fvideo.json"
+          }
+        ],
+        [
+          {
+            "link": "Image",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fimage.json"
+          }
+        ],
+        [
+          {
+            "link": "Columns",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcolumns.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -53,7 +96,7 @@
           "No"
         ]
       ],
-      "id": "78113d2abc9a"
+      "id": "74883c4a2e44"
     },
     {
       "h2": "Variants"
@@ -78,7 +121,7 @@
           "Meeting point"
         ]
       ],
-      "id": "e1fbdd76ec78"
+      "id": "7ccd28305513"
     },
     {
       "h2": "In a page file"
@@ -135,7 +178,7 @@
           "JSON"
         ]
       ],
-      "id": "74883c4a2e44"
+      "id": "59020c717479"
     },
     {
       "name": "/main",

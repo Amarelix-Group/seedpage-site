@@ -13,6 +13,49 @@
       "p": "The path from the section down to this page."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Pages deep in a site, so visitors see where they are and can climb back: a product under a category, a guide page under its section."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "The home page and one-level sites, where the path has one step. It is not a menu: put the site's sections in a nav."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A navigation landmark named for the path; the current page is marked as the current one and is not a link."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navigation",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnav.json"
+          }
+        ],
+        [
+          {
+            "link": "Previous and next",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fpager.json"
+          }
+        ],
+        [
+          {
+            "link": "Table of contents",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftoc.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "No"
         ]
       ],
-      "id": "052d2366e482"
+      "id": "a3bb33b3fb5f"
     },
     {
       "h2": "Variants"
@@ -67,7 +110,7 @@
           "breadcrumb (home)"
         ]
       ],
-      "id": "189e1e40fee5"
+      "id": "a433610b0fe7"
     },
     {
       "h2": "In Google Docs"
@@ -82,7 +125,7 @@
           "breadcrumb"
         ]
       ],
-      "id": "8f8ff43e1802"
+      "id": "294fa2d6dc74"
     },
     {
       "h2": "In a page file"
@@ -124,7 +167,7 @@
           "JSON"
         ]
       ],
-      "id": "cad89c11cc35"
+      "id": "2f0e07ce44e6"
     },
     {
       "name": "/main",

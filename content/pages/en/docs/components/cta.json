@@ -13,6 +13,49 @@
       "p": "A highlighted call to action: a sentence and a button."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A highlighted closing invitation at the end of a page or part: a sentence and one button."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "The top of the page, which a hero does better, and more than one or two on a page: when everything is highlighted, nothing is."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "The sentence is text and the action a real link; keep enough contrast in the variant's colours (themes check theirs)."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Button",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbutton.json"
+          }
+        ],
+        [
+          {
+            "link": "Hero",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fhero.json"
+          }
+        ],
+        [
+          {
+            "link": "Note",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnote.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -53,7 +96,7 @@
           "No"
         ]
       ],
-      "id": "29d686a76c8d"
+      "id": "0d10df5c462a"
     },
     {
       "h2": "Variants"
@@ -73,7 +116,7 @@
           "cta (verde)"
         ]
       ],
-      "id": "ebf280abe0fd"
+      "id": "0360f7f84576"
     },
     {
       "h2": "In Google Docs"
@@ -92,7 +135,7 @@
           "Book now (https://example.com/book/)"
         ]
       ],
-      "id": "ec58053b91f6"
+      "id": "8968f88bf8c6"
     },
     {
       "h2": "In a page file"
@@ -158,7 +201,7 @@
           "JSON"
         ]
       ],
-      "id": "b61d80181a3b"
+      "id": "b00580753df0"
     },
     {
       "name": "/main",

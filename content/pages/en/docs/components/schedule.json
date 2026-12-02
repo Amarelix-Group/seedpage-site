@@ -13,6 +13,49 @@
       "p": "A weekly timetable: classes by day, with time, who teaches, a tag such as the level and a link to book."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A weekly timetable: classes by day with time, who teaches, a tag such as the level and a link to book. It can read a collection."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "One-off events with dates (use pages in a folder with list-pages) and menus (use dishes)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Days are headings and classes lists; times are machine-readable and tags are text, not only colours."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Dishes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fdishes.json"
+          }
+        ],
+        [
+          {
+            "link": "Table",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftable.json"
+          }
+        ],
+        [
+          {
+            "link": "Facts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ffacts.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -89,7 +132,7 @@
           "No"
         ]
       ],
-      "id": "f0e4e1811f33"
+      "id": "779439bbafa9"
     },
     {
       "h2": "Variants"
@@ -131,7 +174,7 @@
           ""
         ]
       ],
-      "id": "3af262c5178a"
+      "id": "087ffd83e409"
     },
     {
       "h2": "In a page file"
@@ -230,7 +273,7 @@
           "JSON"
         ]
       ],
-      "id": "779439bbafa9"
+      "id": "d3e0911bfd42"
     },
     {
       "name": "/main",

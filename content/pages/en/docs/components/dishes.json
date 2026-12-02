@@ -13,6 +13,49 @@
       "p": "A menu or a price list: items by section with description and price, badges such as new, diet marks with a legend and a link to order or book."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Menus and price lists: items in sections with a description, a price, badges such as new, diet marks with their legend, and a link to order or book. It can read a collection, so the menu lives in one Sheet or file."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Products sold online (use products) and timetables (use schedule)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Sections are headings and items a list; prices are text, and diet marks are explained by the legend, not only by an icon or a colour."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Products",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fproducts.json"
+          }
+        ],
+        [
+          {
+            "link": "Timetable",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fschedule.json"
+          }
+        ],
+        [
+          {
+            "link": "Table",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftable.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -89,7 +132,7 @@
           "No"
         ]
       ],
-      "id": "8ad055fede6a"
+      "id": "80723d672c85"
     },
     {
       "h2": "Variants"
@@ -109,7 +152,7 @@
           "dishes (index)"
         ]
       ],
-      "id": "90863ef3b3d4"
+      "id": "d0f64571375c"
     },
     {
       "h2": "In Google Docs"
@@ -145,7 +188,7 @@
           "popular, gluten-free"
         ]
       ],
-      "id": "cd66d37cd4e8"
+      "id": "20eda54bffc6"
     },
     {
       "h2": "In a page file"
@@ -253,7 +296,7 @@
           "JSON"
         ]
       ],
-      "id": "847c725a56c1"
+      "id": "0e381feb064c"
     },
     {
       "name": "/main",

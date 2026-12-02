@@ -13,6 +13,49 @@
       "p": "Questions and answers that open on click."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Questions and answers, or any list of short parts a visitor scans before reading one: opening hours by place, the details of a plan."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Content every visitor must read: hidden text is easy to miss. For a few long parts of equal weight, use tabs; for a guide, use headings and a table of contents."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Each question is a native disclosure (details and summary): it opens with the keyboard, and screen readers say whether it is open. Answers stay in the page, so search engines and the browser's find read them."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Tabs",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftabs.json"
+          }
+        ],
+        [
+          {
+            "link": "Table of contents",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftoc.json"
+          }
+        ],
+        [
+          {
+            "link": "Facts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ffacts.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -53,7 +96,7 @@
           "Yes"
         ]
       ],
-      "id": "88af9466c2d4"
+      "id": "4a7be3cfe9f1"
     },
     {
       "h2": "Variants"
@@ -82,7 +125,7 @@
           "Boots, a rain jacket and a water bottle."
         ]
       ],
-      "id": "eecc21757306"
+      "id": "e0116d2c6d5c"
     },
     {
       "h2": "In a page file"
@@ -142,7 +185,7 @@
           "JSON"
         ]
       ],
-      "id": "4a7be3cfe9f1"
+      "id": "0f01be5654f0"
     },
     {
       "name": "/main",

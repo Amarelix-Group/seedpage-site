@@ -13,6 +13,49 @@
       "p": "A list of pages from a folder, as links, cards or teasers."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Lists that fill themselves from a folder of pages: the latest articles, the events, the pages of a section, pages with a tag, related pages. New pages appear without editing the list."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "A few hand-picked links (use a nav, cards or teasers) and items that are not pages (use a collection with cards or table)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A list of links named by the pages' titles; dates are machine-readable. The filter variant adds a search box whose results are announced."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Cards",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcards.json"
+          }
+        ],
+        [
+          {
+            "link": "Teaser",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fteaser.json"
+          }
+        ],
+        [
+          {
+            "link": "Previous and next",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fpager.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -77,7 +120,7 @@
           "No"
         ]
       ],
-      "id": "352c6bdfecc5"
+      "id": "6a81bf4f6629"
     },
     {
       "h2": "Variants"
@@ -113,7 +156,7 @@
           "list-pages (filter)"
         ]
       ],
-      "id": "62146d83dbb4"
+      "id": "dc3eb2ad2ce7"
     },
     {
       "h2": "In Google Docs"
@@ -135,7 +178,7 @@
           "3"
         ]
       ],
-      "id": "e50463a45ea4"
+      "id": "1083304b7fdc"
     },
     {
       "h2": "In a page file"
@@ -201,7 +244,7 @@
           "JSON"
         ]
       ],
-      "id": "72d47cd24628"
+      "id": "9d56e3e86798"
     },
     {
       "name": "/main",

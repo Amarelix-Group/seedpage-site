@@ -13,6 +13,49 @@
       "p": "Key facts as label and value pairs."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Key facts as label and value: a trip's length and level, a product's size, an event's date and place."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Long text and data with many columns, which belong in a table."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A description list, so each value is read with its label."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Table",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftable.json"
+          }
+        ],
+        [
+          {
+            "link": "Timetable",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fschedule.json"
+          }
+        ],
+        [
+          {
+            "link": "Lead",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flead.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -53,7 +96,7 @@
           "Yes"
         ]
       ],
-      "id": "fd9dc5f942a1"
+      "id": "8e2e06d60001"
     },
     {
       "h2": "Variants"
@@ -82,7 +125,7 @@
           "Moderate"
         ]
       ],
-      "id": "dd165348777b"
+      "id": "e79813cb74b2"
     },
     {
       "h2": "In a page file"
@@ -142,7 +185,7 @@
           "JSON"
         ]
       ],
-      "id": "8e2e06d60001"
+      "id": "30dcf585e443"
     },
     {
       "name": "/main",

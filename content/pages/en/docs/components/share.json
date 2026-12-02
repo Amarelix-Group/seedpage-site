@@ -13,6 +13,49 @@
       "p": "Links to share the page by e-mail or on social networks."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Links to share the page by e-mail or on social networks, at the end of an article."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Links to your own profiles on social networks: put them in the footer as a nav."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Plain links, each named for the network it shares to; they load no script and track no one."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Buttons",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbuttons.json"
+          }
+        ],
+        [
+          {
+            "link": "Navigation",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnav.json"
+          }
+        ],
+        [
+          {
+            "link": "Profile",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fprofile.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -71,7 +114,7 @@
           "No"
         ]
       ],
-      "id": "8dd6e842b0e3"
+      "id": "fc80574fe870"
     },
     {
       "h2": "Variants"
@@ -104,7 +147,7 @@
           "linkedin"
         ]
       ],
-      "id": "c4200ab7e642"
+      "id": "16055557e91d"
     },
     {
       "h2": "In a page file"
@@ -176,7 +219,7 @@
           "JSON"
         ]
       ],
-      "id": "fc80574fe870"
+      "id": "8874e2a83da3"
     },
     {
       "name": "/main",

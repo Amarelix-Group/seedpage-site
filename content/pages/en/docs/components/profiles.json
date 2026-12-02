@@ -13,6 +13,49 @@
       "p": "A group of people, each linked to their profile fragment."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A team or a group of people, each kept once as a profile fragment and shown together."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "One person (use profile)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A list, so screen readers say how many people there are."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Profile",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fprofile.json"
+          }
+        ],
+        [
+          {
+            "link": "Cards",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcards.json"
+          }
+        ],
+        [
+          {
+            "link": "Quote",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fquote.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "Yes"
         ]
       ],
-      "id": "a537586fc738"
+      "id": "495a187246cf"
     },
     {
       "h2": "Variants"
@@ -71,7 +114,7 @@
           "Ana Ruiz (https://docs.google.com/document/d/PERSON_DOC_ID/edit)"
         ]
       ],
-      "id": "1469497eb1d9"
+      "id": "2d766239375b"
     },
     {
       "h2": "In a page file"
@@ -125,7 +168,7 @@
           "JSON"
         ]
       ],
-      "id": "495a187246cf"
+      "id": "6dfb21403d5b"
     },
     {
       "name": "/main",

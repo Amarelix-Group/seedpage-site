@@ -13,6 +13,49 @@
       "p": "Slides that rotate, one per row."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A few images or messages of equal weight where the space is short: photos of a place, quotes from clients."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Important content: most visitors never see the slides after the first. For images people should look at, a gallery shows them all at once."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Slides move only when the visitor asks, or with the autoplay variant, which stops on hover and focus and never runs when the visitor's system asks for reduced motion. Buttons to go back and forth work with the keyboard and are named for screen readers. Without its script, the slides are a plain list."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Gallery",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fgallery.json"
+          }
+        ],
+        [
+          {
+            "link": "Hero",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fhero.json"
+          }
+        ],
+        [
+          {
+            "link": "Quote",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fquote.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -59,7 +102,7 @@
           "No"
         ]
       ],
-      "id": "387415c40499"
+      "id": "e81db11f7b30"
     },
     {
       "h2": "Variants"
@@ -83,7 +126,7 @@
           "carousel (autoplay)"
         ]
       ],
-      "id": "79e7eb56f0af"
+      "id": "5d73ff90cdf4"
     },
     {
       "h2": "In Google Docs"
@@ -108,7 +151,7 @@
           "See trip (https://example.com/desert/)"
         ]
       ],
-      "id": "21db25691677"
+      "id": "5c34a730af7b"
     },
     {
       "h2": "In a page file"
@@ -231,7 +274,7 @@
           "JSON"
         ]
       ],
-      "id": "79d37aa2bfb6"
+      "id": "82b36281d40b"
     },
     {
       "name": "/main",

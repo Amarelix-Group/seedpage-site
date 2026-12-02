@@ -13,6 +13,49 @@
       "p": "An image and text leading to another page; a link alone is filled from that page."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "One highlighted page: an image and text leading to it. Give it only the link and it fills its title, text and image from that page."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Many pages in a row (use cards or list-pages) and links outside the site with no image or text."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "The whole teaser leads to the page through one link named by its title, so screen readers do not hear the same link twice."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Cards",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcards.json"
+          }
+        ],
+        [
+          {
+            "link": "List of pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flist-pages.json"
+          }
+        ],
+        [
+          {
+            "link": "Hero",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fhero.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -71,7 +114,7 @@
           "No"
         ]
       ],
-      "id": "f54fecb69821"
+      "id": "02d151406e2a"
     },
     {
       "h2": "Variants"
@@ -99,7 +142,7 @@
           "teaser (image-right)"
         ]
       ],
-      "id": "25a3d8b9795c"
+      "id": "d111cdcfbf19"
     },
     {
       "h2": "In Google Docs"
@@ -134,7 +177,7 @@
           "Read more (https://example.com/magazine/)"
         ]
       ],
-      "id": "ae295283f5c5"
+      "id": "9dddb68763a8"
     },
     {
       "h2": "In a page file"
@@ -254,7 +297,7 @@
           "JSON"
         ]
       ],
-      "id": "c2c44f55316f"
+      "id": "14e351ef1113"
     },
     {
       "name": "/main",

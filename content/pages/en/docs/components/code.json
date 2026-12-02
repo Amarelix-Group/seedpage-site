@@ -13,6 +13,49 @@
       "p": "A command or a piece of code, shown as written, with a button to copy it."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Commands, file contents and code that must be copied exactly as written, mainly in guides and documentation."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "A single word in a sentence: mark it in the text instead. It is not for long logs; link to a file to download."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "The code keeps its lines and spaces and scrolls sideways on its own instead of the page. The block can be reached with the keyboard to scroll it. The copy button appears only where the browser can copy, and says when it did."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Note",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnote.json"
+          }
+        ],
+        [
+          {
+            "link": "Steps",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fsteps.json"
+          }
+        ],
+        [
+          {
+            "link": "Table",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftable.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -53,7 +96,7 @@
           "No"
         ]
       ],
-      "id": "66d036b1c528"
+      "id": "43b19964895f"
     },
     {
       "h2": "Variants"
@@ -85,7 +128,7 @@
           "Bash"
         ]
       ],
-      "id": "10444db48c28"
+      "id": "5bd7d1804ce6"
     },
     {
       "h2": "In a page file"
@@ -145,7 +188,7 @@
           "JSON"
         ]
       ],
-      "id": "43b19964895f"
+      "id": "7d04e1f73695"
     },
     {
       "name": "/main",

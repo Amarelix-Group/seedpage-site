@@ -13,6 +13,49 @@
       "p": "A large opening banner: image, short text and a call to action."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "The opening of a home page or a landing page: a large image, the promise in a sentence and the main action."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Inner pages that need to get to their content quickly, and more than one per page."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "The image is loaded at once with high priority, because it is the first thing seen; describe it, or leave its description empty when it only sets the mood. With the dark variant, the text sits on a shade that keeps it readable over any photo."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Teaser",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fteaser.json"
+          }
+        ],
+        [
+          {
+            "link": "Call to action",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcta.json"
+          }
+        ],
+        [
+          {
+            "link": "Lead",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flead.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -59,7 +102,7 @@
           "No"
         ]
       ],
-      "id": "9c1d5ae34968"
+      "id": "4880080b5620"
     },
     {
       "h2": "Variants"
@@ -83,7 +126,7 @@
           "hero (dark)"
         ]
       ],
-      "id": "a9d398353d26"
+      "id": "31429f653145"
     },
     {
       "h2": "In Google Docs"
@@ -103,7 +146,7 @@
           "Explore trips (https://example.com/adventures/)"
         ]
       ],
-      "id": "4ebffa0cf0b4"
+      "id": "f37f6be0552b"
     },
     {
       "h2": "In a page file"
@@ -187,7 +230,7 @@
           "JSON"
         ]
       ],
-      "id": "8e8d80f375da"
+      "id": "ce960b330530"
     },
     {
       "name": "/main",

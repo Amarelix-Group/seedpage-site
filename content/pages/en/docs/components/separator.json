@@ -13,6 +13,49 @@
       "p": "A visible divider between parts of a page."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A visible break between two parts of a page that belong to different subjects."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Space between components, which themes already give, and separating sections that have headings."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A thematic break, said as a separator by screen readers."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Title",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftitle.json"
+          }
+        ],
+        [
+          {
+            "link": "Columns",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcolumns.json"
+          }
+        ],
+        [
+          {
+            "link": "Lead",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flead.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -50,7 +93,7 @@
           "separator"
         ]
       ],
-      "id": "6b81b80de9f8"
+      "id": "5a8fcd894263"
     },
     {
       "h2": "In a page file"
@@ -83,7 +126,7 @@
           "JSON"
         ]
       ],
-      "id": "779e85f78a27"
+      "id": "fa3a2b1d274f"
     },
     {
       "name": "/main",

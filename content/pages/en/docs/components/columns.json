@@ -13,6 +13,49 @@
       "p": "Content side by side, one column per cell."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Two or three short pieces side by side on wide screens that stack on phones: an address next to a map, text next to an image."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Page layout in general: widths and columns of a page belong to Layout mode, where each component gets its span per device. Many columns of data belong in a table."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Columns read in the order of the cells, which is also the order on a phone. Keep that order meaningful."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Cards",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcards.json"
+          }
+        ],
+        [
+          {
+            "link": "Tabs",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftabs.json"
+          }
+        ],
+        [
+          {
+            "link": "Image",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fimage.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "No"
         ]
       ],
-      "id": "b22b715cd461"
+      "id": "9850d0a08731"
     },
     {
       "h2": "Variants"
@@ -72,7 +115,7 @@
           "Where we go: mountains, forests and coasts."
         ]
       ],
-      "id": "d2f623cad365"
+      "id": "c91b9239d4ff"
     },
     {
       "h2": "In a page file"
@@ -120,7 +163,7 @@
           "JSON"
         ]
       ],
-      "id": "9850d0a08731"
+      "id": "d292b6f915ec"
     },
     {
       "name": "/main",

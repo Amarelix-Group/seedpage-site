@@ -13,6 +13,49 @@
       "p": "A data table; the first row is the header. It can also show a collection."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Data with rows and columns: prices by plan, opening hours, a comparison. The first row is the header. It can also show a collection."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Page layout (use Layout mode or columns) and a few facts (use facts)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A real table with its header cells, so screen readers read each cell with its column. Wide tables scroll sideways on small screens."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Facts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ffacts.json"
+          }
+        ],
+        [
+          {
+            "link": "Dishes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fdishes.json"
+          }
+        ],
+        [
+          {
+            "link": "Timetable",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fschedule.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -89,7 +132,7 @@
           "No"
         ]
       ],
-      "id": "abbad290410d"
+      "id": "fe1da37a306f"
     },
     {
       "h2": "Variants"
@@ -109,7 +152,7 @@
           "table (striped)"
         ]
       ],
-      "id": "9fe174dd4f39"
+      "id": "6373a5aa1d8a"
     },
     {
       "h2": "In Google Docs"
@@ -139,7 +182,7 @@
           "Easy"
         ]
       ],
-      "id": "e6e231c6c46a"
+      "id": "acf76a40d52f"
     },
     {
       "h2": "In a page file"
@@ -229,7 +272,7 @@
           "JSON"
         ]
       ],
-      "id": "22abaa82702c"
+      "id": "08001e361d2f"
     },
     {
       "name": "/main",

@@ -13,6 +13,49 @@
       "p": "A set of images shown as a grid."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A set of images seen together: the place, the work, the team at an event."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "One image (use image) and images that each need their own text and link (use cards)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Every image needs a description; one that only decorates can have an empty one. Images load as they come into view, at the size each screen needs."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Image",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fimage.json"
+          }
+        ],
+        [
+          {
+            "link": "Carousel",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcarousel.json"
+          }
+        ],
+        [
+          {
+            "link": "Cards",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcards.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "Yes"
         ]
       ],
-      "id": "37d968be3f48"
+      "id": "f09ef52610e3"
     },
     {
       "h2": "Variants"
@@ -73,7 +116,7 @@
           "[Image]"
         ]
       ],
-      "id": "2e573714f2f3"
+      "id": "bd92a3c089cf"
     },
     {
       "h2": "In a page file"
@@ -142,7 +185,7 @@
           "JSON"
         ]
       ],
-      "id": "f09ef52610e3"
+      "id": "fda685675af0"
     },
     {
       "name": "/main",

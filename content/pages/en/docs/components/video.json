@@ -13,6 +13,49 @@
       "p": "A YouTube or Vimeo video."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A YouTube or Vimeo video in the page."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Videos from other services (use embed where they are allowed) and videos that play by themselves."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "The frame is named by its title, which screen readers announce; write what the video is about. It loads only when it comes into view, so the page stays fast."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Embed",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fembed.json"
+          }
+        ],
+        [
+          {
+            "link": "Image",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fimage.json"
+          }
+        ],
+        [
+          {
+            "link": "Gallery",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fgallery.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -53,7 +96,7 @@
           "No"
         ]
       ],
-      "id": "6cfd830f9d82"
+      "id": "ab3bff645cd4"
     },
     {
       "h2": "Variants"
@@ -78,7 +121,7 @@
           "Trip highlights"
         ]
       ],
-      "id": "858c19d33cc3"
+      "id": "8cd26f820ed1"
     },
     {
       "h2": "In a page file"
@@ -135,7 +178,7 @@
           "JSON"
         ]
       ],
-      "id": "ab3bff645cd4"
+      "id": "94eaae43ecb4"
     },
     {
       "name": "/main",

@@ -13,6 +13,49 @@
       "p": "A grid of cards, one per row, or one per item of a collection: image, text and link."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A few things of the same kind shown side by side, each with an image, a short text and a link: services, trips, rooms, team members. It can also show one card per item of a collection."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Long text (cards are for scanning) and lists of pages that change often: list-pages fills itself from a folder. For a single highlighted page, use a teaser."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A list, so screen readers say how many cards there are. When every card has the same link text, such as \"Learn more\", SeedPage adds the card's title to it out of sight so each link says where it goes. Give every image a description."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Teaser",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fteaser.json"
+          }
+        ],
+        [
+          {
+            "link": "List of pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flist-pages.json"
+          }
+        ],
+        [
+          {
+            "link": "Products",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fproducts.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -83,7 +126,7 @@
           "No"
         ]
       ],
-      "id": "7f88207d9f7d"
+      "id": "463693367c85"
     },
     {
       "h2": "Variants"
@@ -107,7 +150,7 @@
           "cards (3-colunas)"
         ]
       ],
-      "id": "5080b6835f79"
+      "id": "c080eda69950"
     },
     {
       "h2": "In Google Docs"
@@ -132,7 +175,7 @@
           "See trips (https://example.com/cycling/)"
         ]
       ],
-      "id": "9aa973561538"
+      "id": "1a5b6dc460f9"
     },
     {
       "h2": "In a page file"
@@ -255,7 +298,7 @@
           "JSON"
         ]
       ],
-      "id": "e335a1372d61"
+      "id": "8d5b20fa97b6"
     },
     {
       "name": "/main",

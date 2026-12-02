@@ -13,6 +13,49 @@
       "p": "Content in tabs: a label and its content per row."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A few parts of equal weight where the visitor needs only one at a time: the plans of a service, instructions per system."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Content everyone must read, and more than five or six tabs (use headings and a table of contents)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Tabs follow the WAI-ARIA tab pattern: arrows move between tabs and the panel follows. Without the script, every part is shown under its own heading."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Accordion",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Faccordion.json"
+          }
+        ],
+        [
+          {
+            "link": "Columns",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcolumns.json"
+          }
+        ],
+        [
+          {
+            "link": "Table of contents",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftoc.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -53,7 +96,7 @@
           "Yes"
         ]
       ],
-      "id": "ce3b1a6b0742"
+      "id": "a7e2cdc3c7da"
     },
     {
       "h2": "Variants"
@@ -82,7 +125,7 @@
           "Ski touring and snowshoeing."
         ]
       ],
-      "id": "1b6a47f54157"
+      "id": "3b990084e70e"
     },
     {
       "h2": "In a page file"
@@ -142,7 +185,7 @@
           "JSON"
         ]
       ],
-      "id": "a7e2cdc3c7da"
+      "id": "2bc3c3c593c1"
     },
     {
       "name": "/main",

@@ -13,6 +13,49 @@
       "p": "A shop window: products with photo, name, price, a button to buy on a payment page and one to order on WhatsApp."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A small shop window: products with a photo, name and price, a button to pay on a payment page (Stripe, Mercado Pago, PayPal) and one to order on WhatsApp. It can read a collection."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Large stores with stock and checkout, which need a shop platform. Menus are better as dishes."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "Each product is a list item with its name as a heading; buttons name the product they buy, so the links differ for screen readers."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Dishes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fdishes.json"
+          }
+        ],
+        [
+          {
+            "link": "Cards",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcards.json"
+          }
+        ],
+        [
+          {
+            "link": "Button",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbutton.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -95,7 +138,7 @@
           "No"
         ]
       ],
-      "id": "f26127dc42ac"
+      "id": "ea00e1eed6d9"
     },
     {
       "h2": "Variants"
@@ -123,7 +166,7 @@
           "Buy (https://example.com/pay/mug)"
         ]
       ],
-      "id": "c8d8851b5397"
+      "id": "8ef02e5416c2"
     },
     {
       "h2": "In a page file"
@@ -195,7 +238,7 @@
           "JSON"
         ]
       ],
-      "id": "ea00e1eed6d9"
+      "id": "330a7539abc6"
     },
     {
       "name": "/main",

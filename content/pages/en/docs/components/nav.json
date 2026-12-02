@@ -13,6 +13,49 @@
       "p": "A menu of links; indented items become a submenu."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "Menus: the site's sections in the header, links in the footer, the side menu of a guide. It can list a folder's pages by itself or the links you write."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "A list of articles (use list-pages) and actions (use buttons)."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A navigation landmark; the current page is marked as current. On small screens the header menu folds behind a button that says whether it is open and works with the keyboard; without its script, the menu stays open."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Breadcrumb",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbreadcrumb.json"
+          }
+        ],
+        [
+          {
+            "link": "Previous and next",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fpager.json"
+          }
+        ],
+        [
+          {
+            "link": "Language switcher",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flanguage-switcher.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -65,7 +108,7 @@
           "No"
         ]
       ],
-      "id": "4c7665694849"
+      "id": "d17d2f73458b"
     },
     {
       "h2": "Variants"
@@ -89,7 +132,7 @@
           "nav (side)"
         ]
       ],
-      "id": "d1f56b29f7a5"
+      "id": "0cff46ad4761"
     },
     {
       "h2": "In Google Docs"
@@ -108,7 +151,7 @@
           "1"
         ]
       ],
-      "id": "acb55c07c40b"
+      "id": "b7576f04e1aa"
     },
     {
       "h2": "In a page file"
@@ -165,7 +208,7 @@
           "JSON"
         ]
       ],
-      "id": "748069165556"
+      "id": "638037a87e1f"
     },
     {
       "name": "/main",

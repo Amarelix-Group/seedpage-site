@@ -13,6 +13,49 @@
       "p": "A search box for the whole site."
     },
     {
+      "h2": "When to use it"
+    },
+    {
+      "p": "A search box for the whole site, in the header or on its own page, for sites with many pages."
+    },
+    {
+      "h2": "When not to"
+    },
+    {
+      "p": "Small sites, where a menu is quicker."
+    },
+    {
+      "h2": "Accessibility"
+    },
+    {
+      "p": "A search landmark with a labelled field; results are announced as they change and are links. It searches an index made at build time, so it needs no server."
+    },
+    {
+      "h2": "Related components"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navigation",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnav.json"
+          }
+        ],
+        [
+          {
+            "link": "List of pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flist-pages.json"
+          }
+        ],
+        [
+          {
+            "link": "Table of contents",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftoc.json"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "See it live"
     },
     {
@@ -47,7 +90,7 @@
           "No"
         ]
       ],
-      "id": "c7e9730dcb81"
+      "id": "825ed969ed92"
     },
     {
       "h2": "Variants"
@@ -71,7 +114,7 @@
           "Search trips"
         ]
       ],
-      "id": "7d000b712b6b"
+      "id": "425426706ca5"
     },
     {
       "h2": "In a page file"
@@ -116,7 +159,7 @@
           "JSON"
         ]
       ],
-      "id": "825ed969ed92"
+      "id": "821d0b7b58c8"
     },
     {
       "name": "/main",
