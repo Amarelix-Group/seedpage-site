@@ -66,15 +66,28 @@
             <aside class="fragment fragment-menu">
               <div class="row">
                 <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
                   <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
                   <ul class="nav__list" id="nav-2">
-                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
                   <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/authors/" aria-current="page">For authors</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  </ul></li>
                   </ul>
                   </nav>
 
@@ -162,5 +175,6 @@
   </div>
 </div>
 <script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
 </body>
 </html>

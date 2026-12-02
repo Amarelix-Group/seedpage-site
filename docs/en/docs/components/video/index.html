@@ -62,15 +62,67 @@
             <aside class="fragment fragment-menu">
               <div class="row">
                 <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
                   <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
                   <ul class="nav__list" id="nav-2">
-                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
                   <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
-                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/accordion/">Accordion</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/breadcrumb/">Breadcrumb</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/button/">Button</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/buttons/">Buttons</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/cta/">Call to action</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/cards/">Cards</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/carousel/">Carousel</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/code/">Code</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/columns/">Columns</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/dishes/">Dishes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/embed/">Embed</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/facts/">Facts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/gallery/">Gallery</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/hero/">Hero</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/image/">Image</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/language-switcher/">Language switcher</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/lead/">Lead</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/list-pages/">List of pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/site-logo/">Logo</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/nav/">Navigation</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/note/">Note</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/pager/">Previous and next</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/products/">Products</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/profile/">Profile</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/profiles/">Profiles</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/quote/">Quote</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/search/">Search</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/separator/">Separator</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/share/">Share</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/steps/">Steps</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/table/">Table</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/toc/">Table of contents</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/tabs/">Tabs</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/teaser/">Teaser</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/schedule/">Timetable</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/title/">Title</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/video/" aria-current="page">Video</a></li>
+                  </ul></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  </ul></li>
                   </ul>
                   </nav>
 
@@ -147,7 +199,13 @@
                 <div class="col-12">
                   <div class="fragment fragment-pager">
                     <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/components/title/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Title</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/" rel="next"><span class="pager__label">Next</span><span class="pager__title">For developers</span></a>
+                        </nav>
 
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -191,6 +249,7 @@
   </div>
 </div>
 <script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
 <script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
 </body>
 </html>
