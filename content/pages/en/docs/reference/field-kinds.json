@@ -1,0 +1,300 @@
+{
+  "title": "Field kinds",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "f1594d4a8ff0"
+    },
+    {
+      "h1": "Field kinds"
+    },
+    {
+      "p": "Every field has a kind. In a component it decides the editor of the component’s dialog and what the cell of its Doc table holds. In a content model it decides how each item’s value is read."
+    },
+    {
+      "h2": "In a component"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Kind",
+          "In the dialog",
+          "In the Doc table"
+        ],
+        [
+          {
+            "text": "text"
+          },
+          "A one-line box.",
+          "Plain text."
+        ],
+        [
+          {
+            "text": "richtext"
+          },
+          "A box where each line is a paragraph: ## starts a heading, - a bullet, [text](address) is a link, **text** is bold. A field that starts with a title shows the title in a box of its own.",
+          "Formatted text: headings, lists, links, bold."
+        ],
+        [
+          {
+            "text": "option"
+          },
+          "A one-line box, or a list to pick from when the field takes its values from the site (its folders, tags or content models).",
+          "The value as plain text."
+        ],
+        [
+          {
+            "text": "link"
+          },
+          "Its text and its address, with a button to pick a page of the site.",
+          "The text, linked to the address."
+        ],
+        [
+          {
+            "text": "image"
+          },
+          "The image, with buttons to choose one from the assets, give an address or remove it.",
+          "An image placed in the cell, or the name of an asset."
+        ],
+        [
+          {
+            "text": "code"
+          },
+          "A box that keeps the text exactly as written, spaces and all.",
+          "One paragraph per line."
+        ],
+        [
+          {
+            "text": "list"
+          },
+          "One item a line: [text](address), a page by its address (/en/about/) or a web address.",
+          "One paragraph per item."
+        ],
+        [
+          {
+            "text": "choice"
+          },
+          "A list of the component’s own choices.",
+          "The choice as plain text."
+        ]
+      ],
+      "id": "603f30935bad"
+    },
+    {
+      "h2": "In a content model"
+    },
+    {
+      "p": "The type column of a model’s fields tab. A value that is not of its type shows a warning, and the console’s form refuses it."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Type",
+          "What to write",
+          "Read as"
+        ],
+        [
+          {
+            "text": "text"
+          },
+          "Any text.",
+          "The text."
+        ],
+        [
+          {
+            "text": "richtext"
+          },
+          "Formatted text: headings, lists, links, bold.",
+          "HTML in lists and data files."
+        ],
+        [
+          {
+            "text": "image"
+          },
+          "An image, or the name of an asset.",
+          "Its address."
+        ],
+        [
+          {
+            "text": "link"
+          },
+          "A link, or an address that starts with /, http:// or https://.",
+          "Its address."
+        ],
+        [
+          {
+            "text": "date"
+          },
+          "A date as year-month-day: 2026-12-02.",
+          "The same."
+        ],
+        [
+          {
+            "text": "datetime"
+          },
+          "A date and a time: 2026-12-02 18:30. A date alone is midnight.",
+          "2026-12-02T18:30."
+        ],
+        [
+          {
+            "text": "number"
+          },
+          "Digits, with a point or a comma before the decimals.",
+          "A number."
+        ],
+        [
+          {
+            "text": "boolean"
+          },
+          "yes, true, x or 1 (also sim, sí, oui, ja); no, false, 0 or nothing.",
+          "true or false."
+        ],
+        [
+          {
+            "text": "option"
+          },
+          "One of the field’s options, in any case.",
+          "The option as the model writes it."
+        ],
+        [
+          {
+            "text": "tags"
+          },
+          "Names separated by commas.",
+          "A list of names."
+        ],
+        [
+          {
+            "text": "item"
+          },
+          "The name of an item of the model the options column names, or a link to its page.",
+          "The item’s name."
+        ]
+      ],
+      "id": "de5002d27d6e"
+    },
+    {
+      "h3": "A model’s fields tab"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Column",
+          "What to write",
+          "When empty"
+        ],
+        [
+          {
+            "text": "name"
+          },
+          "Lowercase letters, digits, - and _, starting with a letter. Unique in the model.",
+          "The row is skipped with a warning"
+        ],
+        [
+          {
+            "text": "type"
+          },
+          "One of the types above.",
+          "text"
+        ],
+        [
+          {
+            "text": "label"
+          },
+          "The name authors see in the form.",
+          "The field’s name"
+        ],
+        [
+          {
+            "text": "label:<language>"
+          },
+          "The label in that language, such as label:pt-BR.",
+          "The label"
+        ],
+        [
+          {
+            "text": "required"
+          },
+          "yes when an item cannot be saved without it.",
+          "Not required"
+        ],
+        [
+          {
+            "text": "translated"
+          },
+          "yes when each language has its own value; no when one value serves all.",
+          "yes for text, richtext, image and link; no for the others"
+        ],
+        [
+          {
+            "text": "options"
+          },
+          "For option: the choices, separated by commas. For item: the name of the other model.",
+          "Required for option and item"
+        ]
+      ],
+      "id": "9e5ba8ccda91"
+    },
+    {
+      "h2": "In a component’s code"
+    },
+    {
+      "p": "A component module lists its fields in fields: an object per field. Developers write these; the dialog and this documentation read them."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Attribute, as written",
+          "What it does"
+        ],
+        [
+          {
+            "text": "name: 'text'"
+          },
+          "The field’s key in a Doc table row and in the values the component gets. Its label is the text component.field.<name> of each language."
+        ],
+        [
+          {
+            "text": "kind: 'richtext'"
+          },
+          "One of the kinds above."
+        ],
+        [
+          {
+            "text": "required: true"
+          },
+          "Listed as required here and in the component library. The component decides what an empty value does, usually a warning."
+        ],
+        [
+          {
+            "text": "title: 2"
+          },
+          "For richtext: true, or a heading level from 1 to 6, when the text starts with a title. The dialog shows the title apart."
+        ],
+        [
+          {
+            "text": "choices: ['a', 'b']"
+          },
+          "For choice: the values offered."
+        ],
+        [
+          {
+            "text": "source: 'tags'"
+          },
+          "folders, tags or models: the dialog offers the site’s own."
+        ]
+      ],
+      "id": "3da76316190c"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "b551fd5f6fdd"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The kinds of a component’s fields and the types of a content model’s fields: what each takes and how it is read."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/reference/field-kinds.json"
+    ]
+  ]
+}

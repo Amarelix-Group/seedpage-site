@@ -40,6 +40,13 @@
         ],
         [
           {
+            "link": "Field kinds",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ffield-kinds.json"
+          },
+          ": The kinds of a component’s fields and the types of a content model’s fields: what each takes and how it is read."
+        ],
+        [
+          {
             "link": "Warnings",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
           },
