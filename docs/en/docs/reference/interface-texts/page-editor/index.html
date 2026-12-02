@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page editor texts · SeedPage</title>
+  <meta name="description" content="Editing a page: modes, devices, the palette, component dialogs, layout, images, links and page properties.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/reference/interface-texts/page-editor/">
+  <meta property="og:title" content="Page editor texts">
+  <meta property="og:description" content="Editing a page: modes, devices, the palette, component dialogs, layout, images, links and page properties.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/reference/interface-texts/page-editor/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/bee82e1f5f61-1600.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Reference","item":"https://seedpage.uk/en/docs/reference/"},{"@type":"ListItem","position":4,"name":"Interface texts","item":"https://seedpage.uk/en/docs/reference/interface-texts/"},{"@type":"ListItem","position":5,"name":"Page editor texts","item":"https://seedpage.uk/en/docs/reference/interface-texts/page-editor/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/page-properties/">Page properties</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/site-settings/">Site settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/templates/">Template columns</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/visitor-texts/">Visitor texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/warnings/">Warnings</a></li>
+                  </ul></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/reference/">Reference</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Page editor texts</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Page editor texts</h1><p>Editing a page: modes, devices, the palette, component dialogs, layout, images, links and page properties.</p><h2 id="page">Page</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.page.new</p></td><td><p>New page</p></td></tr>
+                            <tr><td><p>author.page.properties</p></td><td><p>Page properties</p></td></tr>
+                            <tr><td><p>author.page.openDoc</p></td><td><p>Open in Google Docs</p></td></tr>
+                            <tr><td><p>author.page.warnings</p></td><td><p>This page has {count} warnings; see the build report.</p></td></tr>
+                            <tr><td><p>author.page.editTemplate</p></td><td><p>Edit template</p></td></tr>
+                            <tr><td><p>author.page.notFound</p></td><td><p>This page is not in the site.</p></td></tr>
+                            <tr><td><p>author.page.info</p></td><td><p>Page information</p></td></tr>
+                            <tr><td><p>author.page.openConsole</p></td><td><p>Open in the console</p></td></tr>
+                            <tr><td><p>author.editor.back</p></td><td><p>Back to the site’s console</p></td></tr>
+                            <tr><td><p>author.newPage.parent</p></td><td><p>Under</p></td></tr>
+                            <tr><td><p>author.newPage.title</p></td><td><p>Title</p></td></tr>
+                            <tr><td><p>author.newPage.name</p></td><td><p>Name in the address</p></td></tr>
+                            <tr><td><p>author.newPage.nameHint</p></td><td><p>The Doc&#39;s name; it becomes the page&#39;s address.</p></td></tr>
+                            <tr><td><p>author.newPage.template</p></td><td><p>Template</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="modes-and-devices">Modes and devices</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.mode.edit</p></td><td><p>Edit</p></td></tr>
+                            <tr><td><p>author.mode.layout</p></td><td><p>Layout</p></td></tr>
+                            <tr><td><p>author.mode.preview</p></td><td><p>Preview</p></td></tr>
+                            <tr><td><p>author.device.label</p></td><td><p>Device</p></td></tr>
+                            <tr><td><p>author.device.phone</p></td><td><p>Phone</p></td></tr>
+                            <tr><td><p>author.device.tablet</p></td><td><p>Tablet</p></td></tr>
+                            <tr><td><p>author.device.desktop</p></td><td><p>Desktop</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="components">Components</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.components.title</p></td><td><p>Components</p></td></tr>
+                            <tr><td><p>author.components.filter</p></td><td><p>Filter</p></td></tr>
+                            <tr><td><p>author.components.hint</p></td><td><p>Drag a component into a container of the page.</p></td></tr>
+                            <tr><td><p>author.components.hintOther</p></td><td><p>Components are added in Edit mode.</p></td></tr>
+                            <tr><td><p>author.dialog.close</p></td><td><p>Close</p></td></tr>
+                            <tr><td><p>author.dialog.cancel</p></td><td><p>Cancel</p></td></tr>
+                            <tr><td><p>author.dialog.done</p></td><td><p>Done</p></td></tr>
+                            <tr><td><p>author.drop.here</p></td><td><p>Drag components here</p></td></tr>
+                            <tr><td><p>author.locked</p></td><td><p>locked</p></td></tr>
+                            <tr><td><p>author.component.noImage</p></td><td><p>No image yet</p></td></tr>
+                            <tr><td><p>author.component.linkText</p></td><td><p>Text</p></td></tr>
+                            <tr><td><p>author.component.linkAddress</p></td><td><p>Address</p></td></tr>
+                            <tr><td><p>author.component.item</p></td><td><p>Item {n}</p></td></tr>
+                            <tr><td><p>author.component.items</p></td><td><p>Items</p></td></tr>
+                            <tr><td><p>author.component.textMarks</p></td><td><p>A line a paragraph. ## starts a heading, - a bullet; [text](address) is a link, **text** bold.</p></td></tr>
+                            <tr><td><p>author.component.listMarks</p></td><td><p>One item a line: [text](address), a page by its address (/en/about/) or a web address.</p></td></tr>
+                            <tr><td><p>author.component.titlePart</p></td><td><p>Title</p></td></tr>
+                            <tr><td><p>author.component.fromCollection</p></td><td><p>This list shows the items of the site&#39;s collection “{name}”. Change them in Data.</p></td></tr>
+                            <tr><td><p>author.component.collectionMissing</p></td><td><p>This list shows the collection “{name}”, which the site does not have.</p></td></tr>
+                            <tr><td><p>author.component.openData</p></td><td><p>Open in Data</p></td></tr>
+                            <tr><td><p>author.component.addItem</p></td><td><p>Add an item</p></td></tr>
+                            <tr><td><p>author.component.removeItem</p></td><td><p>Remove the item</p></td></tr>
+                            <tr><td><p>author.component.up</p></td><td><p>Move up</p></td></tr>
+                            <tr><td><p>author.component.down</p></td><td><p>Move down</p></td></tr>
+                            <tr><td><p>author.component.options</p></td><td><p>Options</p></td></tr>
+                            <tr><td><p>author.component.nothing</p></td><td><p>This component has nothing to fill in.</p></td></tr>
+                            <tr><td><p>author.component.content</p></td><td><p>Content</p></td></tr>
+                            <tr><td><p>author.component.styles</p></td><td><p>Styles</p></td></tr>
+                            <tr><td><p>author.component.linkTextHint</p></td><td><p>What the link says</p></td></tr>
+                            <tr><td><p>author.component.linkAddressHint</p></td><td><p>https://… or /a-page/</p></td></tr>
+                            <tr><td><p>author.component.notListed</p></td><td><p>{value} (not found in the site)</p></td></tr>
+                            <tr><td><p>author.component.openLink</p></td><td><p>Open</p></td></tr>
+                            <tr><td><p>author.component.choose</p></td><td><p>Choose…</p></td></tr>
+                            <tr><td><p>author.component.picked</p></td><td><p>Chosen by hand</p></td></tr>
+                            <tr><td><p>author.component.pickedHint</p></td><td><p>Pages and content items shown in this order, in place of the folder, tag or type above.</p></td></tr>
+                            <tr><td><p>author.component.pickedNone</p></td><td><p>None: the list shows what the settings above find.</p></td></tr>
+                            <tr><td><p>author.component.pickedAdd</p></td><td><p>Add a page or item</p></td></tr>
+                            <tr><td><p>author.component.pickedTitle</p></td><td><p>A page or item for the list</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="layout">Layout</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.layout.resize</p></td><td><p>Drag to change the columns it takes</p></td></tr>
+                            <tr><td><p>author.layout.hide</p></td><td><p>Hide here</p></td></tr>
+                            <tr><td><p>author.layout.show</p></td><td><p>Show here</p></td></tr>
+                            <tr><td><p>author.layout.offset</p></td><td><p>Drag to move along the row (empty columns before it)</p></td></tr>
+                            <tr><td><p>author.layout.width</p></td><td><p>Width</p></td></tr>
+                            <tr><td><p>author.layout.width.auto</p></td><td><p>Width: automatic</p></td></tr>
+                            <tr><td><p>author.layout.width.content</p></td><td><p>Width: reading width</p></td></tr>
+                            <tr><td><p>author.layout.width.band</p></td><td><p>Width: band, background edge to edge</p></td></tr>
+                            <tr><td><p>author.layout.width.full</p></td><td><p>Width: edge to edge</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="images">Images</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.image.open</p></td><td><p>Open</p></td></tr>
+                            <tr><td><p>author.image.remove</p></td><td><p>Remove</p></td></tr>
+                            <tr><td><p>author.image.address</p></td><td><p>Image address (https://…)</p></td></tr>
+                            <tr><td><p>author.image.select</p></td><td><p>Select</p></td></tr>
+                            <tr><td><p>author.image.chooseTitle</p></td><td><p>Choose an image</p></td></tr>
+                            <tr><td><p>author.image.useAddress</p></td><td><p>Use a web address</p></td></tr>
+                            <tr><td><p>author.image.replace</p></td><td><p>Replace from assets</p></td></tr>
+                            <tr><td><p>author.image.apply</p></td><td><p>Use this image</p></td></tr>
+                            <tr><td><p>author.image.addressInvalid</p></td><td><p>Enter an address that starts with https://</p></td></tr>
+                            <tr><td><p>author.image.from.asset</p></td><td><p>From the site&#39;s assets</p></td></tr>
+                            <tr><td><p>author.image.from.external</p></td><td><p>From a web address</p></td></tr>
+                            <tr><td><p>author.image.from.doc</p></td><td><p>Pasted in the Google Doc</p></td></tr>
+                            <tr><td><p>author.image.from.none</p></td><td><p>No image yet</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="linked-pages">Linked pages</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.linked.legend</p></td><td><p>Image, title and text</p></td></tr>
+                            <tr><td><p>author.linked.fromPage</p></td><td><p>From the linked page</p></td></tr>
+                            <tr><td><p>author.linked.own</p></td><td><p>Written here</p></td></tr>
+                            <tr><td><p>author.linked.source</p></td><td><p>From {address}: change them there and this teaser follows.</p></td></tr>
+                            <tr><td><p>author.linked.ownHint</p></td><td><p>Written here; a field left empty still shows that of &quot;{title}&quot;.</p></td></tr>
+                            <tr><td><p>author.linked.noPage</p></td><td><p>The link does not lead to a page of this site, so they are written here.</p></td></tr>
+                            <tr><td><p>author.linked.noDescription</p></td><td><p>The page has no description.</p></td></tr>
+                            <tr><td><p>author.linked.edit</p></td><td><p>Edit that page</p></td></tr>
+                            <tr><td><p>author.linked.openDoc</p></td><td><p>Open in Google Docs</p></td></tr>
+                            <tr><td><p>author.linked.openLink</p></td><td><p>Open the link</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="page-properties">Page properties</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.properties.basic</p></td><td><p>Basic</p></td></tr>
+                            <tr><td><p>author.properties.social</p></td><td><p>Social media</p></td></tr>
+                            <tr><td><p>author.properties.template</p></td><td><p>Template</p></td></tr>
+                            <tr><td><p>author.properties.description</p></td><td><p>Description</p></td></tr>
+                            <tr><td><p>author.properties.descriptionHint</p></td><td><p>What search engines and shared links show under the title.</p></td></tr>
+                            <tr><td><p>author.properties.date</p></td><td><p>Date</p></td></tr>
+                            <tr><td><p>author.properties.dateHint</p></td><td><p>The content&#39;s own date; empty uses the Doc&#39;s last change.</p></td></tr>
+                            <tr><td><p>author.properties.tags</p></td><td><p>Tags</p></td></tr>
+                            <tr><td><p>author.properties.tagsHint</p></td><td><p>Separated by commas.</p></td></tr>
+                            <tr><td><p>author.properties.hideInNavigation</p></td><td><p>Hide in navigation</p></td></tr>
+                            <tr><td><p>author.properties.noindex</p></td><td><p>Hide from search engines</p></td></tr>
+                            <tr><td><p>author.properties.ogImage</p></td><td><p>Image for link previews (og:image)</p></td></tr>
+                            <tr><td><p>author.properties.ogImageHint</p></td><td><p>A file of content/assets or an https address; empty uses the page&#39;s first image.</p></td></tr>
+                            <tr><td><p>author.properties.canonical</p></td><td><p>Canonical address</p></td></tr>
+                            <tr><td><p>author.properties.canonicalHint</p></td><td><p>Only when this page repeats another one.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#page">Page</a></li>
+            <li class="toc__item"><a class="toc__link" href="#modes-and-devices">Modes and devices</a></li>
+            <li class="toc__item"><a class="toc__link" href="#components">Components</a></li>
+            <li class="toc__item"><a class="toc__link" href="#layout">Layout</a></li>
+            <li class="toc__item"><a class="toc__link" href="#images">Images</a></li>
+            <li class="toc__item"><a class="toc__link" href="#linked-pages">Linked pages</a></li>
+            <li class="toc__item"><a class="toc__link" href="#page-properties">Page properties</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

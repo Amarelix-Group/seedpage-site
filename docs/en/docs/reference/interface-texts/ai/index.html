@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI texts · SeedPage</title>
+  <meta name="description" content="The AI section: the chat and the agents that connect to SeedPage.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/reference/interface-texts/ai/">
+  <meta property="og:title" content="AI texts">
+  <meta property="og:description" content="The AI section: the chat and the agents that connect to SeedPage.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/reference/interface-texts/ai/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/bee82e1f5f61-1600.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Reference","item":"https://seedpage.uk/en/docs/reference/"},{"@type":"ListItem","position":4,"name":"Interface texts","item":"https://seedpage.uk/en/docs/reference/interface-texts/"},{"@type":"ListItem","position":5,"name":"AI texts","item":"https://seedpage.uk/en/docs/reference/interface-texts/ai/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/page-properties/">Page properties</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/site-settings/">Site settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/templates/">Template columns</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/visitor-texts/">Visitor texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/warnings/">Warnings</a></li>
+                  </ul></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/reference/">Reference</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
+                  <li class="breadcrumb__item" aria-current="page">AI texts</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>AI texts</h1><p>The AI section: the chat and the agents that connect to SeedPage.</p><h2 id="chat">Chat</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.chat.setupTitle</p></td><td><p>Connect an AI to help you here</p></td></tr>
+                            <tr><td><p>author.chat.error.no_signin</p></td><td><p>This computer is not signed in to Anthropic. Run ant auth login first, or use a key.</p></td></tr>
+                            <tr><td><p>author.chat.addProvider</p></td><td><p>Add or change key</p></td></tr>
+                            <tr><td><p>author.chat.signedIn</p></td><td><p>Signed in on this computer</p></td></tr>
+                            <tr><td><p>author.chat.useSignin</p></td><td><p>Use this computer&#39;s sign-in</p></td></tr>
+                            <tr><td><p>author.chat.signinLink</p></td><td><p>How to sign in with ant</p></td></tr>
+                            <tr><td><p>author.chat.signin.step2</p></td><td><p>Then click Use this computer&#39;s sign-in. No key is kept by SeedPage.</p></td></tr>
+                            <tr><td><p>author.chat.signin.step1</p></td><td><p>For people who use Anthropic&#39;s command-line tool: sign in once on this computer with ant auth login.</p></td></tr>
+                            <tr><td><p>author.chat.steps.openrouter.step3</p></td><td><p>Paste it here and click Test and save.</p></td></tr>
+                            <tr><td><p>author.chat.steps.openrouter.step2</p></td><td><p>Click Create Key, name it SeedPage and copy the key. With it you can use Claude, GPT, Gemini and others.</p></td></tr>
+                            <tr><td><p>author.chat.steps.openrouter.step1</p></td><td><p>Open OpenRouter below, sign in, and add some credit.</p></td></tr>
+                            <tr><td><p>author.chat.steps.gemini.step3</p></td><td><p>Paste it here and click Test and save.</p></td></tr>
+                            <tr><td><p>author.chat.steps.gemini.step2</p></td><td><p>Click Create API key and copy it. A free tier exists, with limits; for more, turn on billing there.</p></td></tr>
+                            <tr><td><p>author.chat.steps.gemini.step1</p></td><td><p>Open Google AI Studio below and sign in with your Google account.</p></td></tr>
+                            <tr><td><p>author.chat.steps.openai.step3</p></td><td><p>Paste it here and click Test and save.</p></td></tr>
+                            <tr><td><p>author.chat.steps.openai.step2</p></td><td><p>Click Create new secret key, name it SeedPage and copy the key.</p></td></tr>
+                            <tr><td><p>author.chat.steps.openai.step1</p></td><td><p>Open the keys page below. Sign in, and add some credit under Billing.</p></td></tr>
+                            <tr><td><p>author.chat.steps.anthropic.step3</p></td><td><p>Paste it here and click Test and save.</p></td></tr>
+                            <tr><td><p>author.chat.steps.anthropic.step2</p></td><td><p>Choose Somewhere else (use an API key), click Create Key, name it SeedPage and copy the key.</p></td></tr>
+                            <tr><td><p>author.chat.steps.anthropic.step1</p></td><td><p>Open the keys page below. Sign in, and add some credit under Billing (US$5 lasts a long time).</p></td></tr>
+                            <tr><td><p>author.chat.providerHint.anthropic-signin</p></td><td><p>No key: this computer&#39;s sign-in (technical)</p></td></tr>
+                            <tr><td><p>author.chat.providerHint.openrouter</p></td><td><p>Many AIs with one key</p></td></tr>
+                            <tr><td><p>author.chat.providerHint.gemini</p></td><td><p>Gemini, by Google</p></td></tr>
+                            <tr><td><p>author.chat.providerHint.openai</p></td><td><p>GPT, by OpenAI</p></td></tr>
+                            <tr><td><p>author.chat.providerHint.anthropic</p></td><td><p>Claude, by Anthropic</p></td></tr>
+                            <tr><td><p>author.chat.provider</p></td><td><p>AI</p></td></tr>
+                            <tr><td><p>author.chat.setupIntro</p></td><td><p>The AI works on your own account with an AI company. Pick one below and get a key from them: a long code you create once on their site and paste here. They charge you by use, usually a few cents per request.</p></td></tr>
+                            <tr><td><p>author.chat.keyPageLink</p></td><td><p>Open the keys page</p></td></tr>
+                            <tr><td><p>author.chat.keyLabel</p></td><td><p>Your key</p></td></tr>
+                            <tr><td><p>author.chat.save</p></td><td><p>Test and save</p></td></tr>
+                            <tr><td><p>author.chat.testing</p></td><td><p>Testing the key…</p></td></tr>
+                            <tr><td><p>author.chat.keyWorks</p></td><td><p>The key works.</p></td></tr>
+                            <tr><td><p>author.chat.keepKey</p></td><td><p>Keep the current key</p></td></tr>
+                            <tr><td><p>author.chat.cost</p></td><td><p>Rough cost: from about US$0.01 to US$0.10 per request with the default model; less with a smaller model, which you can choose later.</p></td></tr>
+                            <tr><td><p>author.chat.keyNote</p></td><td><p>The key stays on this computer only. It is never written to Google Drive, to the site&#39;s code or to the published site.</p></td></tr>
+                            <tr><td><p>author.chat.model</p></td><td><p>Model</p></td></tr>
+                            <tr><td><p>author.chat.key</p></td><td><p>Key ending in {last4}</p></td></tr>
+                            <tr><td><p>author.chat.remove</p></td><td><p>Remove key</p></td></tr>
+                            <tr><td><p>author.chat.removeConfirm</p></td><td><p>Remove the key? The chat stops until you paste one again.</p></td></tr>
+                            <tr><td><p>author.chat.newChat</p></td><td><p>New conversation</p></td></tr>
+                            <tr><td><p>author.chat.newChatConfirm</p></td><td><p>Start over? This conversation is cleared.</p></td></tr>
+                            <tr><td><p>author.chat.spent</p></td><td><p>This conversation: about US${cost}</p></td></tr>
+                            <tr><td><p>author.chat.empty</p></td><td><p>Ask for a change or a question about the site. The AI reads the site, shows you a plan, and changes nothing until you click Apply.</p></td></tr>
+                            <tr><td><p>author.chat.placeholder</p></td><td><p>For example: Create a FAQ page under About with three questions about booking</p></td></tr>
+                            <tr><td><p>author.chat.send</p></td><td><p>Send</p></td></tr>
+                            <tr><td><p>author.chat.you</p></td><td><p>You</p></td></tr>
+                            <tr><td><p>author.chat.ai</p></td><td><p>AI</p></td></tr>
+                            <tr><td><p>author.chat.thinking</p></td><td><p>Thinking…</p></td></tr>
+                            <tr><td><p>author.chat.reading</p></td><td><p>Reading {what}…</p></td></tr>
+                            <tr><td><p>author.chat.readingSite</p></td><td><p>the site</p></td></tr>
+                            <tr><td><p>author.chat.planTitle</p></td><td><p>Plan: nothing changes until you click Apply</p></td></tr>
+                            <tr><td><p>author.chat.apply</p></td><td><p>Apply</p></td></tr>
+                            <tr><td><p>author.chat.cancel</p></td><td><p>Cancel</p></td></tr>
+                            <tr><td><p>author.chat.applied</p></td><td><p>Applied</p></td></tr>
+                            <tr><td><p>author.chat.cancelled</p></td><td><p>Cancelled</p></td></tr>
+                            <tr><td><p>author.chat.proposed</p></td><td><p>Waiting</p></td></tr>
+                            <tr><td><p>author.chat.deletes</p></td><td><p>Deletes:</p></td></tr>
+                            <tr><td><p>author.chat.stepOk</p></td><td><p>Done</p></td></tr>
+                            <tr><td><p>author.chat.stepFailed</p></td><td><p>Not done:</p></td></tr>
+                            <tr><td><p>author.chat.forTechnical</p></td><td><p>For technical people: connect your own AI agent (Claude Code, Codex, Gemini…)</p></td></tr>
+                            <tr><td><p>author.chat.error.no_key</p></td><td><p>Paste your key first.</p></td></tr>
+                            <tr><td><p>author.chat.error.bad_key</p></td><td><p>The key did not work. Check that you copied all of it, or create a new one.</p></td></tr>
+                            <tr><td><p>author.chat.error.no_credit</p></td><td><p>Your AI account has no credit. Add credit on the provider&#39;s Billing page and try again.</p></td></tr>
+                            <tr><td><p>author.chat.error.busy</p></td><td><p>The AI is busy right now. Wait a minute and try again.</p></td></tr>
+                            <tr><td><p>author.chat.error.no_connection</p></td><td><p>Could not reach the AI. Check the internet connection.</p></td></tr>
+                            <tr><td><p>author.chat.error.stale_plan</p></td><td><p>This plan is out of date. Ask again.</p></td></tr>
+                            <tr><td><p>author.chat.error.failed</p></td><td><p>Something went wrong. Try again.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="agents">Agents</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.agents.title</p></td><td><p>AI</p></td></tr>
+                            <tr><td><p>author.agents.intro</p></td><td><p>Connect the AI agent you already use (Claude, Codex, Gemini, Antigravity…) to SeedPage and ask it in its own chat for changes: new pages, components, translations, layout. It works with the site&#39;s own components and rules, as you do here, with your agent&#39;s subscription.</p></td></tr>
+                            <tr><td><p>author.agents.what</p></td><td><p>How it works: Turn on makes a key, kept on this computer. A program here that is given the key (your agent) can read and change the sites in this SeedPage, the way you do in the editor. Nothing outside this computer can use it, and nothing is sent anywhere. Turn off cuts every agent off at once.</p></td></tr>
+                            <tr><td><p>author.agents.on</p></td><td><p>AI agents can connect</p></td></tr>
+                            <tr><td><p>author.agents.off</p></td><td><p>AI agents cannot connect</p></td></tr>
+                            <tr><td><p>author.agents.turnOn</p></td><td><p>Turn on</p></td></tr>
+                            <tr><td><p>author.agents.turnOff</p></td><td><p>Turn off</p></td></tr>
+                            <tr><td><p>author.agents.key</p></td><td><p>Key</p></td></tr>
+                            <tr><td><p>author.agents.show</p></td><td><p>Show</p></td></tr>
+                            <tr><td><p>author.agents.hide</p></td><td><p>Hide</p></td></tr>
+                            <tr><td><p>author.agents.copy</p></td><td><p>Copy</p></td></tr>
+                            <tr><td><p>author.agents.copied</p></td><td><p>Copied.</p></td></tr>
+                            <tr><td><p>author.agents.newKey</p></td><td><p>New key</p></td></tr>
+                            <tr><td><p>author.agents.newKeyConfirm</p></td><td><p>Make a new key? Agents connected by address stop working until they get it; agents connected by command keep working.</p></td></tr>
+                            <tr><td><p>author.agents.connect</p></td><td><p>Connect your agent</p></td></tr>
+                            <tr><td><p>author.agents.agent.claude-code</p></td><td><p>Claude Code</p></td></tr>
+                            <tr><td><p>author.agents.agent.claude-desktop</p></td><td><p>Claude Desktop</p></td></tr>
+                            <tr><td><p>author.agents.agent.codex</p></td><td><p>Codex</p></td></tr>
+                            <tr><td><p>author.agents.agent.gemini</p></td><td><p>Gemini CLI</p></td></tr>
+                            <tr><td><p>author.agents.agent.antigravity</p></td><td><p>Antigravity</p></td></tr>
+                            <tr><td><p>author.agents.agent.http</p></td><td><p>Other (address)</p></td></tr>
+                            <tr><td><p>author.agents.how.claude-code</p></td><td><p>Run this once in a terminal, then start Claude Code; /mcp lists seedpage.</p></td></tr>
+                            <tr><td><p>author.agents.how.claude-desktop</p></td><td><p>In Claude Desktop: Settings → Developer → Edit Config. Put this in claude_desktop_config.json (if it already has mcpServers, add only the seedpage entry) and restart Claude.</p></td></tr>
+                            <tr><td><p>author.agents.how.codex</p></td><td><p>Add this to ~/.codex/config.toml and start Codex again.</p></td></tr>
+                            <tr><td><p>author.agents.how.gemini</p></td><td><p>Add this to ~/.gemini/settings.json (inside mcpServers if it is already there) and start Gemini CLI again.</p></td></tr>
+                            <tr><td><p>author.agents.how.antigravity</p></td><td><p>In Antigravity&#39;s agent panel: … → MCP Servers → Manage MCP Servers → View raw config. Add this to mcp_config.json (inside mcpServers if it is already there).</p></td></tr>
+                            <tr><td><p>author.agents.how.http</p></td><td><p>For an agent that connects to an MCP server by address (Streamable HTTP). It works while SeedPage runs on this port; a new key here has to be given to it again.</p></td></tr>
+                            <tr><td><p>author.agents.try</p></td><td><p>Then try: &quot;In the site, list the pages and the components the templates allow&quot;, or &quot;Create a FAQ page under About with three questions; show me the plan first&quot;.</p></td></tr>
+                            <tr><td><p>author.agents.note</p></td><td><p>SeedPage answers agents only on this computer, only while it runs, and only while this is on. Agents are told to propose a plan and wait for your agreement; every change is kept in the site&#39;s history (Google Drive&#39;s versions, or the folder&#39;s and Git&#39;s history) and deleted pages go to the trash. Components, themes and code cannot be changed by agents.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#chat">Chat</a></li>
+            <li class="toc__item"><a class="toc__link" href="#agents">Agents</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
