@@ -1,0 +1,135 @@
+{
+  "title": "Breadcrumb",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "addc135ccd2e"
+    },
+    {
+      "h1": "Breadcrumb"
+    },
+    {
+      "p": "The path from the section down to this page."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/breadcrumb/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is a key and its value, in any order."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Name of the home link",
+          "home",
+          "A value from a short list, or a setting",
+          "No"
+        ]
+      ],
+      "id": "052d2366e482"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Starts with the home page",
+          "breadcrumb (home)"
+        ]
+      ],
+      "id": "189e1e40fee5"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "breadcrumb"
+        ]
+      ],
+      "id": "8f8ff43e1802"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"breadcrumb\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"home\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": []"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "cad89c11cc35"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "41a8e68ec544"
+    }
+  ]
+}

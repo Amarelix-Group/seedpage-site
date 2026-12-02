@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Questions and answers that open on click."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/components/accordion.json"
+    ]
+  ]
+}

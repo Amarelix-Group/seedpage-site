@@ -1,0 +1,203 @@
+{
+  "title": "Quote",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "b9cbb2b0c064"
+    },
+    {
+      "h1": "Quote"
+    },
+    {
+      "p": "What someone said, with their name, what they do and their photo: a client, a review, the press."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/quote/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is a key and its value, in any order."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Text",
+          "text",
+          "Text with headings, lists, links and bold",
+          "Yes"
+        ],
+        [
+          "Name",
+          "name",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Roles",
+          "roles",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Photo",
+          "photo",
+          "An image from the assets, with its description",
+          "No"
+        ]
+      ],
+      "id": "2155e44d7fec"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "quote"
+        ],
+        [
+          "text",
+          "The guides knew every path, and every story behind it."
+        ],
+        [
+          "name",
+          "Ana Ruiz"
+        ],
+        [
+          "roles",
+          "Hiked the coast in May"
+        ],
+        [
+          "photo",
+          "[Image]"
+        ]
+      ],
+      "id": "2f68973f6adc"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"quote\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"text\","
+            },
+            {
+              "text": "      \"The guides knew every path, and every story behind it.\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"name\","
+            },
+            {
+              "text": "      \"Ana Ruiz\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"roles\","
+            },
+            {
+              "text": "      \"Hiked the coast in May\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"photo\","
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Portrait of Ana\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "7f740116c03f"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9e0f40b69a92"
+    }
+  ]
+}

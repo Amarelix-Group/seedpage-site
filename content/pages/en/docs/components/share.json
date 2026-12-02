@@ -1,0 +1,187 @@
+{
+  "title": "Share",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "910ac9d845c6"
+    },
+    {
+      "h1": "Share"
+    },
+    {
+      "p": "Links to share the page by e-mail or on social networks."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/share/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Network",
+          "network",
+          "One of several choices",
+          "Yes"
+        ],
+        [
+          "Label",
+          "label",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Icon (optional, instead of the theme's)",
+          "icon",
+          "An image from the assets, with its description",
+          "No"
+        ],
+        [
+          "Share address (only for Other: use {url} and {title})",
+          "address",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Networks, when there are no items (email, facebook, x, linkedin, whatsapp…)",
+          "networks",
+          "A value from a short list, or a setting",
+          "No"
+        ]
+      ],
+      "id": "8dd6e842b0e3"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "share"
+        ],
+        [
+          "email"
+        ],
+        [
+          "facebook"
+        ],
+        [
+          "x"
+        ],
+        [
+          "linkedin"
+        ]
+      ],
+      "id": "c4200ab7e642"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"share\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"email\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"facebook\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"x\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"linkedin\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "fc80574fe870"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "f695da2f7569"
+    }
+  ]
+}

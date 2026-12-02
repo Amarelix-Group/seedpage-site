@@ -1,0 +1,143 @@
+{
+  "title": "Image",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "7bf38faf5150"
+    },
+    {
+      "h1": "Image"
+    },
+    {
+      "p": "One image with an optional caption."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/image/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. One row, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Image",
+          "image",
+          "An image from the assets, with its description",
+          "Yes"
+        ],
+        [
+          "Caption",
+          "caption",
+          "Plain text, one line",
+          "No"
+        ]
+      ],
+      "id": "9e9a9dcfd742"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "image"
+        ],
+        [
+          "[Image]",
+          "Morning on the lake"
+        ]
+      ],
+      "id": "019cf6d4ed01"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"image\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Kayaks on a lake\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      \"Morning on the lake\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "5778f4d695a1"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "68e80d06989f"
+    }
+  ]
+}

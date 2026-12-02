@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "A menu or a price list: items by section with description and price, badges such as new, diet marks with a legend and a link to order or book."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/components/dishes.json"
+    ]
+  ]
+}

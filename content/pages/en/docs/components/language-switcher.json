@@ -1,0 +1,117 @@
+{
+  "title": "Language switcher",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "8372f962c8fa"
+    },
+    {
+      "h1": "Language switcher"
+    },
+    {
+      "p": "Links to this page in the site's other languages; put it in the header."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/language-switcher/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "This component has no fields: it takes what it shows from the site."
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Short codes (EN, PT)",
+          "language-switcher (short)"
+        ]
+      ],
+      "id": "abc05040c75f"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "language-switcher"
+        ]
+      ],
+      "id": "0bf2d1d347b8"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"language-switcher\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"short\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": []"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "7de233871d91"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "5143afff8f59"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "title": "Cards",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "bb3047bf7311"
+    },
+    {
+      "h1": "Cards"
+    },
+    {
+      "p": "A grid of cards, one per row, or one per item of a collection: image, text and link."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/cards/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Image",
+          "image",
+          "An image from the assets, with its description",
+          "No"
+        ],
+        [
+          "Text",
+          "text",
+          "Text with headings, lists, links and bold",
+          "No"
+        ],
+        [
+          "Link",
+          "link",
+          "A link: its text and address",
+          "No"
+        ],
+        [
+          "Collection (a Sheet or JSON file in the data folder)",
+          "source",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "How many",
+          "limit",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Order",
+          "sort",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Keep only the items whose field or column has a value, as category = Mains or start >= today",
+          "filter",
+          "A value from a short list, or a setting",
+          "No"
+        ]
+      ],
+      "id": "7f88207d9f7d"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Two columns",
+          "cards (2-colunas)"
+        ],
+        [
+          "Three columns",
+          "cards (3-colunas)"
+        ]
+      ],
+      "id": "5080b6835f79"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "cards"
+        ],
+        [
+          "[Image]",
+          "Climbing — Routes for every level.",
+          "See trips (https://example.com/climbing/)"
+        ],
+        [
+          "[Image]",
+          "Cycling — Forest and coast.",
+          "See trips (https://example.com/cycling/)"
+        ]
+      ],
+      "id": "9aa973561538"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"cards\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"2-colunas\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Climbers on a ridge\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"title\": \"Climbing\","
+            },
+            {
+              "text": "        \"text\": \"Routes for every level.\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"See trips\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/climbing/\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Bikes on a forest trail\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"title\": \"Cycling\","
+            },
+            {
+              "text": "        \"text\": \"Forest and coast.\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"See trips\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/cycling/\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "e335a1372d61"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "62ca15afd481"
+    }
+  ]
+}

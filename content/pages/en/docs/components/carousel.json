@@ -1,0 +1,242 @@
+{
+  "title": "Carousel",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "ae2b36537309"
+    },
+    {
+      "h1": "Carousel"
+    },
+    {
+      "p": "Slides that rotate, one per row."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/carousel/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Image",
+          "image",
+          "An image from the assets, with its description",
+          "No"
+        ],
+        [
+          "Text",
+          "text",
+          "Text with headings, lists, links and bold",
+          "Yes"
+        ],
+        [
+          "Link",
+          "link",
+          "A link: its text and address",
+          "No"
+        ]
+      ],
+      "id": "387415c40499"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Images only",
+          "carousel (gallery)"
+        ],
+        [
+          "Plays by itself",
+          "carousel (autoplay)"
+        ]
+      ],
+      "id": "79e7eb56f0af"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "carousel"
+        ],
+        [
+          "[Image]",
+          "Alps — Seven days hut to hut.",
+          "See trip (https://example.com/alps/)"
+        ],
+        [
+          "[Image]",
+          "Desert — Nights under the stars.",
+          "See trip (https://example.com/desert/)"
+        ]
+      ],
+      "id": "21db25691677"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"carousel\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"gallery\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Alpine lake\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"title\": \"Alps\","
+            },
+            {
+              "text": "        \"text\": \"Seven days hut to hut.\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"See trip\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/alps/\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Desert dunes\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"title\": \"Desert\","
+            },
+            {
+              "text": "        \"text\": \"Nights under the stars.\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"See trip\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/desert/\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "79d37aa2bfb6"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "60bfb018a8f8"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "title": "Search",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "be8b60a6924b"
+    },
+    {
+      "h1": "Search"
+    },
+    {
+      "p": "A search box for the whole site."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/search/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. One row, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Placeholder text",
+          "placeholder",
+          "Plain text, one line",
+          "No"
+        ]
+      ],
+      "id": "c7e9730dcb81"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "search"
+        ],
+        [
+          "Search trips"
+        ]
+      ],
+      "id": "7d000b712b6b"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"search\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Search trips\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "825ed969ed92"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "3968b9806e82"
+    }
+  ]
+}

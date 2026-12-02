@@ -1,0 +1,94 @@
+{
+  "title": "Separator",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "2923131cafe4"
+    },
+    {
+      "h1": "Separator"
+    },
+    {
+      "p": "A visible divider between parts of a page."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/separator/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "This component has no fields: it takes what it shows from the site."
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "separator"
+        ]
+      ],
+      "id": "6b81b80de9f8"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"separator\","
+            },
+            {
+              "text": "  \"rows\": []"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "779e85f78a27"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "95d319671172"
+    }
+  ]
+}

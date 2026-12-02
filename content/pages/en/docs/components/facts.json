@@ -1,0 +1,153 @@
+{
+  "title": "Facts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "8f72777714d5"
+    },
+    {
+      "h1": "Facts"
+    },
+    {
+      "p": "Key facts as label and value pairs."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/facts/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Label",
+          "label",
+          "Plain text, one line",
+          "Yes"
+        ],
+        [
+          "Value",
+          "value",
+          "Text with headings, lists, links and bold",
+          "Yes"
+        ]
+      ],
+      "id": "fd9dc5f942a1"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "facts"
+        ],
+        [
+          "Duration",
+          "7 days"
+        ],
+        [
+          "Level",
+          "Moderate"
+        ]
+      ],
+      "id": "dd165348777b"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"facts\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Duration\","
+            },
+            {
+              "text": "      \"7 days\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Level\","
+            },
+            {
+              "text": "      \"Moderate\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "8e2e06d60001"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "284848fa091d"
+    }
+  ]
+}

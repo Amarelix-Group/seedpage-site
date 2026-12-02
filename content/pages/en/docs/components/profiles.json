@@ -1,0 +1,136 @@
+{
+  "title": "Profiles",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "16b8ddd24f29"
+    },
+    {
+      "h1": "Profiles"
+    },
+    {
+      "p": "A group of people, each linked to their profile fragment."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/profiles/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Link to the person fragment",
+          "person",
+          "A link: its text and address",
+          "Yes"
+        ]
+      ],
+      "id": "a537586fc738"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "profiles"
+        ],
+        [
+          "Ana Ruiz (https://docs.google.com/document/d/PERSON_DOC_ID/edit)"
+        ]
+      ],
+      "id": "1469497eb1d9"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"profiles\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"Ana Ruiz\","
+            },
+            {
+              "text": "        \"href\": \"https://docs.google.com/document/d/PERSON_DOC_ID/edit\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "495a187246cf"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "e10d96affd1d"
+    }
+  ]
+}

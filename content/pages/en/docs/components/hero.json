@@ -1,0 +1,198 @@
+{
+  "title": "Hero",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "03f88af9b48e"
+    },
+    {
+      "h1": "Hero"
+    },
+    {
+      "p": "A large opening banner: image, short text and a call to action."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/hero/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. One row, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Image",
+          "image",
+          "An image from the assets, with its description",
+          "No"
+        ],
+        [
+          "Text",
+          "text",
+          "Text with headings, lists, links and bold",
+          "No"
+        ],
+        [
+          "Link",
+          "link",
+          "A link: its text and address",
+          "No"
+        ]
+      ],
+      "id": "9c1d5ae34968"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Full width",
+          "hero (full)"
+        ],
+        [
+          "Dark",
+          "hero (dark)"
+        ]
+      ],
+      "id": "a9d398353d26"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "hero"
+        ],
+        [
+          "[Image]",
+          "Find your trail — Guided trips for every level.",
+          "Explore trips (https://example.com/adventures/)"
+        ]
+      ],
+      "id": "4ebffa0cf0b4"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"hero\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"full\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Mountain ridge at dawn\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"title\": \"Find your trail\","
+            },
+            {
+              "text": "        \"text\": \"Guided trips for every level.\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"Explore trips\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/adventures/\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "8e8d80f375da"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8a18f771dbbf"
+    }
+  ]
+}

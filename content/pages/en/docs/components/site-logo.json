@@ -1,0 +1,135 @@
+{
+  "title": "Logo",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "0448ff2f8cde"
+    },
+    {
+      "h1": "Logo"
+    },
+    {
+      "p": "The site's logo, leading to the home page; it shows the logo of the site settings"
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/site-logo/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. One row, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Logo",
+          "logo",
+          "An image from the assets, with its description",
+          "No"
+        ]
+      ],
+      "id": "56e13ecfca32"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Name beside the logo",
+          "site-logo (with-name)"
+        ]
+      ],
+      "id": "b70360dd3850"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "site-logo"
+        ]
+      ],
+      "id": "1707cd0fb2cb"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"site-logo\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"with-name\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": []"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "0bd36c42232a"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "82845c5bd33f"
+    }
+  ]
+}

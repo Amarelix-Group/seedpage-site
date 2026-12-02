@@ -1,0 +1,206 @@
+{
+  "title": "Products",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c71a557f6b06"
+    },
+    {
+      "h1": "Products"
+    },
+    {
+      "p": "A shop window: products with photo, name, price, a button to buy on a payment page and one to order on WhatsApp."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/products/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. One row, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Image",
+          "image",
+          "An image from the assets, with its description",
+          "No"
+        ],
+        [
+          "Name",
+          "name",
+          "Plain text, one line",
+          "Yes"
+        ],
+        [
+          "Price",
+          "price",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Text",
+          "text",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Link",
+          "link",
+          "A link: its text and address",
+          "No"
+        ],
+        [
+          "Collection (a Sheet or JSON file in the data folder)",
+          "source",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Keep only the items whose field or column has a value, as category = Mains or start >= today",
+          "filter",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "How many",
+          "limit",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "WhatsApp number",
+          "whatsapp",
+          "Plain text, one line",
+          "No"
+        ]
+      ],
+      "id": "f26127dc42ac"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "products"
+        ],
+        [
+          "[Image]",
+          "Stoneware mug",
+          "€ 24",
+          "Hand-thrown, glazed in sand white.",
+          "Buy (https://example.com/pay/mug)"
+        ]
+      ],
+      "id": "c8d8851b5397"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"products\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"A stoneware mug\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      \"Stoneware mug\","
+            },
+            {
+              "text": "      \"€ 24\","
+            },
+            {
+              "text": "      \"Hand-thrown, glazed in sand white.\","
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"Buy\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/pay/mug\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "ea00e1eed6d9"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "71afa3122254"
+    }
+  ]
+}

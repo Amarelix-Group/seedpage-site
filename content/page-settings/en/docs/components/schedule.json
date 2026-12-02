@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "A weekly timetable: classes by day, with time, who teaches, a tag such as the level and a link to book."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/components/schedule.json"
+    ]
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "title": "Table",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "f6f4c2eb8323"
+    },
+    {
+      "h1": "Table"
+    },
+    {
+      "p": "A data table; the first row is the header. It can also show a collection."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/table/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Header row",
+          "header",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Cell",
+          "cell",
+          "Text with headings, lists, links and bold",
+          "No"
+        ],
+        [
+          "Collection (a Sheet or JSON file in the data folder)",
+          "source",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Columns to show, in order (from a collection)",
+          "columns",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Headings of the columns, in the same order (from a collection)",
+          "labels",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "How many",
+          "limit",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Order",
+          "sort",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Keep only the items whose field or column has a value, as category = Mains or start >= today",
+          "filter",
+          "A value from a short list, or a setting",
+          "No"
+        ]
+      ],
+      "id": "abbad290410d"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Striped rows",
+          "table (striped)"
+        ]
+      ],
+      "id": "9fe174dd4f39"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "table"
+        ],
+        [
+          "Trip",
+          "Days",
+          "Level"
+        ],
+        [
+          "Alps traverse",
+          "7",
+          "Hard"
+        ],
+        [
+          "Coastal cycling",
+          "3",
+          "Easy"
+        ]
+      ],
+      "id": "e6e231c6c46a"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"table\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"striped\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Trip\","
+            },
+            {
+              "text": "      \"Days\","
+            },
+            {
+              "text": "      \"Level\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Alps traverse\","
+            },
+            {
+              "text": "      \"7\","
+            },
+            {
+              "text": "      \"Hard\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Coastal cycling\","
+            },
+            {
+              "text": "      \"3\","
+            },
+            {
+              "text": "      \"Easy\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "22abaa82702c"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "7a5ee75fb40b"
+    }
+  ]
+}

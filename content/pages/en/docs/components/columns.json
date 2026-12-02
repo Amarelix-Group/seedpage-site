@@ -1,0 +1,131 @@
+{
+  "title": "Columns",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c57e362ff19a"
+    },
+    {
+      "h1": "Columns"
+    },
+    {
+      "p": "Content side by side, one column per cell."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/columns/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Content",
+          "content",
+          "Text with headings, lists, links and bold",
+          "No"
+        ]
+      ],
+      "id": "b22b715cd461"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "columns"
+        ],
+        [
+          "What we offer: small groups and local guides.",
+          "Where we go: mountains, forests and coasts."
+        ]
+      ],
+      "id": "d2f623cad365"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"columns\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"What we offer: small groups and local guides.\","
+            },
+            {
+              "text": "      \"Where we go: mountains, forests and coasts.\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "9850d0a08731"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "dca2f7a53efe"
+    }
+  ]
+}

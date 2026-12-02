@@ -1,0 +1,345 @@
+{
+  "title": "Component catalog",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "30f08909c638"
+    },
+    {
+      "h1": "Component catalog"
+    },
+    {
+      "p": "Every component that comes with SeedPage, by group. Each page says what the component is for, its fields and variants, the table to write in Google Docs and the block of a page file."
+    },
+    {
+      "h2": "Text"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Component",
+          "What it is for"
+        ],
+        [
+          {
+            "text": "Accordion",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Faccordion.json"
+          },
+          "Questions and answers that open on click."
+        ],
+        [
+          {
+            "text": "Button",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbutton.json"
+          },
+          "One link shown as a button."
+        ],
+        [
+          {
+            "text": "Buttons",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbuttons.json"
+          },
+          "Several links shown as buttons in a row."
+        ],
+        [
+          {
+            "text": "Code",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcode.json"
+          },
+          "A command or a piece of code, shown as written, with a button to copy it."
+        ],
+        [
+          {
+            "text": "Call to action",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcta.json"
+          },
+          "A highlighted call to action: a sentence and a button."
+        ],
+        [
+          {
+            "text": "Facts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ffacts.json"
+          },
+          "Key facts as label and value pairs."
+        ],
+        [
+          {
+            "text": "Lead",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flead.json"
+          },
+          "A sentence or two that opens the page or a part of it, larger than the text: what the place is, what it promises."
+        ],
+        [
+          {
+            "text": "Note",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnote.json"
+          },
+          "A short aside the reader should not miss: a note, a tip or a warning."
+        ],
+        [
+          {
+            "text": "Quote",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fquote.json"
+          },
+          "What someone said, with their name, what they do and their photo: a client, a review, the press."
+        ],
+        [
+          {
+            "text": "Table",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftable.json"
+          },
+          "A data table; the first row is the header. It can also show a collection."
+        ],
+        [
+          {
+            "text": "Tabs",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftabs.json"
+          },
+          "Content in tabs: a label and its content per row."
+        ],
+        [
+          {
+            "text": "Title",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftitle.json"
+          },
+          "A heading; the variant sets its level."
+        ],
+        [
+          {
+            "text": "Table of contents",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftoc.json"
+          },
+          "A table of contents built from the page's headings."
+        ]
+      ],
+      "id": "580b6b913135"
+    },
+    {
+      "h2": "Media"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Component",
+          "What it is for"
+        ],
+        [
+          {
+            "text": "Carousel",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcarousel.json"
+          },
+          "Slides that rotate, one per row."
+        ],
+        [
+          {
+            "text": "Embed",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fembed.json"
+          },
+          "Content from an allowed service, such as a Google map."
+        ],
+        [
+          {
+            "text": "Gallery",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fgallery.json"
+          },
+          "A set of images shown as a grid."
+        ],
+        [
+          {
+            "text": "Hero",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fhero.json"
+          },
+          "A large opening banner: image, short text and a call to action."
+        ],
+        [
+          {
+            "text": "Image",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fimage.json"
+          },
+          "One image with an optional caption."
+        ],
+        [
+          {
+            "text": "Video",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fvideo.json"
+          },
+          "A YouTube or Vimeo video."
+        ]
+      ],
+      "id": "6262732f6028"
+    },
+    {
+      "h2": "Lists"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Component",
+          "What it is for"
+        ],
+        [
+          {
+            "text": "Cards",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcards.json"
+          },
+          "A grid of cards, one per row, or one per item of a collection: image, text and link."
+        ],
+        [
+          {
+            "text": "Dishes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fdishes.json"
+          },
+          "A menu or a price list: items by section with description and price, badges such as new, diet marks with a legend and a link to order or book."
+        ],
+        [
+          {
+            "text": "List of pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flist-pages.json"
+          },
+          "A list of pages from a folder, as links, cards or teasers."
+        ],
+        [
+          {
+            "text": "Products",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fproducts.json"
+          },
+          "A shop window: products with photo, name, price, a button to buy on a payment page and one to order on WhatsApp."
+        ],
+        [
+          {
+            "text": "Profile",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fprofile.json"
+          },
+          "A person: photo, name, roles and links."
+        ],
+        [
+          {
+            "text": "Profiles",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fprofiles.json"
+          },
+          "A group of people, each linked to their profile fragment."
+        ],
+        [
+          {
+            "text": "Timetable",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fschedule.json"
+          },
+          "A weekly timetable: classes by day, with time, who teaches, a tag such as the level and a link to book."
+        ],
+        [
+          {
+            "text": "Steps",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fsteps.json"
+          },
+          "Numbered steps of a procedure, each with what to do and an optional screenshot."
+        ],
+        [
+          {
+            "text": "Teaser",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fteaser.json"
+          },
+          "An image and text leading to another page; a link alone is filled from that page."
+        ]
+      ],
+      "id": "aa2be3490d4d"
+    },
+    {
+      "h2": "Navigation"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Component",
+          "What it is for"
+        ],
+        [
+          {
+            "text": "Breadcrumb",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fbreadcrumb.json"
+          },
+          "The path from the section down to this page."
+        ],
+        [
+          {
+            "text": "Language switcher",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flanguage-switcher.json"
+          },
+          "Links to this page in the site's other languages; put it in the header."
+        ],
+        [
+          {
+            "text": "Navigation",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fnav.json"
+          },
+          "A menu of links; indented items become a submenu."
+        ],
+        [
+          {
+            "text": "Previous and next",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fpager.json"
+          },
+          "Links to the previous and next page of a guide, in the order of its menu."
+        ],
+        [
+          {
+            "text": "Search",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fsearch.json"
+          },
+          "A search box for the whole site."
+        ],
+        [
+          {
+            "text": "Share",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fshare.json"
+          },
+          "Links to share the page by e-mail or on social networks."
+        ],
+        [
+          {
+            "text": "Logo",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fsite-logo.json"
+          },
+          "The site's logo, leading to the home page; it shows the logo of the site settings"
+        ]
+      ],
+      "id": "ef10914c362e"
+    },
+    {
+      "h2": "Layout"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Component",
+          "What it is for"
+        ],
+        [
+          {
+            "text": "Columns",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcolumns.json"
+          },
+          "Content side by side, one column per cell."
+        ],
+        [
+          {
+            "text": "Separator",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fseparator.json"
+          },
+          "A visible divider between parts of a page."
+        ]
+      ],
+      "id": "c8da846e5c45"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "0f91ecfadda3"
+    }
+  ]
+}

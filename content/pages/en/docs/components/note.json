@@ -1,0 +1,180 @@
+{
+  "title": "Note",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c93fb971b967"
+    },
+    {
+      "h1": "Note"
+    },
+    {
+      "p": "A short aside the reader should not miss: a note, a tip or a warning."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/note/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is a key and its value, in any order."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Title",
+          "title",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Text",
+          "text",
+          "Text with headings, lists, links and bold",
+          "Yes"
+        ]
+      ],
+      "id": "e1f3b4031a1a"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Tip",
+          "note (tip)"
+        ],
+        [
+          "Warning",
+          "note (warning)"
+        ]
+      ],
+      "id": "972c9deebad8"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "note"
+        ],
+        [
+          "title",
+          "Before you start"
+        ],
+        [
+          "text",
+          "Keep a copy of the site folder."
+        ]
+      ],
+      "id": "29c9dfdb9865"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"note\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"tip\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"title\","
+            },
+            {
+              "text": "      \"Before you start\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"text\","
+            },
+            {
+              "text": "      \"Keep a copy of the site folder.\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "d79f2ea30ba1"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "c237f7084a0d"
+    }
+  ]
+}

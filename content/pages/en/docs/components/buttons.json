@@ -1,0 +1,149 @@
+{
+  "title": "Buttons",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "9ea9ad9cde4f"
+    },
+    {
+      "h1": "Buttons"
+    },
+    {
+      "p": "Several links shown as buttons in a row."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/buttons/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Link",
+          "link",
+          "A link: its text and address",
+          "Yes"
+        ]
+      ],
+      "id": "a7d523d9c44b"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "buttons"
+        ],
+        [
+          "Book now (https://example.com/book/)",
+          "Ask a question (https://example.com/contact/)"
+        ]
+      ],
+      "id": "81b358f2ea1a"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"buttons\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"Book now\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/book/\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"Ask a question\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/contact/\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "4e7fb2522c0e"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "bc67b7a14518"
+    }
+  ]
+}

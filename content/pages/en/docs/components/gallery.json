@@ -1,0 +1,153 @@
+{
+  "title": "Gallery",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "a914693ea69f"
+    },
+    {
+      "h1": "Gallery"
+    },
+    {
+      "p": "A set of images shown as a grid."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/gallery/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Image",
+          "image",
+          "An image from the assets, with its description",
+          "Yes"
+        ]
+      ],
+      "id": "37d968be3f48"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "gallery"
+        ],
+        [
+          "[Image]",
+          "[Image]",
+          "[Image]"
+        ]
+      ],
+      "id": "2e573714f2f3"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"gallery\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Camp at night\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Summit view\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"River crossing\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "f09ef52610e3"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "3573b11f79d9"
+    }
+  ]
+}

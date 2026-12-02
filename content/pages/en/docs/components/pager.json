@@ -1,0 +1,124 @@
+{
+  "title": "Previous and next",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "6d9b88081365"
+    },
+    {
+      "h1": "Previous and next"
+    },
+    {
+      "p": "Links to the previous and next page of a guide, in the order of its menu."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/pager/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is a key and its value, in any order."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Navigation root",
+          "root",
+          "A link: its text and address",
+          "No"
+        ],
+        [
+          "Order",
+          "order",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Items",
+          "items",
+          "A list of items",
+          "No"
+        ]
+      ],
+      "id": "80de20c2214f"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "pager"
+        ]
+      ],
+      "id": "e4ff4549349b"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"pager\","
+            },
+            {
+              "text": "  \"rows\": []"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "8b384b3fe26c"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "cf16553db039"
+    }
+  ]
+}

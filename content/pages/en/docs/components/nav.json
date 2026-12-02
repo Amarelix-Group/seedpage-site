@@ -1,0 +1,176 @@
+{
+  "title": "Navigation",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "77c077d33db3"
+    },
+    {
+      "h1": "Navigation"
+    },
+    {
+      "p": "A menu of links; indented items become a submenu."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/nav/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is a key and its value, in any order."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Navigation root",
+          "root",
+          "A link: its text and address",
+          "No"
+        ],
+        [
+          "Depth",
+          "depth",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Order",
+          "order",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Items",
+          "items",
+          "A list of items",
+          "No"
+        ]
+      ],
+      "id": "4c7665694849"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Footer menu",
+          "nav (footer)"
+        ],
+        [
+          "Side menu of a section",
+          "nav (side)"
+        ]
+      ],
+      "id": "d1f56b29f7a5"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "nav"
+        ],
+        [
+          "depth",
+          "1"
+        ]
+      ],
+      "id": "acb55c07c40b"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"nav\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"footer\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"depth\","
+            },
+            {
+              "text": "      \"1\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "748069165556"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "2eba58c68842"
+    }
+  ]
+}

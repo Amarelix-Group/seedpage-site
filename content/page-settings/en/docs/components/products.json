@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "A shop window: products with photo, name, price, a button to buy on a payment page and one to order on WhatsApp."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/components/products.json"
+    ]
+  ]
+}

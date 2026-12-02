@@ -1,0 +1,264 @@
+{
+  "title": "Dishes",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "6acbd7a7e18b"
+    },
+    {
+      "h1": "Dishes"
+    },
+    {
+      "p": "A menu or a price list: items by section with description and price, badges such as new, diet marks with a legend and a link to order or book."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/dishes/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Section",
+          "section",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Name",
+          "name",
+          "Plain text, one line",
+          "Yes"
+        ],
+        [
+          "Text",
+          "text",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Price",
+          "price",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Tags",
+          "tags",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Link",
+          "link",
+          "A link: its text and address",
+          "No"
+        ],
+        [
+          "Collection (a Sheet or JSON file in the data folder)",
+          "source",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Keep only the items whose field or column has a value, as category = Mains or start >= today",
+          "filter",
+          "A value from a short list, or a setting",
+          "No"
+        ]
+      ],
+      "id": "8ad055fede6a"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Section links at the top",
+          "dishes (index)"
+        ]
+      ],
+      "id": "90863ef3b3d4"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "dishes"
+        ],
+        [
+          "To share",
+          "Hummus and flatbread",
+          "Chickpeas, tahini, lemon and warm bread.",
+          "7.50",
+          "vegan"
+        ],
+        [
+          "To share",
+          "Crispy potatoes",
+          "With a smoked paprika mayonnaise.",
+          "5.90",
+          "new, vegetarian"
+        ],
+        [
+          "Bowls",
+          "Market bowl",
+          "Grains, roasted vegetables and a soft egg.",
+          "12.50",
+          "popular, gluten-free"
+        ]
+      ],
+      "id": "cd66d37cd4e8"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"dishes\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"index\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"To share\","
+            },
+            {
+              "text": "      \"Hummus and flatbread\","
+            },
+            {
+              "text": "      \"Chickpeas, tahini, lemon and warm bread.\","
+            },
+            {
+              "text": "      \"7.50\","
+            },
+            {
+              "text": "      \"vegan\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"To share\","
+            },
+            {
+              "text": "      \"Crispy potatoes\","
+            },
+            {
+              "text": "      \"With a smoked paprika mayonnaise.\","
+            },
+            {
+              "text": "      \"5.90\","
+            },
+            {
+              "text": "      \"new, vegetarian\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Bowls\","
+            },
+            {
+              "text": "      \"Market bowl\","
+            },
+            {
+              "text": "      \"Grains, roasted vegetables and a soft egg.\","
+            },
+            {
+              "text": "      \"12.50\","
+            },
+            {
+              "text": "      \"popular, gluten-free\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "847c725a56c1"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "0db7ec878aa6"
+    }
+  ]
+}

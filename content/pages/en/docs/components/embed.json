@@ -1,0 +1,146 @@
+{
+  "title": "Embed",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "0ae24a6cea40"
+    },
+    {
+      "h1": "Embed"
+    },
+    {
+      "p": "Content from an allowed service, such as a Google map."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/embed/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. One row, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Address",
+          "url",
+          "Plain text, one line",
+          "Yes"
+        ],
+        [
+          "Title",
+          "title",
+          "Plain text, one line",
+          "No"
+        ]
+      ],
+      "id": "78113d2abc9a"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "embed"
+        ],
+        [
+          "Map (https://www.google.com/maps/embed?pb=example)",
+          "Meeting point"
+        ]
+      ],
+      "id": "e1fbdd76ec78"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"embed\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"Map\","
+            },
+            {
+              "text": "        \"href\": \"https://www.google.com/maps/embed?pb=example\""
+            },
+            {
+              "text": "      },"
+            },
+            {
+              "text": "      \"Meeting point\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "74883c4a2e44"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "5e3c78b21035"
+    }
+  ]
+}

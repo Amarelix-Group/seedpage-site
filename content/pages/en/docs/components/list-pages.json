@@ -1,0 +1,212 @@
+{
+  "title": "List of pages",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "9674691e759b"
+    },
+    {
+      "h1": "List of pages"
+    },
+    {
+      "p": "A list of pages from a folder, as links, cards or teasers."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/list-pages/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. One row, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Folder",
+          "folder",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Order",
+          "sort",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "How many",
+          "limit",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Only pages with this tag",
+          "tag",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Only items of this content model",
+          "model",
+          "A value from a short list, or a setting",
+          "No"
+        ],
+        [
+          "Keep only the items whose field or column has a value, as category = Mains or start >= today",
+          "filter",
+          "A value from a short list, or a setting",
+          "No"
+        ]
+      ],
+      "id": "352c6bdfecc5"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "As cards",
+          "list-pages (cards)"
+        ],
+        [
+          "As teasers",
+          "list-pages (teasers)"
+        ],
+        [
+          "With dates",
+          "list-pages (dates)"
+        ],
+        [
+          "Related pages (same tags)",
+          "list-pages (related)"
+        ],
+        [
+          "With tag filter",
+          "list-pages (filter)"
+        ]
+      ],
+      "id": "62146d83dbb4"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "list-pages"
+        ],
+        [
+          "magazine"
+        ],
+        [
+          "limit",
+          "3"
+        ]
+      ],
+      "id": "e50463a45ea4"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"list-pages\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"cards\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"magazine\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"limit\","
+            },
+            {
+              "text": "      \"3\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "72d47cd24628"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "cb6ee05dbd9e"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "title": "Steps",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "445897c374c7"
+    },
+    {
+      "h1": "Steps"
+    },
+    {
+      "p": "Numbered steps of a procedure, each with what to do and an optional screenshot."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/steps/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Title",
+          "title",
+          "Plain text, one line",
+          "Yes"
+        ],
+        [
+          "Text",
+          "text",
+          "Text with headings, lists, links and bold",
+          "No"
+        ],
+        [
+          "Image",
+          "image",
+          "An image from the assets, with its description",
+          "No"
+        ]
+      ],
+      "id": "7d5f41eb7dcf"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "steps"
+        ],
+        [
+          "Open the site",
+          "In the list of sites, choose Edit."
+        ],
+        [
+          "Publish",
+          "Choose Publish at the top, then Publish again."
+        ]
+      ],
+      "id": "04de3f3edd30"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"steps\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Open the site\","
+            },
+            {
+              "text": "      \"In the list of sites, choose Edit.\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Publish\","
+            },
+            {
+              "text": "      \"Choose Publish at the top, then Publish again.\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "f385b9330f9f"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "fa54b0ec5795"
+    }
+  ]
+}

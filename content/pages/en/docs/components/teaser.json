@@ -1,0 +1,265 @@
+{
+  "title": "Teaser",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "7d9c1b7c0e5c"
+    },
+    {
+      "h1": "Teaser"
+    },
+    {
+      "p": "An image and text leading to another page; a link alone is filled from that page."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/teaser/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is a key and its value, in any order."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Image",
+          "image",
+          "An image from the assets, with its description",
+          "No"
+        ],
+        [
+          "Text above the title",
+          "pretitle",
+          "Plain text, one line",
+          "No"
+        ],
+        [
+          "Title",
+          "title",
+          "Plain text, one line",
+          "Yes"
+        ],
+        [
+          "Text",
+          "text",
+          "Text with headings, lists, links and bold",
+          "No"
+        ],
+        [
+          "Link",
+          "link",
+          "A link: its text and address",
+          "No"
+        ]
+      ],
+      "id": "f54fecb69821"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Large",
+          "teaser (hero)"
+        ],
+        [
+          "Featured",
+          "teaser (featured)"
+        ],
+        [
+          "Image on the right",
+          "teaser (image-right)"
+        ]
+      ],
+      "id": "25a3d8b9795c"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "teaser"
+        ],
+        [
+          "image",
+          "[Image]"
+        ],
+        [
+          "pretitle",
+          "Magazine"
+        ],
+        [
+          "title",
+          "Surfing the cold north"
+        ],
+        [
+          "text",
+          "Wetsuits, waves and northern light."
+        ],
+        [
+          "link",
+          "Read more (https://example.com/magazine/)"
+        ]
+      ],
+      "id": "ae295283f5c5"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"teaser\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"hero\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"image\","
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"image\": \"Surfer on a cold beach\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"pretitle\","
+            },
+            {
+              "text": "      \"Magazine\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"title\","
+            },
+            {
+              "text": "      \"Surfing the cold north\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"text\","
+            },
+            {
+              "text": "      \"Wetsuits, waves and northern light.\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"link\","
+            },
+            {
+              "text": "      {"
+            },
+            {
+              "text": "        \"link\": \"Read more\","
+            },
+            {
+              "text": "        \"href\": \"https://example.com/magazine/\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "c2c44f55316f"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "c5a703d46009"
+    }
+  ]
+}

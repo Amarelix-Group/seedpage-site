@@ -1,0 +1,153 @@
+{
+  "title": "Accordion",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "75544739ee57"
+    },
+    {
+      "h1": "Accordion"
+    },
+    {
+      "p": "Questions and answers that open on click."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/accordion/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. Each row is one item, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Question",
+          "question",
+          "Plain text, one line",
+          "Yes"
+        ],
+        [
+          "Answer",
+          "answer",
+          "Text with headings, lists, links and bold",
+          "Yes"
+        ]
+      ],
+      "id": "88af9466c2d4"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "accordion"
+        ],
+        [
+          "Do I need experience?",
+          "No. Every trip has a level, and guides adapt the pace."
+        ],
+        [
+          "What should I bring?",
+          "Boots, a rain jacket and a water bottle."
+        ]
+      ],
+      "id": "eecc21757306"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"accordion\","
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Do I need experience?\","
+            },
+            {
+              "text": "      \"No. Every trip has a level, and guides adapt the pace.\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"What should I bring?\","
+            },
+            {
+              "text": "      \"Boots, a rain jacket and a water bottle.\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "4a7be3cfe9f1"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "ef547249d90f"
+    }
+  ]
+}

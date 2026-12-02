@@ -1,0 +1,158 @@
+{
+  "title": "Title",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "05fba2dc8df4"
+    },
+    {
+      "h1": "Title"
+    },
+    {
+      "p": "A heading; the variant sets its level."
+    },
+    {
+      "h2": "See it live"
+    },
+    {
+      "p": [
+        "The component library shows this component in the default theme, in every variant:",
+        " ",
+        {
+          "link": "open it in the component library",
+          "href": "https://demo.seedpage.uk/library/components/title/"
+        }
+      ]
+    },
+    {
+      "h2": "Fields"
+    },
+    {
+      "p": "What the component’s dialog asks for. In a Doc, keyed rows start with the key; rows in order follow the order below. One row, its cells in the order of the fields."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Field",
+          "Key",
+          "Kind",
+          "Required"
+        ],
+        [
+          "Title",
+          "title",
+          "Plain text, one line",
+          "Yes"
+        ]
+      ],
+      "id": "50a8e2a4d875"
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how the component looks. Write it in parentheses after the name in the table’s first cell, several separated by commas."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Variant",
+          "Write in the first cell"
+        ],
+        [
+          "Level 1 (page title)",
+          "title (1)"
+        ],
+        [
+          "Level 2",
+          "title (2)"
+        ],
+        [
+          "Level 3",
+          "title (3)"
+        ]
+      ],
+      "id": "bffb1d1170d4"
+    },
+    {
+      "h2": "In Google Docs"
+    },
+    {
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "title"
+        ],
+        [
+          "Our adventures"
+        ]
+      ],
+      "id": "c44e94a81948"
+    },
+    {
+      "h2": "In a page file"
+    },
+    {
+      "p": "In a site kept as a folder or in Git, the same component is a block of the page’s JSON file:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"title\","
+            },
+            {
+              "text": "  \"variants\": ["
+            },
+            {
+              "text": "    \"1\""
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"rows\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"Our adventures\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "JSON"
+        ]
+      ],
+      "id": "8b19c34e0d95"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "93338cecaa08"
+    }
+  ]
+}
