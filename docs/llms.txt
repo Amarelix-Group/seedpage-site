@@ -88,6 +88,7 @@
 - [SeedPage home](https://seedpage.uk/en/docs/getting-started/seedpage-home/): The folder where SeedPage keeps your sites, sign-ins and work on this computer, how to move it and what to back up.
 - [Updating and uninstalling](https://seedpage.uk/en/docs/getting-started/updating/): Get a newer SeedPage without losing your sites, or remove it from this computer.
 - [Google Drive](https://seedpage.uk/en/docs/google/): Sites kept in Google Drive: pages as Google Docs, settings as Google Sheets, edited in Drive or in SeedPage, and how to set up Google access.
+- [Containers in a Doc](https://seedpage.uk/en/docs/google/containers/): How a page Doc says which container of its template each component goes in: marker tables, simple and nested mode, and the warnings when one is wrong.
 - [Set up Google access](https://seedpage.uk/en/docs/google/setup/): Let SeedPage reach Google Drive: your own Google Cloud project, the three APIs, the consent screen, a Desktop app client, signing in, a team and CI.
 - [The site folder in Drive](https://seedpage.uk/en/docs/google/site-folder/): What is in a site's folder in Google Drive: conf for administrators, content for editors, every file and folder, sharing, and making one from a starter.
 - [Writing a page in Google Docs](https://seedpage.uk/en/docs/google/write-page/): How a Google Doc becomes a page: the title, text and headings, components as tables, variants, rows, images, links, lists and empty cells.
