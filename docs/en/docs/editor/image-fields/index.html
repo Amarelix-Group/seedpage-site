@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image fields · SeedPage</title>
+  <meta name="description" content="The image field of a component dialog: choosing an image from the site’s assets or the web, its description, and dragging images onto the page.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/editor/image-fields/">
+  <meta property="og:title" content="Image fields">
+  <meta property="og:description" content="The image field of a component dialog: choosing an image from the site’s assets or the web, its description, and dragging images onto the page.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/editor/image-fields/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/e018ca5858cb-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"The page editor","item":"https://seedpage.uk/en/docs/editor/"},{"@type":"ListItem","position":4,"name":"Image fields","item":"https://seedpage.uk/en/docs/editor/image-fields/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/image-fields/">Image fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/link-fields/">Link fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/text-fields/">Text and rich text fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/dialog/">The component dialog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/toolbar/">The component toolbar</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/components-panel/">The components panel</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Image fields</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Image fields</h1><p>An image component, a hero, a card or a profile shows a picture. Its dialog has an image field: the picture it shows now, where it comes from, the ways to change it, and its description.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/e018ca5858cb-1600.webp" srcset="/assets/img/e018ca5858cb-400.webp 400w, /assets/img/e018ca5858cb-800.webp 800w, /assets/img/e018ca5858cb-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The dialog of an Image component: the picture of the team, the words From the site’s assets and team, the buttons Replace from assets, Use a web address, Open and Remove, the Description of the image and a Caption" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Picture</p></td><td><p>The image the component shows now.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Where it comes from</p></td><td><p>From the site’s assets, from a web address, or pasted in the Google Doc on a Drive site. Under it, the image’s name or address.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Replace from assets</p></td><td><p>Picks another image of the site. With no image yet, the button says Choose from assets.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Use a web address</p></td><td><p>Shows an image from another site by its address, which must start with https://.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Open</p></td><td><p>Opens the image on its own, in a new tab.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Remove</p></td><td><p>Leaves the field without an image.</p></td></tr>
+                            <tr><td><p>7</p></td><td><p>Description</p></td><td><p>What the image shows, in a few words.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="choosing-from-the-assets">Choosing from the assets</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/946fcfd0f179-1600.webp" srcset="/assets/img/946fcfd0f179-400.webp 400w, /assets/img/946fcfd0f179-800.webp 800w, /assets/img/946fcfd0f179-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Choose an image window with the trail Assets, a filter, the site’s photos as tiles with their names, and the Cancel and Select buttons" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Where you are</p></td><td><p>The assets folder you are in; click to go back up.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Filter</p></td><td><p>Finds images by name, in every folder.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Images</p></td><td><p>Folders first, then the images. Click one to pick it, or click it twice to pick it and close.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Select</p></td><td><p>Puts the picked image in the field.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Images are added to the site in the console’s Assets section, by uploading them; the editor uses those already there.</p><h2 id="the-description">The description</h2><p>The description is read aloud to people who cannot see the image and is read by search engines. Say what the image shows, as you would on the phone: Our team in a meeting, not team.jpg. An image that only decorates can be left without one. The editor warns about a page whose images have no description.</p><p>On a Drive site, an image pasted in the Doc keeps its description in the Doc: right-click it there and choose Alt text. The field then shows it but cannot change it.</p><h2 id="dragging-an-image-onto-the-page">Dragging an image onto the page</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/c3d390299ec7-1600.webp" srcset="/assets/img/c3d390299ec7-400.webp 400w, /assets/img/c3d390299ec7-800.webp 800w, /assets/img/c3d390299ec7-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The editor with the Assets tab open: a filter, the hint Drag an image onto the page to show it there, and the site’s images as tiles" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Filter</p></td><td><p>Narrows the images by name.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Hint</p></td><td><p>What to do with them.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Image</p></td><td><p>Drag it into a container of the page: a new Image component is added there, showing it. Then add its description in the component’s dialog.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/assets/">Assets</a></li><li><a href="/en/docs/editor/dialog/">The component dialog</a></li><li><a href="/en/docs/editor/link-fields/">Link fields</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#choosing-from-the-assets">Choosing from the assets</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-description">The description</a></li>
+            <li class="toc__item"><a class="toc__link" href="#dragging-an-image-onto-the-page">Dragging an image onto the page</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
