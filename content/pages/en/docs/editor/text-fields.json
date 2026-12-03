@@ -1,0 +1,159 @@
+{
+  "title": "Text and rich text fields",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "6361f6aa2139"
+    },
+    {
+      "h1": "Text and rich text fields"
+    },
+    {
+      "p": "Most of what a component says is typed into a text field. There are two kinds: a single line, for a title or a caption, and rich text, a box of several lines with simple marks for headings, bullets, links and bold."
+    },
+    {
+      "h2": "Text"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-field-text.png",
+            "alt": "The dialog of a Title component with one field, Title, holding The people you will talk to"
+          }
+        ]
+      ],
+      "id": "dae6e1df034f"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Text field",
+          "One line, kept as typed. Empty, the component leaves that part out."
+        ]
+      ],
+      "id": "b31df4e71109"
+    },
+    {
+      "h2": "Rich text"
+    },
+    {
+      "p": "A rich text field is a box of several lines, with a hint under it. Each line is a paragraph. A few marks at the start or around a whole line change what it is."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-field-richtext.png",
+            "alt": "The dialog of a Columns component with two items, each a Content box whose first line, How we started, is written between two pairs of asterisks, with the hint about marks under each box"
+          }
+        ]
+      ],
+      "id": "ceafa693a573"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Rich text",
+          "One paragraph a line. Here the first line, between double asterisks, is bold."
+        ],
+        [
+          "2",
+          "Hint",
+          "The marks this field understands."
+        ]
+      ],
+      "id": "1f091b3ab553"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "## Our services",
+          "A heading. One # for each level: ## is a section heading, ### one under it."
+        ],
+        [
+          "2",
+          "- Bookkeeping",
+          "A bullet. Lines that follow each other with - make one list."
+        ],
+        [
+          "3",
+          "[Book a meeting](/en/contact/)",
+          "A link: the text in brackets, where it goes in parentheses. A page of the site by its address, or a web address."
+        ],
+        [
+          "4",
+          "**How we started**",
+          "Bold."
+        ]
+      ],
+      "id": "4dacd7cfdecc"
+    },
+    {
+      "p": "A mark covers a whole line: a line is a heading, a bullet, a link or bold, as a whole. A link or a bold word inside a sentence is not possible here; split it into its own line, or write the page in Google Docs on a Drive site, where any part of a sentence can be a link."
+    },
+    {
+      "p": "A link to a page of the site is kept as a link to that page, not to its address: if the page later moves, the link follows it. The dialog shows it by its address, the one it has now."
+    },
+    {
+      "h2": "A title and its text"
+    },
+    {
+      "p": "Some components keep a title and a text in one place, such as a card or a column. Their dialog shows them apart, a Title line and a text box under it, and writes them back together."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The component dialog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fdialog.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Component catalog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8c6c7dc02bfc"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The text fields of a component dialog: one line of text, and rich text with headings, bullets, links and bold written as simple marks."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/text-fields.json"
+    ]
+  ]
+}

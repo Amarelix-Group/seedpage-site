@@ -157,6 +157,12 @@
         ],
         [
           {
+            "link": "Text and rich text fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftext-fields.json"
+          }
+        ],
+        [
+          {
             "link": "The page editor",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
           }
