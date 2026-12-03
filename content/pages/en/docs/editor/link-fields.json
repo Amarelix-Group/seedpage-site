@@ -144,6 +144,12 @@
             "link": "Fragments",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ffragments.json"
           }
+        ],
+        [
+          {
+            "link": "Choices, lists and code",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fchoice-fields.json"
+          }
         ]
       ]
     },

@@ -190,6 +190,12 @@
             "link": "Component catalog",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
           }
+        ],
+        [
+          {
+            "link": "Choices, lists and code",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fchoice-fields.json"
+          }
         ]
       ]
     },

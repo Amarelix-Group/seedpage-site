@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The other fields of a component dialog: settings picked from a list, lists of links one a line, and code kept exactly as typed."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/choice-fields.json"
+    ]
+  ]
+}
