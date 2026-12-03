@@ -1,0 +1,142 @@
+{
+  "title": "What is published",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "73df0eaf3a48"
+    },
+    {
+      "h1": "What is published"
+    },
+    {
+      "p": "Publishing sends a folder of ready files to the host. Nothing else runs there: no database, no server program, no SeedPage. This page lists what is in that folder, so you know what visitors, search engines and the host receive."
+    },
+    {
+      "h2": "Pages"
+    },
+    {
+      "p": "Every page becomes an index.html in a folder named after its address: the page about/team is published as about/team/index.html and opens at /about/team/. With several languages, each language has its own folder: /en/, /pt-br/, /es/. The home page of the site is index.html at the root."
+    },
+    {
+      "ul": [
+        [
+          "Each page carries its title, description, canonical address, the alternates in the other languages, and the tags that shape how a link to it looks when shared: title, description and a picture cut to 1200 by 630."
+        ],
+        [
+          "A page marked Hide from search engines in its properties says noindex, and is left out of the sitemap, llms.txt and the site search."
+        ],
+        [
+          "404.html is the page shown for an address that does not exist. GitHub Pages and Cloudflare Pages both use it."
+        ]
+      ]
+    },
+    {
+      "h2": "Images"
+    },
+    {
+      "p": "Images are published in the assets/img folder, in WebP, at widths of 400, 800 and 1600 pixels (never larger than the original), and the browser picks the size it needs. Their names are made from their content, so a changed image gets a new name and is never served stale from a cache."
+    },
+    {
+      "h2": "Styles and scripts"
+    },
+    {
+      "p": "styles.css holds what every page needs. The theme's files and the few scripts some components use (navigation, tabs, carousel, search, code copying) are in assets/, also named from their content, and each page links only the ones it uses. Pages without such components run no script at all."
+    },
+    {
+      "h2": "For search engines and AI"
+    },
+    {
+      "ul": [
+        [
+          "sitemap.xml: every page that is not hidden from search engines, with the date it last changed and its other languages."
+        ],
+        [
+          "robots.txt: lets every crawler in and points to the sitemap. Published only when the site has its address at the root of a domain: under a folder, crawlers would not read it."
+        ],
+        [
+          "llms.txt: the same pages with their descriptions, by language, in the form AI answer engines read."
+        ],
+        [
+          "Structured data in each page, in JSON-LD: the site and its organization on the home page, a breadcrumb trail on the pages under it, and an article on pages with a date."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "The sitemap, robots.txt and llms.txt need the site's address, which Settings keeps once the site is first published. How links to other sites are marked for search engines (nofollow, sponsored) is set in ",
+        {
+          "link": "Settings: search engines",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings-search-engines.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Site search"
+    },
+    {
+      "p": "search-index.json, one per language, holds the words of every page that is not hidden from search engines. The search component reads it in the visitor's browser, so search works with no server."
+    },
+    {
+      "h2": "Security"
+    },
+    {
+      "p": "Every page carries a Content Security Policy: the browser may load scripts, styles and fonts only from the site itself, images from the site and from https addresses, and frames only from the video, map and audio services the embed component knows. A script injected into a page would not run. Theme files are linked with their checksum, so a changed file is refused."
+    },
+    {
+      "p": "_headers holds the same policy as response headers, with others: no guessing of file types, a strict referrer, no camera, microphone or location, no framing by other sites, and how long browsers may cache each kind of file (a year for assets, whose names change with their content; always checked for pages). Cloudflare Pages applies _headers. GitHub Pages ignores it, which is why the policy is also written in each page."
+    },
+    {
+      "h2": "Checking with Lighthouse"
+    },
+    {
+      "p": "Lighthouse measures a page's performance, accessibility, best practices and search engine readiness, each from 0 to 100. SeedPage's own components and starter sites are checked to score 100 in all four. To check your site, open a published page in Chrome, then More tools, Developer tools, the Lighthouse tab, and Analyze page load; or type the page's address at pagespeed.web.dev."
+    },
+    {
+      "p": "What a site adds can lower the score: very large images uploaded as they are still get smaller copies, but a missing alternative text, low contrast in a theme of your own, or an embedded video from another service weigh on it. Lighthouse names each problem and the element it is on."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Publishing",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Page properties",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+          }
+        ],
+        [
+          {
+            "link": "Settings: search engines",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings-search-engines.json"
+          }
+        ],
+        [
+          {
+            "link": "Cloudflare Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fcloudflare-pages.json"
+          }
+        ],
+        [
+          {
+            "link": "Embed",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fembed.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "096d6ee288ec"
+    }
+  ]
+}

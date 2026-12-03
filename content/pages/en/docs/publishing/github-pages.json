@@ -256,6 +256,12 @@
             "link": "Publishing from CI",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fci.json"
           }
+        ],
+        [
+          {
+            "link": "What is published",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fwhat-is-published.json"
+          }
         ]
       ]
     },
