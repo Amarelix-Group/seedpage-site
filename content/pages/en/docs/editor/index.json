@@ -217,6 +217,12 @@
         ],
         [
           {
+            "link": "Image fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fimage-fields.json"
+          }
+        ],
+        [
+          {
             "link": "The console",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
           }

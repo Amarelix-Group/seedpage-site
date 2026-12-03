@@ -1,0 +1,203 @@
+{
+  "title": "Image fields",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "0cb17fee8bd1"
+    },
+    {
+      "h1": "Image fields"
+    },
+    {
+      "p": "An image component, a hero, a card or a profile shows a picture. Its dialog has an image field: the picture it shows now, where it comes from, the ways to change it, and its description."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-field-image.png",
+            "alt": "The dialog of an Image component: the picture of the team, the words From the site’s assets and team, the buttons Replace from assets, Use a web address, Open and Remove, the Description of the image and a Caption"
+          }
+        ]
+      ],
+      "id": "c7c9c6d7d483"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Picture",
+          "The image the component shows now."
+        ],
+        [
+          "2",
+          "Where it comes from",
+          "From the site’s assets, from a web address, or pasted in the Google Doc on a Drive site. Under it, the image’s name or address."
+        ],
+        [
+          "3",
+          "Replace from assets",
+          "Picks another image of the site. With no image yet, the button says Choose from assets."
+        ],
+        [
+          "4",
+          "Use a web address",
+          "Shows an image from another site by its address, which must start with https://."
+        ],
+        [
+          "5",
+          "Open",
+          "Opens the image on its own, in a new tab."
+        ],
+        [
+          "6",
+          "Remove",
+          "Leaves the field without an image."
+        ],
+        [
+          "7",
+          "Description",
+          "What the image shows, in a few words."
+        ]
+      ],
+      "id": "4f3120b1bfeb"
+    },
+    {
+      "h2": "Choosing from the assets"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-choose-image.png",
+            "alt": "The Choose an image window with the trail Assets, a filter, the site’s photos as tiles with their names, and the Cancel and Select buttons"
+          }
+        ]
+      ],
+      "id": "42312eceb8ae"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Where you are",
+          "The assets folder you are in; click to go back up."
+        ],
+        [
+          "2",
+          "Filter",
+          "Finds images by name, in every folder."
+        ],
+        [
+          "3",
+          "Images",
+          "Folders first, then the images. Click one to pick it, or click it twice to pick it and close."
+        ],
+        [
+          "4",
+          "Select",
+          "Puts the picked image in the field."
+        ]
+      ],
+      "id": "855b2fa0ebb7"
+    },
+    {
+      "p": "Images are added to the site in the console’s Assets section, by uploading them; the editor uses those already there."
+    },
+    {
+      "h2": "The description"
+    },
+    {
+      "p": "The description is read aloud to people who cannot see the image and is read by search engines. Say what the image shows, as you would on the phone: Our team in a meeting, not team.jpg. An image that only decorates can be left without one. The editor warns about a page whose images have no description."
+    },
+    {
+      "p": "On a Drive site, an image pasted in the Doc keeps its description in the Doc: right-click it there and choose Alt text. The field then shows it but cannot change it."
+    },
+    {
+      "h2": "Dragging an image onto the page"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-assets.png",
+            "alt": "The editor with the Assets tab open: a filter, the hint Drag an image onto the page to show it there, and the site’s images as tiles"
+          }
+        ]
+      ],
+      "id": "6bf5579bdf33"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Filter",
+          "Narrows the images by name."
+        ],
+        [
+          "2",
+          "Hint",
+          "What to do with them."
+        ],
+        [
+          "3",
+          "Image",
+          "Drag it into a container of the page: a new Image component is added there, showing it. Then add its description in the component’s dialog."
+        ]
+      ],
+      "id": "5f0d84f8e096"
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Assets",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fassets.json"
+          }
+        ],
+        [
+          {
+            "link": "The component dialog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fdialog.json"
+          }
+        ],
+        [
+          {
+            "link": "Link fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flink-fields.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "40e2d9b9ec7e"
+    }
+  ]
+}
