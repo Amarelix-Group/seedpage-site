@@ -132,6 +132,12 @@
             "link": "The component toolbar",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftoolbar.json"
           }
+        ],
+        [
+          {
+            "link": "Containers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fcontainers.json"
+          }
         ]
       ]
     },

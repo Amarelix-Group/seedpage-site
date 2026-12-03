@@ -1,0 +1,170 @@
+{
+  "title": "Containers",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "5a4497fdb656"
+    },
+    {
+      "h1": "Containers"
+    },
+    {
+      "p": "A page is made from a template. The template fixes the parts that are the same on every page, such as the header and the footer, and leaves one or more containers open. A page's own components always go in one of those open containers; most templates have one, called main."
+    },
+    {
+      "h2": "The containers of a page"
+    },
+    {
+      "p": "The Content tree tab of the side panel shows them, each with what it holds, in the order of the page."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-containers-tree.png",
+            "alt": "The Content tree tab: Container main holding Text, Accordion and a Container, which holds a Call to action"
+          }
+        ]
+      ],
+      "id": "4928c1905e46"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Container · main",
+          "An open container of the template, with its name. Everything under it is the page's own."
+        ],
+        [
+          "2",
+          "Container",
+          "A container of the page's own, inside main, with the components it holds under it."
+        ]
+      ],
+      "id": "b30a3f62f4e7"
+    },
+    {
+      "p": "Click a line to select that component on the page. In edit mode, an empty place of a container shows Drag components here: drop a component from the Components tab there."
+    },
+    {
+      "h2": "A container of the page's own"
+    },
+    {
+      "p": "On some sites a page can also group components in a container of its own: a band across the page with a coloured background, for instance, around a call to action. The site offers this when its settings use nested containers; the starter sites do."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-containers-add.png",
+            "alt": "The Components tab with Container under Layout, described as a band of its own around components"
+          }
+        ]
+      ],
+      "id": "9625f4ea4343"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Container",
+          "Drag it onto the page like any component. It arrives empty, with its own Drag components here."
+        ]
+      ],
+      "id": "fc75585e9b33"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-containers-own.png",
+            "alt": "The Frequent questions page with its yellow band selected: a blue frame named Container, its toolbar, and two drop places"
+          }
+        ]
+      ],
+      "id": "da1c10c60842"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "The container",
+          "Selected from the tree or by clicking a free place of it. Drop components in it, or move the ones already there in and out."
+        ],
+        [
+          "2",
+          "Toolbar",
+          "The wrench chooses its style, the arrows move it with everything inside, and the bin removes it."
+        ]
+      ],
+      "id": "dd8bcfc7eddb"
+    },
+    {
+      "p": "A container's styles come from the theme: on the starter sites, a soft, dark or accent band. Removing a container keeps what it held: the components move up into the container around it. Remove them one by one first if they should go too."
+    },
+    {
+      "h2": "Containers that take only some components"
+    },
+    {
+      "p": "A template can say which components a container takes. Components that do not fit are greyed out in the Components tab, and dropping one there says This container does not take that component."
+    },
+    {
+      "h2": "On a Google Drive site"
+    },
+    {
+      "p": "In the page's Google Doc, a container is a table of one cell with its name, before its components. On a site with nested containers, a table with /main or /container closes it. The editor writes these tables for you; they matter only when the Doc is changed by hand."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The components panel",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fcomponents-panel.json"
+          }
+        ],
+        [
+          {
+            "link": "The component toolbar",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftoolbar.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8fe1bd975c5a"
+    }
+  ]
+}
