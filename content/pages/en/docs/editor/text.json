@@ -1,0 +1,138 @@
+{
+  "title": "Text between components",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "b0d2beb1f850"
+    },
+    {
+      "h1": "Text between components"
+    },
+    {
+      "p": "Besides components, a page can hold text of its own between them: headings, paragraphs and lists. The most common is the page's title at the top, a first-level heading."
+    },
+    {
+      "h2": "Selecting it"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-text-selected.png",
+            "alt": "The Frequent questions page with its title selected: a blue frame around it and a small toolbar saying Text with an Edit button"
+          }
+        ]
+      ],
+      "id": "b60f89ae2d3f"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Text",
+          "A run of text between components, selected like a component."
+        ],
+        [
+          "2",
+          "Edit",
+          "Opens it in a dialog."
+        ]
+      ],
+      "id": "ebe98a2254fa"
+    },
+    {
+      "h2": "Changing it"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-text-dialog.png",
+            "alt": "The Text dialog with a rich text box holding the heading Frequent questions, the menu set to Heading 1, and the Done button"
+          }
+        ]
+      ],
+      "id": "0f21a6e5f910"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Paragraph or heading",
+          "Here a paragraph can also be a Heading 1, the page's title. A page has one."
+        ],
+        [
+          "2",
+          "Text",
+          "The same rich text box as in a component: bold, italic, links and lists on any words."
+        ],
+        [
+          "3",
+          "Done",
+          "Saves the text and redraws the page."
+        ]
+      ],
+      "id": "92ae693f0603"
+    },
+    {
+      "p": "Everything in the run changes at once: each paragraph keeps its kind, and new ones can be added with Enter."
+    },
+    {
+      "h2": "On a Google Drive site"
+    },
+    {
+      "p": "The text is the Google Doc's own: the toolbar also has Edit in Google Docs, where the text can be moved, removed or written anywhere between the component tables. Edit changes it without leaving the editor."
+    },
+    {
+      "h2": "What it cannot do yet"
+    },
+    {
+      "p": "In the editor, a run of text is changed, not moved or removed, and a new one is not added between components. For a new block of text, drag in a component that holds text, such as Lead, Columns or Note. On a Drive site, do it in the Doc."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Text and rich text fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftext-fields.json"
+          }
+        ],
+        [
+          {
+            "link": "The component toolbar",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftoolbar.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "d6771c81a9fd"
+    }
+  ]
+}

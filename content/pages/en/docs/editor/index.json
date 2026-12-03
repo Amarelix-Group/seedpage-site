@@ -244,6 +244,12 @@
             "link": "For authors",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fauthors.json"
           }
+        ],
+        [
+          {
+            "link": "Text between components",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftext.json"
+          }
         ]
       ]
     },
