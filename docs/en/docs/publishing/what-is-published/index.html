@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What is published · SeedPage</title>
+  <meta name="description" content="The files a published SeedPage site is made of: pages, images, styles, sitemap, robots.txt, llms.txt, search index, structured data, headers and CSP.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/publishing/what-is-published/">
+  <meta property="og:title" content="What is published">
+  <meta property="og:description" content="The files a published SeedPage site is made of: pages, images, styles, sitemap, robots.txt, llms.txt, search index, structured data, headers and CSP.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/publishing/what-is-published/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Publishing","item":"https://seedpage.uk/en/docs/publishing/"},{"@type":"ListItem","position":4,"name":"What is published","item":"https://seedpage.uk/en/docs/publishing/what-is-published/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/own-domain/">A domain of your own</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/change-destination/">Change where a site is published</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/cloudflare-pages/">Cloudflare Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/github-pages/">GitHub Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/ci/">Publishing from CI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/what-is-published/">What is published</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="breadcrumb__item" aria-current="page">What is published</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>What is published</h1><p>Publishing sends a folder of ready files to the host. Nothing else runs there: no database, no server program, no SeedPage. This page lists what is in that folder, so you know what visitors, search engines and the host receive.</p><h2 id="pages">Pages</h2><p>Every page becomes an index.html in a folder named after its address: the page about/team is published as about/team/index.html and opens at /about/team/. With several languages, each language has its own folder: /en/, /pt-br/, /es/. The home page of the site is index.html at the root.</p><ul><li>Each page carries its title, description, canonical address, the alternates in the other languages, and the tags that shape how a link to it looks when shared: title, description and a picture cut to 1200 by 630.</li><li>A page marked Hide from search engines in its properties says noindex, and is left out of the sitemap, llms.txt and the site search.</li><li>404.html is the page shown for an address that does not exist. GitHub Pages and Cloudflare Pages both use it.</li></ul><h2 id="images">Images</h2><p>Images are published in the assets/img folder, in WebP, at widths of 400, 800 and 1600 pixels (never larger than the original), and the browser picks the size it needs. Their names are made from their content, so a changed image gets a new name and is never served stale from a cache.</p><h2 id="styles-and-scripts">Styles and scripts</h2><p>styles.css holds what every page needs. The theme&#39;s files and the few scripts some components use (navigation, tabs, carousel, search, code copying) are in assets/, also named from their content, and each page links only the ones it uses. Pages without such components run no script at all.</p><h2 id="for-search-engines-and-ai">For search engines and AI</h2><ul><li>sitemap.xml: every page that is not hidden from search engines, with the date it last changed and its other languages.</li><li>robots.txt: lets every crawler in and points to the sitemap. Published only when the site has its address at the root of a domain: under a folder, crawlers would not read it.</li><li>llms.txt: the same pages with their descriptions, by language, in the form AI answer engines read.</li><li>Structured data in each page, in JSON-LD: the site and its organization on the home page, a breadcrumb trail on the pages under it, and an article on pages with a date.</li></ul><p>The sitemap, robots.txt and llms.txt need the site&#39;s address, which Settings keeps once the site is first published. How links to other sites are marked for search engines (nofollow, sponsored) is set in <a href="/en/docs/console/settings-search-engines/">Settings: search engines</a>.</p><h2 id="site-search">Site search</h2><p>search-index.json, one per language, holds the words of every page that is not hidden from search engines. The search component reads it in the visitor&#39;s browser, so search works with no server.</p><h2 id="security">Security</h2><p>Every page carries a Content Security Policy: the browser may load scripts, styles and fonts only from the site itself, images from the site and from https addresses, and frames only from the video, map and audio services the embed component knows. A script injected into a page would not run. Theme files are linked with their checksum, so a changed file is refused.</p><p>_headers holds the same policy as response headers, with others: no guessing of file types, a strict referrer, no camera, microphone or location, no framing by other sites, and how long browsers may cache each kind of file (a year for assets, whose names change with their content; always checked for pages). Cloudflare Pages applies _headers. GitHub Pages ignores it, which is why the policy is also written in each page.</p><h2 id="checking-with-lighthouse">Checking with Lighthouse</h2><p>Lighthouse measures a page&#39;s performance, accessibility, best practices and search engine readiness, each from 0 to 100. SeedPage&#39;s own components and starter sites are checked to score 100 in all four. To check your site, open a published page in Chrome, then More tools, Developer tools, the Lighthouse tab, and Analyze page load; or type the page&#39;s address at pagespeed.web.dev.</p><p>What a site adds can lower the score: very large images uploaded as they are still get smaller copies, but a missing alternative text, low contrast in a theme of your own, or an embedded video from another service weigh on it. Lighthouse names each problem and the element it is on.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/publishing/">Publishing</a></li><li><a href="/en/docs/reference/page-properties/">Page properties</a></li><li><a href="/en/docs/console/settings-search-engines/">Settings: search engines</a></li><li><a href="/en/docs/publishing/cloudflare-pages/">Cloudflare Pages</a></li><li><a href="/en/docs/components/embed/">Embed</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#pages">Pages</a></li>
+            <li class="toc__item"><a class="toc__link" href="#images">Images</a></li>
+            <li class="toc__item"><a class="toc__link" href="#styles-and-scripts">Styles and scripts</a></li>
+            <li class="toc__item"><a class="toc__link" href="#for-search-engines-and-ai">For search engines and AI</a></li>
+            <li class="toc__item"><a class="toc__link" href="#site-search">Site search</a></li>
+            <li class="toc__item"><a class="toc__link" href="#security">Security</a></li>
+            <li class="toc__item"><a class="toc__link" href="#checking-with-lighthouse">Checking with Lighthouse</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

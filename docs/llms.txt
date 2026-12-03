@@ -93,6 +93,7 @@
 - [Cloudflare Pages](https://seedpage.uk/en/docs/publishing/cloudflare-pages/): Publish a site on Cloudflare Pages for free: the token to make once, the project SeedPage creates, the pages.dev address and the free plan's limits.
 - [GitHub Pages](https://seedpage.uk/en/docs/publishing/github-pages/): Publish a site on GitHub Pages for free: the code GitHub asks for the first time, the repository SeedPage makes, the github.io address and what can go wrong.
 - [A domain of your own](https://seedpage.uk/en/docs/publishing/own-domain/): Publish a site at your own domain on GitHub Pages: the address setting, the DNS records SeedPage shows, Cloudflare and other providers, and HTTPS.
+- [What is published](https://seedpage.uk/en/docs/publishing/what-is-published/): The files a published SeedPage site is made of: pages, images, styles, sitemap, robots.txt, llms.txt, search index, structured data, headers and CSP.
 - [Reference](https://seedpage.uk/en/docs/reference/): Reference lists of SeedPage, made from the product itself: warnings, settings, properties and more.
 - [Commands](https://seedpage.uk/en/docs/reference/commands/): Every command that comes with SeedPage: what it does and its options.
 - [Errors](https://seedpage.uk/en/docs/reference/errors/): Every error the list of sites, the setup wizard and the editor can show, and what to do about it.

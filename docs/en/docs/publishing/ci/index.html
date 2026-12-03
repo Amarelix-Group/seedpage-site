@@ -91,6 +91,7 @@
                   <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/cloudflare-pages/">Cloudflare Pages</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/github-pages/">GitHub Pages</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/ci/">Publishing from CI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/what-is-published/">What is published</a></li>
                   </ul></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
@@ -300,7 +301,7 @@ jobs:
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><p>FOLDER_ID is the site&#39;s folder in Drive: the last part of its address when you open it, after folders/. PROJECT_NUMBER, PROJECT_ID, POOL and PROVIDER come from the Google Cloud console.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>The build step prints warnings: they do not stop the publish, and the same ones show in SeedPage&#39;s editor. Fix them there and the next run publishes the fix.</li><li>Permission denied or 404 when the build reads Drive: the folder is not shared with the service account, or one of the three APIs is off.</li><li>The auth step fails: the provider&#39;s condition names another repository, or the role Workload Identity User was granted to another principal.</li><li>The push is refused: the token has no write access to the pages repository, or has expired; or contents: write is missing from permissions.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/publishing/github-pages/">GitHub Pages</a></li><li><a href="/en/docs/publishing/own-domain/">A domain of your own</a></li><li><a href="/en/docs/publishing/">Publishing</a></li></ul></div>
+                        <div class="text"><p>FOLDER_ID is the site&#39;s folder in Drive: the last part of its address when you open it, after folders/. PROJECT_NUMBER, PROJECT_ID, POOL and PROVIDER come from the Google Cloud console.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>The build step prints warnings: they do not stop the publish, and the same ones show in SeedPage&#39;s editor. Fix them there and the next run publishes the fix.</li><li>Permission denied or 404 when the build reads Drive: the folder is not shared with the service account, or one of the three APIs is off.</li><li>The auth step fails: the provider&#39;s condition names another repository, or the role Workload Identity User was granted to another principal.</li><li>The push is refused: the token has no write access to the pages repository, or has expired; or contents: write is missing from permissions.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/publishing/github-pages/">GitHub Pages</a></li><li><a href="/en/docs/publishing/own-domain/">A domain of your own</a></li><li><a href="/en/docs/publishing/">Publishing</a></li><li><a href="/en/docs/publishing/what-is-published/">What is published</a></li></ul></div>
                       </div>
                     </div>
                   </main>
