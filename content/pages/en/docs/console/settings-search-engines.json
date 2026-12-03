@@ -1,0 +1,126 @@
+{
+  "title": "Search engines settings",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "0cd3f97baa96"
+    },
+    {
+      "h1": "Search engines settings"
+    },
+    {
+      "p": [
+        "The Search engines group of ",
+        {
+          "link": "Settings",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
+        },
+        " tells search engines two things about the site’s links, and whether its pages say they are made with SeedPage. A link written in Google Docs or in the editor holds only its address, so these rules are written once, for the whole site."
+      ]
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-settings-search.png",
+            "alt": "The Search engines group of the Clear Accounts starter: Say it is made with SeedPage set to Yes, Links not endorsed with forum.example.com, Paid links with partner-shop.com and affiliate.example, and the Save button"
+          }
+        ]
+      ],
+      "id": "12aae75d01fa"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Say it is made with SeedPage",
+          "Yes puts a generator tag in each page, unseen by visitors, which the tools counting which software makes websites read. No leaves it out."
+        ],
+        [
+          "2",
+          "Links not endorsed (nofollow)",
+          "external marks every link that leaves the site; or a list of domains, separated by commas, marks only the links to them. Search engines do not count these links as a recommendation."
+        ],
+        [
+          "3",
+          "Paid links (sponsored)",
+          "Domains separated by commas: affiliates, sponsors, partner shops. Their links are marked as paid."
+        ],
+        [
+          "4",
+          "Save",
+          "A value that is not a domain is refused, and nothing is saved."
+        ]
+      ],
+      "id": "11e08ab82ee1"
+    },
+    {
+      "h2": "How links are matched"
+    },
+    {
+      "ul": [
+        "A domain covers its subdomains: partner-shop.com also marks links to shop.partner-shop.com. A leading www is left out on both sides.",
+        "An entry may be written as an address (https://www.partner-shop.com/offers); only its domain counts.",
+        "Links inside the site, and links to the site’s own address, are never marked. Naming the site’s own domain as paid raises a warning.",
+        "A link that matches both lists gets both: rel=\"nofollow sponsored\".",
+        "The rules apply to every link of every page, in text, buttons, cards, menus, header and footer, at the next build."
+      ]
+    },
+    {
+      "h2": "The rest of what search engines read"
+    },
+    {
+      "p": [
+        "Titles, descriptions, the sitemap, robots.txt, structured data and link previews come from each page and from the site’s address; see ",
+        {
+          "link": "Settings",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
+        },
+        " for the address and ",
+        {
+          "link": "Page properties",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+        },
+        " for each page."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
+          }
+        ],
+        [
+          {
+            "link": "Site settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+          }
+        ],
+        [
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "4bccd67baa63"
+    }
+  ]
+}

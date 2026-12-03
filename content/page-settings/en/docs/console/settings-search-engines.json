@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The Search engines group of the settings: the SeedPage generator tag, and which outgoing links are not endorsed (nofollow) or are paid (sponsored)."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/settings-search-engines.json"
+    ]
+  ]
+}
