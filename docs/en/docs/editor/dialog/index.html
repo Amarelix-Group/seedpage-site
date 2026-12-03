@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The component dialog · SeedPage</title>
+  <meta name="description" content="Changing a component: its dialog, the Content, Options and Styles tabs, lists of items, and what Done and Cancel do.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/editor/dialog/">
+  <meta property="og:title" content="The component dialog">
+  <meta property="og:description" content="Changing a component: its dialog, the Content, Options and Styles tabs, lists of items, and what Done and Cancel do.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/editor/dialog/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/ffad32ea8500-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"The page editor","item":"https://seedpage.uk/en/docs/editor/"},{"@type":"ListItem","position":4,"name":"The component dialog","item":"https://seedpage.uk/en/docs/editor/dialog/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/dialog/">The component dialog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/toolbar/">The component toolbar</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/components-panel/">The components panel</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="breadcrumb__item" aria-current="page">The component dialog</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>The component dialog</h1><p>Edit in a component’s toolbar opens its dialog: a form with the component’s fields, filled with what it shows now. Change them and press Done; the page redraws with the change.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/ffad32ea8500-1600.webp" srcset="/assets/img/ffad32ea8500-400.webp 400w, /assets/img/ffad32ea8500-800.webp 800w, /assets/img/ffad32ea8500-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The dialog of the Hero component: its title, the Content and Styles tabs, the image field with its picture and buttons, the description of the image, the title and the text, and the Cancel and Done buttons" width="2560" height="2000" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Title</p></td><td><p>The kind of component being changed.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Tabs</p></td><td><p>Content, then Options and Styles when the component has them.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Fields</p></td><td><p>One per thing the component shows: here an image, its description, a title and a text. Some have a hint under them.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Close</p></td><td><p>Leaves without changing anything, like Cancel or the Escape key.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Cancel</p></td><td><p>Leaves without changing anything.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Done</p></td><td><p>Saves the change and redraws the page.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-tabs">The tabs</h2><ul><li><strong>Content</strong>: what the component says and shows. Each kind of field has its own page: text, rich text, links, images, choices, lists and code.</li><li><strong>Options</strong>: settings of how it works rather than what it says, such as which folder a list of pages lists, or how many it shows.</li><li><strong>Styles</strong>: looks the theme offers for this component, as boxes to tick. Several can be on at once.</li></ul></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/945d9c2f850c-1600.webp" srcset="/assets/img/945d9c2f850c-400.webp 400w, /assets/img/945d9c2f850c-800.webp 800w, /assets/img/945d9c2f850c-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Styles tab of the Hero dialog with three boxes: Full width, Dark, and Cover, which is ticked" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Styles</p></td><td><p>The tab of the component’s looks.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Looks</p></td><td><p>Tick one or more. Full width and Dark come with SeedPage; Cover comes from this site’s theme.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A style changes how a component looks inside its place on the page: colours, a background, the arrangement of its parts. How wide it is on each device is set in Layout mode, not with a style.</p><h2 id="lists-of-items">Lists of items</h2><p>Some components hold a list: the questions of an accordion, the cards of a set of cards, the facts of Facts. Their dialog shows each item as a small form, with buttons to move it up or down or take it out, and Add an item at the end.</p><p>A list filled from a collection of the site, such as a table of opening hours kept in Data, shows no items here: it says which collection it shows, with Open in Data to change it there.</p><h2 id="a-component-with-nothing-to-fill">A component with nothing to fill</h2><p>A few components make themselves from the site, such as the breadcrumb or the language switcher. Their dialog says so, and may have only Styles.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/editor/toolbar/">The component toolbar</a></li><li><a href="/en/docs/editor/">The page editor</a></li><li><a href="/en/docs/console/data/">Data</a></li><li><a href="/en/docs/components/">Component catalog</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-tabs">The tabs</a></li>
+            <li class="toc__item"><a class="toc__link" href="#lists-of-items">Lists of items</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-component-with-nothing-to-fill">A component with nothing to fill</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
