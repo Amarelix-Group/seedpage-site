@@ -68,6 +68,7 @@
 - [Containers](https://seedpage.uk/en/docs/editor/containers/): Where a page's components go: the open containers of its template, and containers of the page's own that group components in a band.
 - [The component dialog](https://seedpage.uk/en/docs/editor/dialog/): Changing a component: its dialog, the Content, Options and Styles tabs, lists of items, and what Done and Cancel do.
 - [Image fields](https://seedpage.uk/en/docs/editor/image-fields/): The image field of a component dialog: choosing an image from the site’s assets or the web, its description, and dragging images onto the page.
+- [Layout mode](https://seedpage.uk/en/docs/editor/layout/): How wide each component is on a phone, a tablet and a desktop: columns, empty columns before it, hiding it, and container widths.
 - [Link fields](https://seedpage.uk/en/docs/editor/link-fields/): The link field of a component dialog: what the link says, where it goes, choosing a page of the site, links to the web, and links to fragments.
 - [Fields from a linked page](https://seedpage.uk/en/docs/editor/linked-fields/): A teaser can show the image, title and text of the page it links to, or its own: the choice in its dialog, and how empty fields fall back.
 - [Required fields](https://seedpage.uk/en/docs/editor/required-fields/): Fields a component cannot do without are marked Required in its dialog, and Done waits until they are filled in.
