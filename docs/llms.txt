@@ -63,6 +63,7 @@
 - [Templates](https://seedpage.uk/en/docs/console/templates/): The Templates section of the console: what a template is, making one blank or as a copy, what uses it, and deleting it.
 - [For developers](https://seedpage.uk/en/docs/developers/): How a SeedPage site is made: storage, templates, containers, layout and breakpoints, components, themes and the build.
 - [The page editor](https://seedpage.uk/en/docs/editor/): A tour of the page editor: the top bar, the panel of components, content tree and assets, the canvas, and the Edit, Layout and Preview modes.
+- [The components panel](https://seedpage.uk/en/docs/editor/components-panel/): Adding components to a page: the groups of the components panel, the filter, which containers take which components, and dragging one into place.
 - [What SeedPage is](https://seedpage.uk/en/docs/getting-started/): SeedPage makes websites of plain files: what that means, where the content lives and who it is for.
 - [How it works](https://seedpage.uk/en/docs/getting-started/how-it-works/): One change followed from the editor to a visitor: where it is kept, how it is built and where it is served from.
 - [Install on Linux](https://seedpage.uk/en/docs/getting-started/install-linux/): Install Node.js and SeedPage on Linux, start it from a terminal or the file manager and stop it.
