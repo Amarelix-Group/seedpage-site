@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Make a page in another language of the site as a copy of it, then translate its components, its text and its properties in the editor, or with an AI agent."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/translate.json"
+    ]
+  ]
+}

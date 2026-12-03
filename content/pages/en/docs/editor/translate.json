@@ -1,0 +1,214 @@
+{
+  "title": "Translate a page",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "63c633e15ecd"
+    },
+    {
+      "h1": "Translate a page"
+    },
+    {
+      "p": "On a site with several languages, each language has its own copy of every page, at the same place: /en/prices/ and /pt-br/prices/. A page is translated by making that copy and writing it in the other language. The copy starts with the same components, text and properties, so only the words change."
+    },
+    {
+      "h2": "Make the copy"
+    },
+    {
+      "p": "Select the page in Pages, in the console. Its details end with Languages: the same page in each of the site's other languages."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/translate-languages.png",
+            "alt": "The Prices page selected in English, with Languages listing Português, Not translated yet, and Create"
+          }
+        ]
+      ],
+      "id": "529af8dca9e9"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "A language",
+          "The page in that language: its address when it exists, Not translated yet when it does not. Show goes to it."
+        ],
+        [
+          "2",
+          "Create",
+          "Makes the page in that language as a copy of this one, its content and properties, and selects it."
+        ]
+      ],
+      "id": "9ce4edf67ee0"
+    },
+    {
+      "p": "A page not yet in a language also shows in that language's tree, in italics, where it will be:"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/translate-untranslated.png",
+            "alt": "In the Portuguese tree, Opening hours marked Not translated yet, Create this page at the top, and its details: the address it will have and what creating it does"
+          }
+        ]
+      ],
+      "id": "e967f04ee381"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Not translated yet",
+          "The page in the main language has no copy in this language yet."
+        ],
+        [
+          "2",
+          "Create this page",
+          "Makes the copy here, as Create does."
+        ],
+        [
+          "3",
+          "Details",
+          "The address the copy will have, and the page it copies."
+        ]
+      ],
+      "id": "14afe4ffb6ff"
+    },
+    {
+      "p": "The page above it must exist in that language first: a page under /pt-br/services/ needs /pt-br/services/. SeedPage says which one to create."
+    },
+    {
+      "h2": "Translate it"
+    },
+    {
+      "p": "Choose Edit to open the copy in the page editor, then write each part in the other language:"
+    },
+    {
+      "ul": [
+        [
+          "Each component: open its dialog and change its texts, its link labels and its image descriptions."
+        ],
+        [
+          "The text between components."
+        ],
+        [
+          "The page properties: the title, the description for search engines and the title in the navigation."
+        ]
+      ]
+    },
+    {
+      "p": "The copy's header and footer are those of its language. Its links to other pages are copied as they are, so they still lead to the pages of the language it was copied from: choose each one again in the copy, picking the page in its own language. Images are shared by every language; only their descriptions are translated."
+    },
+    {
+      "p": "The page's address keeps its name in every language: only the language folder changes."
+    },
+    {
+      "h2": "What else is translated"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Fragments",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ffragments.json"
+          },
+          ": the header and the footer have a copy per language, made the same way."
+        ],
+        [
+          {
+            "link": "Data",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fdata.json"
+          },
+          ": a new collection is made in every language, to translate its rows."
+        ],
+        [
+          {
+            "link": "Tags",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftags.json"
+          },
+          ": each tag has a title per language."
+        ],
+        [
+          {
+            "link": "Content",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent.json"
+          },
+          ": an item is translated from its details, as a page is."
+        ]
+      ]
+    },
+    {
+      "h2": "With an AI agent"
+    },
+    {
+      "p": [
+        "An AI agent connected to SeedPage translates a page in the same steps: it makes the copy and then writes each component in the other language. Ask it in its own chat, for example \"translate the Prices page into Portuguese\". See ",
+        {
+          "link": "AI agents",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "What visitors see"
+    },
+    {
+      "p": "A page is published in a language once its copy exists there. Until then it is left out of that language: its navigation and its sitemap do not list it, and the language switcher on the page in the main language leads to the home page of the other language instead."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Pages in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fpages.json"
+          }
+        ],
+        [
+          {
+            "link": "Languages settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings-languages.json"
+          }
+        ],
+        [
+          {
+            "link": "Page properties",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fpage.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "909b27bd8209"
+    }
+  ]
+}

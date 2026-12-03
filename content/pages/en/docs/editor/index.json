@@ -286,6 +286,12 @@
             "link": "The template editor",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftemplate.json"
           }
+        ],
+        [
+          {
+            "link": "Translate a page",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftranslate.json"
+          }
         ]
       ]
     },

@@ -129,6 +129,12 @@
             "link": "Errors",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
           }
+        ],
+        [
+          {
+            "link": "Translate a page",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftranslate.json"
+          }
         ]
       ]
     },
