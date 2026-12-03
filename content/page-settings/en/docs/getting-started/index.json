@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "SeedPage makes websites of plain files: what that means, where the content lives and who it is for."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/getting-started/index.json"
+    ]
+  ]
+}

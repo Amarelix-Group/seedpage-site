@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The Tags section of the console: the site’s tags, a slug that never changes, a title per language, tags under tags, and how lists use them."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/tags.json"
+    ]
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "title": "Content",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "19d2bb14eedc"
+    },
+    {
+      "h1": "Content"
+    },
+    {
+      "p": "Some content repeats with the same fields: an event has a title, a date and a place; a job has a title, a salary and a closing date. In SeedPage each kind is a content type, and each event or job is an item of it. An item is written in a form, not laid out by hand: its page is made from its type’s template, and lists of pages can show items too."
+    },
+    {
+      "p": "The screens below are of the Rio Vivo starter, whose content type is Volunteer day. A site without content types shows a short note here instead."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-content.png",
+            "alt": "The Content section: the type Volunteer day with 8 items, Find an item, the items with their addresses, New, and the form area"
+          }
+        ]
+      ],
+      "id": "d4556154d204"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "A content type",
+          "Its name and how many items it has. Choose a type to see its items."
+        ],
+        [
+          "2",
+          "Find an item",
+          "Shows only the items whose title, name or folder has what you type."
+        ],
+        [
+          "3",
+          "Items",
+          "Each item with its language and the address of its page, grouped by folder."
+        ],
+        [
+          "4",
+          "New",
+          "A new item of the type chosen."
+        ],
+        [
+          "5",
+          "The form",
+          "The chosen item’s fields."
+        ]
+      ],
+      "id": "69795bb52540"
+    },
+    {
+      "h2": "An item"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-content-item.png",
+            "alt": "An item open: its name and address, Folder, its fields (Title, Summary, Photo, Date, Place and more), See its page, Delete and Save"
+          }
+        ]
+      ],
+      "id": "507fef368a7a"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Name and address",
+          "The item’s name makes the last part of its page’s address. It is written once, when the item is made."
+        ],
+        [
+          "2",
+          "Folder",
+          "An optional group, like 2027 or festival/jazz, to keep many items in order."
+        ],
+        [
+          "3",
+          "Fields",
+          "One per field of the type. A star marks a required field; a wrong value is said under it."
+        ],
+        [
+          "4",
+          "See its page",
+          "Opens the item’s page in a new tab, as it will look once published."
+        ],
+        [
+          "5",
+          "Delete",
+          "SeedPage asks first. The item goes to the trash, where it can be brought back; its page leaves the site at the next publish."
+        ],
+        [
+          "6",
+          "Save",
+          "Saves the item. Leaving an item with changes not saved asks first."
+        ]
+      ],
+      "id": "7ca5d3a376ba"
+    },
+    {
+      "p": "Each kind of field has its own input: a date picker, a choice from a list, yes or no, an image of the site’s assets, a link with its text and address, another item. Under the fields, on a site with languages, Languages shows the item in the others: Show opens it, Create makes it from this one, to translate."
+    },
+    {
+      "p": "When the type’s template has containers open to pages, Edit its page opens the item’s page in the page editor, to add components of its own around the fields."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Content types",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+          }
+        ],
+        [
+          {
+            "link": "Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fpages.json"
+          }
+        ],
+        [
+          {
+            "link": "Field kinds",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ffield-kinds.json"
+          }
+        ],
+        [
+          {
+            "link": "Tour of the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "723ef76a5a8e"
+    }
+  ]
+}

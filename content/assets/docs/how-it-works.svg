@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" rx="48" fill="#f1f7f3"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect x="80" y="250" width="300" height="300" rx="28" fill="#fff" stroke="#dfe9e3" stroke-width="6"/>
+<circle cx="230" cy="250" r="34" fill="#1b7a43"/><text x="230" y="263" font-size="34" font-weight="700" fill="#fff">1</text>
+<text x="230" y="360" font-size="44" font-weight="700" fill="#06140d">Editor</text>
+<text x="230" y="430" font-size="30" fill="#33473b">SeedPage or</text><text x="230" y="472" font-size="30" fill="#33473b">Google Docs</text>
+<path d="M396 400 h48 m-18 -18 l18 18 l-18 18" fill="none" stroke="#1b7a43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="460" y="250" width="300" height="300" rx="28" fill="#fff" stroke="#dfe9e3" stroke-width="6"/>
+<circle cx="610" cy="250" r="34" fill="#1b7a43"/><text x="610" y="263" font-size="34" font-weight="700" fill="#fff">2</text>
+<text x="610" y="360" font-size="44" font-weight="700" fill="#06140d">Store</text>
+<text x="610" y="430" font-size="30" fill="#33473b">a folder, GitHub</text><text x="610" y="472" font-size="30" fill="#33473b">or Google Drive</text>
+<path d="M776 400 h48 m-18 -18 l18 18 l-18 18" fill="none" stroke="#1b7a43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="840" y="250" width="300" height="300" rx="28" fill="#fff" stroke="#dfe9e3" stroke-width="6"/>
+<circle cx="990" cy="250" r="34" fill="#1b7a43"/><text x="990" y="263" font-size="34" font-weight="700" fill="#fff">3</text>
+<text x="990" y="360" font-size="44" font-weight="700" fill="#06140d">Build</text>
+<text x="990" y="430" font-size="30" fill="#33473b">static HTML,</text><text x="990" y="472" font-size="30" fill="#33473b">images, sitemap</text>
+<path d="M1156 400 h48 m-18 -18 l18 18 l-18 18" fill="none" stroke="#1b7a43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1220" y="250" width="300" height="300" rx="28" fill="#fff" stroke="#dfe9e3" stroke-width="6"/>
+<circle cx="1370" cy="250" r="34" fill="#1b7a43"/><text x="1370" y="263" font-size="34" font-weight="700" fill="#fff">4</text>
+<text x="1370" y="360" font-size="44" font-weight="700" fill="#06140d">Host</text>
+<text x="1370" y="430" font-size="30" fill="#33473b">GitHub Pages or</text><text x="1370" y="472" font-size="30" fill="#33473b">Cloudflare Pages</text>
+<text x="800" y="700" font-size="34" fill="#33473b">Visitors get plain files from the host: no server runs SeedPage when they visit.</text>
+</g></svg>

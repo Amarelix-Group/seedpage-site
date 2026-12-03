@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Move a site kept on this computer to GitHub or Google Drive, take a site out of the list, delete it, and restore it within 30 days."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/sites/move-remove.json"
+    ]
+  ]
+}

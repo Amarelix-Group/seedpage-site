@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Install Node.js and SeedPage on a Mac, start it with a double-click and stop it."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/getting-started/install-macos.json"
+    ]
+  ]
+}

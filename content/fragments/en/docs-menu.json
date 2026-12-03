@@ -34,9 +34,24 @@
               "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Findex.json"
             },
             {
+              "text": "Getting started",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Findex.json"
+            },
+            {
               "text": "Tutorial: your first site",
               "bullet": true,
               "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+            },
+            {
+              "text": "The list of sites",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Findex.json"
+            },
+            {
+              "text": "The console",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
             },
             {
               "text": "For authors",

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Collections in the console: tables of rows such as a menu, products or classes, edited row by row and shown by components on any page."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/data.json"
+    ]
+  ]
+}

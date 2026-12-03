@@ -69,6 +69,18 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/carousel.png",
+            "alt": "The carousel example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "21db25691677"
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -102,7 +114,7 @@
           "No"
         ]
       ],
-      "id": "e81db11f7b30"
+      "id": "79d37aa2bfb6"
     },
     {
       "h2": "Variants"
@@ -126,17 +138,57 @@
           "carousel (autoplay)"
         ]
       ],
-      "id": "5d73ff90cdf4"
+      "id": "86c28d81fc59"
+    },
+    {
+      "h2": "Warnings it can raise"
+    },
+    {
+      "p": [
+        "The editor and the build say these when a block of this component needs a fix. All warnings are listed in ",
+        {
+          "link": "the warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says"
+        ],
+        [
+          {
+            "text": "single_item_container"
+          },
+          "A {block} has a single item; a simpler component would do."
+        ],
+        [
+          {
+            "text": "unnamed_item"
+          },
+          "Item {index} of a {block} has no title; a generic name is used."
+        ]
+      ],
+      "id": "2516fda7df3b"
     },
     {
       "h2": "In Google Docs"
     },
     {
-      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table: The first row of the table here only names the columns; the Doc table is the rows below it."
     },
     {
       "name": "table",
       "rows": [
+        [
+          "Image",
+          "Text",
+          "Link"
+        ],
         [
           "carousel"
         ],
@@ -151,7 +203,7 @@
           "See trip (https://example.com/desert/)"
         ]
       ],
-      "id": "5c34a730af7b"
+      "id": "1369d13de7e2"
     },
     {
       "h2": "In a page file"
@@ -274,7 +326,296 @@
           "JSON"
         ]
       ],
-      "id": "82b36281d40b"
+      "id": "4df554c66502"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "carousel"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "carousel__controls"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "carousel__indicator"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "carousel__indicators"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "carousel__next"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "carousel__pause"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "carousel__previous"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "carousel__slide"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "carousel__slides"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "carousel--gallery"
+          },
+          "A variant"
+        ],
+        [
+          {
+            "text": "carousel--autoplay"
+          },
+          "A variant"
+        ],
+        [
+          {
+            "text": "carousel--enhanced"
+          },
+          "Added by the component itself: a setting, or what its script does"
+        ]
+      ],
+      "id": "b1ea7d664fd5"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<section class=\"carousel\" aria-roledescription=\"carousel\" aria-label=\"Highlights\" data-carousel>"
+            },
+            {
+              "text": "<div class=\"carousel__slides\" id=\"carousel-1-slides\">"
+            },
+            {
+              "text": "<div class=\"carousel__slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 2\">"
+            },
+            {
+              "text": "<div class=\"teaser teaser--hero hero\">"
+            },
+            {
+              "text": "<div class=\"teaser__media\"><img src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"Alpine lake\" width=\"1800\" height=\"900\" fetchpriority=\"high\" decoding=\"async\"></div>"
+            },
+            {
+              "text": "<div class=\"teaser__body\">"
+            },
+            {
+              "text": "<h2 class=\"teaser__title\"><a href=\"https://example.com/alps/\">Alps</a></h2>"
+            },
+            {
+              "text": "<div class=\"teaser__text\"><p>Seven days hut to hut.</p></div>"
+            },
+            {
+              "text": "<div class=\"teaser__actions\"><a class=\"button\" href=\"https://example.com/alps/\">See trip</a></div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "<div class=\"carousel__slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 2\">"
+            },
+            {
+              "text": "<div class=\"teaser teaser--hero hero\">"
+            },
+            {
+              "text": "<div class=\"teaser__media\"><img src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"Desert dunes\" width=\"1800\" height=\"900\" loading=\"lazy\" decoding=\"async\"></div>"
+            },
+            {
+              "text": "<div class=\"teaser__body\">"
+            },
+            {
+              "text": "<h2 class=\"teaser__title\"><a href=\"https://example.com/desert/\">Desert</a></h2>"
+            },
+            {
+              "text": "<div class=\"teaser__text\"><p>Nights under the stars.</p></div>"
+            },
+            {
+              "text": "<div class=\"teaser__actions\"><a class=\"button\" href=\"https://example.com/desert/\">See trip</a></div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "<div class=\"carousel__controls\" hidden>"
+            },
+            {
+              "text": "<button class=\"carousel__previous\" type=\"button\" aria-controls=\"carousel-1-slides\">Previous</button>"
+            },
+            {
+              "text": "<button class=\"carousel__next\" type=\"button\" aria-controls=\"carousel-1-slides\">Next</button>"
+            },
+            {
+              "text": "<div class=\"carousel__indicators\">"
+            },
+            {
+              "text": "<button class=\"carousel__indicator\" type=\"button\" aria-label=\"Show slide 1\"></button>"
+            },
+            {
+              "text": "<button class=\"carousel__indicator\" type=\"button\" aria-label=\"Show slide 2\"></button>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</section>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "54c649a90ae9"
+    },
+    {
+      "h2": "Visitor texts"
+    },
+    {
+      "p": [
+        "Texts it shows visitors, in the page’s language. Every one is in the ",
+        {
+          "link": "visitor texts reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fvisitor-texts.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.carousel.label"
+          },
+          "Highlights"
+        ],
+        [
+          {
+            "text": "site.carousel.previous"
+          },
+          "Previous"
+        ],
+        [
+          {
+            "text": "site.carousel.next"
+          },
+          "Next"
+        ],
+        [
+          {
+            "text": "site.carousel.pause"
+          },
+          "Pause"
+        ],
+        [
+          {
+            "text": "site.carousel.play"
+          },
+          "Play"
+        ],
+        [
+          {
+            "text": "site.carousel.slide"
+          },
+          "{n} of {total}"
+        ],
+        [
+          {
+            "text": "site.carousel.goTo"
+          },
+          "Show slide {n}"
+        ]
+      ],
+      "id": "e74093340fe9"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/carousel.js"
+        ],
+        [
+          "src/components/carousel/carousel.liquid"
+        ],
+        [
+          "src/components/carousel.client.js"
+        ]
+      ]
+    },
+    {
+      "p": "It has a browser script, the .client.js file above. Without it the component still shows all its content; the script only adds behaviour."
     },
     {
       "name": "/main",

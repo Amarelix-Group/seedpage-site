@@ -1,0 +1,192 @@
+{
+  "title": "Create a site: make it yours",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "fea2cf78e632"
+    },
+    {
+      "h1": "Create a site: make it yours"
+    },
+    {
+      "p": "After you pick a starter, the wizard asks a few questions about the new site. The preview on the right shows the starter’s home page and follows your answers: the name and the colors change in it as you choose them."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/wizard-customize.png",
+            "alt": "The Make it yours step: site name, language, other languages, where to keep the site, colors and the preview, each marked"
+          }
+        ]
+      ],
+      "id": "002d1093817c"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Site name",
+          "The name shown in the site’s header, its title and the list of sites. It starts as the example’s name. Up to 80 characters."
+        ],
+        [
+          "2",
+          "Language of the site",
+          "The main language: the starter’s pages are written in it, and it is the language of the site’s first address."
+        ],
+        [
+          "3",
+          "Also in",
+          "More languages for the site. Each gets its own copy of the pages and a language switcher. Under it, “Translate SeedPage into it” opens the page where a missing language can be added."
+        ],
+        [
+          "4",
+          "Where to keep the site",
+          "Only on this computer (a folder, to try SeedPage; it can be moved later), GitHub, or Google Drive. GitHub and Google Drive each ask you to sign in when the site is created."
+        ],
+        [
+          "5",
+          "Colors",
+          "The color combinations of the starter’s theme. Its name shows under the dots. A logo can be added later, in the site settings."
+        ],
+        [
+          "6",
+          "Preview",
+          "The starter’s home page with your choices. It says “updating…” while it changes."
+        ]
+      ],
+      "id": "2b1d83ec0e7c"
+    },
+    {
+      "h2": "On GitHub"
+    },
+    {
+      "p": "Choosing GitHub shows more questions: who sees the sources, and the names of the repositories."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/wizard-customize-github.png",
+            "alt": "The GitHub options: who sees the sources, why two repositories, the organization and the two repository names, colors, Back and Create my site, each marked"
+          }
+        ]
+      ],
+      "id": "e7f4bfab287e"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "GitHub",
+          "The site is a folder of files on this computer, kept in step with GitHub, where it is also published."
+        ],
+        [
+          "2",
+          "Who sees the sources",
+          "Private sources (the default): two repositories, the sources private and only the published pages public. Everything public: one public repository with both, where anyone can see drafts and settings."
+        ],
+        [
+          "3",
+          "Why two repositories",
+          "GitHub Pages on a free plan publishes only from public repositories, so with private sources the published pages need a repository of their own."
+        ],
+        [
+          "4",
+          "GitHub organization",
+          "Optional. Empty, the repositories are made in your own account; otherwise in this organization, if your account may create repositories there."
+        ],
+        [
+          "5",
+          "Private repository (sources)",
+          "Optional. Empty, SeedPage picks a free name from the site’s name. With everything public this is the only repository."
+        ],
+        [
+          "6",
+          "Public repository (published pages)",
+          "Optional. Its name is in the site’s address, owner.github.io/name. Empty, a free name from the site’s name."
+        ],
+        [
+          "7",
+          "Colors",
+          "As above."
+        ],
+        [
+          "8",
+          "Back",
+          "Back to the gallery of starters."
+        ],
+        [
+          "9",
+          "Create my site",
+          "Makes the site with these choices. The wizard shows each step as it happens."
+        ]
+      ],
+      "id": "fca19d3d6451"
+    },
+    {
+      "h2": "What can go wrong"
+    },
+    {
+      "ul": [
+        [
+          "The preview stays on “updating…”: the first preview of a starter is built on this computer and can take some seconds. Wait, or go on: the preview does not change what is created."
+        ],
+        [
+          "“The repository … already exists”: choose another name, or leave the field empty for a free one."
+        ],
+        [
+          "“That is not a repository name”: use letters, digits, dots, hyphens and underscores only. “The two repositories need different names”: change one of them."
+        ],
+        [
+          "“That is not a GitHub organization name”: letters, digits and hyphens only. “GitHub did not create the repository in that organization”: check that you are a member who can create repositories there and that the organization allows SeedPage."
+        ]
+      ]
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Create a site: progress and done",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fready.json"
+          }
+        ],
+        [
+          {
+            "link": "Create a site: pick a starter",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcreate.json"
+          }
+        ],
+        [
+          {
+            "link": "The list of sites",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9bd3237a71ac"
+    }
+  ]
+}

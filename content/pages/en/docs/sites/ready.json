@@ -1,0 +1,156 @@
+{
+  "title": "Create a site: progress and done",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "435554ec8a11"
+    },
+    {
+      "h1": "Create a site: progress and done"
+    },
+    {
+      "p": "After Create my site, the wizard shows each step as SeedPage makes the site. A site kept only on this computer is ready in a few seconds; on GitHub or Google Drive it takes longer, and you are asked to sign in on the way."
+    },
+    {
+      "h2": "Progress"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/wizard-progress.png",
+            "alt": "The progress step: the title Creating your site and its first step, Creating the site on this computer"
+          }
+        ]
+      ],
+      "id": "a374d2c53543"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Title",
+          "What the wizard is doing: Creating your site."
+        ],
+        [
+          "2",
+          "Steps",
+          "One line per step, a spinner on the one running and a check on those done."
+        ]
+      ],
+      "id": "aef87ecd1a28"
+    },
+    {
+      "p": "The steps depend on where the site is kept:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "This computer",
+            "bold": true
+          },
+          ": the site is written as a folder in SeedPage home."
+        ],
+        [
+          {
+            "text": "GitHub",
+            "bold": true
+          },
+          ": GitHub shows a code to type on the page that opens, so you allow SeedPage; then SeedPage creates the repositories and sends the site’s files. With private sources GitHub asks a second time, for permission to make private repositories."
+        ],
+        [
+          {
+            "text": "Google Drive",
+            "bold": true
+          },
+          ": Google asks you to sign in on the page that opens; then SeedPage creates the site’s folder, its Docs and Sheets in your Drive, and builds the preview."
+        ]
+      ]
+    },
+    {
+      "p": "If a step fails, the wizard says why under the steps and offers Try again and Back. Steps that were done are not repeated: repositories already made are used again."
+    },
+    {
+      "h2": "Done"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/wizard-done.png",
+            "alt": "The done step: Your site is ready, its text, and the buttons Edit the site, See the preview and Back to the start"
+          }
+        ]
+      ],
+      "id": "b2efdd3368d4"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "What next",
+          "Where the site is kept and how to edit it. A site kept only on this computer is not online: move it to GitHub or Google Drive from the list of sites to publish it."
+        ],
+        [
+          "2",
+          "Edit the site",
+          "Opens the site’s console in this tab."
+        ],
+        [
+          "3",
+          "See the preview",
+          "Opens the site’s preview in a new tab, as it will look once published."
+        ],
+        [
+          "4",
+          "Back to the start",
+          "Back to the gallery, to create another site."
+        ]
+      ],
+      "id": "67792b2a5b62"
+    },
+    {
+      "p": "A site on Google Drive also shows Open the site folder in Drive, and a site on GitHub Open the repository on GitHub. Sites on GitHub or Google Drive also show Put it online, which publishes the site for the first time."
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Tutorial: your first site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ],
+        [
+          {
+            "link": "The list of sites",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "023ee8540265"
+    }
+  ]
+}

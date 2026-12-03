@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The last steps of the setup wizard: SeedPage makes the site, step by step, then offers to edit it or see its preview."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/sites/ready.json"
+    ]
+  ]
+}

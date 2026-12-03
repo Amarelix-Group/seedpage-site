@@ -69,6 +69,40 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/profile.png",
+            "alt": "The profile example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "009443e6bdc9"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Field Notes: on every page",
+            "href": "https://blog.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: on every page",
+            "href": "https://business.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -108,7 +142,7 @@
           "No"
         ]
       ],
-      "id": "861fda303bb8"
+      "id": "9442d67a581f"
     },
     {
       "h2": "Variants"
@@ -141,7 +175,7 @@
           "Mountain guide"
         ]
       ],
-      "id": "3ee42bacc5d3"
+      "id": "2d3e1b2681ec"
     },
     {
       "h2": "In a page file"
@@ -219,7 +253,132 @@
           "JSON"
         ]
       ],
-      "id": "ca46d85d418e"
+      "id": "fe1af9690c39"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "profile"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "profile__image"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "profile__initials"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "profile__link"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "profile__links"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "profile__name"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "profile__photo"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "profile__roles"
+          },
+          "A part of it"
+        ]
+      ],
+      "id": "96d1981b48b1"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"profile\">"
+            },
+            {
+              "text": "<div class=\"profile__photo\"><img class=\"profile__image\" src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"Ana Ruiz\" width=\"1800\" height=\"900\" fetchpriority=\"high\" decoding=\"async\"></div>"
+            },
+            {
+              "text": "<h3 class=\"profile__name\">Ana Ruiz</h3>"
+            },
+            {
+              "text": "<p class=\"profile__roles\">Mountain guide</p>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "3e7d02d84fd9"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/profile.js"
+        ],
+        [
+          "src/components/profile/links.liquid"
+        ],
+        [
+          "src/components/profile/name.liquid"
+        ],
+        [
+          "src/components/profile/photo.liquid"
+        ],
+        [
+          "src/components/profile/profile.liquid"
+        ],
+        [
+          "src/components/profile/roles.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

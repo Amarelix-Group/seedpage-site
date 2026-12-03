@@ -170,7 +170,7 @@
           "title",
           [
             {
-              "text": "No login page. No plugins. No database. No breach."
+              "text": "No PHP. No login page. No database. No breach."
             }
           ]
         ],
@@ -178,7 +178,7 @@
           "text",
           [
             {
-              "text": "Your site has no admin page where anyone can guess a password, and no database to leak. You edit on your own computer, and your pages are kept in your Google Drive or your GitHub, behind the sign-in and two-step verification you already use."
+              "text": "Your site runs no PHP, so the next PHP flaw has nothing of yours to reach. There is no admin page where anyone can guess a password, and no database to leak. You edit on your own computer, and your pages are kept in your Google Drive or your GitHub, behind the sign-in and two-step verification you already use."
             }
           ]
         ]

@@ -1,0 +1,118 @@
+{
+  "title": "Create a site: pick a starter",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "715a700ee821"
+    },
+    {
+      "h1": "Create a site: pick a starter"
+    },
+    {
+      "p": "Create site, in the list of sites, opens the setup wizard. It takes three steps: pick a starter, make it yours, then wait while SeedPage makes the site. Its first step is a gallery of starter sites. Each one is a complete, designed site with pages, pictures and texts; everything in it can be changed afterwards."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/wizard-gallery.png",
+            "alt": "The gallery of starter sites, with All sites, a starter’s picture and its Use this one button marked"
+          }
+        ]
+      ],
+      "id": "293b9c471dfb"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "All sites",
+          "Back to the list of sites, without creating anything."
+        ],
+        [
+          "2",
+          "Picture",
+          "The top of the starter’s home page. Choosing the picture picks the starter, like its button."
+        ],
+        [
+          "3",
+          "Use this one",
+          "Picks this starter and goes on to the next step, where you name the site and choose where to keep it."
+        ]
+      ],
+      "id": "a162bf56400c"
+    },
+    {
+      "p": "Under each picture are the kind of site the starter is for, the name of its example and what its pages hold. Every starter can be seen live at demo.seedpage.uk before you pick it."
+    },
+    {
+      "h2": "The starters"
+    },
+    {
+      "ul": [
+        [
+          "Barbershop or beauty salon (Navalha)"
+        ],
+        [
+          "Blog or magazine (Field Notes)"
+        ],
+        [
+          "Office or consultancy (Clear Accounts)"
+        ],
+        [
+          "Digital menu for a QR code (Folha)"
+        ],
+        [
+          "Non-profit or community project (Rio Vivo)"
+        ],
+        [
+          "Portfolio (Studio Norte)"
+        ],
+        [
+          "Software product or app (Orbit)"
+        ],
+        [
+          "Restaurant or café (Bistro Verde)"
+        ],
+        [
+          "Small shop (Barro Studio)"
+        ],
+        [
+          "Yoga studio, clinic or therapist (Ama Studio)"
+        ]
+      ]
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Make it yours",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcustomize.json"
+          }
+        ],
+        [
+          {
+            "link": "The list of sites",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "040a95c5c944"
+    }
+  ]
+}

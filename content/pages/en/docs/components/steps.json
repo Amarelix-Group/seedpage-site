@@ -69,6 +69,18 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/steps.png",
+            "alt": "The steps example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "7b65e0f27f29"
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -102,13 +114,42 @@
           "No"
         ]
       ],
-      "id": "f385b9330f9f"
+      "id": "bf3bd6acdf35"
     },
     {
       "h2": "Variants"
     },
     {
       "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "Warnings it can raise"
+    },
+    {
+      "p": [
+        "The editor and the build say these when a block of this component needs a fix. All warnings are listed in ",
+        {
+          "link": "the warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says"
+        ],
+        [
+          {
+            "text": "untitled_step"
+          },
+          "Step {number} has no title, so it is left out. Write what the step is in its first cell."
+        ]
+      ],
+      "id": "d458806fc480"
     },
     {
       "h2": "In Google Docs"
@@ -131,7 +172,7 @@
           "Choose Publish at the top, then Publish again."
         ]
       ],
-      "id": "33edf6cbf776"
+      "id": "e9689b85a9fb"
     },
     {
       "h2": "In a page file"
@@ -191,7 +232,117 @@
           "JSON"
         ]
       ],
-      "id": "0f394dc1426f"
+      "id": "264801211de9"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "steps"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "steps__image"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "steps__step"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "steps__text"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "steps__title"
+          },
+          "A part of it"
+        ]
+      ],
+      "id": "accf158fd037"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<ol class=\"steps\">"
+            },
+            {
+              "text": "  <li class=\"steps__step\">"
+            },
+            {
+              "text": "    <p class=\"steps__title\">Open the site</p>"
+            },
+            {
+              "text": "    <div class=\"steps__text\"><p>In the list of sites, choose Edit.</p></div>"
+            },
+            {
+              "text": "  </li>"
+            },
+            {
+              "text": "  <li class=\"steps__step\">"
+            },
+            {
+              "text": "    <p class=\"steps__title\">Publish</p>"
+            },
+            {
+              "text": "    <div class=\"steps__text\"><p>Choose Publish at the top, then Publish again.</p></div>"
+            },
+            {
+              "text": "  </li>"
+            },
+            {
+              "text": "</ol>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "a67b7df5712f"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/steps.js"
+        ],
+        [
+          "src/components/steps/steps.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

@@ -69,6 +69,18 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/tabs.png",
+            "alt": "The tabs example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "c8d87eaaafc5"
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -96,13 +108,48 @@
           "Yes"
         ]
       ],
-      "id": "a7e2cdc3c7da"
+      "id": "88e6da30a340"
     },
     {
       "h2": "Variants"
     },
     {
       "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "Warnings it can raise"
+    },
+    {
+      "p": [
+        "The editor and the build say these when a block of this component needs a fix. All warnings are listed in ",
+        {
+          "link": "the warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says"
+        ],
+        [
+          {
+            "text": "single_item_container"
+          },
+          "A {block} has a single item; a simpler component would do."
+        ],
+        [
+          {
+            "text": "unnamed_item"
+          },
+          "Item {index} of a {block} has no title; a generic name is used."
+        ]
+      ],
+      "id": "5e95a4b28642"
     },
     {
       "h2": "In Google Docs"
@@ -125,7 +172,7 @@
           "Ski touring and snowshoeing."
         ]
       ],
-      "id": "3b990084e70e"
+      "id": "eb15f79d3b9f"
     },
     {
       "h2": "In a page file"
@@ -185,7 +232,146 @@
           "JSON"
         ]
       ],
-      "id": "2bc3c3c593c1"
+      "id": "f26802dd3f0f"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "tabs"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "tabs__label"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "tabs__list"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "tabs__panel"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "tabs__tab"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "tabs--enhanced"
+          },
+          "Added by the component itself: a setting, or what its script does"
+        ]
+      ],
+      "id": "e5fd7a064623"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"tabs\" data-tabs>"
+            },
+            {
+              "text": "<h3 class=\"tabs__label\" id=\"tabs-1-label-1\">Summer</h3>"
+            },
+            {
+              "text": "<div class=\"tabs__panel\" id=\"tabs-1-panel-1\"><p>Hiking, climbing and kayaking.</p></div>"
+            },
+            {
+              "text": "<h3 class=\"tabs__label\" id=\"tabs-1-label-2\">Winter</h3>"
+            },
+            {
+              "text": "<div class=\"tabs__panel\" id=\"tabs-1-panel-2\"><p>Ski touring and snowshoeing.</p></div>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "e1263ea1ef16"
+    },
+    {
+      "h2": "Visitor texts"
+    },
+    {
+      "p": [
+        "Texts it shows visitors, in the page’s language. Every one is in the ",
+        {
+          "link": "visitor texts reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fvisitor-texts.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.tabs.untitled"
+          },
+          "Tab {n}"
+        ]
+      ],
+      "id": "e75c49583058"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/tabs.js"
+        ],
+        [
+          "src/components/tabs/tabs.liquid"
+        ],
+        [
+          "src/components/tabs.client.js"
+        ]
+      ]
+    },
+    {
+      "p": "It has a browser script, the .client.js file above. Without it the component still shows all its content; the script only adds behaviour."
     },
     {
       "name": "/main",

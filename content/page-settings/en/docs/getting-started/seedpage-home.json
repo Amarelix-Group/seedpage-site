@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The folder where SeedPage keeps your sites, sign-ins and work on this computer, how to move it and what to back up."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/getting-started/seedpage-home.json"
+    ]
+  ]
+}

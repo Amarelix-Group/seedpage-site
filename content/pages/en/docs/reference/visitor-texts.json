@@ -525,6 +525,37 @@
       "id": "3b6813c2d526"
     },
     {
+      "h2": "not_found"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.not_found.title"
+          },
+          "Page not found"
+        ],
+        [
+          {
+            "text": "site.not_found.text"
+          },
+          "The page you asked for does not exist or has moved."
+        ],
+        [
+          {
+            "text": "site.not_found.home"
+          },
+          "Go to the home page"
+        ]
+      ],
+      "id": "4c260bbe8441"
+    },
+    {
       "h2": "Previous and next"
     },
     {
@@ -553,7 +584,7 @@
           "Next"
         ]
       ],
-      "id": "4c260bbe8441"
+      "id": "9f9ef670390c"
     },
     {
       "h2": "Products"
@@ -584,7 +615,7 @@
           "Hello! I would like to order: {name}"
         ]
       ],
-      "id": "9f9ef670390c"
+      "id": "707bd9b1b86a"
     },
     {
       "h2": "Search"
@@ -633,7 +664,7 @@
           "Search could not be loaded."
         ]
       ],
-      "id": "707bd9b1b86a"
+      "id": "fe4740cf2ab5"
     },
     {
       "h2": "Share"
@@ -718,7 +749,7 @@
           "Link"
         ]
       ],
-      "id": "fe4740cf2ab5"
+      "id": "185ca2e07374"
     },
     {
       "h2": "Table"
@@ -743,7 +774,7 @@
           "No"
         ]
       ],
-      "id": "185ca2e07374"
+      "id": "52623ffae4c1"
     },
     {
       "h2": "Table of contents"
@@ -762,7 +793,7 @@
           "On this page"
         ]
       ],
-      "id": "52623ffae4c1"
+      "id": "25745da1a05e"
     },
     {
       "h2": "Tabs"
@@ -781,7 +812,7 @@
           "Tab {n}"
         ]
       ],
-      "id": "25745da1a05e"
+      "id": "22ccce165859"
     },
     {
       "h2": "Timetable"
@@ -800,7 +831,7 @@
           "Book"
         ]
       ],
-      "id": "22ccce165859"
+      "id": "14dfb9d741af"
     },
     {
       "h2": "Video"
@@ -819,7 +850,7 @@
           "Video"
         ]
       ],
-      "id": "14dfb9d741af"
+      "id": "cb52e9c4bdb9"
     },
     {
       "name": "/main",

@@ -69,6 +69,52 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/teaser.png",
+            "alt": "The teaser example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "ae295283f5c5"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Clear Accounts: {site.name}",
+            "href": "https://business.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: What we do",
+            "href": "https://ngo.demo.seedpage.uk/en/what-we-do/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: Studio",
+            "href": "https://portfolio.demo.seedpage.uk/en/about/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -114,7 +160,7 @@
           "No"
         ]
       ],
-      "id": "02d151406e2a"
+      "id": "e30274e2943f"
     },
     {
       "h2": "Variants"
@@ -142,7 +188,36 @@
           "teaser (image-right)"
         ]
       ],
-      "id": "d111cdcfbf19"
+      "id": "6dda72ec2a40"
+    },
+    {
+      "h2": "Warnings it can raise"
+    },
+    {
+      "p": [
+        "The editor and the build say these when a block of this component needs a fix. All warnings are listed in ",
+        {
+          "link": "the warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says"
+        ],
+        [
+          {
+            "text": "empty_teaser"
+          },
+          "A teaser has no image, title, text or link and was left out."
+        ]
+      ],
+      "id": "f32488b63fd0"
     },
     {
       "h2": "In Google Docs"
@@ -177,7 +252,7 @@
           "Read more (https://example.com/magazine/)"
         ]
       ],
-      "id": "9dddb68763a8"
+      "id": "bae81f931857"
     },
     {
       "h2": "In a page file"
@@ -297,7 +372,159 @@
           "JSON"
         ]
       ],
-      "id": "14e351ef1113"
+      "id": "4e5f802a987e"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "teaser"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "teaser__actions"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "teaser__body"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "teaser__media"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "teaser__pretitle"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "teaser__text"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "teaser__title"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "teaser--hero"
+          },
+          "A variant"
+        ],
+        [
+          {
+            "text": "teaser--featured"
+          },
+          "A variant"
+        ],
+        [
+          {
+            "text": "teaser--image-right"
+          },
+          "A variant"
+        ]
+      ],
+      "id": "2f73b9dff06f"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"teaser\">"
+            },
+            {
+              "text": "<div class=\"teaser__media\"><img src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"Surfer on a cold beach\" width=\"1800\" height=\"900\" fetchpriority=\"high\" decoding=\"async\"></div>"
+            },
+            {
+              "text": "<div class=\"teaser__body\">"
+            },
+            {
+              "text": "<p class=\"teaser__pretitle\">Magazine</p>"
+            },
+            {
+              "text": "<h3 class=\"teaser__title\"><a href=\"https://example.com/magazine/\">Surfing the cold north</a></h3>"
+            },
+            {
+              "text": "<div class=\"teaser__text\"><p>Wetsuits, waves and northern light.</p></div>"
+            },
+            {
+              "text": "<div class=\"teaser__actions\"><a class=\"button\" href=\"https://example.com/magazine/\">Read more</a></div>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "43c2d29a8ebd"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/teaser.js"
+        ],
+        [
+          "src/components/teaser/actions.liquid"
+        ],
+        [
+          "src/components/teaser/media.liquid"
+        ],
+        [
+          "src/components/teaser/pretitle.liquid"
+        ],
+        [
+          "src/components/teaser/teaser.liquid"
+        ],
+        [
+          "src/components/teaser/text.liquid"
+        ],
+        [
+          "src/components/teaser/title.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

@@ -1,0 +1,231 @@
+{
+  "title": "Move or remove a site",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "74fbb4f95f71"
+    },
+    {
+      "h1": "Move or remove a site"
+    },
+    {
+      "p": "A site kept only on this computer can move to GitHub or Google Drive, to be published. Any site can be taken out of the list or deleted; a deleted site can be restored for 30 days."
+    },
+    {
+      "h2": "Move a site"
+    },
+    {
+      "p": "Sites kept on this computer have Move next to This computer in the list of sites. It opens this dialog:"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/sites-move.png",
+            "alt": "The Move dialog: To GitHub with Private sources or Everything public, the organization and repository names, To Google Drive, and Done"
+          }
+        ]
+      ],
+      "id": "70fa44b6606c"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "To GitHub",
+          "The site stays in its folder here, with its whole history, kept in sync with GitHub, where it is published."
+        ],
+        [
+          "2",
+          "Private sources",
+          "Two repositories: the sources private (pages, settings, drafts, images, history), only the published pages public. GitHub Pages on a free plan publishes only from public repositories, so the pages need one of their own."
+        ],
+        [
+          "3",
+          "Everything public",
+          "One public repository with the sources and the published pages together. Anyone can see drafts and settings."
+        ],
+        [
+          "4",
+          "GitHub organization",
+          "Optional. Leave it empty to make the repositories in your own account."
+        ],
+        [
+          "5",
+          "Sources repository",
+          "Leave it empty and SeedPage picks a free name from the site’s name."
+        ],
+        [
+          "6",
+          "Public repository",
+          "Only with private sources. Its name is in the site’s address: owner.github.io/name."
+        ],
+        [
+          "7",
+          "To Google Drive",
+          "Its pages become Google Docs and its settings Google Sheets in your Drive. The folder here goes to the trash, where you can restore it for 30 days."
+        ],
+        [
+          "8",
+          "Done",
+          "Starts the move. The steps show in the status line."
+        ]
+      ],
+      "id": "606dca18eafd"
+    },
+    {
+      "p": "To GitHub, GitHub shows a code to type on the page that opens, so you allow SeedPage; with private sources it asks a second time. Then SeedPage makes the repositories and sends the site with its history. To Google Drive, Google asks you to sign in first. When the move ends, the list shows where the site is now."
+    },
+    {
+      "h2": "Remove a site"
+    },
+    {
+      "p": "Remove site, on each row of the list, opens this dialog:"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/sites-remove.png",
+            "alt": "The Remove dialog: Only take it out of the list, Delete the site, and Done"
+          }
+        ]
+      ],
+      "id": "cd55383eb426"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Only take it out of the list",
+          "Its files stay where they are; add it again with Add existing site."
+        ],
+        [
+          "2",
+          "Delete the site",
+          "The site goes to a trash, where it is kept for 30 days. Which trash depends on where it is kept (below)."
+        ],
+        [
+          "3",
+          "Done",
+          "Removes or deletes the site."
+        ]
+      ],
+      "id": "dacb3d34252b"
+    },
+    {
+      "p": "Where a deleted site goes:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "This computer",
+            "bold": true
+          },
+          ": its folder goes to SeedPage’s trash."
+        ],
+        [
+          {
+            "text": "GitHub",
+            "bold": true
+          },
+          ": its folder on this computer goes to SeedPage’s trash and its GitHub repository stays as it is."
+        ],
+        [
+          {
+            "text": "Google Drive",
+            "bold": true
+          },
+          ": its folder goes to Google Drive’s trash."
+        ]
+      ]
+    },
+    {
+      "h2": "Deleted sites"
+    },
+    {
+      "p": "Deleted sites are listed under the list of sites while they can still be restored:"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/sites-deleted.png",
+            "alt": "Deleted sites under the list: a deleted site with Restore and Delete now"
+          }
+        ]
+      ],
+      "id": "55091a72b18b"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Deleted sites",
+          "Kept for 30 days after they are deleted, then gone."
+        ],
+        [
+          "2",
+          "Restore",
+          "Puts the site back in the list, as it was."
+        ],
+        [
+          "3",
+          "Delete now",
+          "Deletes the site for good, before the 30 days end. SeedPage asks first."
+        ]
+      ],
+      "id": "3d975086dd83"
+    },
+    {
+      "p": "Delete now cannot be undone. On this computer the site’s folder is deleted. On Google Drive the site’s folder is deleted, with every page, image and setting in it. On GitHub the repository is deleted too (GitHub asks for a code), and the copy on this computer."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The list of sites",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Create a site: pick a starter",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcreate.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "76f40b18cb51"
+    }
+  ]
+}

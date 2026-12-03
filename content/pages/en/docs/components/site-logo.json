@@ -69,6 +69,88 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/site-logo.png",
+            "alt": "The logo example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "1707cd0fb2cb"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: on every page",
+            "href": "https://barber.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Field Notes: on every page",
+            "href": "https://blog.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: on every page",
+            "href": "https://business.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Folha: on every page",
+            "href": "https://menu.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: on every page",
+            "href": "https://ngo.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: on every page",
+            "href": "https://portfolio.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: on every page",
+            "href": "https://product.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: on every page",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: on every page",
+            "href": "https://shop.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: on every page",
+            "href": "https://wellness.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -90,7 +172,7 @@
           "No"
         ]
       ],
-      "id": "15354008607f"
+      "id": "5fb25fdde100"
     },
     {
       "h2": "Variants"
@@ -110,7 +192,7 @@
           "site-logo (with-name)"
         ]
       ],
-      "id": "61fbf845d13b"
+      "id": "2107bd3e3b10"
     },
     {
       "h2": "In Google Docs"
@@ -125,7 +207,7 @@
           "site-logo"
         ]
       ],
-      "id": "a0ed14ad3550"
+      "id": "c94a4193f9c3"
     },
     {
       "h2": "In a page file"
@@ -167,7 +249,78 @@
           "JSON"
         ]
       ],
-      "id": "31f5fa9173e2"
+      "id": "6ff29f59bf60"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "site-logo"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "site-logo__name"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "site-logo--with-name"
+          },
+          "A variant"
+        ]
+      ],
+      "id": "1275ea4af989"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<a class=\"site-logo\" href=\"/\">Component library</a>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "16a125521435"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/site-logo.js"
+        ],
+        [
+          "src/components/site-logo/site-logo.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

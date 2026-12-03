@@ -69,6 +69,64 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/accordion.png",
+            "alt": "The accordion example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "5050f84803fc"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: Services and prices",
+            "href": "https://barber.demo.seedpage.uk/en/services/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: Frequent questions",
+            "href": "https://business.demo.seedpage.uk/en/faq/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: Donate",
+            "href": "https://ngo.demo.seedpage.uk/en/donate/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: {site.name}",
+            "href": "https://product.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: {site.name}",
+            "href": "https://shop.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: Classes and timetable",
+            "href": "https://wellness.demo.seedpage.uk/en/classes/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -96,7 +154,7 @@
           "Yes"
         ]
       ],
-      "id": "4a7be3cfe9f1"
+      "id": "836daf136d60"
     },
     {
       "h2": "Variants"
@@ -125,7 +183,7 @@
           "Boots, a rain jacket and a water bottle."
         ]
       ],
-      "id": "e0116d2c6d5c"
+      "id": "3dd8ec215e98"
     },
     {
       "h2": "In a page file"
@@ -185,7 +243,99 @@
           "JSON"
         ]
       ],
-      "id": "0f01be5654f0"
+      "id": "cf734a2ec73e"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "accordion"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "accordion__answer"
+          },
+          "A part of it"
+        ]
+      ],
+      "id": "8dd16deeeb40"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"accordion\">"
+            },
+            {
+              "text": "  <details>"
+            },
+            {
+              "text": "    <summary>Do I need experience?</summary>"
+            },
+            {
+              "text": "    <div class=\"accordion__answer\"><p>No. Every trip has a level, and guides adapt the pace.</p></div>"
+            },
+            {
+              "text": "  </details>"
+            },
+            {
+              "text": "  <details>"
+            },
+            {
+              "text": "    <summary>What should I bring?</summary>"
+            },
+            {
+              "text": "    <div class=\"accordion__answer\"><p>Boots, a rain jacket and a water bottle.</p></div>"
+            },
+            {
+              "text": "  </details>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "edd298a1824d"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/accordion.js"
+        ],
+        [
+          "src/components/accordion/accordion.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

@@ -1,0 +1,166 @@
+{
+  "title": "SeedPage home",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "14a150039e01"
+    },
+    {
+      "h1": "SeedPage home"
+    },
+    {
+      "p": "SeedPage keeps what belongs to you, apart from its own program files, in one folder: SeedPage home. By default it is .seedpage in your home folder (~/.seedpage on macOS and Linux, C:\\Users\\you\\.seedpage on Windows). Updating or reinstalling SeedPage does not touch it."
+    },
+    {
+      "h2": "What is inside"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Name",
+          "What it holds"
+        ],
+        [
+          {
+            "text": "sites/"
+          },
+          "The sites kept in a folder or on GitHub, one folder each. A GitHub site’s folder is a Git clone of its repository."
+        ],
+        [
+          {
+            "text": "sites.json"
+          },
+          "The list of sites: each one’s name, where it lives and where it is published."
+        ],
+        [
+          {
+            "text": "workspace/"
+          },
+          "Work that can be made again: previews and build files per site, the console chats, the AI agents’ connection, and outbox.db, the queue of changes waiting to be sent to GitHub."
+        ],
+        [
+          {
+            "text": "history/"
+          },
+          "The publish history of each site."
+        ],
+        [
+          {
+            "text": "trash/"
+          },
+          "Sites removed from the list, until you restore them or delete them for good."
+        ],
+        [
+          {
+            "text": "github.json"
+          },
+          "Your GitHub sign-in."
+        ],
+        [
+          {
+            "text": "google-client.json, google-user.json"
+          },
+          "Your Google sign-in and the Google client it uses, for sites on Google Drive."
+        ],
+        [
+          {
+            "text": "cloudflare.json"
+          },
+          "Your Cloudflare sign-in, if you publish on Cloudflare Pages."
+        ]
+      ],
+      "id": "0f4fe9656779"
+    },
+    {
+      "p": "The sign-in files let SeedPage act as you on GitHub, Google and Cloudflare. Do not share them or put them in a repository."
+    },
+    {
+      "h2": "Using another folder"
+    },
+    {
+      "p": "Set SEEDPAGE_HOME to the folder you want. To keep it for the start files, copy seedpage.env.example in the SeedPage folder to seedpage.env and write the line there (on Windows, a full path such as C:\\Users\\you\\seedpage-home):"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "SEEDPAGE_HOME=$HOME/seedpage-home"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Text"
+        ]
+      ],
+      "id": "6a5749c9c093"
+    },
+    {
+      "p": "To move your home, shut SeedPage down, move the folder, set SEEDPAGE_HOME to its new place and start SeedPage again."
+    },
+    {
+      "h2": "Backups"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Folder sites",
+            "bold": true
+          },
+          ": back up sites/. They exist only on this computer."
+        ],
+        [
+          {
+            "text": "GitHub sites",
+            "bold": true
+          },
+          ": their repositories on GitHub are the copy, once the outbox has sent every change."
+        ],
+        [
+          {
+            "text": "Google Drive sites",
+            "bold": true
+          },
+          ": Drive keeps them, with its own version history."
+        ],
+        [
+          {
+            "text": "The rest",
+            "bold": true
+          },
+          ": sites.json and the sign-ins save you from adding the sites and signing in again; the workspace can be left out."
+        ]
+      ]
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Updating and uninstalling",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fupdating.json"
+          }
+        ],
+        [
+          {
+            "link": "Tutorial: your first site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "99c7a856e7c8"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Install Node.js and SeedPage on Linux, start it from a terminal or the file manager and stop it."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/getting-started/install-linux.json"
+    ]
+  ]
+}

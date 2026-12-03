@@ -134,19 +134,19 @@
           {
             "text": "author.hub.addFolder"
           },
-          "Link to the site's folder in Drive, or its full path on this computer"
+          "Link to the site's folder in Drive, its GitHub address, or its full path on this computer"
         ],
         [
           {
             "text": "author.hub.addHint"
           },
-          "Open the site's folder in Google Drive and copy the address from the browser, or paste the full path of a site folder on this computer. It must hold conf and content."
+          "Paste the address of the site's folder in Google Drive, of its repository on GitHub (https://github.com/owner/name, a fork of a starter for example), or the full path of a site folder on this computer. It must hold conf and content."
         ],
         [
           {
             "text": "author.hub.adding"
           },
-          "Checking the folder…"
+          "Checking the site…"
         ],
         [
           {

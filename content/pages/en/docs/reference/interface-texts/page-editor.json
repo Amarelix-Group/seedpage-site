@@ -502,6 +502,24 @@
         ],
         [
           {
+            "text": "author.image.alt"
+          },
+          "Description of the image"
+        ],
+        [
+          {
+            "text": "author.image.altHint"
+          },
+          "What the image shows, for people who cannot see it and for search engines."
+        ],
+        [
+          {
+            "text": "author.image.altInDocs"
+          },
+          "This image is in the Google Doc: change its description there (right-click it, Alt text)."
+        ],
+        [
+          {
             "text": "author.image.select"
           },
           "Select"

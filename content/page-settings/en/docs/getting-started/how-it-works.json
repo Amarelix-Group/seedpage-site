@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "One change followed from the editor to a visitor: where it is kept, how it is built and where it is served from."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/getting-started/how-it-works.json"
+    ]
+  ]
+}

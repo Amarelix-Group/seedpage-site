@@ -1,0 +1,286 @@
+{
+  "title": "Data",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "b1be57c4f673"
+    },
+    {
+      "h1": "Data"
+    },
+    {
+      "p": "A collection is a table the pages show: a menu, a price list, products, a timetable of classes. Each row is one entry and each column one of its values. The rows are written once, in Data, and every page that shows the collection shows them as they are, so a new price is changed in one place."
+    },
+    {
+      "p": "On a site with several languages each collection has a copy in each language, listed with its language beside the name. A page shows the copy of its own language."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-collection.png",
+            "alt": "The Data section of the Bistro Verde starter: the collection menu open as a table with the columns Name, Description, Price and Category, and the buttons Add an item, Make it a content type, Delete the collection and Save"
+          }
+        ]
+      ],
+      "id": "1520f65bac4f"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "The collections",
+          "One line per collection and language. Choosing one opens it beside."
+        ],
+        [
+          "2",
+          "Columns",
+          "The names of the values each row has, as the collection was made. A page may show only some of them, in another order."
+        ],
+        [
+          "3",
+          "Long values",
+          "A column whose values are long, or of several lines, is written in boxes that grow."
+        ],
+        [
+          "4",
+          "Add an item",
+          "A new empty row at the end, its first box ready to write in."
+        ],
+        [
+          "5",
+          "Make it a content type",
+          "Only with the advanced options on (below)."
+        ],
+        [
+          "6",
+          "Delete the collection",
+          "After asking, sends it to the trash in every language. Pages that still show it lose its rows and warn at the next build."
+        ],
+        [
+          "7",
+          "Save",
+          "Saves the whole table. Leaving a table with changes not saved asks first."
+        ]
+      ],
+      "id": "ee049333472f"
+    },
+    {
+      "h2": "Images and the order of the rows"
+    },
+    {
+      "p": "A wide table scrolls sideways. At the end of each row are its buttons."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-collection-row.png",
+            "alt": "The right end of the menu table: the Image column with a list of the site’s images on each row, the Favourite column, and on each row the buttons Move up, Move down and Remove"
+          }
+        ]
+      ],
+      "id": "c54b9665f0bb"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Image column",
+          "A column named for images (image, photo, picture), or whose values are all image files, offers the site’s images, or No image."
+        ],
+        [
+          "2",
+          "Move up, Move down, Remove",
+          "The order of the rows is the order the pages show them in, unless a page sorts them."
+        ]
+      ],
+      "id": "e6f88957df28"
+    },
+    {
+      "h2": "A new collection"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-new-collection.png",
+            "alt": "The New collection dialog with the name Wines and the columns Name, Region, Glass and Bottle, one per line"
+          }
+        ]
+      ],
+      "id": "832d3a6fb52d"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Name",
+          "How the pages refer to it; it must be new on the site."
+        ],
+        [
+          "2",
+          "Columns",
+          "One per line, each with its own name. The rows are added after, in the table."
+        ],
+        [
+          "3",
+          "Done",
+          "Makes the collection, in every language of the site, and opens it."
+        ]
+      ],
+      "id": "8c0426b417dd"
+    },
+    {
+      "h2": "Which components show a collection"
+    },
+    {
+      "p": [
+        "Five components can take their rows from a collection instead of writing them: ",
+        {
+          "link": "Cards",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fcards.json"
+        },
+        ", ",
+        {
+          "link": "Table",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftable.json"
+        },
+        ", ",
+        {
+          "link": "Products",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fproducts.json"
+        },
+        ", ",
+        {
+          "link": "Dishes",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fdishes.json"
+        },
+        " and ",
+        {
+          "link": "Schedule",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fschedule.json"
+        },
+        ". Each one names the collection in its source and reads the columns it knows, such as name, description, price and image. A few more options shape what it shows:"
+      ]
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "filter",
+            "bold": true
+          },
+          ": only the rows with a value, such as category = Mains."
+        ],
+        [
+          {
+            "text": "sort",
+            "bold": true
+          },
+          ": the rows ordered by a column, from the last with a minus sign (-price)."
+        ],
+        [
+          {
+            "text": "limit",
+            "bold": true
+          },
+          ": at most this many rows."
+        ],
+        [
+          {
+            "text": "columns",
+            "bold": true
+          },
+          " and ",
+          {
+            "text": "labels",
+            "bold": true
+          },
+          " (Table only): which columns to show, in which order, and their headings."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "A source naming a collection the site does not have shows nothing and raises a warning; see ",
+        {
+          "link": "Warnings",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "A collection made into a content type"
+    },
+    {
+      "p": [
+        "When a collection grows into entries that deserve their own page, such as each product, whoever builds the site can make it a ",
+        {
+          "link": "content type",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+        },
+        ": each column becomes a field, its type read from its values, and each row an item, in every language the collection has. The dialog asks for the type’s name, its label, its template and the page its items go under, or none for items without pages. The collection stays as it is; change the pages that show it once the items are ready."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Content",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent.json"
+          }
+        ],
+        [
+          {
+            "link": "Content types",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+          }
+        ],
+        [
+          {
+            "link": "Assets",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fassets.json"
+          }
+        ],
+        [
+          {
+            "link": "Table",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Ftable.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "d09200660e21"
+    }
+  ]
+}

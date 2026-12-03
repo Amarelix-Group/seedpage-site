@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The Fragments section of the console: parts shared by many pages, such as the header and the footer, in folders by language."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/fragments.json"
+    ]
+  ]
+}

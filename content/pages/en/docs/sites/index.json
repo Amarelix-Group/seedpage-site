@@ -1,0 +1,217 @@
+{
+  "title": "The list of sites",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "588192068adf"
+    },
+    {
+      "h1": "The list of sites"
+    },
+    {
+      "p": "The list of sites is the first screen SeedPage opens in your browser. It shows every site this SeedPage knows, one per row. Choose a row (anywhere but its buttons) to open the site’s console, where its pages are edited."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/sites-list.png",
+            "alt": "The list of sites with two sites, Bistro Verde and Field Notes, and numbered marks on its parts"
+          }
+        ]
+      ],
+      "id": "44b936134cce"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Site",
+          "The site’s name. Choose the row to open its console."
+        ],
+        [
+          "2",
+          "Kept in",
+          "Where the site lives: This computer (a folder), GitHub, or Google Drive. A GitHub site with private sources says so and links its public repository of published pages."
+        ],
+        [
+          "3",
+          "Move",
+          "Moves a site kept on this computer to GitHub, or to Google Drive."
+        ],
+        [
+          "4",
+          "Published at",
+          "The address where the site is online, once it has been published; a dash until then."
+        ],
+        [
+          "5",
+          "Remove site",
+          "Takes the site out of the list, or deletes it. A deleted site can be restored for 30 days."
+        ],
+        [
+          "6",
+          "Add existing site",
+          "Adds a site that already exists: a folder on this computer, a GitHub repository or a Google Drive folder."
+        ],
+        [
+          "7",
+          "Create site",
+          "Opens the setup wizard: a new site from a starter."
+        ],
+        [
+          "8",
+          "SeedPage running",
+          "SeedPage is running on this computer. While it runs, its pages open in this browser."
+        ],
+        [
+          "9",
+          "Shut down",
+          "Stops SeedPage on this computer, after asking. To use it again, start it again."
+        ],
+        [
+          "10",
+          "Account",
+          "Opens the preferences: the language of SeedPage’s screens and the advanced options."
+        ]
+      ],
+      "id": "6caf602bd2cb"
+    },
+    {
+      "p": "With no site yet, the list says “No site yet. Create one from a starter.” Deleted sites appear below the list, under Deleted sites, with Restore and Delete now."
+    },
+    {
+      "h2": "Preferences"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/sites-account.png",
+            "alt": "The account menu open, with the interface language and the Show advanced options box marked"
+          }
+        ]
+      ],
+      "id": "797955c6336f"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Language of this interface",
+          "The language of SeedPage’s own screens, on this computer. It does not change the languages of your sites."
+        ],
+        [
+          "2",
+          "Show advanced options",
+          "Off by default. On, the console and the page editor also show what is for whoever builds the site: templates, the layout mode, the advanced settings and more. Kept on this computer."
+        ]
+      ],
+      "id": "d1ec9ff401e4"
+    },
+    {
+      "h2": "Add existing site"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/sites-add.png",
+            "alt": "The Add existing site dialog, with the address box, Cancel and Done marked"
+          }
+        ]
+      ],
+      "id": "872ba21edec9"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Address",
+          "The link to the site’s folder in Google Drive, its GitHub address (https://github.com/owner/name, a fork of a starter for example), or the full path of a site folder on this computer. The folder must hold conf and content."
+        ],
+        [
+          "2",
+          "Cancel",
+          "Closes the dialog without adding anything."
+        ],
+        [
+          "3",
+          "Done",
+          "Checks the site and adds it to the list. A GitHub repository is cloned into SeedPage home first."
+        ]
+      ],
+      "id": "aec46bd19077"
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Create a site: pick a starter",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcreate.json"
+          }
+        ],
+        [
+          {
+            "link": "Move or remove a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fmove-remove.json"
+          }
+        ],
+        [
+          {
+            "link": "SeedPage home",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+          }
+        ],
+        [
+          {
+            "link": "Tutorial: your first site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ],
+        [
+          {
+            "link": "List of sites texts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Finterface-texts%2Flist-of-sites.json"
+          }
+        ],
+        [
+          {
+            "link": "Errors",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "7947be24e274"
+    }
+  ]
+}

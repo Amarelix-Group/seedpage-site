@@ -69,6 +69,18 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/button.png",
+            "alt": "The button example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "5839ae1e2f22"
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -90,13 +102,42 @@
           "Yes"
         ]
       ],
-      "id": "b9dd19a0f18c"
+      "id": "09ea924c8f43"
     },
     {
       "h2": "Variants"
     },
     {
       "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "Warnings it can raise"
+    },
+    {
+      "p": [
+        "The editor and the build say these when a block of this component needs a fix. All warnings are listed in ",
+        {
+          "link": "the warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says"
+        ],
+        [
+          {
+            "text": "button_without_link"
+          },
+          "A button cell has no link and was skipped: \"{text}\""
+        ]
+      ],
+      "id": "4effb5501c73"
     },
     {
       "h2": "In Google Docs"
@@ -114,7 +155,7 @@
           "Book now (https://example.com/book/)"
         ]
       ],
-      "id": "1f1c32b2ca62"
+      "id": "5f0c07938214"
     },
     {
       "h2": "In a page file"
@@ -168,7 +209,66 @@
           "JSON"
         ]
       ],
-      "id": "aaacc436b5fa"
+      "id": "9dbbdda670b8"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "button"
+          },
+          "The component"
+        ]
+      ],
+      "id": "1fdaaa812400"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<a class=\"button\" href=\"https://example.com/book/\">Book now</a>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "eb4a12149331"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/button.js"
+        ],
+        [
+          "src/components/button/button.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

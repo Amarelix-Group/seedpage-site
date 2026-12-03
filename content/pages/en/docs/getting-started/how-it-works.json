@@ -1,0 +1,107 @@
+{
+  "title": "How it works",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "fde2d1ef37da"
+    },
+    {
+      "h1": "How it works"
+    },
+    {
+      "p": "A change goes through four places before a visitor sees it."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/how-it-works.svg",
+            "alt": "Four steps from left to right: the editor (SeedPage or Google Docs), the store (a folder, GitHub or Google Drive), the build (static HTML, images, sitemap) and the host (GitHub Pages or Cloudflare Pages)"
+          }
+        ]
+      ],
+      "id": "fbc662dc3288"
+    },
+    {
+      "h2": "The editor"
+    },
+    {
+      "p": "You open a site from the list of sites in SeedPage, then a page from its console. The page editor shows the page as it will look; you add components to it, fill in their fields and change their order. Preview shows the page as published. On a Google Drive site you can also write the page in Google Docs, where each component is a table."
+    },
+    {
+      "h2": "The store"
+    },
+    {
+      "p": "Every change is saved at once where the site lives. In a folder it is a JSON file. On GitHub it is the same file, committed, and sent to GitHub in the background: if the computer is offline, SeedPage keeps the change in a queue and sends it later. On Google Drive it is the page’s Doc or the site’s Sheets."
+    },
+    {
+      "h2": "The build"
+    },
+    {
+      "p": "When you press Publish, SeedPage reads the whole site and builds it: each page with its template and theme becomes an HTML file, images are resized into several widths, and the build adds the sitemap, the llms.txt file for AI tools, the page-not-found page and the security policy. If something is wrong, such as an image without a description or a link to a page that does not exist, the build says so as a warning."
+    },
+    {
+      "h2": "The host"
+    },
+    {
+      "p": "SeedPage sends the built files to the host you chose: GitHub Pages (into a public repository of yours) or Cloudflare Pages. The host serves them to visitors from its network, on its free address or on your own domain. If the build fails, the site online stays as it was."
+    },
+    {
+      "h2": "What runs where"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "On your computer",
+            "bold": true
+          },
+          ": SeedPage, the editor and the build."
+        ],
+        [
+          {
+            "text": "Where the site lives",
+            "bold": true
+          },
+          ": the pages, settings and images."
+        ],
+        [
+          {
+            "text": "On the host",
+            "bold": true
+          },
+          ": only the built files."
+        ]
+      ]
+    },
+    {
+      "p": "Nobody can change the published site through it: changing it means changing the store and publishing again."
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Tutorial: your first site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ],
+        [
+          {
+            "link": "Component catalog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "59f773caf10b"
+    }
+  ]
+}

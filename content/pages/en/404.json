@@ -1,0 +1,34 @@
+{
+  "title": "Page not found",
+  "content": [
+    {
+      "name": "main",
+      "rows": []
+    },
+    {
+      "h1": "This page is not here"
+    },
+    {
+      "p": "The address may be mistyped, or the page has moved. The documentation and the home page are where they always were."
+    },
+    {
+      "name": "buttons",
+      "rows": [
+        [
+          {
+            "link": "Go to the home page",
+            "page": "en/index"
+          },
+          {
+            "link": "Read the documentation",
+            "page": "en/docs/index"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": []
+    }
+  ]
+}

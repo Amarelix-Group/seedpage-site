@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The Content section of the console: items with fixed fields, like events, news or jobs, written in a form, each with a page of its own."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/content.json"
+    ]
+  ]
+}

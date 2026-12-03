@@ -170,7 +170,7 @@
           "title",
           [
             {
-              "text": "Sem página de login. Sem plugins. Sem banco de dados. Sem vazamento."
+              "text": "Sem PHP. Sem página de login. Sem banco de dados. Sem vazamento."
             }
           ]
         ],
@@ -178,7 +178,7 @@
           "text",
           [
             {
-              "text": "Seu site não tem página de administração para alguém adivinhar uma senha, nem banco de dados para vazar. Você edita no seu computador, e as páginas ficam no seu Google Drive ou no seu GitHub, protegidas pelo login e pela verificação em duas etapas que você já usa."
+              "text": "Seu site não roda PHP, então a próxima falha de PHP não tem nada seu para alcançar. Não há página de administração para alguém adivinhar uma senha, nem banco de dados para vazar. Você edita no seu computador, e as páginas ficam no seu Google Drive ou no seu GitHub, protegidas pelo login e pela verificação em duas etapas que você já usa."
             }
           ]
         ]

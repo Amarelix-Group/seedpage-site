@@ -1,0 +1,150 @@
+{
+  "title": "Assets",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "b9bb2fddadf2"
+    },
+    {
+      "h1": "Assets"
+    },
+    {
+      "p": "Assets holds the site’s images and files, such as photos, a logo or a PDF to download. They are kept in the site’s content/assets folder, in folders of your own. Components show an image from here when you choose it in their dialog."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-assets.png",
+            "alt": "The Assets section of a site: its images as tiles, with Filter, the view buttons, Create folder and Upload"
+          }
+        ]
+      ],
+      "id": "7bb6b4bee3fd"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Assets",
+          "The section."
+        ],
+        [
+          "2",
+          "Filter",
+          "Shows only the files whose name has what you type."
+        ],
+        [
+          "3",
+          "View",
+          "Tiles, each image showing itself, or a list."
+        ],
+        [
+          "4",
+          "Create folder",
+          "A folder inside the one you are in."
+        ],
+        [
+          "5",
+          "Upload",
+          "Sends files from your computer into the folder you are in. You can pick several at once."
+        ],
+        [
+          "6",
+          "Path",
+          "Where you are among the folders; choose one to go back to it."
+        ]
+      ],
+      "id": "639c6ba753b0"
+    },
+    {
+      "p": "A tile opens its file in a new tab, or in Google Drive for a site on Drive. A folder opens it."
+    },
+    {
+      "h2": "Upload"
+    },
+    {
+      "ul": [
+        [
+          "Images: JPEG, PNG, WebP, GIF and SVG. Other files, such as a PDF, are kept as they are, for links to download them."
+        ],
+        [
+          "Each file can be up to 10 MB. A larger photo can be saved smaller first; SeedPage makes the sizes visitors need when it publishes."
+        ],
+        [
+          "A file’s name becomes its name in the site, in lowercase with dashes. Two files of the same name in one folder are refused: rename one first."
+        ]
+      ]
+    },
+    {
+      "h2": "Delete a file"
+    },
+    {
+      "p": "In the list view, the box in front of a file selects it; Delete asks first and sends it to the trash. A page that still shows the file warns when the site is published, so check where it is used before you delete it."
+    },
+    {
+      "h2": "What SeedPage makes of an image"
+    },
+    {
+      "p": "When it publishes, SeedPage does not send your file as it is. For each image a page shows, it:"
+    },
+    {
+      "ul": [
+        [
+          "makes copies 400, 800 and 1600 pixels wide, in WebP (never wider than your file), and lets each visitor’s browser pick the one that fits its screen;"
+        ],
+        [
+          "names each copy by its content, so the same image on 40 pages is one file, and browsers keep it as long as it does not change;"
+        ],
+        [
+          "loads images only when the visitor scrolls near them, except the first image of the page, which loads at once because it is usually the largest thing on the first screen;"
+        ],
+        [
+          "makes a 1200 by 630 JPEG for link previews, from the page’s share image or, without one, its first image."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "The description of an image (its alt text) is written where the image is shown, in the component’s dialog, not here: the same photo can say different things on different pages. A missing description is a ",
+        {
+          "link": "warning",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Tour of the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "dac2810f7952"
+    }
+  ]
+}

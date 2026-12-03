@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Defining a content type in the console: its labels, the template of its pages, its fields, what each field is for, and where its pages go."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/content-types.json"
+    ]
+  ]
+}

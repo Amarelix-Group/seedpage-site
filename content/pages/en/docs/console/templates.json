@@ -1,0 +1,190 @@
+{
+  "title": "Templates",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "7265a6db5faf"
+    },
+    {
+      "h1": "Templates"
+    },
+    {
+      "p": "A template is a kind of page. It holds what every page made from it shares, such as the header and the footer, and the containers that pages fill with their own components. A page picks its template when it is created, and can change it in its properties."
+    },
+    {
+      "p": "Templates is an advanced section: turn on Show advanced options in the user menu to see it."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-templates.png",
+            "alt": "The Templates section: the site’s templates, Home and Page, and New template"
+          }
+        ]
+      ],
+      "id": "b2a07d3c5f88"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Templates",
+          "The section, shown with advanced options."
+        ],
+        [
+          "2",
+          "New template",
+          "Makes a template (below)."
+        ],
+        [
+          "3",
+          "A template",
+          "Its title and its name. The box selects it."
+        ]
+      ],
+      "id": "62ac680ab867"
+    },
+    {
+      "h2": "A template selected"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-template-selected.png",
+            "alt": "A template selected: Edit, Copy and Delete, and its details: title, name, containers open to pages and how many pages use it"
+          }
+        ]
+      ],
+      "id": "3edb74167306"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Edit",
+          "Opens the template in the template editor, to arrange its parts and containers."
+        ],
+        [
+          "2",
+          "Copy",
+          "A new template that starts as a copy of this one."
+        ],
+        [
+          "3",
+          "Delete",
+          "SeedPage asks first. The template goes to the trash: Google Drive’s trash for a site on Drive, the site’s trash folder (.trash) for the others."
+        ],
+        [
+          "4",
+          "Details",
+          "Its title and name, the containers open to pages (where pages put their own components), and how many pages use it."
+        ]
+      ],
+      "id": "81895405afe2"
+    },
+    {
+      "p": "A template cannot be deleted while it is still in use:"
+    },
+    {
+      "ul": [
+        [
+          "Page and Home cannot be deleted: they are what pages take when they name no template."
+        ],
+        [
+          "While pages use it, give them another template in their properties first."
+        ],
+        [
+          "While a content type makes its pages with it, choose another in the type first."
+        ]
+      ]
+    },
+    {
+      "h2": "New template"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-new-template.png",
+            "alt": "The New template dialog: Title, Start from, and Done"
+          }
+        ]
+      ],
+      "id": "1cf499f406a9"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Title",
+          "The template’s title, as authors see it when they choose a template. Its name is made from it."
+        ],
+        [
+          "2",
+          "Start from",
+          "Blank, with one container the pages fill, or a copy of another template with its parts, containers, allowed components and widths."
+        ],
+        [
+          "3",
+          "Done",
+          "Makes the template and opens it in the template editor."
+        ]
+      ],
+      "id": "83d2e01daa10"
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fpages.json"
+          }
+        ],
+        [
+          {
+            "link": "Template columns",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "Tour of the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "6b1416256ab8"
+    }
+  ]
+}

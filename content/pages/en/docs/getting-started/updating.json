@@ -1,0 +1,110 @@
+{
+  "title": "Updating and uninstalling",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "833f13d4ff6a"
+    },
+    {
+      "h1": "Updating and uninstalling"
+    },
+    {
+      "p": "Your sites and sign-ins are in SeedPage home, not in the SeedPage folder, so you can replace or remove the program without touching them."
+    },
+    {
+      "h2": "Updating"
+    },
+    {
+      "p": "Shut SeedPage down first (Shut down in the list of sites, or Ctrl+C in its window)."
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "If you cloned it with Git",
+          "In the SeedPage folder, run git pull."
+        ],
+        [
+          "If you downloaded the ZIP",
+          "Download the new ZIP from GitHub and unzip it. Copy your seedpage.env, if you made one, into the new folder, then delete the old folder."
+        ],
+        [
+          "Start it again",
+          "Double-click the start file, or run npm start. When the packages changed, the start file installs them first."
+        ]
+      ],
+      "id": "fcab0847aea1"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "git pull"
+            },
+            {
+              "text": "npm start"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "885572c30ec7"
+    },
+    {
+      "p": "Started with npm start, run npm install after git pull when SeedPage says its packages are missing."
+    },
+    {
+      "h2": "Uninstalling"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Shut SeedPage down",
+          "Choose Shut down in the list of sites."
+        ],
+        [
+          "Keep what you need",
+          "Folder sites exist only in SeedPage home’s sites folder: copy them somewhere else first. Check that GitHub sites have sent every change."
+        ],
+        [
+          "Delete the SeedPage folder",
+          "The program files and their packages."
+        ],
+        [
+          "Delete SeedPage home",
+          "The .seedpage folder in your home folder, or the one SEEDPAGE_HOME names."
+        ]
+      ],
+      "id": "c41d4bdc57cf"
+    },
+    {
+      "p": "Your published sites stay online, and your GitHub repositories and Drive folders stay where they are. To take back SeedPage’s access, remove it in your Google account’s connected apps and in your GitHub settings under Applications."
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "SeedPage home",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8903e6249199"
+    }
+  ]
+}

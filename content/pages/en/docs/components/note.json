@@ -69,6 +69,18 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/note.png",
+            "alt": "The note example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "29c9dfdb9865"
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -96,7 +108,7 @@
           "Yes"
         ]
       ],
-      "id": "6572751f312c"
+      "id": "d79f2ea30ba1"
     },
     {
       "h2": "Variants"
@@ -120,7 +132,7 @@
           "note (warning)"
         ]
       ],
-      "id": "3be79ae5b146"
+      "id": "3666025619ec"
     },
     {
       "h2": "In Google Docs"
@@ -143,7 +155,7 @@
           "Keep a copy of the site folder."
         ]
       ],
-      "id": "2c8fade3d429"
+      "id": "ddbe77fb2a69"
     },
     {
       "h2": "In a page file"
@@ -212,7 +224,99 @@
           "JSON"
         ]
       ],
-      "id": "568aada5e091"
+      "id": "bcc895c5afcd"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "note"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "note__text"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "note__title"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "note--tip"
+          },
+          "A variant"
+        ],
+        [
+          {
+            "text": "note--warning"
+          },
+          "A variant"
+        ]
+      ],
+      "id": "d2f9236dea1b"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"note\" role=\"note\">"
+            },
+            {
+              "text": "  <p class=\"note__title\">Before you start</p>"
+            },
+            {
+              "text": "  <div class=\"note__text\"><p>Keep a copy of the site folder.</p></div>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "e4dd6a4f8a8c"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/note.js"
+        ],
+        [
+          "src/components/note/note.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

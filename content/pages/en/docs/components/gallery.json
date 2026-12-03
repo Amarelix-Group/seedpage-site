@@ -69,6 +69,46 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/gallery.png",
+            "alt": "The gallery example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "bd1e25433ea1"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Studio Norte: Apartamento Claro",
+            "href": "https://portfolio.demo.seedpage.uk/en/projects/apartamento-claro/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: About",
+            "href": "https://shop.demo.seedpage.uk/en/about/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -90,7 +130,7 @@
           "Yes"
         ]
       ],
-      "id": "f09ef52610e3"
+      "id": "673c964e88f6"
     },
     {
       "h2": "Variants"
@@ -102,11 +142,16 @@
       "h2": "In Google Docs"
     },
     {
-      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table: The first row of the table here only names the columns; the Doc table is the rows below it."
     },
     {
       "name": "table",
       "rows": [
+        [
+          "Column 1",
+          "Column 2",
+          "Column 3"
+        ],
         [
           "gallery"
         ],
@@ -116,7 +161,7 @@
           "[Image]"
         ]
       ],
-      "id": "bd92a3c089cf"
+      "id": "2a1eb59b0596"
     },
     {
       "h2": "In a page file"
@@ -185,7 +230,78 @@
           "JSON"
         ]
       ],
-      "id": "fda685675af0"
+      "id": "fe201d1cff9e"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "gallery"
+          },
+          "The component"
+        ]
+      ],
+      "id": "1ae5a9ee730c"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<ul class=\"gallery\">"
+            },
+            {
+              "text": "    <li><img src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"Camp at night\" width=\"1800\" height=\"900\" fetchpriority=\"high\" decoding=\"async\"></li>"
+            },
+            {
+              "text": "    <li><img src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"Summit view\" width=\"1800\" height=\"900\" loading=\"lazy\" decoding=\"async\"></li>"
+            },
+            {
+              "text": "    <li><img src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"River crossing\" width=\"1800\" height=\"900\" loading=\"lazy\" decoding=\"async\"></li>"
+            },
+            {
+              "text": "</ul>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "ae9849a7027e"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/gallery.js"
+        ],
+        [
+          "src/components/gallery/gallery.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

@@ -170,7 +170,7 @@
           "title",
           [
             {
-              "text": "Sin página de login. Sin plugins. Sin base de datos. Sin filtraciones."
+              "text": "Sin PHP. Sin página de login. Sin base de datos. Sin filtraciones."
             }
           ]
         ],
@@ -178,7 +178,7 @@
           "text",
           [
             {
-              "text": "Tu sitio no tiene una página de administración donde adivinar una contraseña, ni una base de datos que filtrar. Editas en tu ordenador, y tus páginas se guardan en tu Google Drive o en tu GitHub, protegidas por el inicio de sesión y la verificación en dos pasos que ya usas."
+              "text": "Tu sitio no ejecuta PHP, así que el próximo fallo de PHP no tiene nada tuyo que alcanzar. No hay una página de administración donde adivinar una contraseña, ni una base de datos que filtrar. Editas en tu ordenador, y tus páginas se guardan en tu Google Drive o en tu GitHub, protegidas por el inicio de sesión y la verificación en dos pasos que ya usas."
             }
           ]
         ]

@@ -69,6 +69,82 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/image.png",
+            "alt": "The image example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "7170f529d8de"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: Services and prices",
+            "href": "https://barber.demo.seedpage.uk/en/services/"
+          }
+        ],
+        [
+          {
+            "link": "Field Notes: About",
+            "href": "https://blog.demo.seedpage.uk/en/about/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: About us",
+            "href": "https://business.demo.seedpage.uk/en/about/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: About us",
+            "href": "https://ngo.demo.seedpage.uk/en/about/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: Studio",
+            "href": "https://portfolio.demo.seedpage.uk/en/about/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: Your calendar, in sync",
+            "href": "https://product.demo.seedpage.uk/en/news/calendar-sync/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: {site.name}",
+            "href": "https://shop.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: Classes and timetable",
+            "href": "https://wellness.demo.seedpage.uk/en/classes/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -96,7 +172,7 @@
           "No"
         ]
       ],
-      "id": "5778f4d695a1"
+      "id": "d2ee5280271b"
     },
     {
       "h2": "Variants"
@@ -121,7 +197,7 @@
           "Morning on the lake"
         ]
       ],
-      "id": "db48490c8a77"
+      "id": "a45da51dfeda"
     },
     {
       "h2": "In a page file"
@@ -175,7 +251,66 @@
           "JSON"
         ]
       ],
-      "id": "94814764607b"
+      "id": "c5348f4fb5f1"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "image"
+          },
+          "The component"
+        ]
+      ],
+      "id": "26c9f759caeb"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<figure class=\"image\"><img src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"Kayaks on a lake\" width=\"1800\" height=\"900\" fetchpriority=\"high\" decoding=\"async\"><figcaption><p>Morning on the lake</p></figcaption></figure>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "1525820ce47f"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/image.js"
+        ],
+        [
+          "src/components/image/image.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

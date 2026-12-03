@@ -69,6 +69,40 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/profiles.png",
+            "alt": "The profiles example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "85c7dc2ecd36"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Field Notes: {site.name}",
+            "href": "https://blog.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: About us",
+            "href": "https://business.demo.seedpage.uk/en/about/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -90,7 +124,7 @@
           "Yes"
         ]
       ],
-      "id": "495a187246cf"
+      "id": "d3bfac1b02d1"
     },
     {
       "h2": "Variants"
@@ -114,7 +148,7 @@
           "Ana Ruiz (https://docs.google.com/document/d/PERSON_DOC_ID/edit)"
         ]
       ],
-      "id": "2d766239375b"
+      "id": "a51bfb7b9bd2"
     },
     {
       "h2": "In a page file"
@@ -168,7 +202,84 @@
           "JSON"
         ]
       ],
-      "id": "6dfb21403d5b"
+      "id": "ed755e391c92"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "profiles"
+          },
+          "The component"
+        ]
+      ],
+      "id": "67a8553c0400"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"profiles\">"
+            },
+            {
+              "text": "<div class=\"profile\">"
+            },
+            {
+              "text": "<div class=\"profile__photo\"><span class=\"profile__initials\" aria-hidden=\"true\">AR</span></div>"
+            },
+            {
+              "text": "<h3 class=\"profile__name\">Ana Ruiz</h3>"
+            },
+            {
+              "text": "<p class=\"profile__roles\">Mountain guide</p>"
+            },
+            {
+              "text": "</div>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "81a082225767"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/profiles.js"
+        ],
+        [
+          "src/components/profiles/profiles.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

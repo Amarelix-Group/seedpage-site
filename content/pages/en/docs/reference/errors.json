@@ -1,0 +1,511 @@
+{
+  "title": "Errors",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "cac85622464f"
+    },
+    {
+      "h1": "Errors"
+    },
+    {
+      "p": "When SeedPage cannot do what was asked, it says why with one of these messages and nothing is changed. Most messages say what to do; the last column adds what a message leaves out. Words in braces are filled in with the name, file or value concerned."
+    },
+    {
+      "h2": "Creating a site"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "folder_taken"
+          },
+          "There is already a folder where the site was. Move it away and try again.",
+          ""
+        ],
+        [
+          {
+            "text": "unknown_palette"
+          },
+          "That color combination is not offered for this starter.",
+          "The page was left open from an older SeedPage. Reload it and pick again."
+        ],
+        [
+          {
+            "text": "unknown_starter"
+          },
+          "That starting point is not available.",
+          "The page was left open from an older SeedPage. Reload it and pick again."
+        ]
+      ],
+      "id": "84183964f0a8"
+    },
+    {
+      "h2": "Adding an existing site"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "invalid_folder"
+          },
+          "That is not a link to a Drive folder, a GitHub repository nor the full path of a folder.",
+          ""
+        ],
+        [
+          {
+            "text": "no_access"
+          },
+          "Drive does not show you that folder. Ask its owner to share it with you.",
+          ""
+        ],
+        [
+          {
+            "text": "no_repo"
+          },
+          "GitHub does not show you that repository. Check the address, or sign in to GitHub in Put it online if it is private.",
+          ""
+        ],
+        [
+          {
+            "text": "not_a_site"
+          },
+          "That folder is not a site: it needs conf/site and content/pages.",
+          ""
+        ]
+      ],
+      "id": "2fbb61db38a6"
+    },
+    {
+      "h2": "Moving a site"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "convert_blocked"
+          },
+          "These files have no place in a Google Drive site, so nothing was moved: {what}.",
+          "Take those files out of the site, or move it to GitHub, which keeps every file."
+        ],
+        [
+          {
+            "text": "not_local"
+          },
+          "Only a site kept on this computer can be moved.",
+          "Nothing to move: the site is already on GitHub or Google Drive."
+        ]
+      ],
+      "id": "bbc51af627b7"
+    },
+    {
+      "h2": "GitHub"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "access_denied"
+          },
+          "GitHub was not allowed. Try again and choose Authorize.",
+          ""
+        ],
+        [
+          {
+            "text": "expired_token"
+          },
+          "The GitHub code expired. Try again and type the new code.",
+          ""
+        ],
+        [
+          {
+            "text": "github_owner"
+          },
+          "GitHub did not create the repository in that organization. Check that you are a member who can create repositories there and that the organization allows SeedPage.",
+          ""
+        ],
+        [
+          {
+            "text": "invalid_owner"
+          },
+          "That is not a GitHub organization name: letters, digits and hyphens only.",
+          ""
+        ],
+        [
+          {
+            "text": "invalid_repo"
+          },
+          "That is not a repository name: letters, digits, dots, hyphens and underscores only.",
+          ""
+        ],
+        [
+          {
+            "text": "no_github_client"
+          },
+          "This copy of SeedPage has no GitHub connection set up (SEEDPAGE_GITHUB_CLIENT_ID).",
+          ""
+        ],
+        [
+          {
+            "text": "partial"
+          },
+          "GitHub stopped halfway. These repositories were made and are used again when you try once more: {repos}.",
+          ""
+        ],
+        [
+          {
+            "text": "repo_taken"
+          },
+          "The repository {repo} already exists. Choose another name, or leave it empty for a free one.",
+          ""
+        ],
+        [
+          {
+            "text": "same_repo"
+          },
+          "The two repositories need different names.",
+          ""
+        ]
+      ],
+      "id": "9156386cca10"
+    },
+    {
+      "h2": "Publishing"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "cloudflare_failed"
+          },
+          "Cloudflare refused the publish. Try again in a few minutes.",
+          ""
+        ],
+        [
+          {
+            "text": "cloudflare_file_too_big"
+          },
+          "The file {path} is bigger than the {max} Cloudflare Pages accepts. Nothing was sent.",
+          "Make the file smaller, or take it out of the site."
+        ],
+        [
+          {
+            "text": "cloudflare_permission"
+          },
+          "This token cannot publish on Cloudflare Pages. Make one with the permission Account, Cloudflare Pages, Edit.",
+          ""
+        ],
+        [
+          {
+            "text": "cloudflare_token_invalid"
+          },
+          "Cloudflare does not recognize this token. Copy it again from Cloudflare and paste it whole.",
+          ""
+        ],
+        [
+          {
+            "text": "cloudflare_token_needed"
+          },
+          "Cloudflare no longer accepts the token kept on this computer. Paste a new one.",
+          ""
+        ],
+        [
+          {
+            "text": "cloudflare_too_many_files"
+          },
+          "The site has {count} files and Cloudflare Pages accepts at most {max}. Nothing was sent.",
+          "Take out files the site does not use, or publish it on GitHub Pages."
+        ],
+        [
+          {
+            "text": "move_first"
+          },
+          "This site is only on this computer. Move it to GitHub or Google Drive first, from the list of sites.",
+          ""
+        ],
+        [
+          {
+            "text": "own_domain_path"
+          },
+          "On GitHub Pages your own domain shows the site at its root: write the address in Settings without a path (for example https://example.com).",
+          ""
+        ],
+        [
+          {
+            "text": "pages_domain_refused"
+          },
+          "GitHub did not accept the domain {domain}: {message}",
+          "Check how the domain is written, and that no other GitHub Pages site uses it."
+        ],
+        [
+          {
+            "text": "pages_failed"
+          },
+          "GitHub Pages could not publish the site. Try again in a few minutes.",
+          ""
+        ],
+        [
+          {
+            "text": "unknown_host"
+          },
+          "That host is not offered.",
+          "Reload the page and choose GitHub Pages or Cloudflare Pages."
+        ]
+      ],
+      "id": "6f346c410fec"
+    },
+    {
+      "h2": "Languages"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "invalid_language"
+          },
+          "That language is not offered.",
+          "Reload the page and choose a language from the list."
+        ],
+        [
+          {
+            "text": "main_language"
+          },
+          "That is already the site's main language.",
+          "Nothing to do: the main language is always there. Choose another one to add."
+        ]
+      ],
+      "id": "d9ddf2fef23f"
+    },
+    {
+      "h2": "Signing in"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "read_only"
+          },
+          "This site is read without permission to write. Sign in with your own Google account (npm run google -- login) to edit it here.",
+          ""
+        ],
+        [
+          {
+            "text": "signed_out"
+          },
+          "Google no longer accepts your sign-in. Sign in again in the list of sites.",
+          ""
+        ]
+      ],
+      "id": "7e52ea5a1c70"
+    },
+    {
+      "h2": "Editing pages"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "exists"
+          },
+          "A page with that name is already there.",
+          "Choose another name."
+        ],
+        [
+          {
+            "text": "has_children"
+          },
+          "This page has pages inside: move or delete them first.",
+          ""
+        ],
+        [
+          {
+            "text": "invalid_collection"
+          },
+          "The table could not be saved: every column needs a different name.",
+          ""
+        ],
+        [
+          {
+            "text": "invalid_name"
+          },
+          "Give the page a name with letters or digits.",
+          ""
+        ],
+        [
+          {
+            "text": "invalid_setting"
+          },
+          "This setting cannot take that value.",
+          "Look up what the setting takes in Site settings."
+        ],
+        [
+          {
+            "text": "invalid_tag"
+          },
+          "Every tag needs a slug of its own.",
+          ""
+        ],
+        [
+          {
+            "text": "missing_parent"
+          },
+          "The page above it is missing too: create that one first.",
+          ""
+        ],
+        [
+          {
+            "text": "not_allowed"
+          },
+          "This container does not take that component.",
+          "Put the component in another container."
+        ],
+        [
+          {
+            "text": "too_large"
+          },
+          "This file is larger than 10 MB.",
+          "Make the file smaller (an image can be saved smaller or as JPEG or WebP) and upload it again."
+        ],
+        [
+          {
+            "text": "unknown_component"
+          },
+          "There is no such component.",
+          "Reload the page and choose a component from the list."
+        ]
+      ],
+      "id": "526897245261"
+    },
+    {
+      "h2": "Other"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says",
+          "What to do"
+        ],
+        [
+          {
+            "text": "bad_request"
+          },
+          "That request was not understood.",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ],
+        [
+          {
+            "text": "bad_request"
+          },
+          "The change was not understood.",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ],
+        [
+          {
+            "text": "failed"
+          },
+          "Something went wrong: {message}",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ],
+        [
+          {
+            "text": "failed"
+          },
+          "The change could not be saved. Try again.",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ],
+        [
+          {
+            "text": "forbidden"
+          },
+          "SeedPage was started again since this page opened. Reload the page and try again.",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ],
+        [
+          {
+            "text": "forbidden"
+          },
+          "The change was refused: open the author interface from SeedPage.",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ],
+        [
+          {
+            "text": "not_found"
+          },
+          "SeedPage was started again since this page opened. Reload the page and try again.",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ],
+        [
+          {
+            "text": "not_found"
+          },
+          "That is no longer there; the page was reloaded.",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ],
+        [
+          {
+            "text": "unknown_site"
+          },
+          "That site is not on this computer.",
+          "Reload the page and try again. If it happens again, start SeedPage again."
+        ]
+      ],
+      "id": "5decf661081c"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "22b737257bf3"
+    }
+  ]
+}

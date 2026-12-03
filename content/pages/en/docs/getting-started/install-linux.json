@@ -1,0 +1,140 @@
+{
+  "title": "Install on Linux",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "db7f03bde8ff"
+    },
+    {
+      "h1": "Install on Linux"
+    },
+    {
+      "p": "SeedPage runs on your Linux computer and opens in your browser. Installing it takes about five minutes."
+    },
+    {
+      "h2": "Before you start"
+    },
+    {
+      "ul": [
+        [
+          "A Linux desktop with a browser and an internet connection."
+        ],
+        [
+          "Node.js 22 or newer, with npm. Distribution packages are often older: check with node --version, and if needed install the LTS version as ",
+          {
+            "link": "nodejs.org",
+            "href": "https://nodejs.org/"
+          },
+          " explains for your distribution."
+        ]
+      ]
+    },
+    {
+      "h2": "Install and start"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Download SeedPage",
+          "Open https://github.com/concriz-group/seedpage, choose Code, then Download ZIP. Unzip it into your home folder. It makes a folder named seedpage-main: this is the SeedPage folder, which you can rename."
+        ],
+        [
+          "Start SeedPage",
+          "Open a terminal in the SeedPage folder and run sh start.sh. Some file managers can also run start.sh on a double-click, in a terminal. The first time it installs its packages, which takes a minute or two: the window says “Installing what SeedPage needs”."
+        ],
+        [
+          "Use it in the browser",
+          "Your default browser opens at the list of sites. Keep the terminal open while you work."
+        ]
+      ],
+      "id": "c9fb0ad54add"
+    },
+    {
+      "h2": "From a terminal"
+    },
+    {
+      "p": "If you prefer a terminal, or have Git installed, clone SeedPage and start it with npm:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "git clone https://github.com/concriz-group/seedpage.git"
+            },
+            {
+              "text": "cd seedpage"
+            },
+            {
+              "text": "npm install"
+            },
+            {
+              "text": "npm start"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "6165178fd5ab"
+    },
+    {
+      "h2": "How to tell it worked"
+    },
+    {
+      "p": "Your browser opens at the list of sites, at an address such as http://localhost:8787/ followed by a key. The key lets this browser in; another browser, or another person on your network, cannot open SeedPage without it. The window that started SeedPage says “SeedPage is running” and shows the same address, in case the browser did not open."
+    },
+    {
+      "h2": "Stopping SeedPage"
+    },
+    {
+      "p": "Choose Shut down in the list of sites, or press Ctrl+C in the window that started SeedPage, or close that window. Your sites are not affected: they are kept where they live, and the published sites stay online."
+    },
+    {
+      "h2": "What can go wrong"
+    },
+    {
+      "ul": [
+        [
+          "The browser does not open: copy the address the terminal shows into your browser."
+        ],
+        [
+          "“SeedPage needs Node.js 22 or later”: Node.js is not installed, or is older than 22. Install the current LTS version from nodejs.org and start SeedPage again."
+        ],
+        [
+          "The first start stops while installing packages: it needs the internet to download them from npm. Check the connection and start again."
+        ]
+      ]
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Tutorial: your first site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ],
+        [
+          {
+            "link": "SeedPage home",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "cdc1c97f08f7"
+    }
+  ]
+}

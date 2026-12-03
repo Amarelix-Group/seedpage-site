@@ -1,0 +1,263 @@
+{
+  "title": "Tour of the console",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "bb3a5d77d6c9"
+    },
+    {
+      "h1": "Tour of the console"
+    },
+    {
+      "p": "Choosing a site in the list of sites opens its console. It shows one section at a time; the page editor opens from the Pages section, in the same tab."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-pages.png",
+            "alt": "The console on the Pages section: the site name at the top, the user menu, the sections on the left, the view buttons, Create page, the path and the site’s pages"
+          }
+        ]
+      ],
+      "id": "5178da9f68ec"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "SeedPage / site",
+          "SeedPage goes back to the list of sites; the site’s name goes back to its pages."
+        ],
+        [
+          "2",
+          "User menu",
+          "Your preferences: the language of this interface and the advanced options (below)."
+        ],
+        [
+          "3",
+          "Sections",
+          "Pages, Fragments, Tags, Assets, Content, Data, Settings and AI. With advanced options, Templates too."
+        ],
+        [
+          "4",
+          "View",
+          "Columns, one column per level of the site, or a list."
+        ],
+        [
+          "5",
+          "Create page",
+          "A new page inside the one you are in. Each section has its own button here."
+        ],
+        [
+          "6",
+          "Path",
+          "Where you are in the site; choose a part to go back to it."
+        ],
+        [
+          "7",
+          "A page",
+          "Its title and language. The box selects it, for the actions above the list; the arrow opens the pages inside it."
+        ]
+      ],
+      "id": "fc7a852bdfef"
+    },
+    {
+      "p": "A site that can be published also shows Publish at the top, next to the user menu."
+    },
+    {
+      "h2": "The sections"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Pages",
+            "bold": true
+          },
+          ": the site’s pages, one folder per language. Open a page to edit it."
+        ],
+        [
+          {
+            "text": "Fragments",
+            "bold": true
+          },
+          ": parts used on many pages, such as the header, the footer and the menu."
+        ],
+        [
+          {
+            "text": "Tags",
+            "bold": true
+          },
+          ": words that group pages, which lists can filter by."
+        ],
+        [
+          {
+            "text": "Assets",
+            "bold": true
+          },
+          ": images and files."
+        ],
+        [
+          {
+            "text": "Content",
+            "bold": true
+          },
+          ": content types and their items, such as products or events, each with a page of its own."
+        ],
+        [
+          {
+            "text": "Data",
+            "bold": true
+          },
+          ": collections, tables that components show, such as a menu or a timetable."
+        ],
+        [
+          {
+            "text": "Settings",
+            "bold": true
+          },
+          ": the site’s name, address, languages, look and publishing."
+        ],
+        [
+          {
+            "text": "AI",
+            "bold": true
+          },
+          ": an assistant that works on the site with you."
+        ]
+      ]
+    },
+    {
+      "h2": "The user menu"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/user-menu.png",
+            "alt": "The user menu open: Language of this interface and Show advanced options"
+          }
+        ]
+      ],
+      "id": "3606999afb5a"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Language of this interface",
+          "The language SeedPage speaks to you in. It does not change the site’s languages."
+        ],
+        [
+          "2",
+          "Show advanced options",
+          "Shows what most people do not need: the Templates section, Layout mode in the editor, Open in Sheets in Settings for a site on Google Drive, and AI agents outside SeedPage."
+        ]
+      ],
+      "id": "c2c6d1421146"
+    },
+    {
+      "p": "Both preferences are kept in this browser, on this computer."
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The list of sites",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fpages.json"
+          }
+        ],
+        [
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "Fragments",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ffragments.json"
+          }
+        ],
+        [
+          {
+            "link": "Tags",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftags.json"
+          }
+        ],
+        [
+          {
+            "link": "Assets",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fassets.json"
+          }
+        ],
+        [
+          {
+            "link": "Content",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent.json"
+          }
+        ],
+        [
+          {
+            "link": "Content types",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+          }
+        ],
+        [
+          {
+            "link": "Data",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fdata.json"
+          }
+        ],
+        [
+          {
+            "link": "Settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
+          }
+        ],
+        [
+          {
+            "link": "Languages settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings-languages.json"
+          }
+        ],
+        [
+          {
+            "link": "Tutorial: your first site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "2da1fc18ca32"
+    }
+  ]
+}

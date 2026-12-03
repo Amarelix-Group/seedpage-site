@@ -1,0 +1,143 @@
+{
+  "title": "Install on Windows",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "0aff3ccdce3b"
+    },
+    {
+      "h1": "Install on Windows"
+    },
+    {
+      "p": "SeedPage runs on your Windows computer and opens in your browser. Installing it takes about five minutes."
+    },
+    {
+      "h2": "Before you start"
+    },
+    {
+      "ul": [
+        [
+          "A computer with Windows 10 or 11 and an internet connection."
+        ],
+        [
+          "Node.js 22 or newer. Download the Windows installer of the LTS version from ",
+          {
+            "link": "nodejs.org",
+            "href": "https://nodejs.org/"
+          },
+          " and run it with its default options, which include npm."
+        ]
+      ]
+    },
+    {
+      "h2": "Install and start"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Download SeedPage",
+          "Open https://github.com/concriz-group/seedpage, choose Code, then Download ZIP. Unzip it into your user folder, such as C:\\Users\\you. It makes a folder named seedpage-main: this is the SeedPage folder, which you can rename."
+        ],
+        [
+          "Start SeedPage",
+          "In the SeedPage folder, double-click start.bat. A Command Prompt window opens and SeedPage checks Node.js. The first time it installs its packages, which takes a minute or two: the window says “Installing what SeedPage needs”."
+        ],
+        [
+          "Use it in the browser",
+          "Your browser opens at the list of sites. Keep the Command Prompt window open while you work."
+        ]
+      ],
+      "id": "1b8a8a9ce575"
+    },
+    {
+      "h2": "From a terminal"
+    },
+    {
+      "p": "If you prefer a terminal, or have Git installed, clone SeedPage and start it with npm:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "git clone https://github.com/concriz-group/seedpage.git"
+            },
+            {
+              "text": "cd seedpage"
+            },
+            {
+              "text": "npm install"
+            },
+            {
+              "text": "npm start"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "5cdd5f5a1c8a"
+    },
+    {
+      "h2": "How to tell it worked"
+    },
+    {
+      "p": "Your browser opens at the list of sites, at an address such as http://localhost:8787/ followed by a key. The key lets this browser in; another browser, or another person on your network, cannot open SeedPage without it. The window that started SeedPage says “SeedPage is running” and shows the same address, in case the browser did not open."
+    },
+    {
+      "h2": "Stopping SeedPage"
+    },
+    {
+      "p": "Choose Shut down in the list of sites, or press Ctrl+C in the window that started SeedPage, or close that window. Your sites are not affected: they are kept where they live, and the published sites stay online."
+    },
+    {
+      "h2": "What can go wrong"
+    },
+    {
+      "ul": [
+        [
+          "Windows SmartScreen says it protected your PC: choose More info, then Run anyway. The file only starts Node.js with SeedPage."
+        ],
+        [
+          "The window opens and closes at once: open Command Prompt, go to the SeedPage folder with cd, and run start.bat there to read the message."
+        ],
+        [
+          "“SeedPage needs Node.js 22 or later”: Node.js is not installed, or is older than 22. Install the current LTS version from nodejs.org and start SeedPage again."
+        ],
+        [
+          "The first start stops while installing packages: it needs the internet to download them from npm. Check the connection and start again."
+        ]
+      ]
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Tutorial: your first site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ],
+        [
+          {
+            "link": "SeedPage home",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "806954998f12"
+    }
+  ]
+}

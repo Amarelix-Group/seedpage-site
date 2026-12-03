@@ -69,6 +69,58 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/buttons.png",
+            "alt": "The buttons example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "313ec462d338"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: {site.name}",
+            "href": "https://barber.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: {site.name}",
+            "href": "https://ngo.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: {site.name}",
+            "href": "https://portfolio.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: {site.name}",
+            "href": "https://shop.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -90,7 +142,7 @@
           "Yes"
         ]
       ],
-      "id": "4e7fb2522c0e"
+      "id": "a4245f87cc0d"
     },
     {
       "h2": "Variants"
@@ -115,7 +167,7 @@
           "Ask a question (https://example.com/contact/)"
         ]
       ],
-      "id": "46fa81061491"
+      "id": "b358d7eb1e4f"
     },
     {
       "h2": "In a page file"
@@ -181,7 +233,72 @@
           "JSON"
         ]
       ],
-      "id": "3b98231e0856"
+      "id": "6ca1effb5719"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "buttons"
+          },
+          "The component"
+        ]
+      ],
+      "id": "27d44ccb1f84"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"buttons\">"
+            },
+            {
+              "text": "<a class=\"button\" href=\"https://example.com/book/\">Book now</a>"
+            },
+            {
+              "text": "<a class=\"button\" href=\"https://example.com/contact/\">Ask a question</a>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "f3ccfbae4751"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/buttons/buttons.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

@@ -1,0 +1,149 @@
+{
+  "title": "Settings",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "e349947b279d"
+    },
+    {
+      "h1": "Settings"
+    },
+    {
+      "p": "Settings holds what applies to the whole site. It is one form in groups: General, Publishing, Languages, Search engines, Look and, with the advanced options on, Advanced. Save writes only what changed; a field left empty keeps its default, shown in grey inside it."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-settings-general.png",
+            "alt": "The Settings section of the Clear Accounts starter: the General group with Site name, Address where it is published and Title in the browser tab, and the Save button"
+          }
+        ]
+      ],
+      "id": "0dc6f5cde75d"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Site name",
+          "Shown in the title of every page and by the site logo, and given to search engines as the site’s name."
+        ],
+        [
+          "2",
+          "Address where it is published",
+          "The site’s own address, such as https://example.com. Canonical links, the sitemap, link previews and robots.txt use it. Empty, the site gets the address of where it is published."
+        ],
+        [
+          "3",
+          "Title in the browser tab",
+          "How each page’s title is written: {title} is the page’s, {site} the site name. Empty, it is {title} · {site}."
+        ],
+        [
+          "4",
+          "Save",
+          "Writes what changed. Pages show it once they are built again."
+        ]
+      ],
+      "id": "f4951ac018e7"
+    },
+    {
+      "h2": "The address and search engines"
+    },
+    {
+      "p": "With an address, a published build lets search engines in: it writes a robots.txt that allows everything and names the sitemap. Without one, or on a preview, the site stays closed to them. A site published under a folder of a host, such as a GitHub Pages project address, gets no robots.txt, as crawlers only read it at a host’s root."
+    },
+    {
+      "h2": "Publishing"
+    },
+    {
+      "p": "The Publishing group says where the site is published and at which address, or that it is not online yet. Its button opens the Publish panel on the choice of host, to publish it for the first time or somewhere else. When a Cloudflare token is kept, Forget the Cloudflare token removes it from this computer."
+    },
+    {
+      "p": "Where SeedPage cannot publish, such as in a demonstration, the group is not shown, nor the Publish button."
+    },
+    {
+      "h2": "The other groups"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Languages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings-languages.json"
+          },
+          ": the main language, the others, and the page the site address opens."
+        ],
+        [
+          {
+            "text": "Search engines",
+            "bold": true
+          },
+          ": whether pages say they are made with SeedPage, and which links are not endorsed or are paid."
+        ],
+        [
+          {
+            "text": "Look",
+            "bold": true
+          },
+          ": the theme, the logo and the image for link previews."
+        ],
+        [
+          {
+            "text": "Advanced",
+            "bold": true
+          },
+          ": how pages mark their containers."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "Each key, with its default, is in ",
+        {
+          "link": "Site settings",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+        },
+        ". On a Google Drive site the settings are also a Google Sheet; with the advanced options on, Open in Sheets opens it."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Site settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+          }
+        ],
+        [
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "256cd2d843e6"
+    }
+  ]
+}

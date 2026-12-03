@@ -69,6 +69,88 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/title.png",
+            "alt": "The title example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "c44e94a81948"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: {site.name}",
+            "href": "https://barber.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Field Notes: {site.name}",
+            "href": "https://blog.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: {site.name}",
+            "href": "https://business.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Folha: {site.name}",
+            "href": "https://menu.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: {site.name}",
+            "href": "https://ngo.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: {site.name}",
+            "href": "https://portfolio.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: {site.name}",
+            "href": "https://product.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: {site.name}",
+            "href": "https://shop.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: {site.name}",
+            "href": "https://wellness.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -90,7 +172,7 @@
           "Yes"
         ]
       ],
-      "id": "aaeb2bcdceee"
+      "id": "b995baae6baa"
     },
     {
       "h2": "Variants"
@@ -118,7 +200,36 @@
           "title (3)"
         ]
       ],
-      "id": "2f6e8fd0e437"
+      "id": "977c2d5f2492"
+    },
+    {
+      "h2": "Warnings it can raise"
+    },
+    {
+      "p": [
+        "The editor and the build say these when a block of this component needs a fix. All warnings are listed in ",
+        {
+          "link": "the warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says"
+        ],
+        [
+          {
+            "text": "invalid_title_level"
+          },
+          "Title level \"{value}\" is not between 1 and 6; level 2 is used."
+        ]
+      ],
+      "id": "836abd331d2a"
     },
     {
       "h2": "In Google Docs"
@@ -136,7 +247,7 @@
           "Our adventures"
         ]
       ],
-      "id": "6beae60aeddb"
+      "id": "28eed17bc450"
     },
     {
       "h2": "In a page file"
@@ -190,7 +301,84 @@
           "JSON"
         ]
       ],
-      "id": "f4578f443ba1"
+      "id": "9cfe79bce395"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "title"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "title--1"
+          },
+          "A variant"
+        ],
+        [
+          {
+            "text": "title--2"
+          },
+          "A variant"
+        ],
+        [
+          {
+            "text": "title--3"
+          },
+          "A variant"
+        ]
+      ],
+      "id": "52f83d6eed9d"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<h2 class=\"title\">Our adventures</h2>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "619e15aab887"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/title.js"
+        ],
+        [
+          "src/components/title/title.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

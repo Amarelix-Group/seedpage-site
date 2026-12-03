@@ -69,6 +69,76 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/cta.png",
+            "alt": "The call to action example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "ec58053b91f6"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: {site.name}",
+            "href": "https://barber.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Field Notes: {site.name}",
+            "href": "https://blog.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: {site.name}",
+            "href": "https://business.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: {site.name}",
+            "href": "https://ngo.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: {site.name}",
+            "href": "https://portfolio.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: {site.name}",
+            "href": "https://product.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: {site.name}",
+            "href": "https://wellness.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -96,7 +166,7 @@
           "No"
         ]
       ],
-      "id": "0d10df5c462a"
+      "id": "2aa47cfd2d17"
     },
     {
       "h2": "Variants"
@@ -116,7 +186,7 @@
           "cta (verde)"
         ]
       ],
-      "id": "0360f7f84576"
+      "id": "b6c19d1b3e06"
     },
     {
       "h2": "In Google Docs"
@@ -135,7 +205,7 @@
           "Book now (https://example.com/book/)"
         ]
       ],
-      "id": "8968f88bf8c6"
+      "id": "65b3a72cb8fb"
     },
     {
       "h2": "In a page file"
@@ -201,7 +271,72 @@
           "JSON"
         ]
       ],
-      "id": "b00580753df0"
+      "id": "ba7763ef1b75"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "cta"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "cta--verde"
+          },
+          "A variant"
+        ]
+      ],
+      "id": "5b7347ce829c"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<aside class=\"cta\"><p>Ready for your next trip?</p><a class=\"button\" href=\"https://example.com/book/\">Book now</a></aside>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "f26e359d8f79"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/cta.js"
+        ],
+        [
+          "src/components/cta/cta.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

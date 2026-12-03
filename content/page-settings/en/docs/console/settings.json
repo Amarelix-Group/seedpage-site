@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The site’s settings in the console: its name, the address it is published at, the title in the browser tab, and where it is published."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/settings.json"
+    ]
+  ]
+}

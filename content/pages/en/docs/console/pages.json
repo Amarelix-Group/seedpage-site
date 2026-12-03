@@ -1,0 +1,262 @@
+{
+  "title": "Pages",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "1da9cef9e067"
+    },
+    {
+      "h1": "Pages"
+    },
+    {
+      "p": "Pages shows the site as a tree. At the top are the home pages, one per language; inside each, the pages under it. A page’s place in the tree is its address: a page named prices inside /en/ is at /en/prices/."
+    },
+    {
+      "p": "Choose the arrow of a page to see the pages inside it. Columns shows one column per level; List shows the pages of one level as a list. The path above the pages shows where you are."
+    },
+    {
+      "h2": "A page selected"
+    },
+    {
+      "p": "The box in front of a page selects it. The bar at the top then shows what you can do with it, and the panel beside the tree shows its details."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-page-selected.png",
+            "alt": "A page selected: the bar with Edit, Properties, Create a page in it, Move, Copy, Delete and 1 selected, and the page’s details"
+          }
+        ]
+      ],
+      "id": "af7be811e838"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Edit",
+          "Opens the page in the page editor."
+        ],
+        [
+          "2",
+          "Properties",
+          "The page’s properties (below)."
+        ],
+        [
+          "3",
+          "Create a page in it",
+          "A new page under this one."
+        ],
+        [
+          "4",
+          "Move",
+          "Puts the page under another one, or gives it another name in the address. A page with pages inside it does not move: move or delete those first."
+        ],
+        [
+          "5",
+          "Copy",
+          "A copy of the page, its content and its properties, under the page and by the name you choose."
+        ],
+        [
+          "6",
+          "Delete",
+          "SeedPage asks first; a page with pages inside it is not deleted. The page goes to the trash: Google Drive’s trash for a site on Drive, the site’s trash folder (.trash) for the others, where the site’s history keeps it."
+        ],
+        [
+          "7",
+          "Clear the selection",
+          "Back to the tree, nothing selected."
+        ]
+      ],
+      "id": "245ccf69337d"
+    },
+    {
+      "p": "The details show the page’s title, its name and address, its template, its language, when it was last changed and whether it is in the site’s navigation. Under Languages are the same page in the site’s other languages: Show goes to it, Create makes it as a copy of this one, to translate."
+    },
+    {
+      "h2": "Create a page"
+    },
+    {
+      "p": "Create page, at the top of the section, or Create a page in it, opens this dialog:"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-new-page.png",
+            "alt": "The New page dialog: Under, Title, Name in the address, Template, and Done"
+          }
+        ]
+      ],
+      "id": "e1e3ce0ed436"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Under",
+          "The page the new one goes under. Choose… picks another one."
+        ],
+        [
+          "2",
+          "Title",
+          "The page’s title, as visitors see it."
+        ],
+        [
+          "3",
+          "Name in the address",
+          "Filled from the title; change it for a shorter address. Letters, digits, spaces and hyphens. It becomes the last part of the page’s address."
+        ],
+        [
+          "4",
+          "Template",
+          "What kind of page it is: its layout and the parts it starts with."
+        ],
+        [
+          "5",
+          "Done",
+          "Creates the page. Open it with Edit to fill it in."
+        ]
+      ],
+      "id": "dfe3ad2cffac"
+    },
+    {
+      "h2": "Page properties"
+    },
+    {
+      "p": "Properties opens the page’s properties, in three tabs. The editor opens the same dialog."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-properties.png",
+            "alt": "The Page properties dialog, Basic tab: Template, Description, Date, Hide in navigation, Hide from search engines"
+          }
+        ]
+      ],
+      "id": "dfec2e6a844d"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Tabs",
+          "Basic, Tags and Social media."
+        ],
+        [
+          "2",
+          "Template",
+          "Change what kind of page it is."
+        ],
+        [
+          "3",
+          "Description",
+          "What search engines and shared links show under the title."
+        ],
+        [
+          "4",
+          "Date",
+          "The content’s own date, for news and articles; empty uses the date of its last change."
+        ],
+        [
+          "5",
+          "Hide in navigation",
+          "Leaves the page out of menus and lists of pages. It is still published."
+        ],
+        [
+          "6",
+          "Hide from search engines",
+          "Asks search engines not to list the page."
+        ],
+        [
+          "7",
+          "Done",
+          "Saves the properties."
+        ]
+      ],
+      "id": "687b991d43e8"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Tags",
+            "bold": true
+          },
+          ": the site’s tags this page has, which lists of pages can filter by. Tags are made in the Tags section."
+        ],
+        [
+          {
+            "text": "Social media",
+            "bold": true
+          },
+          ": the image shown when the page is shared (a file of the site’s assets or an https address; empty uses the page’s first image), and the canonical address, only when this page repeats another one."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "Every property, with what to write and what an empty one means, is in ",
+        {
+          "link": "Page properties",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Missing pages and translations"
+    },
+    {
+      "p": "A page needs the page above it. When one is missing, the tree shows it as Not created yet, and the pages under it are not published until it exists: Create this page makes it, as a copy of a page you can then change. A page that is in one language and not yet in another shows Not translated yet in that language, with the same way to create it."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Tour of the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Page properties",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "b63495ab0ee6"
+    }
+  ]
+}

@@ -69,6 +69,70 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/quote.png",
+            "alt": "The quote example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "a99d1ee1a761"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Field Notes: {site.name}",
+            "href": "https://blog.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: {site.name}",
+            "href": "https://ngo.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: {site.name}",
+            "href": "https://portfolio.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: {site.name}",
+            "href": "https://product.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: {site.name}",
+            "href": "https://shop.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: {site.name}",
+            "href": "https://wellness.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -108,7 +172,7 @@
           "No"
         ]
       ],
-      "id": "7f740116c03f"
+      "id": "cc566f61ee2b"
     },
     {
       "h2": "Variants"
@@ -145,7 +209,7 @@
           "[Image]"
         ]
       ],
-      "id": "9d09bca6c2fe"
+      "id": "d0d2186144b1"
     },
     {
       "h2": "In a page file"
@@ -235,7 +299,111 @@
           "JSON"
         ]
       ],
-      "id": "aa7b7ba835b9"
+      "id": "9cd69d68bf7e"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "quote"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "quote__by"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "quote__name"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "quote__photo"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "quote__roles"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "quote__text"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "quote__who"
+          },
+          "A part of it"
+        ]
+      ],
+      "id": "6e6fde63ebce"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<figure class=\"quote\">"
+            },
+            {
+              "text": "  <blockquote class=\"quote__text\"><p>The guides knew every path, and every story behind it.</p></blockquote>"
+            },
+            {
+              "text": "  <figcaption class=\"quote__by\"><img class=\"quote__photo\" src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"(max-width: 800px) 100vw, 800px\" alt=\"Ana Ruiz\" width=\"1800\" height=\"900\" fetchpriority=\"high\" decoding=\"async\"><span class=\"quote__who\"><span class=\"quote__name\">Ana Ruiz</span><span class=\"quote__roles\">Hiked the coast in May</span></span></figcaption>"
+            },
+            {
+              "text": "</figure>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "c6d05d39a511"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/quote.js"
+        ],
+        [
+          "src/components/quote/quote.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

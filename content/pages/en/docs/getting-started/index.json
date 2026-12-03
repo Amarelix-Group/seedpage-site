@@ -1,0 +1,131 @@
+{
+  "title": "What SeedPage is",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "e20b4dcbaf0b"
+    },
+    {
+      "h1": "What SeedPage is"
+    },
+    {
+      "p": "SeedPage is a content management system that turns pages into a static website. You write pages in SeedPage’s editor, or in Google Docs; SeedPage builds them into plain HTML files and puts those files on a free host, GitHub Pages or Cloudflare Pages. Visitors get the files. Nothing runs on a server when they visit."
+    },
+    {
+      "h2": "What you get"
+    },
+    {
+      "ul": [
+        [
+          "A website made of files: HTML, CSS, images and a few small scripts. There is no database, no server program and no login page on the published site, so there is nothing there to break into or to keep patched."
+        ],
+        [
+          "Pages built from components: a hero, cards, a gallery, a menu of dishes, a list of articles and more, each with a form of fields to fill in."
+        ],
+        [
+          "Several languages if you want them, with a language switcher on every page."
+        ],
+        [
+          "Fast pages: responsive images, a sitemap, structured data and a strict Content Security Policy come with every site. Every starter site scores 100 on Lighthouse."
+        ],
+        [
+          "No hosting bill: GitHub Pages and Cloudflare Pages host static sites for free."
+        ]
+      ]
+    },
+    {
+      "h2": "Where the content lives"
+    },
+    {
+      "p": "Each site is kept in one of three places, chosen when you create it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "A folder on your computer",
+            "bold": true
+          },
+          ": pages and settings as readable JSON files."
+        ],
+        [
+          {
+            "text": "A GitHub repository",
+            "bold": true
+          },
+          ": the same files, kept in step with GitHub, each change a commit."
+        ],
+        [
+          {
+            "text": "Google Drive",
+            "bold": true
+          },
+          ": pages as Google Docs and settings as Google Sheets, so people can also edit in Google Docs."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "SeedPage itself runs on your computer and opens in your browser. It reads and writes the site where it lives and publishes it when you press Publish. ",
+        {
+          "link": "How it works",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fhow-it-works.json"
+        },
+        " follows one change from the editor to a visitor."
+      ]
+    },
+    {
+      "h2": "Who it is for"
+    },
+    {
+      "ul": [
+        [
+          "People who need a site for a restaurant, a shop, a studio, a non-profit, a blog or a portfolio and do not want to run a server. A starter site gives them a designed site to change."
+        ],
+        [
+          "Teams who already write in Google Docs."
+        ],
+        [
+          "Developers who want to add their own components and themes: a component is a small JavaScript module and a Liquid template, a theme is CSS."
+        ]
+      ]
+    },
+    {
+      "h2": "Compared with a hosted CMS"
+    },
+    {
+      "p": "A CMS such as WordPress runs on a server: each visit runs its code and reads its database, and its login page and plugins are public. That is what attackers look for, and why such sites need updates every week. SeedPage does its work on your computer, before publishing; what reaches the internet is only the result. The trade-off: features that need a server at visit time, such as comments or a shop checkout, come from outside services, not from SeedPage."
+    },
+    {
+      "h2": "Ideas it borrows"
+    },
+    {
+      "p": "SeedPage takes ideas from Adobe Experience Manager and Adobe Edge Delivery Services: pages built from components, templates and layouts, authoring in documents, static delivery from a CDN. It is an independent, open source project under the MIT license: no code, design or trademark of theirs is used."
+    },
+    {
+      "h2": "Next"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "How it works",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fhow-it-works.json"
+          }
+        ],
+        [
+          {
+            "link": "Tutorial: your first site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "cc64b5810b29"
+    }
+  ]
+}

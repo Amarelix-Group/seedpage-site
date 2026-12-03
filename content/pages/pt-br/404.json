@@ -1,0 +1,34 @@
+{
+  "title": "Página não encontrada",
+  "content": [
+    {
+      "name": "main",
+      "rows": []
+    },
+    {
+      "h1": "Esta página não está aqui"
+    },
+    {
+      "p": "O endereço pode ter sido digitado errado, ou a página mudou de lugar. A documentação e a página inicial continuam onde sempre estiveram."
+    },
+    {
+      "name": "buttons",
+      "rows": [
+        [
+          {
+            "link": "Ir para a página inicial",
+            "page": "pt-br/index"
+          },
+          {
+            "link": "Ler a documentação",
+            "page": "pt-br/docs/index"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": []
+    }
+  ]
+}

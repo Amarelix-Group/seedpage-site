@@ -54,6 +54,13 @@
         ],
         [
           {
+            "link": "Errors",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+          },
+          ": Every error the list of sites, the setup wizard and the editor can show, and what to do about it."
+        ],
+        [
+          {
             "link": "Visitor texts",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fvisitor-texts.json"
           },

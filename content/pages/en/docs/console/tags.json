@@ -1,0 +1,188 @@
+{
+  "title": "Tags",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "cc5f98667c6e"
+    },
+    {
+      "h1": "Tags"
+    },
+    {
+      "p": "Tags group pages by subject, across the tree: a page about VAT and a page about payroll can both have the tag Taxes. A list of pages can then show only the pages with a tag. The site keeps its tags here; a page ticks its own in its properties, under Tags."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-tags.png",
+            "alt": "The Tags section of a site with no tags yet, and New tag"
+          }
+        ]
+      ],
+      "id": "f42e41216d32"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Tags",
+          "The section."
+        ],
+        [
+          "2",
+          "New tag",
+          "Makes a tag (below)."
+        ],
+        [
+          "3",
+          "The tags",
+          "The site’s tags, with the tags under each one in the next column."
+        ]
+      ],
+      "id": "ca4b20f4a403"
+    },
+    {
+      "h2": "New tag"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-new-tag.png",
+            "alt": "The New tag dialog: Title Small business, Slug small-business, the title in each language, and Done"
+          }
+        ]
+      ],
+      "id": "e2562db4a64a"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Title",
+          "The tag’s name, shown where a language has no title of its own."
+        ],
+        [
+          "2",
+          "Slug",
+          "Made from the title: lowercase, with dashes. Pages name the tag by its slug, so it cannot change later. A slash puts it under another tag (activity/cycling)."
+        ],
+        [
+          "3",
+          "Title in each language",
+          "The tag’s name in each of the site’s languages. Empty uses the title."
+        ],
+        [
+          "4",
+          "Done",
+          "Makes the tag."
+        ]
+      ],
+      "id": "e1e231d21567"
+    },
+    {
+      "h2": "A tag selected"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-tag-selected.png",
+            "alt": "The tag Taxes selected: New subtag, Edit and Delete, its title, slug and titles per language, and the pages that use it"
+          }
+        ]
+      ],
+      "id": "cb4c66b89cb9"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "New subtag",
+          "A tag under this one: its slug starts with this one’s and a slash."
+        ],
+        [
+          "2",
+          "Edit",
+          "Change its title and its titles per language. The slug stays."
+        ],
+        [
+          "3",
+          "Delete",
+          "SeedPage asks first. The tag and the tags under it leave the site. Pages that have them keep the slug, shown as not in the site’s tags."
+        ],
+        [
+          "4",
+          "Details",
+          "Its title, its slug, and its title in each language (a dash where it has none)."
+        ],
+        [
+          "5",
+          "Pages",
+          "The pages that have it or a tag under it; choose one to open it."
+        ]
+      ],
+      "id": "30a7a8bc0537"
+    },
+    {
+      "h2": "Tags in lists"
+    },
+    {
+      "p": [
+        "The ",
+        {
+          "link": "List of pages",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Flist-pages.json"
+        },
+        " component has a Tag option: the list shows only the pages with that tag or a tag under it. Its filter variant lets visitors choose a tag on the page. A list of cards also shows each page’s first tag above its title."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fpages.json"
+          }
+        ],
+        [
+          {
+            "link": "Tour of the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "5cf6ff2d61f0"
+    }
+  ]
+}

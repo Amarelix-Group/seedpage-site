@@ -69,6 +69,40 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/dishes.png",
+            "alt": "The dishes example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "cd66d37cd4e8"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: {site.name}",
+            "href": "https://barber.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Folha: Breakfast",
+            "href": "https://menu.demo.seedpage.uk/en/breakfast/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -132,7 +166,7 @@
           "No"
         ]
       ],
-      "id": "80723d672c85"
+      "id": "e1861430d9e7"
     },
     {
       "h2": "Variants"
@@ -152,17 +186,94 @@
           "dishes (index)"
         ]
       ],
-      "id": "d0f64571375c"
+      "id": "49dee7e12fdb"
+    },
+    {
+      "h2": "From a collection"
+    },
+    {
+      "p": "Instead of writing its items one by one, the block can show the items of a collection: a Sheet tab or a JSON file in the content/data folder. Add these rows to the table, a name in the first cell and its value in the second:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "source",
+            "bold": true
+          },
+          ": the name of the collection, such as menu (required)"
+        ],
+        [
+          {
+            "text": "sort",
+            "bold": true
+          },
+          ": the column to order the items by; a minus before it, such as -date, orders them backwards"
+        ],
+        [
+          {
+            "text": "limit",
+            "bold": true
+          },
+          ": the most items to show"
+        ],
+        [
+          {
+            "text": "filter",
+            "bold": true
+          },
+          ": keep only the items whose column has a value, such as category = Mains"
+        ]
+      ]
+    },
+    {
+      "p": "The first row of the collection names its columns. A name that matches no collection raises the warning unknown_data_source."
+    },
+    {
+      "h2": "Warnings it can raise"
+    },
+    {
+      "p": [
+        "The editor and the build say these when a block of this component needs a fix. All warnings are listed in ",
+        {
+          "link": "the warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says"
+        ],
+        [
+          {
+            "text": "unknown_data_source"
+          },
+          "No collection named \"{source}\" in the data folder."
+        ]
+      ],
+      "id": "55eb047a7f20"
     },
     {
       "h2": "In Google Docs"
     },
     {
-      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table: The first row of the table here only names the columns; the Doc table is the rows below it."
     },
     {
       "name": "table",
       "rows": [
+        [
+          "Section",
+          "Name",
+          "Text",
+          "Price",
+          "Tags"
+        ],
         [
           "dishes"
         ],
@@ -188,7 +299,7 @@
           "popular, gluten-free"
         ]
       ],
-      "id": "20eda54bffc6"
+      "id": "85ff010e7e19"
     },
     {
       "h2": "In a page file"
@@ -296,7 +407,335 @@
           "JSON"
         ]
       ],
-      "id": "0e381feb064c"
+      "id": "755df9c183f6"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "dishes"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "dishes__badge"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__book"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__description"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__heading"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__index"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__item"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__legend"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__line"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__list"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__mark"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__name"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__note"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__price"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__section"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes__title"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "dishes--index"
+          },
+          "A variant"
+        ]
+      ],
+      "id": "69958d8ae7a4"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"dishes\">"
+            },
+            {
+              "text": "  <section class=\"dishes__section\" id=\"to-share\">"
+            },
+            {
+              "text": "    <h3 class=\"dishes__heading\">To share</h3>"
+            },
+            {
+              "text": "    <ul class=\"dishes__list\">"
+            },
+            {
+              "text": "      <li class=\"dishes__item\">"
+            },
+            {
+              "text": "        <p class=\"dishes__line\"><span class=\"dishes__title\"><span class=\"dishes__name\">Hummus and flatbread</span><abbr class=\"dishes__mark dishes__mark--vegan\" title=\"Vegan\">VG</abbr></span><span class=\"dishes__price\">7.50</span></p>"
+            },
+            {
+              "text": "        <p class=\"dishes__description\">Chickpeas, tahini, lemon and warm bread.</p>"
+            },
+            {
+              "text": "      </li>"
+            },
+            {
+              "text": "      <li class=\"dishes__item\">"
+            },
+            {
+              "text": "        <p class=\"dishes__line\"><span class=\"dishes__title\"><span class=\"dishes__name\">Crispy potatoes</span><abbr class=\"dishes__mark dishes__mark--vegetarian\" title=\"Vegetarian\">V</abbr><span class=\"dishes__badge dishes__badge--new\">New</span></span><span class=\"dishes__price\">5.90</span></p>"
+            },
+            {
+              "text": "        <p class=\"dishes__description\">With a smoked paprika mayonnaise.</p>"
+            },
+            {
+              "text": "      </li>"
+            },
+            {
+              "text": "    </ul>"
+            },
+            {
+              "text": "  </section>"
+            },
+            {
+              "text": "  <section class=\"dishes__section\" id=\"bowls\">"
+            },
+            {
+              "text": "    <h3 class=\"dishes__heading\">Bowls</h3>"
+            },
+            {
+              "text": "    <ul class=\"dishes__list\">"
+            },
+            {
+              "text": "      <li class=\"dishes__item\">"
+            },
+            {
+              "text": "        <p class=\"dishes__line\"><span class=\"dishes__title\"><span class=\"dishes__name\">Market bowl</span><abbr class=\"dishes__mark dishes__mark--gluten-free\" title=\"Gluten free\">GF</abbr><span class=\"dishes__badge dishes__badge--popular\">Most ordered</span></span><span class=\"dishes__price\">12.50</span></p>"
+            },
+            {
+              "text": "        <p class=\"dishes__description\">Grains, roasted vegetables and a soft egg.</p>"
+            },
+            {
+              "text": "      </li>"
+            },
+            {
+              "text": "    </ul>"
+            },
+            {
+              "text": "  </section>"
+            },
+            {
+              "text": "  <ul class=\"dishes__legend\" aria-label=\"Diet marks\"><li><abbr class=\"dishes__mark dishes__mark--vegan\" title=\"Vegan\">VG</abbr> Vegan</li><li><abbr class=\"dishes__mark dishes__mark--vegetarian\" title=\"Vegetarian\">V</abbr> Vegetarian</li><li><abbr class=\"dishes__mark dishes__mark--gluten-free\" title=\"Gluten free\">GF</abbr> Gluten free</li></ul>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "16a3abc096d0"
+    },
+    {
+      "h2": "Visitor texts"
+    },
+    {
+      "p": [
+        "Texts it shows visitors, in the page’s language. Every one is in the ",
+        {
+          "link": "visitor texts reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fvisitor-texts.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.dishes.index"
+          },
+          "Sections of the menu"
+        ],
+        [
+          {
+            "text": "site.dishes.legend"
+          },
+          "Diet marks"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.new"
+          },
+          "New"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.popular"
+          },
+          "Most ordered"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.vegan"
+          },
+          "Vegan"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.vegetarian"
+          },
+          "Vegetarian"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.gluten-free"
+          },
+          "Gluten free"
+        ],
+        [
+          {
+            "text": "site.dishes.tag.spicy"
+          },
+          "Spicy"
+        ],
+        [
+          {
+            "text": "site.dishes.mark.vegan"
+          },
+          "VG"
+        ],
+        [
+          {
+            "text": "site.dishes.mark.vegetarian"
+          },
+          "V"
+        ],
+        [
+          {
+            "text": "site.dishes.mark.gluten-free"
+          },
+          "GF"
+        ],
+        [
+          {
+            "text": "site.dishes.mark.spicy"
+          },
+          "S"
+        ],
+        [
+          {
+            "text": "site.dishes.book"
+          },
+          "Book"
+        ]
+      ],
+      "id": "d66cae241756"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/dishes.js"
+        ],
+        [
+          "src/components/dishes/dishes.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

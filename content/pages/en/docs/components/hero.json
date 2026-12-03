@@ -69,6 +69,76 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/hero.png",
+            "alt": "The hero example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "4ebffa0cf0b4"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: {site.name}",
+            "href": "https://barber.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: {site.name}",
+            "href": "https://business.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Folha: {site.name}",
+            "href": "https://menu.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: {site.name}",
+            "href": "https://ngo.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: {site.name}",
+            "href": "https://product.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: {site.name}",
+            "href": "https://shop.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: {site.name}",
+            "href": "https://wellness.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -102,7 +172,7 @@
           "No"
         ]
       ],
-      "id": "4880080b5620"
+      "id": "15313850eeb0"
     },
     {
       "h2": "Variants"
@@ -126,17 +196,22 @@
           "hero (dark)"
         ]
       ],
-      "id": "31429f653145"
+      "id": "8135db014c61"
     },
     {
       "h2": "In Google Docs"
     },
     {
-      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table:"
+      "p": "A component is a table. Its first cell names it; the rows below hold its fields. This is the example table: The first row of the table here only names the columns; the Doc table is the rows below it."
     },
     {
       "name": "table",
       "rows": [
+        [
+          "Image",
+          "Text",
+          "Link"
+        ],
         [
           "hero"
         ],
@@ -146,7 +221,7 @@
           "Explore trips (https://example.com/adventures/)"
         ]
       ],
-      "id": "f37f6be0552b"
+      "id": "cc49c24535ee"
     },
     {
       "h2": "In a page file"
@@ -230,7 +305,105 @@
           "JSON"
         ]
       ],
-      "id": "ce960b330530"
+      "id": "3e786d4b26b9"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "hero"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "hero__body"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "hero__media"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "hero--full"
+          },
+          "A variant"
+        ],
+        [
+          {
+            "text": "hero--dark"
+          },
+          "A variant"
+        ]
+      ],
+      "id": "32e93b3cd415"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"hero\">"
+            },
+            {
+              "text": "  <div class=\"hero__media\"><img src=\"/assets/img/5521e01d770e-1600.webp\" srcset=\"/assets/img/5521e01d770e-400.webp 400w, /assets/img/5521e01d770e-800.webp 800w, /assets/img/5521e01d770e-1600.webp 1600w\" sizes=\"100vw\" alt=\"Mountain ridge at dawn\" width=\"1800\" height=\"900\" fetchpriority=\"high\" decoding=\"async\"></div>"
+            },
+            {
+              "text": "  <div class=\"hero__body\"><p><strong>Find your trail</strong></p><p>Guided trips for every level.</p><a class=\"button\" href=\"https://example.com/adventures/\">Explore trips</a></div>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "97249ef3cfe6"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/hero.js"
+        ],
+        [
+          "src/components/hero/content.liquid"
+        ],
+        [
+          "src/components/hero/hero.liquid"
+        ],
+        [
+          "src/components/hero/media.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

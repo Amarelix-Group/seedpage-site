@@ -69,6 +69,34 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/breadcrumb.png",
+            "alt": "The breadcrumb example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "8f8ff43e1802"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Rio Vivo: on every page",
+            "href": "https://ngo.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -90,7 +118,7 @@
           "No"
         ]
       ],
-      "id": "a3bb33b3fb5f"
+      "id": "22275a347070"
     },
     {
       "h2": "Variants"
@@ -110,7 +138,7 @@
           "breadcrumb (home)"
         ]
       ],
-      "id": "a433610b0fe7"
+      "id": "07de8af06982"
     },
     {
       "h2": "In Google Docs"
@@ -125,7 +153,7 @@
           "breadcrumb"
         ]
       ],
-      "id": "294fa2d6dc74"
+      "id": "71a06a97161b"
     },
     {
       "h2": "In a page file"
@@ -167,7 +195,140 @@
           "JSON"
         ]
       ],
-      "id": "2f0e07ce44e6"
+      "id": "36a2b6e36ddc"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "breadcrumb"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "breadcrumb__item"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "breadcrumb__link"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "breadcrumb__list"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "breadcrumb--home"
+          },
+          "A variant"
+        ]
+      ],
+      "id": "6a52aaa7ae5b"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\">"
+            },
+            {
+              "text": "<ol class=\"breadcrumb__list\">"
+            },
+            {
+              "text": "<li class=\"breadcrumb__item\"><a class=\"breadcrumb__link\" href=\"/components/\">Components</a></li>"
+            },
+            {
+              "text": "<li class=\"breadcrumb__item\" aria-current=\"page\">breadcrumb</li>"
+            },
+            {
+              "text": "</ol>"
+            },
+            {
+              "text": "</nav>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "e340f049bd03"
+    },
+    {
+      "h2": "Visitor texts"
+    },
+    {
+      "p": [
+        "Texts it shows visitors, in the page’s language. Every one is in the ",
+        {
+          "link": "visitor texts reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fvisitor-texts.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "site.breadcrumb.label"
+          },
+          "Breadcrumb"
+        ],
+        [
+          {
+            "text": "site.breadcrumb.home"
+          },
+          "Home"
+        ]
+      ],
+      "id": "89fb95a1946e"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/breadcrumb.js"
+        ],
+        [
+          "src/components/breadcrumb/breadcrumb.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

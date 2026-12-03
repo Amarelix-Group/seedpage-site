@@ -469,7 +469,7 @@
       "h3": "npm run docs"
     },
     {
-      "p": "Writes the generated pages of this documentation (components and reference) into a folder site."
+      "p": "Writes the generated pages of this documentation (components and reference) into a folder site. With the component library built (npm run library), each component page shows the HTML its example writes."
     },
     {
       "name": "code",
@@ -478,7 +478,7 @@
           "code",
           [
             {
-              "text": "npm run docs -- --out <site folder> [--library <address of the component library>]"
+              "text": "npm run docs -- --out <site folder> [--library <address of the component library>] [--library-dir <the library, built>]"
             }
           ]
         ],
@@ -490,10 +490,34 @@
       "id": "7630aaea821f"
     },
     {
+      "h3": "npm run docs:examples"
+    },
+    {
+      "p": "Takes a picture of each component’s example in a built component library, for the component pages of this documentation. Needs Chrome."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run docs:examples -- --library <built library> --out <site folder> [--only <name>]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "d50551925b10"
+    },
+    {
       "h3": "npm run docs:shots"
     },
     {
-      "p": "Takes the documentation’s screenshots of the console, with numbered marks. Needs Chrome."
+      "p": "Takes the documentation’s screenshots of the console and the list of sites, with numbered marks. Needs Chrome."
     },
     {
       "name": "code",
@@ -511,7 +535,7 @@
           "shell"
         ]
       ],
-      "id": "d50551925b10"
+      "id": "4cabb94f6645"
     },
     {
       "h3": "npm run check-links"
@@ -535,7 +559,7 @@
           "shell"
         ]
       ],
-      "id": "4cabb94f6645"
+      "id": "a0499db078b7"
     },
     {
       "h3": "npm run lighthouse"
@@ -559,7 +583,7 @@
           "shell"
         ]
       ],
-      "id": "a0499db078b7"
+      "id": "52cfc5018c86"
     },
     {
       "h3": "npm run preview"
@@ -583,7 +607,7 @@
           "shell"
         ]
       ],
-      "id": "52cfc5018c86"
+      "id": "01f6b8a297b2"
     },
     {
       "h2": "Working on SeedPage"
@@ -610,7 +634,7 @@
           "shell"
         ]
       ],
-      "id": "c591f521def3"
+      "id": "cc1e9f0c65ea"
     },
     {
       "h3": "npm run test:coverage"
@@ -634,7 +658,7 @@
           "shell"
         ]
       ],
-      "id": "cc1e9f0c65ea"
+      "id": "febd1d64a7a0"
     },
     {
       "h3": "npm run bench:build"
@@ -658,7 +682,7 @@
           "shell"
         ]
       ],
-      "id": "febd1d64a7a0"
+      "id": "e324e1ac2ca7"
     },
     {
       "h2": "For agents"

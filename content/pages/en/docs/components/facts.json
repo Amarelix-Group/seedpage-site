@@ -69,6 +69,82 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/facts.png",
+            "alt": "The facts example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "455696bd0ce4"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: {site.name}",
+            "href": "https://barber.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: {site.name}",
+            "href": "https://business.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Folha: {site.name}",
+            "href": "https://menu.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: {site.name}",
+            "href": "https://ngo.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: {site.name}",
+            "href": "https://portfolio.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: {site.name}",
+            "href": "https://product.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: {site.name}",
+            "href": "https://restaurant.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: Help",
+            "href": "https://shop.demo.seedpage.uk/en/help/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: Visit us",
+            "href": "https://wellness.demo.seedpage.uk/en/contact/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -96,13 +172,42 @@
           "Yes"
         ]
       ],
-      "id": "8e2e06d60001"
+      "id": "d04a3d02c5f0"
     },
     {
       "h2": "Variants"
     },
     {
       "p": "This component has no variants of its own; a theme can add some."
+    },
+    {
+      "h2": "Warnings it can raise"
+    },
+    {
+      "p": [
+        "The editor and the build say these when a block of this component needs a fix. All warnings are listed in ",
+        {
+          "link": "the warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Code",
+          "What it says"
+        ],
+        [
+          {
+            "text": "incomplete_fact"
+          },
+          "The fact \"{label}\" has no value."
+        ]
+      ],
+      "id": "1f6f6cfec333"
     },
     {
       "h2": "In Google Docs"
@@ -125,7 +230,7 @@
           "Moderate"
         ]
       ],
-      "id": "e79813cb74b2"
+      "id": "3fa480550641"
     },
     {
       "h2": "In a page file"
@@ -185,7 +290,93 @@
           "JSON"
         ]
       ],
-      "id": "30dcf585e443"
+      "id": "4a2c6a8f9f2f"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "facts"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "facts__item"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "facts__term"
+          },
+          "A part of it"
+        ],
+        [
+          {
+            "text": "facts__value"
+          },
+          "A part of it"
+        ]
+      ],
+      "id": "1bbfbaf54dcf"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<dl class=\"facts\">"
+            },
+            {
+              "text": "<div class=\"facts__item\"><dt class=\"facts__term\">Duration</dt><dd class=\"facts__value\"><p>7 days</p></dd></div>"
+            },
+            {
+              "text": "<div class=\"facts__item\"><dt class=\"facts__term\">Level</dt><dd class=\"facts__value\"><p>Moderate</p></dd></div>"
+            },
+            {
+              "text": "</dl>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "679d5d3f8ac0"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/facts.js"
+        ],
+        [
+          "src/components/facts/facts.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

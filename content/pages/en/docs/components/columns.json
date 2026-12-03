@@ -69,6 +69,82 @@
       ]
     },
     {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/components/columns.png",
+            "alt": "The columns example as the component library shows it in the default theme"
+          }
+        ]
+      ],
+      "id": "c7286ebe2abf"
+    },
+    {
+      "h2": "Where it is used"
+    },
+    {
+      "p": "The starter sites that use it, each at a page that shows it:"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Navalha: on every page",
+            "href": "https://barber.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Clear Accounts: About us",
+            "href": "https://business.demo.seedpage.uk/en/about/"
+          }
+        ],
+        [
+          {
+            "link": "Folha: on every page",
+            "href": "https://menu.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Rio Vivo: About us",
+            "href": "https://ngo.demo.seedpage.uk/en/about/"
+          }
+        ],
+        [
+          {
+            "link": "Studio Norte: on every page",
+            "href": "https://portfolio.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Orbit: {site.name}",
+            "href": "https://product.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Bistro Verde: About us",
+            "href": "https://restaurant.demo.seedpage.uk/en/about/"
+          }
+        ],
+        [
+          {
+            "link": "Barro Studio: {site.name}",
+            "href": "https://shop.demo.seedpage.uk/en/"
+          }
+        ],
+        [
+          {
+            "link": "Ama Studio: on every page",
+            "href": "https://wellness.demo.seedpage.uk/en/"
+          }
+        ]
+      ]
+    },
+    {
       "h2": "Fields"
     },
     {
@@ -90,7 +166,7 @@
           "No"
         ]
       ],
-      "id": "9850d0a08731"
+      "id": "b5ff2d76dba0"
     },
     {
       "h2": "Variants"
@@ -115,7 +191,7 @@
           "Where we go: mountains, forests and coasts."
         ]
       ],
-      "id": "c91b9239d4ff"
+      "id": "5eac98b96373"
     },
     {
       "h2": "In a page file"
@@ -163,7 +239,81 @@
           "JSON"
         ]
       ],
-      "id": "d292b6f915ec"
+      "id": "849d340437ab"
+    },
+    {
+      "h2": "Markup and classes"
+    },
+    {
+      "p": "What the component writes takes these classes, for a theme’s CSS: the component’s own name, name__part for its parts and name--variant for each variant (the variant’s plain name is there too)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Class",
+          "What it marks"
+        ],
+        [
+          {
+            "text": "columns"
+          },
+          "The component"
+        ],
+        [
+          {
+            "text": "columns__column"
+          },
+          "A part of it"
+        ]
+      ],
+      "id": "5e609bbbff05"
+    },
+    {
+      "p": "The HTML the example above writes, as the component library builds it in the default theme:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<div class=\"columns\">"
+            },
+            {
+              "text": "    <div class=\"columns__column\"><p>What we offer: small groups and local guides.</p></div>"
+            },
+            {
+              "text": "    <div class=\"columns__column\"><p>Where we go: mountains, forests and coasts.</p></div>"
+            },
+            {
+              "text": "</div>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "html"
+        ]
+      ],
+      "id": "a22af4fe5e6d"
+    },
+    {
+      "h2": "Extending it"
+    },
+    {
+      "p": "Its files in SeedPage. A theme or a site changes the markup by giving a file of the same name (the Liquid part), and a new component can extend this one."
+    },
+    {
+      "ul": [
+        [
+          "src/components/columns.js"
+        ],
+        [
+          "src/components/columns/columns.liquid"
+        ]
+      ]
     },
     {
       "name": "/main",

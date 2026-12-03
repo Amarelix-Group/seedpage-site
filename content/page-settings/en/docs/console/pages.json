@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The Pages section of the console: the site’s pages as a tree, creating, editing, moving, copying and deleting pages, their properties and their translations."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/pages.json"
+    ]
+  ]
+}

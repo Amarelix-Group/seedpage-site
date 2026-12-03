@@ -1,0 +1,135 @@
+{
+  "title": "Fragments",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "2d0b51e6673c"
+    },
+    {
+      "h1": "Fragments"
+    },
+    {
+      "p": "A fragment is a part shared by many pages, such as the header, the footer or a promotion. It is edited once, in the fragment editor, and a change shows on every page that has it."
+    },
+    {
+      "p": "Templates show fragments by name: every page made from a template that has a header shows the fragment called header. A page can also show a fragment of its own, added in the page editor."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-fragments.png",
+            "alt": "The Fragments section: a folder per language, English and Português, New folder and New fragment"
+          }
+        ]
+      ],
+      "id": "5ee99a926880"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Fragments",
+          "The section."
+        ],
+        [
+          "2",
+          "New folder",
+          "A folder for fragments, inside the folder you are in."
+        ],
+        [
+          "3",
+          "New fragment",
+          "Asks for its name and opens it in the fragment editor."
+        ],
+        [
+          "4",
+          "A folder",
+          "On a site with languages, one folder per language, each with its own copy of the fragments."
+        ]
+      ],
+      "id": "755a70294c03"
+    },
+    {
+      "p": "A fragment’s name is how the site and its templates find it. On a site with languages, make it in the folder of its language: a page in Portuguese shows the header of the Portuguese folder."
+    },
+    {
+      "h2": "A fragment selected"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-fragment-selected.png",
+            "alt": "The footer fragment selected in the English folder: Edit and Delete, its name, path and language, and the same fragment in Português"
+          }
+        ]
+      ],
+      "id": "08f9f747f9a9"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Edit",
+          "Opens the fragment in the fragment editor, where it is edited like a page."
+        ],
+        [
+          "2",
+          "Delete",
+          "SeedPage asks first. The fragment goes to the trash with its settings: Google Drive’s trash for a site on Drive, the site’s trash folder (.trash) for the others. Pages and templates that show it show nothing there until it comes back."
+        ],
+        [
+          "3",
+          "Details",
+          "Its name, its path (its folder and name) and its language. On a site on Google Drive, Open in Google Docs too."
+        ],
+        [
+          "4",
+          "Languages",
+          "The same fragment in the site’s other languages: Show goes to it."
+        ]
+      ],
+      "id": "9d6408477572"
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "Tour of the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "e313314518b8"
+    }
+  ]
+}
