@@ -26,6 +26,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsetup.json"
           },
           ": once per installation, your own Google Cloud project, the client and signing in."
+        ],
+        [
+          {
+            "link": "The site folder in Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
+          },
+          ": conf and content, every file and folder, and who may change what."
         ]
       ]
     },

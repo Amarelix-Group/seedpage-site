@@ -274,6 +274,12 @@
             "link": "Publishing from CI",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fci.json"
           }
+        ],
+        [
+          {
+            "link": "The site folder in Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
+          }
         ]
       ]
     },
