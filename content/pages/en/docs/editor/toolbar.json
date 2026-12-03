@@ -1,0 +1,162 @@
+{
+  "title": "The component toolbar",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "d80367340aa4"
+    },
+    {
+      "h1": "The component toolbar"
+    },
+    {
+      "p": "In Edit mode, pointing at the page outlines each component. Click one to select it: its outline turns blue and a small toolbar appears above it, with its name and what can be done with it."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-toolbar.png",
+            "alt": "The Facts component selected on the page, outlined in blue, with its toolbar above: the name Facts and the buttons Edit, Move up, Move down and Delete"
+          }
+        ]
+      ],
+      "id": "c5e0a6ed4cb8"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Name",
+          "The kind of component selected."
+        ],
+        [
+          "2",
+          "Edit",
+          "Opens the component’s dialog, to change what it says and how it looks."
+        ],
+        [
+          "3",
+          "Move up",
+          "Swaps it with the component before it, in the same container."
+        ],
+        [
+          "4",
+          "Move down",
+          "Swaps it with the component after it."
+        ],
+        [
+          "5",
+          "Delete",
+          "Removes it from the page, after asking."
+        ]
+      ],
+      "id": "3a70d1af5713"
+    },
+    {
+      "p": "Hover a button to see its name. Each change is saved at once and the page redraws."
+    },
+    {
+      "h2": "Moving further"
+    },
+    {
+      "p": "Move up and Move down stay inside one container. To take a component elsewhere, into another container or far down the page, drag it by its outline: the blue line shows where it will land, as when adding one from the panel."
+    },
+    {
+      "h2": "Parts the page does not own"
+    },
+    {
+      "p": "The header, the footer and the other parts the template places on every page are locked here. Selecting one shows why, and a button to where it is changed."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-toolbar-locked.png",
+            "alt": "The logo in the header selected, outlined in orange, with its toolbar: Logo, locked, the note Part of the template or of a fragment: change it there, and the Edit fragment button"
+          }
+        ]
+      ],
+      "id": "284f72473542"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Name",
+          "Marked locked."
+        ],
+        [
+          "2",
+          "Why",
+          "It belongs to the template, or to a fragment shared by several pages."
+        ],
+        [
+          "3",
+          "Edit fragment",
+          "Opens the fragment in the editor; a change there shows on every page that has it. For a part of the template, the button is Edit template."
+        ]
+      ],
+      "id": "890f48bebf1f"
+    },
+    {
+      "h2": "Text between components"
+    },
+    {
+      "p": "On a site kept in Google Drive, a page can also hold plain text between its components: headings, paragraphs and lists written in the Doc. Selecting it offers Edit for its words; its place on the page is changed in the Doc."
+    },
+    {
+      "p": "With advanced options on, a Drive site’s toolbar also has Edit in Google Docs, which opens the page’s Doc."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "The components panel",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fcomponents-panel.json"
+          }
+        ],
+        [
+          {
+            "link": "Fragments",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ffragments.json"
+          }
+        ],
+        [
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftemplates.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "e34197858584"
+    }
+  ]
+}
