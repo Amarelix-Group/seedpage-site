@@ -200,6 +200,7 @@ main:has(> .row > :last-child > .band-accent, > .row > :last-child > .band-dark)
 @layer theme.base {
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: optional; src: url("../launch/fonts/inter-latin-variable-c940764593.woff2") format("woff2"); }
 
+@font-face { font-family: "Inter Fallback"; src: local("Arial"), local("ArialMT"); size-adjust: 107.30%; ascent-override: 90.28%; descent-override: 22.48%; line-gap-override: 0.00%; }
 }
 
 @layer theme.base {

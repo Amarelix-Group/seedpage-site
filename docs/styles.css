@@ -517,8 +517,8 @@ main { padding-block: var(--space-lg); }
   --color-primary: #13733e;
   --color-on-primary: #ffffff;
   --color-surface: #f1f7f3;
-  --font-body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-heading: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: Inter, "Inter Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: Inter, "Inter Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
   --max-width: 76rem;
   --radius: 14px;
   --color-brand: #1f9d55;

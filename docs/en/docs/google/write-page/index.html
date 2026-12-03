@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing a page in Google Docs · SeedPage</title>
+  <meta name="description" content="How a Google Doc becomes a page: the title, text and headings, components as tables, variants, rows, images, links, lists and empty cells.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/google/write-page/">
+  <meta property="og:title" content="Writing a page in Google Docs">
+  <meta property="og:description" content="How a Google Doc becomes a page: the title, text and headings, components as tables, variants, rows, images, links, lists and empty cells.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/google/write-page/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Google Drive","item":"https://seedpage.uk/en/docs/google/"},{"@type":"ListItem","position":4,"name":"Writing a page in Google Docs","item":"https://seedpage.uk/en/docs/google/write-page/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/setup/">Set up Google access</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/site-folder/">The site folder in Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/write-page/">Writing a page in Google Docs</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Writing a page in Google Docs</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Writing a page in Google Docs</h1><p>On a site kept in Google Drive, every page is a Google Doc in content/pages. You write it as any Doc: SeedPage reads it when it builds and turns it into the page. The same page can also be changed in SeedPage&#39;s editor, which writes the same Doc.</p><h2 id="the-name-and-the-title">The name and the title</h2><ul><li>The Doc&#39;s name is the page&#39;s address: a Doc named Opening hours is published at /opening-hours/, inside the address of its folder. Renaming the Doc changes the address.</li><li>A Doc named index is the page of its folder: content/pages/menu/index is /menu/.</li><li>The first Heading 1 is the page&#39;s title: in the browser tab, in search results, in menus. Write one, at the top or inside the first component, such as a hero.</li></ul><h2 id="text">Text</h2><p>Paragraphs between tables are text. Headings (Heading 2 to Heading 6), bulleted lists, bold, italic, underline and links are kept. Colours, fonts, sizes and alignment are not: the theme decides how text looks, the same on every page.</p><h2 id="components-are-tables">Components are tables</h2><p>Everything else on a page is a component: a hero, cards, a gallery. In a Doc, a component is a table, and the text of its first cell names it.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>hero</p></th><th scope="col"></th><th scope="col"></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>[an image]</p></td><td><p>Find your trail. Guided trips for every level.</p></td><td><p>Explore trips</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Insert, Table, and write the component&#39;s name in the first cell of the first row; the rest of that row stays empty. The rows below hold its fields. Each component&#39;s page in the catalog has its exact table, ready to copy.</p><h2 id="variants">Variants</h2><p>A variant changes how a component looks. Write it in parentheses after the name, several separated by commas: hero (dark), cards (wide, dark). The catalog lists each component&#39;s variants, and a theme may add its own.</p><h2 id="rows">Rows</h2><p>Most components take their fields in one of two ways:</p><ul><li>Keyed rows: the first cell is the field&#39;s key, the second its value. A row per field, in any order, and fields left out take their default.</li><li>Rows in order: the cells follow the order of the fields, without keys. Components made of repeated things, such as cards or questions and answers, take a row per thing.</li></ul></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>code</p></th><th scope="col"></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>code</p></td><td><p>npm start</p></td></tr>
+                            <tr><td><p>language</p></td><td><p>Terminal</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Field names in a component&#39;s catalog page give each key.</p><h2 id="images">Images</h2><p>Put an image in a cell with Insert, Image, as in any Doc. A cell holding only one image is an image field. Its description for people who cannot see it is the Doc&#39;s alt text: right-click the image, Alt text. Leave it empty only for an image that adds nothing to the words.</p><p>The image is published in a smaller WebP, at the sizes the page needs; a large photo is fine.</p><h2 id="links">Links</h2><ul><li>To a page of the site: Insert, Link, and choose the page&#39;s Doc (or paste its address in Google Docs). SeedPage keeps the link to that Doc and writes the page&#39;s address, so it still works after the page is renamed or moved.</li><li>To another site: the full address, https://. An e-mail or a telephone: mailto: or tel:.</li><li>A cell holding only a link is a link field: its text is the words, its address the link.</li></ul><h2 id="lists-in-a-cell">Lists in a cell</h2><p>Some fields take a list, such as a menu&#39;s links or a card&#39;s points: a bulleted list in the cell, one item per line. An indented item is a sub-item where the component has them, as in a menu.</p><h2 id="empty-cells">Empty cells</h2><p>An empty cell is a field left empty: the component leaves out that part. Keep the cell, so the cells after it stay in their place.</p><h2 id="fragments">Fragments</h2><p>A fragment, such as a promotion shared by several pages, is placed with a fragment table: fragment in the first cell, and a link to the fragment&#39;s Doc in content/fragments in the row below.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>fragment</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Summer promotion</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="containers">Containers</h2><p>A one-cell table holding only a name, such as main, marks where a container of the template starts. Components after it go into that container. See Containers in a Doc for when and how.</p><h2 id="what-seedpage-adds">What SeedPage adds</h2><p>When SeedPage first edits a page, it gives each component table a name of its own, a named range, which Docs keeps out of sight. Leave them: they are how the width and other settings of each component stay with it.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>&quot;There is no component&quot;: the first cell is not the name of a component. Check the spelling against the catalog.</li><li>&quot;The component has no variation&quot;: a variant in the parentheses is misspelled, or is not one of that component&#39;s.</li><li>A field is missing on the page: the cells are in another order than the component expects, or a key is misspelled.</li><li>&quot;The page has no Heading 1, so it has no title&quot;: make the title a Heading 1, from the style menu next to the font.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/google/">Google Drive</a></li><li><a href="/en/docs/google/site-folder/">The site folder in Drive</a></li><li><a href="/en/docs/components/">Component catalog</a></li><li><a href="/en/docs/components/hero/">Hero</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-name-and-the-title">The name and the title</a></li>
+            <li class="toc__item"><a class="toc__link" href="#text">Text</a></li>
+            <li class="toc__item"><a class="toc__link" href="#components-are-tables">Components are tables</a></li>
+            <li class="toc__item"><a class="toc__link" href="#variants">Variants</a></li>
+            <li class="toc__item"><a class="toc__link" href="#rows">Rows</a></li>
+            <li class="toc__item"><a class="toc__link" href="#images">Images</a></li>
+            <li class="toc__item"><a class="toc__link" href="#links">Links</a></li>
+            <li class="toc__item"><a class="toc__link" href="#lists-in-a-cell">Lists in a cell</a></li>
+            <li class="toc__item"><a class="toc__link" href="#empty-cells">Empty cells</a></li>
+            <li class="toc__item"><a class="toc__link" href="#fragments">Fragments</a></li>
+            <li class="toc__item"><a class="toc__link" href="#containers">Containers</a></li>
+            <li class="toc__item"><a class="toc__link" href="#what-seedpage-adds">What SeedPage adds</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-something-goes-wrong">When something goes wrong</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
