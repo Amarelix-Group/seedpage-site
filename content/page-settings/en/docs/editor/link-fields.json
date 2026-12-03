@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The link field of a component dialog: what the link says, where it goes, choosing a page of the site, links to the web, and links to fragments."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/link-fields.json"
+    ]
+  ]
+}

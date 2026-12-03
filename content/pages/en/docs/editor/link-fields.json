@@ -1,0 +1,150 @@
+{
+  "title": "Link fields",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "a3eaffd60ffe"
+    },
+    {
+      "h1": "Link fields"
+    },
+    {
+      "p": "A button, a call to action or a card leads somewhere. Its dialog has a link field in two parts: what the link says and where it goes."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-field-link.png",
+            "alt": "The dialog of a Call to action with its link field: Text, Book a meeting; Address, /en/contact/; the Choose page button and the Open button"
+          }
+        ]
+      ],
+      "id": "f5db0138fcd4"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Text",
+          "What the link or button says."
+        ],
+        [
+          "2",
+          "Address",
+          "Where it goes: a page of the site by its address, such as /en/contact/, or a web address that starts with https://."
+        ],
+        [
+          "3",
+          "Choose page",
+          "Picks a page of the site in a window, instead of typing its address."
+        ],
+        [
+          "4",
+          "Open",
+          "Opens a web address in a new tab, to check it. Only for addresses that start with http."
+        ]
+      ],
+      "id": "e6e7fe9f378c"
+    },
+    {
+      "h2": "Choosing a page"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-choose-page.png",
+            "alt": "The Choose a page window: the trail Pages, a filter by name, the home pages of each language with arrows to open their pages, and the Cancel and Select buttons"
+          }
+        ]
+      ],
+      "id": "49163802653c"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Where you are",
+          "The trail of pages you opened; click one to go back up."
+        ],
+        [
+          "2",
+          "Filter",
+          "Finds a page by its name, anywhere in the site."
+        ],
+        [
+          "3",
+          "Pages",
+          "The pages at this level. The arrow opens the pages under one; the box picks it."
+        ],
+        [
+          "4",
+          "Select",
+          "Puts the page in the field. An empty Text takes the page’s title."
+        ]
+      ],
+      "id": "30d28841e769"
+    },
+    {
+      "p": "A page chosen, or typed by its address, is kept as that page and not as its address. If the page later moves or is renamed, the link still leads to it. The field always shows its address as it is now."
+    },
+    {
+      "h2": "Links to the web"
+    },
+    {
+      "p": "Any address that starts with https:// goes to another site, as typed. Mail and telephone links work too: mailto:hello@example.com, tel:+351210000000."
+    },
+    {
+      "h2": "Fragments"
+    },
+    {
+      "p": "A Fragment component, which places a shared piece such as a contact block, has the same field with Choose fragment instead of Choose page. Choosing one also names the component after it."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Text and rich text fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftext-fields.json"
+          }
+        ],
+        [
+          {
+            "link": "The component dialog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fdialog.json"
+          }
+        ],
+        [
+          {
+            "link": "Fragments",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ffragments.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "d1a06c70955c"
+    }
+  ]
+}

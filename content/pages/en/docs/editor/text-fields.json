@@ -138,6 +138,12 @@
         ],
         [
           {
+            "link": "Link fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flink-fields.json"
+          }
+        ],
+        [
+          {
             "link": "The page editor",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
           }
