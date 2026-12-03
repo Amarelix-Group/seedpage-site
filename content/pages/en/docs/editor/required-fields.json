@@ -1,0 +1,91 @@
+{
+  "title": "Required fields",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "e5fa6edd22bf"
+    },
+    {
+      "h1": "Required fields"
+    },
+    {
+      "p": "Some fields a component cannot do without: the title of a Title, the question and answer of each item of an Accordion. Their label says Required."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-required.png",
+            "alt": "The dialog of a Title component whose Title field, marked Required, was left empty: under it the message This field is required, and the dialog is still open"
+          }
+        ]
+      ],
+      "id": "8f88a6cf3b9d"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Required",
+          "This field must be filled in."
+        ],
+        [
+          "2",
+          "Message",
+          "Shown under each required field left empty when you press Done."
+        ]
+      ],
+      "id": "34e67b639f40"
+    },
+    {
+      "p": "Pressing Done with a required field empty keeps the dialog open: each empty one gets the message, the tab it is on comes to the front, and the cursor goes to the first. Fill them in and press Done again, or press Cancel to leave the component as it was."
+    },
+    {
+      "p": "A field filled by itself does not count as empty. On a Teaser that takes its image, title and text from the linked page, those fields are left to the page."
+    },
+    {
+      "p": "In a list of items, each item is checked on its own: a new item added with Add an item and left empty stops Done until it is filled in or taken out."
+    },
+    {
+      "p": "Which fields are required is part of each component. The component catalog lists them for every component."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The component dialog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fdialog.json"
+          }
+        ],
+        [
+          {
+            "link": "Fields from a linked page",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flinked-fields.json"
+          }
+        ],
+        [
+          {
+            "link": "Component catalog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "f61baa277f94"
+    }
+  ]
+}

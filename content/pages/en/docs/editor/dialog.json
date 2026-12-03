@@ -202,6 +202,12 @@
             "link": "Fields from a linked page",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flinked-fields.json"
           }
+        ],
+        [
+          {
+            "link": "Required fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Frequired-fields.json"
+          }
         ]
       ]
     },
