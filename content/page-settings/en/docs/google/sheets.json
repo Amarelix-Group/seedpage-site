@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Every Google Sheet of a site in Drive and its tabs: the header row rule, conf/site with its theme tab, conf/policies and conf/resources, with examples."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/google/sheets.json"
+    ]
+  ]
+}

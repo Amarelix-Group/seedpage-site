@@ -61,6 +61,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fdocs-and-seedpage.json"
           },
           ": what each one writes, refreshing, history and two people at once."
+        ],
+        [
+          {
+            "link": "The Sheets of a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsheets.json"
+          },
+          ": every Sheet and tab, the header row rule, site, theme, policies and resources."
         ]
       ]
     },

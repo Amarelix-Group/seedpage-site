@@ -1,0 +1,344 @@
+{
+  "title": "The Sheets of a site",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "46010312675a"
+    },
+    {
+      "h1": "The Sheets of a site"
+    },
+    {
+      "p": "On a site kept in Google Drive, the configuration is in Google Sheets. SeedPage's console writes them for you, so most people never open one; this page is for administrators who prefer to work in the Sheet itself, or need to know what a value means."
+    },
+    {
+      "h2": "Every Sheet"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Sheet",
+          "Tabs",
+          "What it holds"
+        ],
+        [
+          "conf/site",
+          "site, theme",
+          "The site's settings, and the theme's colours and fonts changed for this site."
+        ],
+        [
+          "conf/policies",
+          "the first tab",
+          "Which components each container accepts."
+        ],
+        [
+          "conf/resources",
+          "the first tab",
+          "Styles and scripts from other addresses."
+        ],
+        [
+          "conf/templates/<name>",
+          "template, structure, layout",
+          "A template: its name, its components and containers, their widths."
+        ],
+        [
+          "conf/models/<name>",
+          "the model's tabs",
+          "A content type: its fields and how its pages are made."
+        ],
+        [
+          "content/page-settings/...",
+          "properties, layout",
+          "A page's properties and the widths of its components."
+        ],
+        [
+          "content/fragment-settings/...",
+          "layout",
+          "The widths of a fragment's components."
+        ],
+        [
+          "content/tags",
+          "the first tab",
+          "The site's tags and their names in each language."
+        ],
+        [
+          "content/data/...",
+          "the first tab",
+          "A collection, such as opening hours or prices."
+        ]
+      ],
+      "id": "9804b3068936"
+    },
+    {
+      "p": [
+        "Templates are described in the ",
+        {
+          "link": "templates reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ftemplates.json"
+        },
+        ", page properties in ",
+        {
+          "link": "Page properties",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "The header row"
+    },
+    {
+      "p": "Every tab starts with a header row, which SeedPage skips. A tab has one of two shapes:"
+    },
+    {
+      "ul": [
+        [
+          "key | value: a setting per row, its name in the first column and its value in the second. The header row is key, value."
+        ],
+        [
+          "Records: a row per thing, under a header naming the columns, such as policy, allowed. Columns are found by their name, so their order does not matter, and other columns are ignored."
+        ]
+      ]
+    },
+    {
+      "p": "Names are read without regard to capitals or spaces around them. Empty rows are skipped. Where a value is yes or no, yes, true, x and 1 all mean yes. Where a value is a list, it is separated by commas."
+    },
+    {
+      "p": "A missing header row is the most common mistake: the first setting is then taken as the header, and skipped."
+    },
+    {
+      "h2": "conf/site, the site tab"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "key",
+          "value"
+        ],
+        [
+          "name",
+          "My Bistro"
+        ],
+        [
+          "domain",
+          "https://mybistro.com"
+        ],
+        [
+          "default_language",
+          "en"
+        ],
+        [
+          "other_languages",
+          "pt-BR, es"
+        ],
+        [
+          "theme",
+          "bistro"
+        ]
+      ],
+      "id": "b832baeb42a2"
+    },
+    {
+      "p": [
+        "Every key, what it does and what an empty value means: ",
+        {
+          "link": "Site settings",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+        },
+        ". A key SeedPage does not know is ignored with a warning."
+      ]
+    },
+    {
+      "h2": "conf/site, the theme tab"
+    },
+    {
+      "p": "Optional. The theme's values changed for this site alone, one per row, under the header token, value. Any value the theme defines can be changed; the base values are these:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "token",
+          "value"
+        ],
+        [
+          "color-primary",
+          "#1F6F3A"
+        ],
+        [
+          "color-on-primary",
+          "#ffffff"
+        ],
+        [
+          "color-fg",
+          "#1a1a1a"
+        ],
+        [
+          "color-bg",
+          "#ffffff"
+        ],
+        [
+          "font-heading",
+          "Georgia, serif"
+        ],
+        [
+          "radius",
+          "8px"
+        ]
+      ],
+      "id": "2b42d91bb643"
+    },
+    {
+      "ul": [
+        [
+          "color-fg, color-bg, color-muted, color-line, color-surface: text, background, quiet text, lines and tinted areas."
+        ],
+        [
+          "color-primary and color-on-primary: the accent colour, and the text written on it. Keep them contrasting, so the text stays readable."
+        ],
+        [
+          "font-body, font-heading: font stacks, as in CSS."
+        ],
+        [
+          "max-width, measure, radius, space, space-lg: the page width, the reading width, corner rounding and spacing."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "The setup wizard writes this tab when a starter site is made with the colours you chose. The console has no screen for it: change it here. The theme itself is chosen in ",
+        {
+          "link": "Look",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings-look.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "conf/policies"
+    },
+    {
+      "p": "Optional. Which components a container accepts, so a sidebar takes only short things, for example. Each policy is a row: its name, and the components it allows separated by commas, by their names in the catalog. container and fragment can be allowed too."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "policy",
+          "allowed"
+        ],
+        [
+          "sidebar",
+          "cta, text, fragment"
+        ],
+        [
+          "gallery-only",
+          "gallery, image"
+        ]
+      ],
+      "id": "4e2425c239b0"
+    },
+    {
+      "p": "A template gives a policy to a container in the policy column of its structure tab. A container without one, or a site without this Sheet, takes every component. The editor offers only the allowed components, and refuses others dropped there."
+    },
+    {
+      "h2": "conf/resources"
+    },
+    {
+      "p": "Optional. Styles and scripts the site loads from another address: a font service, a booking widget. Each is a row: its address, and where it loads."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "address",
+          "where"
+        ],
+        [
+          "https://fonts.example.com/inter.css",
+          "**"
+        ],
+        [
+          "https://widget.example.com/book.js",
+          "/reservations/**"
+        ],
+        [
+          "https://cdn.example.com/blog.css",
+          "template:article"
+        ]
+      ],
+      "id": "f5dc4a3bc788"
+    },
+    {
+      "ul": [
+        [
+          "address: an https address ending in .css or .js. Nothing else is accepted: no code is kept in Drive."
+        ],
+        [
+          "where: ** for every page; /menu/ for one page; /blog/* for the pages just under /blog/; /blog/** for every page under it; template:article for the pages made from a template. Several, separated by commas. A pattern serves every language: /menu/ also matches /pt-br/menu/."
+        ]
+      ]
+    },
+    {
+      "p": "The hosts of these addresses are added to the site's Content Security Policy, so the browser lets them load; nothing else from those hosts is allowed."
+    },
+    {
+      "h2": "When something goes wrong"
+    },
+    {
+      "ul": [
+        [
+          "\"The resource is not an https address of a .css or .js file\": the address is http, or has no .css or .js at its end."
+        ],
+        [
+          "\"The resource has no place to load\": its where is empty. Write ** for every page."
+        ],
+        [
+          "\"The policy is defined twice\": two rows with the same name; the last one is used."
+        ],
+        [
+          "\"The site settings have a key SeedPage does not know\": a misspelled key in the site tab. It is ignored."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The site folder in Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
+          }
+        ],
+        [
+          {
+            "link": "Site settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+          }
+        ],
+        [
+          {
+            "link": "Settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
+          }
+        ],
+        [
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ftemplates.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "de6726ef7712"
+    }
+  ]
+}
