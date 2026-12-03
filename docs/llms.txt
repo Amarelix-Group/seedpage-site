@@ -69,6 +69,7 @@
 - [Image fields](https://seedpage.uk/en/docs/editor/image-fields/): The image field of a component dialog: choosing an image from the site’s assets or the web, its description, and dragging images onto the page.
 - [Link fields](https://seedpage.uk/en/docs/editor/link-fields/): The link field of a component dialog: what the link says, where it goes, choosing a page of the site, links to the web, and links to fragments.
 - [Fields from a linked page](https://seedpage.uk/en/docs/editor/linked-fields/): A teaser can show the image, title and text of the page it links to, or its own: the choice in its dialog, and how empty fields fall back.
+- [Required fields](https://seedpage.uk/en/docs/editor/required-fields/): Fields a component cannot do without are marked Required in its dialog, and Done waits until they are filled in.
 - [Text and rich text fields](https://seedpage.uk/en/docs/editor/text-fields/): The text fields of a component dialog: one line of text, and rich text, where any words can be bold, italic or a link, with headings and lists.
 - [The component toolbar](https://seedpage.uk/en/docs/editor/toolbar/): What to do with a component on the page: select it, change it, move it up, down or elsewhere, delete it, or open the fragment or template it belongs to.
 - [What SeedPage is](https://seedpage.uk/en/docs/getting-started/): SeedPage makes websites of plain files: what that means, where the content lives and who it is for.
