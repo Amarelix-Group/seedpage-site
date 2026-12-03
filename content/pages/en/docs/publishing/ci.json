@@ -537,6 +537,12 @@
             "link": "What is published",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fwhat-is-published.json"
           }
+        ],
+        [
+          {
+            "link": "Set up Google access",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsetup.json"
+          }
         ]
       ]
     },

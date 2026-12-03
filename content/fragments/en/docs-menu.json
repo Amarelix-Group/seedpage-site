@@ -29,11 +29,6 @@
           "items",
           [
             {
-              "text": "Documentation",
-              "bullet": true,
-              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Findex.json"
-            },
-            {
               "text": "Getting started",
               "bullet": true,
               "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Findex.json"
@@ -62,6 +57,11 @@
               "text": "Publishing",
               "bullet": true,
               "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+            },
+            {
+              "text": "Google Drive",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Findex.json"
             },
             {
               "text": "For authors",

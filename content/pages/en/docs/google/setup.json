@@ -1,0 +1,286 @@
+{
+  "title": "Set up Google access",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "732e761a2716"
+    },
+    {
+      "h1": "Set up Google access"
+    },
+    {
+      "p": "A site kept in Google Drive is read and written by SeedPage as you: with your Google sign-in, through your own Google Cloud project. No service of SeedPage sits between your computer and Drive, and Drive's sharing decides what each person may see and change. Setting this up is done once per installation, by an administrator, and takes about fifteen minutes. Sites on this computer or on GitHub need none of it."
+    },
+    {
+      "h2": "Why a project of your own"
+    },
+    {
+      "ul": [
+        [
+          "Your sites' pages and settings never pass through anyone else's servers or accounts."
+        ],
+        [
+          "The limits Google sets on reads and writes are yours alone, not shared with every SeedPage installation."
+        ],
+        [
+          "If SeedPage stopped existing tomorrow, your access to your sites would not change."
+        ]
+      ]
+    },
+    {
+      "h2": "Before you start"
+    },
+    {
+      "ul": [
+        [
+          "A Google account: a Google Workspace account of your company, or a personal Gmail."
+        ],
+        [
+          "SeedPage installed on this computer."
+        ]
+      ]
+    },
+    {
+      "h2": "Create the project and turn on the APIs"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Open console.cloud.google.com and sign in. The first time, accept Google Cloud's terms. No payment card is needed."
+        ],
+        [
+          "In the project picker at the top, choose New project. Give it a name, such as SeedPage, and Create. Make sure it is the project selected at the top."
+        ],
+        [
+          "Open the menu, APIs and services, Library. Search for Google Drive API, open it and choose Enable. Do the same for Google Docs API and Google Sheets API."
+        ]
+      ],
+      "id": "5a1d14ac18dd"
+    },
+    {
+      "h2": "The consent screen"
+    },
+    {
+      "p": "The consent screen is what Google shows when someone signs in to SeedPage: the name of the app and what it asks for."
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "In APIs and services, open OAuth consent screen and choose Get started."
+        ],
+        [
+          "App name: SeedPage, or your company's name for it. User support email: yours. Next."
+        ],
+        [
+          "Audience: Internal if you are on Google Workspace and only people of your organization will sign in. External on a personal Gmail, or to let people outside the organization in. Next."
+        ],
+        [
+          "Contact information: your e-mail. Next, accept the policy, and Create."
+        ],
+        [
+          "External only: open Audience, and under Publishing status choose Publish app, then Confirm. Do not ask for verification."
+        ]
+      ],
+      "id": "cfe8aeda82ec"
+    },
+    {
+      "p": "What each choice means:"
+    },
+    {
+      "ul": [
+        [
+          "Internal: no warning when people sign in, and sign-ins do not expire."
+        ],
+        [
+          "External, published: the first time each person signs in, Google says it has not verified the app. They choose Advanced, then Go to SeedPage. Up to 100 people can sign in this way, which is plenty for a team. Your project is the app, so the warning is about your own project."
+        ],
+        [
+          "External, left in Testing: only the test users you list may sign in, and every sign-in expires after 7 days. Avoid it."
+        ]
+      ]
+    },
+    {
+      "h2": "The client"
+    },
+    {
+      "p": "The client is what tells Google that a sign-in comes from SeedPage on your project."
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "In the consent screen's pages, open Clients and choose Create client."
+        ],
+        [
+          "Application type: Desktop app. Name: SeedPage. Create."
+        ],
+        [
+          "Download the JSON file it offers. Its name starts with client_secret_."
+        ],
+        [
+          "In a terminal, in the SeedPage folder, give it to SeedPage. It is copied to SeedPage home as google-client.json, and the downloaded file can be deleted."
+        ]
+      ],
+      "id": "88fe3113c614"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run google -- client --file ~/Downloads/client_secret_….json"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "0c6ac528dba9"
+    },
+    {
+      "h2": "Sign in"
+    },
+    {
+      "p": "Each person signs in with their own Google account. In the list of sites, Sign in with Google opens Google's page in the browser; or, in a terminal:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run google -- login"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "ff267f039c15"
+    },
+    {
+      "p": "Choose the account, allow SeedPage to see and change Drive files, Docs and Sheets, and the page says you can close it. The sign-in is kept in SeedPage home as google-user.json, readable only by you. To see how SeedPage reaches Google:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run google -- status"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "9698a32eb6bd"
+    },
+    {
+      "p": "SeedPage asks for all of Drive because a site is a folder of Docs, Sheets and images that people also make and change in Drive itself. It only opens the sites in its list."
+    },
+    {
+      "h2": "A team"
+    },
+    {
+      "p": "Give the client file to everyone who will edit the sites, on their own computer: each runs the client command with it, then signs in with their own account. A Desktop app's client is not a secret for Google; what protects the sites is each person's sign-in and Drive's sharing. Share the site's folder in Drive with each of them: Editor to change pages, Viewer to only read."
+    },
+    {
+      "h2": "Signing out"
+    },
+    {
+      "ul": [
+        [
+          "On this computer: delete google-user.json from SeedPage home. SeedPage then asks to sign in again."
+        ],
+        [
+          "Everywhere: in your Google account, Security, Your connections to third-party apps and services, choose SeedPage and remove its access. Every sign-in made with it stops working."
+        ]
+      ]
+    },
+    {
+      "h2": "Publishing from CI"
+    },
+    {
+      "p": [
+        "A build on GitHub Actions cannot sign in as a person. It reads the site with a service account of the same project instead, read-only and without a key file: see ",
+        {
+          "link": "Publishing from CI",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fci.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "When something goes wrong"
+    },
+    {
+      "ul": [
+        [
+          "\"The Google client file was not found\": the client step was not done on this computer. Run it with the downloaded file."
+        ],
+        [
+          "\"Google no longer accepts the sign-in\": it expired (an External app left in Testing), or access was removed from the Google account. Sign in again."
+        ],
+        [
+          "Access blocked, or the app is not allowed: an Internal app and an account outside the organization, or an External app in Testing and an account not in its test users."
+        ],
+        [
+          "An API has not been used in this project or is disabled: turn on the API the message names, and wait a minute."
+        ],
+        [
+          "\"Google asked SeedPage to slow down\": too many reads in a minute, usually the first build of a large site. SeedPage waits and goes on by itself."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Google Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "SeedPage home",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+          }
+        ],
+        [
+          {
+            "link": "Create a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcreate.json"
+          }
+        ],
+        [
+          {
+            "link": "Publishing from CI",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fci.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "00371e84b30e"
+    }
+  ]
+}

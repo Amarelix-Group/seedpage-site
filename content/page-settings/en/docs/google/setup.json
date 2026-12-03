@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Let SeedPage reach Google Drive: your own Google Cloud project, the three APIs, the consent screen, a Desktop app client, signing in, a team and CI."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/google/setup.json"
+    ]
+  ]
+}
