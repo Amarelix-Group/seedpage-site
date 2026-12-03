@@ -1,0 +1,147 @@
+{
+  "title": "Fields from a linked page",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "af89105bba87"
+    },
+    {
+      "h1": "Fields from a linked page"
+    },
+    {
+      "p": "A Teaser shows another page in a few lines: an image, a title, a text and a link to it. Those can come from the page it links to, so they stay right when that page changes, or be written in the teaser itself."
+    },
+    {
+      "h2": "From the linked page"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-teaser-page.png",
+            "alt": "A Teaser dialog with From the linked page chosen: a card shows the page title Book a meeting and its description, with the note From /en/contact/: change them there and this teaser follows, an Edit that page button, and the Text above the title and Link fields under it"
+          }
+        ]
+      ],
+      "id": "c0cc5b580fd4"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "From the linked page",
+          "The image, title and text are the linked page's own."
+        ],
+        [
+          "2",
+          "The page",
+          "What the teaser shows now: the page's image, its title and its description, from its page properties. A page with no image says so."
+        ],
+        [
+          "3",
+          "Edit that page",
+          "Opens the linked page in the editor, to change what the teaser shows."
+        ]
+      ],
+      "id": "2e5bac31c856"
+    },
+    {
+      "p": "The other fields, such as the text above the title and the link, are the teaser's own in both cases. The link says which page it is: change the link, and the teaser shows the new page."
+    },
+    {
+      "h2": "Written here"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-teaser-own.png",
+            "alt": "The same dialog with Written here chosen: the hint Written here; a field left empty still shows that of Book a meeting, the Edit that page button, and the image, description, title and text fields of the teaser"
+          }
+        ]
+      ],
+      "id": "7678128bbf54"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "From the linked page",
+          "Back to the page's own."
+        ],
+        [
+          "2",
+          "Written here",
+          "The teaser keeps its own image, title and text."
+        ],
+        [
+          "3",
+          "Hint",
+          "Which page fills in for a field left empty."
+        ],
+        [
+          "4",
+          "Edit that page",
+          "Still opens the linked page."
+        ],
+        [
+          "5",
+          "Fields",
+          "The teaser's own image, its description, title and text, filled with the page's to start from."
+        ]
+      ],
+      "id": "c8191bceb78a"
+    },
+    {
+      "p": "A field left empty still shows the linked page's, so you can change only the title and keep the page's image and text. Switching back to From the linked page empties them again."
+    },
+    {
+      "p": "When the link does not lead to a page of the site, such as a web address, there is nothing to take from: the fields are written here, and the dialog says why."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The component dialog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fdialog.json"
+          }
+        ],
+        [
+          {
+            "link": "Link fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flink-fields.json"
+          }
+        ],
+        [
+          {
+            "link": "Image fields",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fimage-fields.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "e33776f4c95a"
+    }
+  ]
+}
