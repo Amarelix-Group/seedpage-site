@@ -294,6 +294,12 @@
             "link": "Data",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fdata.json"
           }
+        ],
+        [
+          {
+            "link": "Writing a page in Google Docs",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fwrite-page.json"
+          }
         ]
       ]
     },

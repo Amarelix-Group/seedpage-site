@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "How a Google Doc becomes a page: the title, text and headings, components as tables, variants, rows, images, links, lists and empty cells."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/google/write-page.json"
+    ]
+  ]
+}

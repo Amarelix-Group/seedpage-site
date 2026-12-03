@@ -33,6 +33,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
           },
           ": conf and content, every file and folder, and who may change what."
+        ],
+        [
+          {
+            "link": "Writing a page in Google Docs",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fwrite-page.json"
+          },
+          ": the title, text, components as tables, images and links."
         ]
       ]
     },

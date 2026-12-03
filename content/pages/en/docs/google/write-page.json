@@ -1,0 +1,225 @@
+{
+  "title": "Writing a page in Google Docs",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "1fe52c3fd1ee"
+    },
+    {
+      "h1": "Writing a page in Google Docs"
+    },
+    {
+      "p": "On a site kept in Google Drive, every page is a Google Doc in content/pages. You write it as any Doc: SeedPage reads it when it builds and turns it into the page. The same page can also be changed in SeedPage's editor, which writes the same Doc."
+    },
+    {
+      "h2": "The name and the title"
+    },
+    {
+      "ul": [
+        [
+          "The Doc's name is the page's address: a Doc named Opening hours is published at /opening-hours/, inside the address of its folder. Renaming the Doc changes the address."
+        ],
+        [
+          "A Doc named index is the page of its folder: content/pages/menu/index is /menu/."
+        ],
+        [
+          "The first Heading 1 is the page's title: in the browser tab, in search results, in menus. Write one, at the top or inside the first component, such as a hero."
+        ]
+      ]
+    },
+    {
+      "h2": "Text"
+    },
+    {
+      "p": "Paragraphs between tables are text. Headings (Heading 2 to Heading 6), bulleted lists, bold, italic, underline and links are kept. Colours, fonts, sizes and alignment are not: the theme decides how text looks, the same on every page."
+    },
+    {
+      "h2": "Components are tables"
+    },
+    {
+      "p": "Everything else on a page is a component: a hero, cards, a gallery. In a Doc, a component is a table, and the text of its first cell names it."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "hero"
+        ],
+        [
+          "[an image]",
+          "Find your trail. Guided trips for every level.",
+          "Explore trips"
+        ]
+      ],
+      "id": "9ebe91801a40"
+    },
+    {
+      "p": "Insert, Table, and write the component's name in the first cell of the first row; the rest of that row stays empty. The rows below hold its fields. Each component's page in the catalog has its exact table, ready to copy."
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant changes how a component looks. Write it in parentheses after the name, several separated by commas: hero (dark), cards (wide, dark). The catalog lists each component's variants, and a theme may add its own."
+    },
+    {
+      "h2": "Rows"
+    },
+    {
+      "p": "Most components take their fields in one of two ways:"
+    },
+    {
+      "ul": [
+        [
+          "Keyed rows: the first cell is the field's key, the second its value. A row per field, in any order, and fields left out take their default."
+        ],
+        [
+          "Rows in order: the cells follow the order of the fields, without keys. Components made of repeated things, such as cards or questions and answers, take a row per thing."
+        ]
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "code"
+        ],
+        [
+          "code",
+          "npm start"
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "9f944b5817a3"
+    },
+    {
+      "p": "Field names in a component's catalog page give each key."
+    },
+    {
+      "h2": "Images"
+    },
+    {
+      "p": "Put an image in a cell with Insert, Image, as in any Doc. A cell holding only one image is an image field. Its description for people who cannot see it is the Doc's alt text: right-click the image, Alt text. Leave it empty only for an image that adds nothing to the words."
+    },
+    {
+      "p": "The image is published in a smaller WebP, at the sizes the page needs; a large photo is fine."
+    },
+    {
+      "h2": "Links"
+    },
+    {
+      "ul": [
+        [
+          "To a page of the site: Insert, Link, and choose the page's Doc (or paste its address in Google Docs). SeedPage keeps the link to that Doc and writes the page's address, so it still works after the page is renamed or moved."
+        ],
+        [
+          "To another site: the full address, https://. An e-mail or a telephone: mailto: or tel:."
+        ],
+        [
+          "A cell holding only a link is a link field: its text is the words, its address the link."
+        ]
+      ]
+    },
+    {
+      "h2": "Lists in a cell"
+    },
+    {
+      "p": "Some fields take a list, such as a menu's links or a card's points: a bulleted list in the cell, one item per line. An indented item is a sub-item where the component has them, as in a menu."
+    },
+    {
+      "h2": "Empty cells"
+    },
+    {
+      "p": "An empty cell is a field left empty: the component leaves out that part. Keep the cell, so the cells after it stay in their place."
+    },
+    {
+      "h2": "Fragments"
+    },
+    {
+      "p": "A fragment, such as a promotion shared by several pages, is placed with a fragment table: fragment in the first cell, and a link to the fragment's Doc in content/fragments in the row below."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "fragment"
+        ],
+        [
+          "Summer promotion"
+        ]
+      ],
+      "id": "26bf71aa2b03"
+    },
+    {
+      "h2": "Containers"
+    },
+    {
+      "p": "A one-cell table holding only a name, such as main, marks where a container of the template starts. Components after it go into that container. See Containers in a Doc for when and how."
+    },
+    {
+      "h2": "What SeedPage adds"
+    },
+    {
+      "p": "When SeedPage first edits a page, it gives each component table a name of its own, a named range, which Docs keeps out of sight. Leave them: they are how the width and other settings of each component stay with it."
+    },
+    {
+      "h2": "When something goes wrong"
+    },
+    {
+      "ul": [
+        [
+          "\"There is no component\": the first cell is not the name of a component. Check the spelling against the catalog."
+        ],
+        [
+          "\"The component has no variation\": a variant in the parentheses is misspelled, or is not one of that component's."
+        ],
+        [
+          "A field is missing on the page: the cells are in another order than the component expects, or a key is misspelled."
+        ],
+        [
+          "\"The page has no Heading 1, so it has no title\": make the title a Heading 1, from the style menu next to the font."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Google Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "The site folder in Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
+          }
+        ],
+        [
+          {
+            "link": "Component catalog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Hero",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Fhero.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "546dc35c8396"
+    }
+  ]
+}
