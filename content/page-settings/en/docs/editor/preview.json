@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "See a page as visitors will, inside the editor or in a tab of its own on this computer, before it is published."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/preview.json"
+    ]
+  ]
+}

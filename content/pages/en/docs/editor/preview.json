@@ -1,0 +1,128 @@
+{
+  "title": "Preview",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "dbecbcfcc3f0"
+    },
+    {
+      "h1": "Preview"
+    },
+    {
+      "p": "There are two ways to see a page as it will look once published: the editor's Preview mode, and the site's preview in a tab of its own. Both show the page with every change already made, published or not."
+    },
+    {
+      "h2": "Preview mode"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-preview.png",
+            "alt": "The About us page in Preview mode: no frames or handles on the page, the mode menu saying Preview"
+          }
+        ]
+      ],
+      "id": "70aaa3a775b8"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Mode",
+          "Choose Preview in the mode menu. Edit brings the frames back."
+        ],
+        [
+          "2",
+          "The page",
+          "As visitors see it: no frames, no drop places, and links that work."
+        ]
+      ],
+      "id": "389a31760784"
+    },
+    {
+      "p": "In Preview, a link to another page of the site opens that page in the editor, still in Preview. A link elsewhere opens in a new tab. Components cannot be changed until you go back to Edit."
+    },
+    {
+      "h2": "The site's preview, in a new tab"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-page-preview.png",
+            "alt": "The page menu open under the information button, with See the preview in a new tab"
+          }
+        ]
+      ],
+      "id": "215beedb8f9a"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "See the preview in a new tab",
+          "Opens this page on the site's preview address, with the whole site around it."
+        ]
+      ],
+      "id": "28fbcdb9536f"
+    },
+    {
+      "p": "The preview is the whole site, built on this computer the way it will be published, at an address of its own: the site's name followed by .localhost:8787 by default, such as http://my-site.localhost:8787. Move from page to page there as a visitor would, or open it on another window to compare."
+    },
+    {
+      "p": "After a change, the site is built again. Meanwhile the preview shows Building the preview and reloads by itself when it is ready, so an old page never passes for the new one."
+    },
+    {
+      "h2": "Who can see it"
+    },
+    {
+      "p": "Only this computer, and only a browser let in by SeedPage: the address needs the key the editor hands over when it opens the tab. Search engines are told not to index it. To show the site to someone else, publish it."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Layout mode",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flayout.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Pages in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fpages.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "dc9564f3c0b9"
+    }
+  ]
+}

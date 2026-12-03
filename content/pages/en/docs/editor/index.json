@@ -262,6 +262,12 @@
             "link": "Layout mode",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flayout.json"
           }
+        ],
+        [
+          {
+            "link": "Preview",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fpreview.json"
+          }
         ]
       ]
     },

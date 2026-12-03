@@ -164,6 +164,12 @@
         ],
         [
           {
+            "link": "Preview",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fpreview.json"
+          }
+        ],
+        [
+          {
             "link": "The component dialog",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fdialog.json"
           }
