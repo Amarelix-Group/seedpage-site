@@ -59,6 +59,11 @@
               "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
             },
             {
+              "text": "Publishing",
+              "bullet": true,
+              "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+            },
+            {
               "text": "For authors",
               "bullet": true,
               "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fauthors.json"
