@@ -65,6 +65,7 @@
 - [The page editor](https://seedpage.uk/en/docs/editor/): A tour of the page editor: the top bar, the panel of components, content tree and assets, the canvas, and the Edit, Layout and Preview modes.
 - [The components panel](https://seedpage.uk/en/docs/editor/components-panel/): Adding components to a page: the groups of the components panel, the filter, which containers take which components, and dragging one into place.
 - [The component dialog](https://seedpage.uk/en/docs/editor/dialog/): Changing a component: its dialog, the Content, Options and Styles tabs, lists of items, and what Done and Cancel do.
+- [Link fields](https://seedpage.uk/en/docs/editor/link-fields/): The link field of a component dialog: what the link says, where it goes, choosing a page of the site, links to the web, and links to fragments.
 - [Text and rich text fields](https://seedpage.uk/en/docs/editor/text-fields/): The text fields of a component dialog: one line of text, and rich text with headings, bullets, links and bold written as simple marks.
 - [The component toolbar](https://seedpage.uk/en/docs/editor/toolbar/): What to do with a component on the page: select it, change it, move it up, down or elsewhere, delete it, or open the fragment or template it belongs to.
 - [What SeedPage is](https://seedpage.uk/en/docs/getting-started/): SeedPage makes websites of plain files: what that means, where the content lives and who it is for.
