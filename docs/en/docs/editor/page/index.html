@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Properties, warnings and history · SeedPage</title>
+  <meta name="description" content="From the page editor: a page&#39;s properties, the warnings that tell what to fix on it, and where every change is kept.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/editor/page/">
+  <meta property="og:title" content="Properties, warnings and history">
+  <meta property="og:description" content="From the page editor: a page&#39;s properties, the warnings that tell what to fix on it, and where every change is kept.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/editor/page/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/86098c90d0de-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"The page editor","item":"https://seedpage.uk/en/docs/editor/"},{"@type":"ListItem","position":4,"name":"Properties, warnings and history","item":"https://seedpage.uk/en/docs/editor/page/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/choice-fields/">Choices, lists and code</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/containers/">Containers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/linked-fields/">Fields from a linked page</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/image-fields/">Image fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/layout/">Layout mode</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/link-fields/">Link fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/preview/">Preview</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/page/">Properties, warnings and history</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/required-fields/">Required fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/text-fields/">Text and rich text fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/text/">Text between components</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/dialog/">The component dialog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/toolbar/">The component toolbar</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/components-panel/">The components panel</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Properties, warnings and history</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Properties, warnings and history</h1><p>The information button beside the panel button, at the top left of the editor, opens the page menu: what is done to the page as a whole.</p><h2 id="page-properties">Page properties</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/86098c90d0de-1600.webp" srcset="/assets/img/86098c90d0de-400.webp 400w, /assets/img/86098c90d0de-800.webp 800w, /assets/img/86098c90d0de-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Page properties dialog over the editor: tabs Basic, Tags and Social media, the Template menu, a description, a date and two boxes" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Tabs</p></td><td><p>Basic, Tags and Social media.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Fields</p></td><td><p>The page&#39;s template, its description for search engines and shared links, its date, and whether it hides from the navigation or from search engines.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Done</p></td><td><p>Saves them. The page is drawn again, with its new template if it changed.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>They are the same properties as in the console, where each field is explained.</p><h2 id="warnings">Warnings</h2><p>When something on a page needs fixing, a message says so as the page opens, and the page menu has Warnings with how many there are.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/b8ef931a6769-1600.webp" srcset="/assets/img/b8ef931a6769-400.webp 400w, /assets/img/b8ef931a6769-800.webp 800w, /assets/img/b8ef931a6769-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The page menu with Warnings (1) under Page properties, and the message This page has 1 warning" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Warnings</p></td><td><p>Shown only when the page has some. It opens the list.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/1ebc8f7d5b7c-1600.webp" srcset="/assets/img/1ebc8f7d5b7c-400.webp 400w, /assets/img/1ebc8f7d5b7c-800.webp 800w, /assets/img/1ebc8f7d5b7c-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The dialog What to fix on this page, saying an image has no description, team.jpg" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>A warning</p></td><td><p>What is wrong and how to fix it, here an image with no description for people who cannot see it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Warnings do not stop the page from being published: it is published as it is, and the warning stays until the cause is fixed. The most common are an image with no description, a page with no title, and on a Drive site, a Doc whose container tables are out of place.</p><h2 id="history">History</h2><p>The editor has no Undo button yet. Every change is kept, though, in the history of the place the site is kept in:</p><ul><li>On Google Drive, each page is a Google Doc: open it with Open in Google Docs in the page menu (with Advanced on) and use File, Version history to see or restore an earlier version.</li><li>On a folder or Git site, every change is a step of the site&#39;s Git history, on this computer and, for a Git site, on GitHub too.</li><li>A deleted page goes to the trash: Google Drive&#39;s trash, or the site&#39;s trash folder.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/pages/">Pages in the console</a></li><li><a href="/en/docs/editor/preview/">Preview</a></li><li><a href="/en/docs/editor/">The page editor</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#page-properties">Page properties</a></li>
+            <li class="toc__item"><a class="toc__link" href="#warnings">Warnings</a></li>
+            <li class="toc__item"><a class="toc__link" href="#history">History</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
