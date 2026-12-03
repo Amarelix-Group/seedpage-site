@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The site folder in Drive · SeedPage</title>
+  <meta name="description" content="What is in a site&#39;s folder in Google Drive: conf for administrators, content for editors, every file and folder, sharing, and making one from a starter.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/google/site-folder/">
+  <meta property="og:title" content="The site folder in Drive">
+  <meta property="og:description" content="What is in a site&#39;s folder in Google Drive: conf for administrators, content for editors, every file and folder, sharing, and making one from a starter.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/google/site-folder/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Google Drive","item":"https://seedpage.uk/en/docs/google/"},{"@type":"ListItem","position":4,"name":"The site folder in Drive","item":"https://seedpage.uk/en/docs/google/site-folder/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/setup/">Set up Google access</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/site-folder/">The site folder in Drive</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="breadcrumb__item" aria-current="page">The site folder in Drive</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>The site folder in Drive</h1><p>A site kept in Google Drive is one folder. Inside it are two folders: conf, the site&#39;s configuration, for administrators; and content, what the site says, for editors. SeedPage reads only these two. Any other file next to them is left alone.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">My Bistro/
+  conf/
+    site                 Sheet: the site&#39;s settings
+    policies             Sheet: which components each container takes (optional)
+    resources            Sheet: outside styles and scripts (optional)
+    templates/           one Sheet per template
+    models/              one Sheet per content type
+  content/
+    pages/               Docs: the pages; the folders are the addresses
+    page-settings/       Sheets: each page&#39;s properties and layout
+    fragments/           Docs: header, footer and other shared parts
+    fragment-settings/   Sheets: each fragment&#39;s layout
+    tags                 Sheet: the site&#39;s tags (optional)
+    assets/              images and other files
+    data/                collections: Sheets or JSON files
+    items/               Docs: the entries of each content type</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="conf-the-configuration">conf: the configuration</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>File or folder</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>The site&#39;s settings: its name, address, languages, theme and the rest of what Settings shows. A Sheet with a site tab, and an optional theme tab.</p></td></tr>
+                            <tr><td><p>policies</p></td><td><p>Which components each container of each template accepts. Without it, every container takes every component.</p></td></tr>
+                            <tr><td><p>resources</p></td><td><p>Styles and scripts from other addresses, and on which pages they load.</p></td></tr>
+                            <tr><td><p>templates/</p></td><td><p>One Sheet per template, named after it (page, article, home): its template, structure and layout tabs.</p></td></tr>
+                            <tr><td><p>models/</p></td><td><p>One Sheet per content type, such as a dish or a product: its fields and how its pages look.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="content-what-the-site-says">content: what the site says</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>File or folder</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>pages/</p></td><td><p>One Google Doc per page. A Doc&#39;s name is its address: a Doc named Our story in pages/about is published at /about/our-story/. A Doc named index is the page of its folder: pages/about/index is /about/, pages/index the home page.</p></td></tr>
+                            <tr><td><p>page-settings/</p></td><td><p>The same tree as pages/, one Sheet per page with the same name: its properties (template, description, date, tags, Hide from search engines) and the width of each component. SeedPage makes it the first time a page&#39;s settings change.</p></td></tr>
+                            <tr><td><p>fragments/</p></td><td><p>Docs shared by many pages: the header, the footer, a promotion. Templates and pages place them.</p></td></tr>
+                            <tr><td><p>fragment-settings/</p></td><td><p>The same tree as fragments/, with each fragment&#39;s layout.</p></td></tr>
+                            <tr><td><p>tags</p></td><td><p>The site&#39;s tags: their names and, with several languages, their name in each.</p></td></tr>
+                            <tr><td><p>assets/</p></td><td><p>Images, PDFs and other files, in folders as you like. They are published under /assets/ with the same folders.</p></td></tr>
+                            <tr><td><p>data/</p></td><td><p>Collections, such as opening hours or a price list: a Google Sheet, or a JSON file. Components read them.</p></td></tr>
+                            <tr><td><p>items/</p></td><td><p>The entries of content types: a folder per type, a Doc per entry. Each becomes a page of its own.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="names">Names</h2><ul><li>Names become addresses in lower case, with spaces as hyphens and accents removed: Ração Premium is racao-premium.</li><li>A file or folder whose name starts with _ or ~ is left out: a draft, an old version, notes. It is not published and SeedPage does not list it.</li><li>Folders can go eight levels deep.</li></ul><h2 id="languages">Languages</h2><p>A site in one language keeps its pages straight in pages/. A site in several has one folder per language in pages/, page-settings/, fragments/ and data/, named by the language: pages/en, pages/pt-br. Each is published under its own address, /en/ and /pt-br/.</p><h2 id="who-may-change-what">Who may change what</h2><p>Drive&#39;s sharing decides, as for any folder: SeedPage reads and writes as the person signed in, so what Drive lets them do is what they can do in SeedPage. Sharing given to a folder also applies to everything inside it, and can be widened below but not narrowed. So:</p><ul><li>Administrators: Editor on the site&#39;s folder. They change everything.</li><li>Editors: Viewer on the site&#39;s folder, and Editor on content. They write pages, fragments and images, and read the configuration without changing it.</li><li>Reviewers: Viewer on the site&#39;s folder. They see the pages and the preview, and change nothing.</li></ul><p>Publishing is not decided by Drive: it needs access to where the site is published, such as the GitHub repository of the pages.</p><h2 id="making-one">Making one</h2><p>The easiest way is the setup wizard: choose Google Drive as the place to keep the site (see <a href="/en/docs/sites/create/">Create a site</a>). From a terminal, a starter site can be made in your Drive with:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run google -- create <span class="code__keyword">--starter</span> restaurant <span class="code__keyword">--name</span> <span class="code__string">&quot;My Bistro&quot;</span></code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>--language pt-BR: the site&#39;s language. --also en,es: more languages.</li><li>--parent &lt;folderId&gt;: the Drive folder to make it in, instead of the top of My Drive.</li></ul><p>The site is added to the list of sites. An existing site&#39;s folder is added there with Add existing site and its address in Drive.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>&quot;Folder /conf is missing&quot; or &quot;Folder /content is missing&quot;: it is not a site&#39;s folder, or one of the two was renamed or moved.</li><li>&quot;The site has no conf/site Sheet&quot;: it is missing, or is not a Google Sheet (an Excel file uploaded as it is, for example). Open it and choose File, Save as Google Sheets.</li><li>A page does not appear: it is not a Google Doc (a Word file), or its name starts with _ or ~.</li><li>&quot;Folders nested too deep&quot;: the folders below the eighth level are ignored. Move them up.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/google/">Google Drive</a></li><li><a href="/en/docs/google/setup/">Set up Google access</a></li><li><a href="/en/docs/console/templates/">Templates</a></li><li><a href="/en/docs/console/content-types/">Content types</a></li><li><a href="/en/docs/console/data/">Data</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#conf-the-configuration">conf: the configuration</a></li>
+            <li class="toc__item"><a class="toc__link" href="#content-what-the-site-says">content: what the site says</a></li>
+            <li class="toc__item"><a class="toc__link" href="#names">Names</a></li>
+            <li class="toc__item"><a class="toc__link" href="#languages">Languages</a></li>
+            <li class="toc__item"><a class="toc__link" href="#who-may-change-what">Who may change what</a></li>
+            <li class="toc__item"><a class="toc__link" href="#making-one">Making one</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-something-goes-wrong">When something goes wrong</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
