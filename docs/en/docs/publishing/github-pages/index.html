@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Pages · SeedPage</title>
+  <meta name="description" content="Publish a site on GitHub Pages for free: the code GitHub asks for the first time, the repository SeedPage makes, the github.io address and what can go wrong.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/publishing/github-pages/">
+  <meta property="og:title" content="GitHub Pages">
+  <meta property="og:description" content="Publish a site on GitHub Pages for free: the code GitHub asks for the first time, the repository SeedPage makes, the github.io address and what can go wrong.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/publishing/github-pages/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/4049c38625ce-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Publishing","item":"https://seedpage.uk/en/docs/publishing/"},{"@type":"ListItem","position":4,"name":"GitHub Pages","item":"https://seedpage.uk/en/docs/publishing/github-pages/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/github-pages/">GitHub Pages</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="breadcrumb__item" aria-current="page">GitHub Pages</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>GitHub Pages</h1><p>GitHub Pages serves a site from a public repository on GitHub, for free. SeedPage makes the repository, sends the pages to it and turns Pages on. All it needs is a GitHub account: make one at github.com if you have none.</p><p>The site must be kept on Google Drive or on GitHub. A site kept only on this computer is moved first, from the list of sites: its pages would be public while its sources stayed on one computer.</p><h2 id="the-first-time-a-code">The first time: a code</h2><p>Choose GitHub Pages in the Publish panel and Publish now. GitHub&#39;s sign-in page opens in the browser, and the panel shows a code:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/4049c38625ce-1600.webp" srcset="/assets/img/4049c38625ce-400.webp 400w, /assets/img/4049c38625ce-800.webp 800w, /assets/img/4049c38625ce-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Publish panel, publishing, with a code to type on GitHub and the link to GitHub&#39;s page for it" width="2560" height="1720" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Publishing</p></td><td><p>The steps follow as they happen.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>The code</p></td><td><p>Type it on GitHub&#39;s page, then choose Authorize. GitHub then lets SeedPage make and write public repositories in your account.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>GitHub&#39;s page</p></td><td><p>The same page that opened, in case it did not.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>SeedPage keeps that permission on this computer, so the next publish asks for no code. If GitHub no longer accepts it, because it was revoked or expired, the next publish shows a new code.</p><h2 id="what-it-makes">What it makes</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/3117638b75ea-1600.webp" srcset="/assets/img/3117638b75ea-400.webp 400w, /assets/img/3117638b75ea-800.webp 800w, /assets/img/3117638b75ea-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The steps of a first publish: the code, creating the repository, writing the address, building, sending 214 files, turning on GitHub Pages and GitHub publishing the site" width="2560" height="1720" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>The repository</p></td><td><p>A public repository named after the site, in your account: clear-accounts, or clear-accounts-2 when that name is taken. Made once; later publishes use it again.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>The address</p></td><td><p>Written in the site&#39;s settings: your-name.github.io/clear-accounts/. A domain of your own in the settings is kept instead.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>The files</p></td><td><p>The built site, sent as one change of the repository.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>GitHub publishing</p></td><td><p>GitHub builds its copy, which takes a minute or two the first time. The panel waits for it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/33230defc06f-1600.webp" srcset="/assets/img/33230defc06f-400.webp 400w, /assets/img/33230defc06f-800.webp 800w, /assets/img/33230defc06f-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The end of a publish: Published, Open the site, Change where it is published and Close" width="2560" height="1720" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Published</p></td><td><p>The site is online. A change can take a few minutes to show, as browsers and GitHub keep copies for a while.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Open the site</p></td><td><p>The live site, in a new tab.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Change where it is published</p></td><td><p>Back to the choice of host.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="publishing-again">Publishing again</h2><p>Publish sends the site again to the same repository, as a new change, and GitHub publishes it. The repository&#39;s history keeps every publish.</p><h2 id="sites-kept-on-github">Sites kept on GitHub</h2><p>A site whose sources are on GitHub publishes from its own repositories, made when it was created or moved there:</p><ul><li>Everything public: the pages are published from the same repository as the sources.</li><li>Private sources: the pages go to their own public repository, as GitHub Pages on a free plan publishes only public repositories. GitHub asks a second time the first time, for permission to write private repositories.</li><li>In an organization: the repositories are made there when the site is created or moved, if your account may create repositories in it.</li></ul><h2 id="what-github-pages-does-not-do">What GitHub Pages does not do</h2><p>GitHub Pages sends every file with its own rules: it ignores the security headers and the cache rules SeedPage writes for the site. The pages still carry their content security policy inside them, and Lighthouse scores do not change. A site that needs the headers can move to Cloudflare Pages, which applies them.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>&quot;GitHub was not authorized&quot;: Authorize was not chosen on GitHub&#39;s page. Publish again.</li><li>&quot;GitHub&#39;s code expired&quot;: the code lasts about fifteen minutes. Publish again and type the new one.</li><li>&quot;GitHub Pages could not publish the site&quot;: GitHub failed to build its copy after several tries. Wait a few minutes and publish again.</li><li>&quot;GitHub refused the publish&quot;: GitHub turned the request down, often for a moment. Try again later.</li><li>&quot;This site is only on this computer&quot;: move it to GitHub or Google Drive first, from the list of sites.</li></ul><p>Every message is listed in <a href="/en/docs/reference/errors/">Errors</a>.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/publishing/">Publishing</a></li><li><a href="/en/docs/sites/move-remove/">Move or remove a site</a></li><li><a href="/en/docs/console/settings/">Settings</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-first-time-a-code">The first time: a code</a></li>
+            <li class="toc__item"><a class="toc__link" href="#what-it-makes">What it makes</a></li>
+            <li class="toc__item"><a class="toc__link" href="#publishing-again">Publishing again</a></li>
+            <li class="toc__item"><a class="toc__link" href="#sites-kept-on-github">Sites kept on GitHub</a></li>
+            <li class="toc__item"><a class="toc__link" href="#what-github-pages-does-not-do">What GitHub Pages does not do</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-something-goes-wrong">When something goes wrong</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
