@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "What to do when SeedPage cannot reach Google Drive: an expired sign-in, Google asking to slow down, a Doc it cannot read, a folder it is not shown."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/google/troubleshooting.json"
+    ]
+  ]
+}

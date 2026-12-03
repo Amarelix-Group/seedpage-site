@@ -280,6 +280,12 @@
             "link": "The site folder in Drive",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
           }
+        ],
+        [
+          {
+            "link": "Troubleshooting Google",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Ftroubleshooting.json"
+          }
         ]
       ]
     },

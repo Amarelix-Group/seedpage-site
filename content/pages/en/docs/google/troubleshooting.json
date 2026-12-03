@@ -1,0 +1,165 @@
+{
+  "title": "Troubleshooting Google",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "a0ba5caaf0c4"
+    },
+    {
+      "h1": "Troubleshooting Google"
+    },
+    {
+      "p": "Most problems with a site in Google Drive come from one of four things: the sign-in, Google's limits, a file SeedPage cannot read, or Drive's sharing. The messages below are SeedPage's own words."
+    },
+    {
+      "h2": "Signing in"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "What SeedPage says",
+          "Why, and what to do"
+        ],
+        [
+          "Google no longer accepts your sign-in. Sign in again in the list of sites.",
+          "The sign-in expired or was removed from the Google account. Choose Sign in with Google in the list of sites. If it happens every week, the Google Cloud project's consent screen is still in Testing: publish it (see Set up Google access)."
+        ],
+        [
+          "You are not signed in to Google.",
+          "No sign-in on this computer yet: Sign in with Google, or npm run google -- login."
+        ],
+        [
+          "The Google client file was not found",
+          "The client of your Google Cloud project was not given to SeedPage on this computer: npm run google -- client --file with the downloaded file."
+        ],
+        [
+          "This site is read without permission to write.",
+          "SeedPage reads this site with an account that may only read, such as a service account for publishing. Sign in with your own Google account to edit."
+        ]
+      ],
+      "id": "96847e9a3e4d"
+    },
+    {
+      "h2": "Google's limits"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "What SeedPage says",
+          "Why, and what to do"
+        ],
+        [
+          "Google asked SeedPage to slow down",
+          "Too many reads in a minute, often on the first build of a large site. SeedPage waits and goes on by itself; nothing is missing. Building again a few minutes later avoids the wait."
+        ],
+        [
+          "Google Drive did not answer. Try again in a moment.",
+          "Google was unreachable or busy for a moment, or this computer is offline. Try again."
+        ]
+      ],
+      "id": "7ccda7c79fc2"
+    },
+    {
+      "p": "The limits belong to your own Google Cloud project, so other SeedPage installations do not use them up. Large sites build faster after the first time: SeedPage reads again only the files that changed."
+    },
+    {
+      "h2": "Files SeedPage cannot read"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "What SeedPage says",
+          "Why, and what to do"
+        ],
+        [
+          "The Doc of this page could not be read",
+          "The page is not a Google Doc (a Word file uploaded as it is), or was moved, or you lost access to it. Open it in Drive; for a Word file, File, Save as Google Docs, and delete the Word file."
+        ],
+        [
+          "These settings could not be read; the page was built without them.",
+          "Usually a passing error from Google. Build again in a minute. If it stays, the settings Sheet is not a Google Sheet."
+        ],
+        [
+          "The site has no conf/site Sheet",
+          "The settings file is missing or is an Excel file. Save it as a Google Sheet."
+        ]
+      ],
+      "id": "6cdd1a6f7898"
+    },
+    {
+      "h2": "Sharing"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "What SeedPage says",
+          "Why, and what to do"
+        ],
+        [
+          "Drive does not show you that folder. Ask its owner to share it with you.",
+          "Adding an existing site: the folder is not shared with the account you signed in with. Ask for access, or sign in with the account it is shared with."
+        ],
+        [
+          "That folder is not a site: it needs conf/site and content/pages.",
+          "The address is of a folder inside the site, or of another folder. Use the address of the site's own folder, the one holding conf and content."
+        ],
+        [
+          "The change could not be saved. Try again.",
+          "If it happens on every change, you may only view the page's folder: ask for Editor on content."
+        ]
+      ],
+      "id": "5aa63a9d178f"
+    },
+    {
+      "h2": "Still stuck"
+    },
+    {
+      "ul": [
+        [
+          "npm run google -- status says how SeedPage reaches Google on this computer, and who is signed in."
+        ],
+        [
+          "The window that started SeedPage may show more about an error than the message in the browser."
+        ],
+        [
+          "Open the same file in Drive with the same account: what Drive refuses there, SeedPage cannot do either."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Set up Google access",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsetup.json"
+          }
+        ],
+        [
+          {
+            "link": "The site folder in Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
+          }
+        ],
+        [
+          {
+            "link": "Errors",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "28af7eefeec0"
+    }
+  ]
+}
