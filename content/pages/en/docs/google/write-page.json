@@ -158,7 +158,14 @@
       "h2": "Containers"
     },
     {
-      "p": "A one-cell table holding only a name, such as main, marks where a container of the template starts. Components after it go into that container. See Containers in a Doc for when and how."
+      "p": [
+        "A one-cell table holding only a name, such as main, marks where a container of the template starts. Components after it go into that container. See ",
+        {
+          "link": "Containers in a Doc",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fcontainers.json"
+        },
+        " for when and how."
+      ]
     },
     {
       "h2": "What SeedPage adds"

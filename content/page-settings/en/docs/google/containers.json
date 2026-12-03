@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "How a page Doc says which container of its template each component goes in: marker tables, simple and nested mode, and the warnings when one is wrong."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/google/containers.json"
+    ]
+  ]
+}

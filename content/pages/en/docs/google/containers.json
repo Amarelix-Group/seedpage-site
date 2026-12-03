@@ -1,0 +1,223 @@
+{
+  "title": "Containers in a Doc",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "7d48322a092b"
+    },
+    {
+      "h1": "Containers in a Doc"
+    },
+    {
+      "p": [
+        "A page is made from a template, and the template leaves one or more containers open for the page's own components, most often one called main (see ",
+        {
+          "link": "Containers",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fcontainers.json"
+        },
+        "). A Google Doc is one flat list of text and tables, so the Doc marks where each container's components start with a table of one cell holding the container's name: a marker."
+      ]
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "main"
+        ]
+      ],
+      "id": "375a2962122c"
+    },
+    {
+      "p": "Every open container of the template needs its marker in the Doc, even when there is only one. The components after a marker go in that container, until the next marker. SeedPage's editor writes the markers itself when it makes or changes a page; they matter when you write in Google Docs."
+    },
+    {
+      "h2": "A template with two containers"
+    },
+    {
+      "p": "A template with a main column and a sidebar has two open containers. The page Doc marks both:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "main"
+        ]
+      ],
+      "id": "8b3cf6a8b436"
+    },
+    {
+      "p": "... the components of the main column ..."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "sidebar"
+        ]
+      ],
+      "id": "3460112e83f1"
+    },
+    {
+      "p": "... the components of the sidebar ..."
+    },
+    {
+      "p": "The template's page in Templates lists its containers and their names. A marker must be at the top of the Doc, not inside another table."
+    },
+    {
+      "h2": "Simple and nested"
+    },
+    {
+      "p": "How markers work is a setting of the whole site: container_mode in the site tab of conf/site, simple or nested. It is never guessed from the Doc, and SeedPage never changes it."
+    },
+    {
+      "ul": [
+        [
+          "simple (the default): a container runs until the next marker or the end of the Doc. There are no closing markers, and containers do not go inside one another."
+        ],
+        [
+          "nested: every container is closed by its name after a slash, as in HTML: main ... /main. A page can then group components in containers of its own, inside the template's: container ... /container, to any depth."
+        ]
+      ]
+    },
+    {
+      "p": "A nested page with a group of its own:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "main"
+        ]
+      ],
+      "id": "3e0537000aa1"
+    },
+    {
+      "p": "... components ..."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "container"
+        ]
+      ],
+      "id": "3fd243159447"
+    },
+    {
+      "p": "... the components of the group ..."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "/container"
+        ]
+      ],
+      "id": "93357d235bb7"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "/main"
+        ]
+      ],
+      "id": "3b139742357e"
+    },
+    {
+      "h2": "When a marker is wrong"
+    },
+    {
+      "p": "Nothing is repaired by itself. The build warns, the content concerned is not shown on the page, and the editor says how many warnings the page has; open the page menu, Warnings, to read them. Then fix the Doc:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Warning",
+          "What to do"
+        ],
+        [
+          "The Doc has no marker for the container",
+          "Add a one-cell table with its name before its content."
+        ],
+        [
+          "Content before any container marker is not shown",
+          "Move it after the marker of the container it belongs to, or put the marker above it."
+        ],
+        [
+          "\"…\" is not an editable container of this page's template",
+          "Rename the marker to one of the template's containers, or remove it. The page may be made from another template than you think: see its properties."
+        ],
+        [
+          "The container is marked twice",
+          "Remove the second marker."
+        ],
+        [
+          "The container is never closed (nested)",
+          "Add /name where it ends."
+        ],
+        [
+          "\"/…\" does not close the open container (nested)",
+          "The closing markers are in the wrong order, or one is extra: close the inner container first."
+        ],
+        [
+          "Simple containers have no closing marker, and do not nest",
+          "Remove the closing marker, or the marker inside another container; or switch the site to nested."
+        ],
+        [
+          "The template container is inside another container",
+          "Move its marker to the top level, outside every other container."
+        ]
+      ],
+      "id": "cfd35946a4c7"
+    },
+    {
+      "p": [
+        "Every warning is in the ",
+        {
+          "link": "warnings reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        ", word for word."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Writing a page in Google Docs",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fwrite-page.json"
+          }
+        ],
+        [
+          {
+            "link": "Containers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fcontainers.json"
+          }
+        ],
+        [
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "Site settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "d023160900c4"
+    }
+  ]
+}
