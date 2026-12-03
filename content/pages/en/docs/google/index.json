@@ -47,6 +47,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fcontainers.json"
           },
           ": marker tables, simple and nested mode, and their warnings."
+        ],
+        [
+          {
+            "link": "Component identity in a Doc",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fidentity.json"
+          },
+          ": the hidden name of each table, and what copying a table does."
         ]
       ]
     },

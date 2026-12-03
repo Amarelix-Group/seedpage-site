@@ -171,7 +171,14 @@
       "h2": "What SeedPage adds"
     },
     {
-      "p": "When SeedPage first edits a page, it gives each component table a name of its own, a named range, which Docs keeps out of sight. Leave them: they are how the width and other settings of each component stay with it."
+      "p": [
+        "When SeedPage first edits a page, it gives each component table a name of its own, a named range, which Docs keeps out of sight. Leave them: they are how the width and other settings of each component stay with it. See ",
+        {
+          "link": "Component identity in a Doc",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fidentity.json"
+        },
+        "."
+      ]
     },
     {
       "h2": "When something goes wrong"
