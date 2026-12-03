@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Build and publish a SeedPage site with GitHub Actions, without SeedPage open: for a site kept on GitHub and for a site kept in Google Drive."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/publishing/ci.json"
+    ]
+  ]
+}
