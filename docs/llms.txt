@@ -58,6 +58,7 @@
 - [Look and advanced settings](https://seedpage.uk/en/docs/console/settings-look/): The Look and Advanced groups of the settings: the theme, the logo, the image for link previews, and how page Docs mark their containers.
 - [Search engines settings](https://seedpage.uk/en/docs/console/settings-search-engines/): The Search engines group of the settings: the SeedPage generator tag, and which outgoing links are not endorsed (nofollow) or are paid (sponsored).
 - [Settings](https://seedpage.uk/en/docs/console/settings/): The site’s settings in the console: its name, the address it is published at, the title in the browser tab, and where it is published.
+- [Sync with GitHub](https://seedpage.uk/en/docs/console/sync/): How a site kept on GitHub stays in step: changes saved here and sent, others’ changes brought in, working offline, and settling the same thing changed twice.
 - [Tags](https://seedpage.uk/en/docs/console/tags/): The Tags section of the console: the site’s tags, a slug that never changes, a title per language, tags under tags, and how lists use them.
 - [Templates](https://seedpage.uk/en/docs/console/templates/): The Templates section of the console: what a template is, making one blank or as a copy, what uses it, and deleting it.
 - [For developers](https://seedpage.uk/en/docs/developers/): How a SeedPage site is made: storage, templates, containers, layout and breakpoints, components, themes and the build.
