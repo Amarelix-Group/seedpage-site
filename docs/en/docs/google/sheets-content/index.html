@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings, tags, types and data Sheets · SeedPage</title>
+  <meta name="description" content="The Sheets of page and fragment settings, tags, content types and data collections in a Drive site: each tab and column, with examples.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/google/sheets-content/">
+  <meta property="og:title" content="Settings, tags, types and data Sheets">
+  <meta property="og:description" content="The Sheets of page and fragment settings, tags, content types and data collections in a Drive site: each tab and column, with examples.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/google/sheets-content/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Google Drive","item":"https://seedpage.uk/en/docs/google/"},{"@type":"ListItem","position":4,"name":"Settings, tags, types and data Sheets","item":"https://seedpage.uk/en/docs/google/sheets-content/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/identity/">Component identity in a Doc</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/containers/">Containers in a Doc</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/docs-and-seedpage/">Editing in Docs and in SeedPage</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/setup/">Set up Google access</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/sheets-content/">Settings, tags, types and data Sheets</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/sheets/">The Sheets of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/site-folder/">The site folder in Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/write-page/">Writing a page in Google Docs</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Settings, tags, types and data Sheets</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Settings, tags, types and data Sheets</h1><p>The second half of <a href="/en/docs/google/sheets/">The Sheets of a site</a>: the Sheets editors meet, next to their pages. The same header row rule applies: a first row naming the columns, then a row per setting or per thing.</p><h2 id="page-settings-the-properties-tab">Page settings: the properties tab</h2><p>content/page-settings holds one Sheet per page, in the same folders and with the same name as the page&#39;s Doc. SeedPage makes it the first time a page&#39;s properties or widths change. Its properties tab is key | value:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>key</p></th><th scope="col"><p>value</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>template</p></td><td><p>article</p></td></tr>
+                            <tr><td><p>description</p></td><td><p>Our autumn menu, with pumpkin and wild mushrooms.</p></td></tr>
+                            <tr><td><p>date</p></td><td><p>2026-10-01</p></td></tr>
+                            <tr><td><p>tags</p></td><td><p>seasonal, menu</p></td></tr>
+                            <tr><td><p>hide_in_navigation</p></td><td><p>no</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Every property, and what an empty one means: <a href="/en/docs/reference/page-properties/">Page properties</a>.</p><h2 id="page-settings-the-layout-tab">Page settings: the layout tab</h2><p>A row per component whose width or settings differ from the default, which is the whole row at every size. The component is named by its hidden id (see Component identity in a Doc), so this tab is written by the editor&#39;s Layout mode rather than by hand.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>component_id</p></th><th scope="col"><p>component_type</p></th><th scope="col"><p>md</p></th><th scope="col"><p>lg</p></th><th scope="col"><p>hidden</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>3f9a2c71d0e4</p></td><td><p>image</p></td><td><p>6</p></td><td><p>4</p></td><td></td></tr>
+                            <tr><td><p>8b1e07c2a9f3</p></td><td><p>text</p></td><td><p>6</p></td><td><p>8</p></td><td></td></tr>
+                            <tr><td><p>c40d5e9b1a27</p></td><td><p>cta</p></td><td></td><td></td><td><p>base, sm</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>component_id: the component&#39;s id. component_type: its name, to read the tab more easily.</li><li>A column per screen size of the theme&#39;s grid (sm, md, lg, xl and so on): how many of the 12 columns the component spans from that size up. Empty: as the size below.</li><li>hidden: the sizes where the component is not shown, separated by commas. base is the smallest, phones.</li><li>Optional columns: offset; width (content, band or full) for containers and fragments; element (div, section, aside and others); element_id and custom_class for a theme&#39;s own CSS; background.</li></ul><h2 id="fragment-settings">Fragment settings</h2><p>content/fragment-settings mirrors content/fragments, with a layout tab of the same shape for the fragment&#39;s components.</p><h2 id="tags">Tags</h2><p>content/tags, one Sheet for the whole site, kept by editors. A row per tag: its slug, which pages use and which never changes; its title; and with several languages, a column per language with its title there.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>tag</p></th><th scope="col"><p>title</p></th><th scope="col"><p>pt-br</p></th><th scope="col"><p>es</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>seasonal</p></td><td><p>Seasonal</p></td><td><p>Da estação</p></td><td><p>De temporada</p></td></tr>
+                            <tr><td><p>activity/cycling</p></td><td><p>Cycling</p></td><td><p>Ciclismo</p></td><td><p>Ciclismo</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A slug with a slash makes a tree: activity/cycling is under activity. The console&#39;s <a href="/en/docs/console/tags/">Tags</a> section writes this Sheet.</p><h2 id="content-types">Content types</h2><p>conf/models holds one Sheet per content type, named after it: event, dish, product. Three tabs:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>key</p></th><th scope="col"><p>value</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>label</p></td><td><p>Volunteer day</p></td></tr>
+                            <tr><td><p>label:pt-br</p></td><td><p>Mutirão</p></td></tr>
+                            <tr><td><p>template</p></td><td><p>event</p></td></tr>
+                            <tr><td><p>date_field</p></td><td><p>start</p></td></tr>
+                            <tr><td><p>description_field</p></td><td><p>summary</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>model, key | value: its label, a label:&lt;language&gt; per language, the template its pages are made from, and which field plays each role (title_field, description_field, image_field, date_field, tags_field) when it is not the field of that name.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>name</p></th><th scope="col"><p>type</p></th><th scope="col"><p>label</p></th><th scope="col"><p>label:pt-br</p></th><th scope="col"><p>required</p></th><th scope="col"><p>translated</p></th><th scope="col"><p>options</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>title</p></td><td><p>text</p></td><td><p>Title</p></td><td><p>Título</p></td><td><p>yes</p></td><td></td><td></td></tr>
+                            <tr><td><p>start</p></td><td><p>date</p></td><td><p>Date</p></td><td><p>Data</p></td><td><p>yes</p></td><td></td><td></td></tr>
+                            <tr><td><p>activity</p></td><td><p>option</p></td><td><p>Activity</p></td><td><p>Atividade</p></td><td></td><td></td><td><p>clean-up, planting, class</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>fields, a row per field: its name (lower case), its type (text, richtext, image, link, date, datetime, number, boolean, option, tags, item), its labels, whether it is required, whether it is translated (text, rich text, images and links are, unless it says no), and the options of an option field, or the content type an item field points to.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>site</p></th><th scope="col"><p>parent</p></th><th scope="col"><p>canonical</p></th></tr></thead>
+                          <tbody>
+                            <tr><td></td><td><p>volunteer</p></td><td><p>yes</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>channels, a row per place its entries become pages: the site (empty for this one), the page they go under, and whether that place is the canonical one. The entries themselves are Docs in content/items. The console&#39;s <a href="/en/docs/console/content-types/">Content types</a> section writes all of this.</p><h2 id="data-collections">Data collections</h2><p>content/data holds the collections, one per file, in a folder per language on a site with several. A collection is a Google Sheet whose first tab has a row of column names and a row per entry, or a JSON file holding a list of entries.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Name</p></th><th scope="col"><p>Description</p></th><th scope="col"><p>Price</p></th><th scope="col"><p>Category</p></th><th scope="col"><p>Image</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Pumpkin soup</p></td><td><p>Roasted pumpkin, ginger, feta.</p></td><td><p>7.50</p></td><td><p>Starters</p></td><td><p>soup.jpg</p></td></tr>
+                            <tr><td><p>Burrata</p></td><td><p>Tomatoes from the market, basil oil.</p></td><td><p>11.00</p></td><td><p>Starters</p></td><td><p>burrata.jpg</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Components such as Dishes and Products name a collection by its file name. The console&#39;s <a href="/en/docs/console/data/">Data</a> section writes it.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>&quot;The page settings have a property SeedPage does not know&quot;: a misspelled key in properties. It is ignored.</li><li>&quot;The layout has a column which is not a breakpoint of the theme&#39;s grid&quot;: a size the theme does not have, such as 2xl on a Bootstrap theme.</li><li>&quot;Tag is in the tags Sheet twice&quot;: two rows with the same slug; the first counts.</li><li>&quot;The field has an unknown type&quot;: it is read as text.</li><li>&quot;No collection named … in the data folder&quot;: a component names a collection that is not there, or is in another language&#39;s folder only.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/google/sheets/">The Sheets of a site</a></li><li><a href="/en/docs/reference/page-properties/">Page properties</a></li><li><a href="/en/docs/editor/layout/">Layout</a></li><li><a href="/en/docs/console/content-types/">Content types</a></li><li><a href="/en/docs/console/data/">Data</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#page-settings-the-properties-tab">Page settings: the properties tab</a></li>
+            <li class="toc__item"><a class="toc__link" href="#page-settings-the-layout-tab">Page settings: the layout tab</a></li>
+            <li class="toc__item"><a class="toc__link" href="#fragment-settings">Fragment settings</a></li>
+            <li class="toc__item"><a class="toc__link" href="#tags">Tags</a></li>
+            <li class="toc__item"><a class="toc__link" href="#content-types">Content types</a></li>
+            <li class="toc__item"><a class="toc__link" href="#data-collections">Data collections</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-something-goes-wrong">When something goes wrong</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
