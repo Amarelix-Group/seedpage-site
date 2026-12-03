@@ -75,6 +75,7 @@
 - [Properties, warnings and history](https://seedpage.uk/en/docs/editor/page/): From the page editor: a page's properties, the warnings that tell what to fix on it, and where every change is kept.
 - [Preview](https://seedpage.uk/en/docs/editor/preview/): See a page as visitors will, inside the editor or in a tab of its own on this computer, before it is published.
 - [Required fields](https://seedpage.uk/en/docs/editor/required-fields/): Fields a component cannot do without are marked Required in its dialog, and Done waits until they are filled in.
+- [The template editor](https://seedpage.uk/en/docs/editor/template/): Arrange a template as a page: containers, fragments and fixed components, the padlock that opens a container to pages, and what pages allow.
 - [Text and rich text fields](https://seedpage.uk/en/docs/editor/text-fields/): The text fields of a component dialog: one line of text, and rich text, where any words can be bold, italic or a link, with headings and lists.
 - [Text between components](https://seedpage.uk/en/docs/editor/text/): A page can hold plain text between its components, such as its title: how to select it in the editor and change it.
 - [The component toolbar](https://seedpage.uk/en/docs/editor/toolbar/): What to do with a component on the page: select it, change it, move it up, down or elsewhere, delete it, or open the fragment or template it belongs to.
