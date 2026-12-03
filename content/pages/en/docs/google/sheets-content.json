@@ -1,0 +1,388 @@
+{
+  "title": "Settings, tags, types and data Sheets",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "9467ed797ea2"
+    },
+    {
+      "h1": "Settings, tags, types and data Sheets"
+    },
+    {
+      "p": [
+        "The second half of ",
+        {
+          "link": "The Sheets of a site",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsheets.json"
+        },
+        ": the Sheets editors meet, next to their pages. The same header row rule applies: a first row naming the columns, then a row per setting or per thing."
+      ]
+    },
+    {
+      "h2": "Page settings: the properties tab"
+    },
+    {
+      "p": "content/page-settings holds one Sheet per page, in the same folders and with the same name as the page's Doc. SeedPage makes it the first time a page's properties or widths change. Its properties tab is key | value:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "key",
+          "value"
+        ],
+        [
+          "template",
+          "article"
+        ],
+        [
+          "description",
+          "Our autumn menu, with pumpkin and wild mushrooms."
+        ],
+        [
+          "date",
+          "2026-10-01"
+        ],
+        [
+          "tags",
+          "seasonal, menu"
+        ],
+        [
+          "hide_in_navigation",
+          "no"
+        ]
+      ],
+      "id": "75513f2b31ea"
+    },
+    {
+      "p": [
+        "Every property, and what an empty one means: ",
+        {
+          "link": "Page properties",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Page settings: the layout tab"
+    },
+    {
+      "p": "A row per component whose width or settings differ from the default, which is the whole row at every size. The component is named by its hidden id (see Component identity in a Doc), so this tab is written by the editor's Layout mode rather than by hand."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "component_id",
+          "component_type",
+          "md",
+          "lg",
+          "hidden"
+        ],
+        [
+          "3f9a2c71d0e4",
+          "image",
+          "6",
+          "4",
+          ""
+        ],
+        [
+          "8b1e07c2a9f3",
+          "text",
+          "6",
+          "8",
+          ""
+        ],
+        [
+          "c40d5e9b1a27",
+          "cta",
+          "",
+          "",
+          "base, sm"
+        ]
+      ],
+      "id": "6293c21bbb07"
+    },
+    {
+      "ul": [
+        [
+          "component_id: the component's id. component_type: its name, to read the tab more easily."
+        ],
+        [
+          "A column per screen size of the theme's grid (sm, md, lg, xl and so on): how many of the 12 columns the component spans from that size up. Empty: as the size below."
+        ],
+        [
+          "hidden: the sizes where the component is not shown, separated by commas. base is the smallest, phones."
+        ],
+        [
+          "Optional columns: offset; width (content, band or full) for containers and fragments; element (div, section, aside and others); element_id and custom_class for a theme's own CSS; background."
+        ]
+      ]
+    },
+    {
+      "h2": "Fragment settings"
+    },
+    {
+      "p": "content/fragment-settings mirrors content/fragments, with a layout tab of the same shape for the fragment's components."
+    },
+    {
+      "h2": "Tags"
+    },
+    {
+      "p": "content/tags, one Sheet for the whole site, kept by editors. A row per tag: its slug, which pages use and which never changes; its title; and with several languages, a column per language with its title there."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "tag",
+          "title",
+          "pt-br",
+          "es"
+        ],
+        [
+          "seasonal",
+          "Seasonal",
+          "Da estação",
+          "De temporada"
+        ],
+        [
+          "activity/cycling",
+          "Cycling",
+          "Ciclismo",
+          "Ciclismo"
+        ]
+      ],
+      "id": "3b0a23c14339"
+    },
+    {
+      "p": [
+        "A slug with a slash makes a tree: activity/cycling is under activity. The console's ",
+        {
+          "link": "Tags",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftags.json"
+        },
+        " section writes this Sheet."
+      ]
+    },
+    {
+      "h2": "Content types"
+    },
+    {
+      "p": "conf/models holds one Sheet per content type, named after it: event, dish, product. Three tabs:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "key",
+          "value"
+        ],
+        [
+          "label",
+          "Volunteer day"
+        ],
+        [
+          "label:pt-br",
+          "Mutirão"
+        ],
+        [
+          "template",
+          "event"
+        ],
+        [
+          "date_field",
+          "start"
+        ],
+        [
+          "description_field",
+          "summary"
+        ]
+      ],
+      "id": "9c7b0de12c1c"
+    },
+    {
+      "p": "model, key | value: its label, a label:<language> per language, the template its pages are made from, and which field plays each role (title_field, description_field, image_field, date_field, tags_field) when it is not the field of that name."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "name",
+          "type",
+          "label",
+          "label:pt-br",
+          "required",
+          "translated",
+          "options"
+        ],
+        [
+          "title",
+          "text",
+          "Title",
+          "Título",
+          "yes",
+          "",
+          ""
+        ],
+        [
+          "start",
+          "date",
+          "Date",
+          "Data",
+          "yes",
+          "",
+          ""
+        ],
+        [
+          "activity",
+          "option",
+          "Activity",
+          "Atividade",
+          "",
+          "",
+          "clean-up, planting, class"
+        ]
+      ],
+      "id": "cdd8334b36e6"
+    },
+    {
+      "p": "fields, a row per field: its name (lower case), its type (text, richtext, image, link, date, datetime, number, boolean, option, tags, item), its labels, whether it is required, whether it is translated (text, rich text, images and links are, unless it says no), and the options of an option field, or the content type an item field points to."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "site",
+          "parent",
+          "canonical"
+        ],
+        [
+          "",
+          "volunteer",
+          "yes"
+        ]
+      ],
+      "id": "52f7958b744d"
+    },
+    {
+      "p": [
+        "channels, a row per place its entries become pages: the site (empty for this one), the page they go under, and whether that place is the canonical one. The entries themselves are Docs in content/items. The console's ",
+        {
+          "link": "Content types",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+        },
+        " section writes all of this."
+      ]
+    },
+    {
+      "h2": "Data collections"
+    },
+    {
+      "p": "content/data holds the collections, one per file, in a folder per language on a site with several. A collection is a Google Sheet whose first tab has a row of column names and a row per entry, or a JSON file holding a list of entries."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Name",
+          "Description",
+          "Price",
+          "Category",
+          "Image"
+        ],
+        [
+          "Pumpkin soup",
+          "Roasted pumpkin, ginger, feta.",
+          "7.50",
+          "Starters",
+          "soup.jpg"
+        ],
+        [
+          "Burrata",
+          "Tomatoes from the market, basil oil.",
+          "11.00",
+          "Starters",
+          "burrata.jpg"
+        ]
+      ],
+      "id": "234aebadc83c"
+    },
+    {
+      "p": [
+        "Components such as Dishes and Products name a collection by its file name. The console's ",
+        {
+          "link": "Data",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fdata.json"
+        },
+        " section writes it."
+      ]
+    },
+    {
+      "h2": "When something goes wrong"
+    },
+    {
+      "ul": [
+        [
+          "\"The page settings have a property SeedPage does not know\": a misspelled key in properties. It is ignored."
+        ],
+        [
+          "\"The layout has a column which is not a breakpoint of the theme's grid\": a size the theme does not have, such as 2xl on a Bootstrap theme."
+        ],
+        [
+          "\"Tag is in the tags Sheet twice\": two rows with the same slug; the first counts."
+        ],
+        [
+          "\"The field has an unknown type\": it is read as text."
+        ],
+        [
+          "\"No collection named … in the data folder\": a component names a collection that is not there, or is in another language's folder only."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The Sheets of a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsheets.json"
+          }
+        ],
+        [
+          {
+            "link": "Page properties",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+          }
+        ],
+        [
+          {
+            "link": "Layout",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flayout.json"
+          }
+        ],
+        [
+          {
+            "link": "Content types",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+          }
+        ],
+        [
+          {
+            "link": "Data",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fdata.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "2f8f099c6890"
+    }
+  ]
+}

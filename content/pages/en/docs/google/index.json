@@ -68,6 +68,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsheets.json"
           },
           ": every Sheet and tab, the header row rule, site, theme, policies and resources."
+        ],
+        [
+          {
+            "link": "Settings, tags, types and data Sheets",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsheets-content.json"
+          },
+          ": page and fragment settings, tags, content types and collections."
         ]
       ]
     },

@@ -332,6 +332,12 @@
             "link": "Templates",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ftemplates.json"
           }
+        ],
+        [
+          {
+            "link": "Settings, tags, types and data Sheets",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsheets-content.json"
+          }
         ]
       ]
     },

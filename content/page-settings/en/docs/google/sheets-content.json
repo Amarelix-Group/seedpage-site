@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The Sheets of page and fragment settings, tags, content types and data collections in a Drive site: each tab and column, with examples."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/google/sheets-content.json"
+    ]
+  ]
+}
