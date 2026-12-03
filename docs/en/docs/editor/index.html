@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The page editor · SeedPage</title>
+  <meta name="description" content="A tour of the page editor: the top bar, the panel of components, content tree and assets, the canvas, and the Edit, Layout and Preview modes.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/editor/">
+  <meta property="og:title" content="The page editor">
+  <meta property="og:description" content="A tour of the page editor: the top bar, the panel of components, content tree and assets, the canvas, and the Edit, Layout and Preview modes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/editor/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/95dc48034376-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"The page editor","item":"https://seedpage.uk/en/docs/editor/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item" aria-current="page">The page editor</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>The page editor</h1><p>The page editor is where a page is written. It opens from the Pages section of the console, in the same tab, and shows the page as it will look, with its theme, in the middle. You add components from the panel on the left and change them right on the page.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/95dc48034376-1600.webp" srcset="/assets/img/95dc48034376-400.webp 400w, /assets/img/95dc48034376-800.webp 800w, /assets/img/95dc48034376-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The page editor on the home page of Clear Accounts: the top bar with the site name, the panel and page buttons, the page title and address, the Edit mode button and your menu; the components panel on the left; the page on the right" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Back to the console</p></td><td><p>The logo and the site name go back to the site’s console.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Panel</p></td><td><p>Shows or hides the panel on the left, for more room on the page.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Page</p></td><td><p>Opens the page menu: its properties, its template, the console.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Title and address</p></td><td><p>The page you are editing and where it is published.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Mode</p></td><td><p>Edit, Layout or Preview. The button names the mode you are in.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Your menu</p></td><td><p>Preferences, and Show advanced options.</p></td></tr>
+                            <tr><td><p>7</p></td><td><p>Panel tabs</p></td><td><p>Components, the content tree, and the site’s assets.</p></td></tr>
+                            <tr><td><p>8</p></td><td><p>Components</p></td><td><p>Every component this site has, by group, with a filter. Drag one into a container of the page.</p></td></tr>
+                            <tr><td><p>9</p></td><td><p>The page</p></td><td><p>The canvas: the page as it will be published. Click a component to change it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-panel">The panel</h2><p>The panel has three tabs. Components lists what can be added, grouped (Text, Media, Lists and the others) and filtered as you type. The content tree shows the page’s containers and the components in each, in order: click one to select it on the page. Assets shows the site’s images and files, to drag onto an image component.</p><h2 id="the-page-menu">The page menu</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/fc38733c2cc2-1600.webp" srcset="/assets/img/fc38733c2cc2-400.webp 400w, /assets/img/fc38733c2cc2-800.webp 800w, /assets/img/fc38733c2cc2-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The page menu open under the page button, with Page properties, Edit template and Open in the console" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Page properties</p></td><td><p>Title, description, image, address and the other settings of the page, without leaving the editor.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Edit template</p></td><td><p>Opens the template this page uses, in the same editor. A template change reaches every page made from it.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Open in the console</p></td><td><p>The page’s place in the console’s Pages section.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>On a site kept in Google Drive, with advanced options on, the menu also has Open in Google Docs: the page’s Doc, where its components are tables.</p><h2 id="modes">Modes</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/ba610b071614-1600.webp" srcset="/assets/img/ba610b071614-400.webp 400w, /assets/img/ba610b071614-800.webp 800w, /assets/img/ba610b071614-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The mode menu open under the Edit button, with Edit, Layout and Preview" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Edit</p></td><td><p>Add, change, move and remove components. The mode the editor opens in.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Layout</p></td><td><p>Widths of components and columns per device (phone, tablet, desktop), with a device switcher above the page. An advanced option.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Preview</p></td><td><p>The page without the editor’s outlines and toolbars, links working, as a visitor sees it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Layout appears only with Show advanced options on, in your menu. A style chosen in Edit arranges what is inside a component; its width on each device is set only in Layout.</p><h2 id="saving">Saving</h2><p>There is no Save button. Each change is saved as soon as it is made, and the site’s preview follows it. Publishing puts the saved pages online; until then, visitors see the last published version.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/">The console</a></li><li><a href="/en/docs/console/pages/">Pages in the console</a></li><li><a href="/en/docs/console/templates/">Templates</a></li><li><a href="/en/docs/authors/">For authors</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-panel">The panel</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-page-menu">The page menu</a></li>
+            <li class="toc__item"><a class="toc__link" href="#modes">Modes</a></li>
+            <li class="toc__item"><a class="toc__link" href="#saving">Saving</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

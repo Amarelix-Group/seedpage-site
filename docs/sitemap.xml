@@ -240,6 +240,10 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/"/>
   </url>
   <url>
+    <loc>https://seedpage.uk/en/docs/editor/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://seedpage.uk/en/docs/getting-started/how-it-works/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
