@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Adding components to a page: the groups of the components panel, the filter, which containers take which components, and dragging one into place."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/components-panel.json"
+    ]
+  ]
+}

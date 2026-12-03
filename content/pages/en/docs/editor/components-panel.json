@@ -1,0 +1,138 @@
+{
+  "title": "The components panel",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c62c24646b35"
+    },
+    {
+      "h1": "The components panel"
+    },
+    {
+      "p": "The Components tab of the editor’s panel lists every component the site has: those SeedPage brings and those made for this site. Each shows its name and what it is for. A component goes onto the page by dragging it into a container."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-components.png",
+            "alt": "The components panel filtered by the word list: the filter box, the hint Drag a component into a container of the page, the group Lists and the component List of pages"
+          }
+        ]
+      ],
+      "id": "ac1571421a83"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Filter",
+          "Narrows the list as you type, by name. The cross clears it."
+        ],
+        [
+          "2",
+          "Hint",
+          "What to do with a component. In Layout and Preview it says components are added in Edit mode."
+        ],
+        [
+          "3",
+          "Group",
+          "Text, Media, Navigation, Lists, Layout, and This site for the site’s own components."
+        ],
+        [
+          "4",
+          "Component",
+          "Its name and its purpose. Drag it onto the page, or press Enter to add it at the end of the page’s first container."
+        ]
+      ],
+      "id": "ea69cd7bb542"
+    },
+    {
+      "h2": "Containers"
+    },
+    {
+      "p": "A page is made of containers, which its template places: a band across the top, a main column, a side column. Components go inside them. While editing, each container the page can change ends with a dashed zone, Drag components here."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-drop.png",
+            "alt": "The canvas with a dashed zone reading Drag components here at the end of a container, above the page’s figures and services"
+          }
+        ]
+      ],
+      "id": "aec83e19f098"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Drop zone",
+          "The end of a container. Drop a component here to add it after the others."
+        ]
+      ],
+      "id": "fc87cd2addf0"
+    },
+    {
+      "p": "To place a component between two others, drag it over the container: a blue line shows where it will go, before or after the component under the pointer. Let go, and the component is added there with its example content, ready to change."
+    },
+    {
+      "p": "Parts of the page the template locks, such as the header and footer, take nothing: the line does not show over them. They are changed in the template or in their fragment."
+    },
+    {
+      "h2": "Which components a container takes"
+    },
+    {
+      "p": "A template can limit a container to some components, with a policy: a side column that takes only text and images, say. A component no container of the page takes is greyed out in the panel and cannot be dragged. Dropped on a container that does not take it, it is refused with This container does not take that component."
+    },
+    {
+      "p": "Policies are set by whoever looks after the templates, in the template editor."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "Component catalog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8dd208e3227b"
+    }
+  ]
+}
