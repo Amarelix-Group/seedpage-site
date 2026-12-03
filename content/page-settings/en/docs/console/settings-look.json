@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The Look and Advanced groups of the settings: the theme, the logo, the image for link previews, and how page Docs mark their containers."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/settings-look.json"
+    ]
+  ]
+}

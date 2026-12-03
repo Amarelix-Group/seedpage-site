@@ -91,15 +91,15 @@
         ],
         [
           {
-            "text": "Look",
-            "bold": true
+            "link": "Look",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings-look.json"
           },
           ": the theme, the logo and the image for link previews."
         ],
         [
           {
-            "text": "Advanced",
-            "bold": true
+            "link": "Advanced",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings-look.json"
           },
           ": how pages mark their containers."
         ]

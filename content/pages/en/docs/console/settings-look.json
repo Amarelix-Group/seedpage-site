@@ -1,0 +1,117 @@
+{
+  "title": "Look and advanced settings",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "24916950e7d6"
+    },
+    {
+      "h1": "Look and advanced settings"
+    },
+    {
+      "p": [
+        "The Look group of ",
+        {
+          "link": "Settings",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
+        },
+        " chooses how the whole site looks; the Advanced group, shown only with the advanced options on in the user menu, holds a choice for sites written in Google Docs."
+      ]
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-settings-look.png",
+            "alt": "The Look group of the Clear Accounts starter, with Theme ledger, an empty Logo and Image for link previews hero.jpg, and the Advanced group with Container markers set to Nested"
+          }
+        ]
+      ],
+      "id": "89c8a59094cd"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Theme",
+          "The name of an installed theme: its fonts, colors and spacing for every page. Empty, it is base. A name SeedPage does not have stops the build with an error that lists the themes it has."
+        ],
+        [
+          "2",
+          "Logo",
+          "An image of the site’s assets by its name, or an address. The site logo component shows it, and also the site name with its with-name style; empty, the site name is shown as text."
+        ],
+        [
+          "3",
+          "Image for link previews",
+          "The picture a link to the site shows on social networks and in chats, for pages that have none: a page’s own share image comes first, then the first image on the page, then this one."
+        ],
+        [
+          "4",
+          "Container markers",
+          "How page Docs mark their containers on a Google Drive site: Simple, one marker where each container starts; Nested, each one also closed by a marker, so containers can sit inside others. Change it only before writing pages."
+        ]
+      ],
+      "id": "75462fc33698"
+    },
+    {
+      "h2": "The themes"
+    },
+    {
+      "p": "Each starter site comes with its own theme, chosen with its colors in the setup wizard. Any installed theme can be named here: atelier, base, bistro, brass, canteen, clay, clean, current, journal, launch, ledger, seedpage, senda and serene. A theme can also offer variants of a component, which the editor lists in its style menu."
+    },
+    {
+      "h2": "The logo and the share image"
+    },
+    {
+      "ul": [
+        "A name such as logo.svg is looked up in Assets; an address such as https://example.com/logo.png is used as it is. A logo that is neither raises a warning.",
+        "The share image is cut to 1200 by 630 pixels from the image named, so the middle of it should hold what matters."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
+          }
+        ],
+        [
+          {
+            "link": "Assets",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fassets.json"
+          }
+        ],
+        [
+          {
+            "link": "Site settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+          }
+        ],
+        [
+          {
+            "link": "Errors",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "5eed4f2ff559"
+    }
+  ]
+}
