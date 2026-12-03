@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Edit a header, a footer or any other fragment once, in the same editor as pages, and every page that shows it changes."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/fragment.json"
+    ]
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "title": "The fragment editor",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "4b327a3aa644"
+    },
+    {
+      "h1": "The fragment editor"
+    },
+    {
+      "p": "A fragment is a part shared by many pages: the header, the footer, a promotion. It opens in the same editor as a page, as a page with one container, which is the whole fragment."
+    },
+    {
+      "p": "Open it from a page: select the header or the footer, which are locked there, and choose Edit fragment in its toolbar. Or open it from Fragments in the console."
+    },
+    {
+      "h2": "Editing it"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-fragment.png",
+            "alt": "The header fragment in the editor: its name and en/header at the top, the Content tree with Fragment content holding Logo, Navigation and Language switcher, and the header drawn as on the site"
+          }
+        ]
+      ],
+      "id": "926e736356a5"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Name",
+          "The fragment's name, and its key: the language folder and the name."
+        ],
+        [
+          "2",
+          "Fragment content",
+          "Its one container, with the components it holds."
+        ],
+        [
+          "3",
+          "The fragment",
+          "Drawn as the pages show it. Components are added, changed, moved and resized as on a page."
+        ]
+      ],
+      "id": "5de3b1e04a5d"
+    },
+    {
+      "p": "Everything works as in the page editor: the components panel, the toolbar, the dialogs, Layout mode and Preview. A change is saved at once, and every page that shows the fragment shows it too once the site is built again."
+    },
+    {
+      "h2": "What a fragment has not"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-fragment-menu.png",
+            "alt": "The page menu of a fragment, with only Open in the console"
+          }
+        ]
+      ],
+      "id": "7b5054634a89"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Open in the console",
+          "Goes to Fragments in the console, where a fragment is renamed, moved, copied or deleted."
+        ]
+      ],
+      "id": "cce4696a6796"
+    },
+    {
+      "p": "A fragment has no properties, no template and no title of its own: it is a part of pages, not a page."
+    },
+    {
+      "h2": "Header and footer"
+    },
+    {
+      "p": "Templates place fragments by name: a template with a header shows the fragment called header on every page made from it. To change the header everywhere, edit that one fragment. To show another fragment on one page only, add a Fragment component to that page."
+    },
+    {
+      "h2": "Languages"
+    },
+    {
+      "p": "On a site with languages, each language has its own copy of a fragment, in its folder: en/header and pt-br/header. A page shows the fragment of its own language. Each copy is edited apart, so translate the header and the footer as you translate pages. In the console, a fragment's details have Languages: Show opens its copy in another language, Create makes one to translate."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Fragments in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ffragments.json"
+          }
+        ],
+        [
+          {
+            "link": "The component toolbar",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftoolbar.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "a8de6f56966e"
+    }
+  ]
+}
