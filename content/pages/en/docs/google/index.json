@@ -75,6 +75,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsheets-content.json"
           },
           ": page and fragment settings, tags, content types and collections."
+        ],
+        [
+          {
+            "link": "Fragments and files in Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Ffragments-and-files.json"
+          },
+          ": shared parts as Docs, and images and files in content/assets."
         ]
       ]
     },
