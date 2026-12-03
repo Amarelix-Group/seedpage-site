@@ -54,6 +54,13 @@
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fidentity.json"
           },
           ": the hidden name of each table, and what copying a table does."
+        ],
+        [
+          {
+            "link": "Editing in Docs and in SeedPage",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fdocs-and-seedpage.json"
+          },
+          ": what each one writes, refreshing, history and two people at once."
         ]
       ]
     },

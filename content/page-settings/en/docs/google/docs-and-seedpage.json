@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "One site edited both in Google Docs and in SeedPage's editor: what each one writes, the preview, refreshing, history in Drive and two people at once."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/google/docs-and-seedpage.json"
+    ]
+  ]
+}
