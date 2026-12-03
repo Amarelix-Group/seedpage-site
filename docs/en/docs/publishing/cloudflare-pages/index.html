@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloudflare Pages · SeedPage</title>
+  <meta name="description" content="Publish a site on Cloudflare Pages for free: the token to make once, the project SeedPage creates, the pages.dev address and the free plan&#39;s limits.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/publishing/cloudflare-pages/">
+  <meta property="og:title" content="Cloudflare Pages">
+  <meta property="og:description" content="Publish a site on Cloudflare Pages for free: the token to make once, the project SeedPage creates, the pages.dev address and the free plan&#39;s limits.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/publishing/cloudflare-pages/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/598b131c9ea4-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Publishing","item":"https://seedpage.uk/en/docs/publishing/"},{"@type":"ListItem","position":4,"name":"Cloudflare Pages","item":"https://seedpage.uk/en/docs/publishing/cloudflare-pages/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/cloudflare-pages/">Cloudflare Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/github-pages/">GitHub Pages</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Cloudflare Pages</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Cloudflare Pages</h1><p>Cloudflare Pages serves a site from Cloudflare&#39;s network, for free. Unlike GitHub Pages it needs no repository, and it applies the security headers and cache rules SeedPage writes for the site. It needs a Cloudflare account: make one at cloudflare.com if you have none.</p><p>As with GitHub Pages, the site must be kept on Google Drive or on GitHub, not only on this computer.</p><h2 id="the-first-time-a-token">The first time: a token</h2><p>SeedPage publishes with a token you make in your Cloudflare account, which can only publish sites on Cloudflare Pages. Choose Cloudflare Pages in the Publish panel and Publish now, and the panel guides you:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/598b131c9ea4-1600.webp" srcset="/assets/img/598b131c9ea4-400.webp 400w, /assets/img/598b131c9ea4-800.webp 800w, /assets/img/598b131c9ea4-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="Connect SeedPage to Cloudflare: the steps to make a token, the Cloudflare token field, a choice between two Cloudflare accounts, and Connect" width="2560" height="2200" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Cloudflare&#39;s token page</p></td><td><p>Opens Cloudflare&#39;s list of API tokens. Sign in there, choose Create Token, then Create Custom Token, and name it SeedPage.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>The permission</p></td><td><p>Under Permissions choose Account, Cloudflare Pages, Edit. Leave everything else as it is and create the token.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Cloudflare token</p></td><td><p>Paste the token Cloudflare shows. Cloudflare shows it only once: copy it before leaving the page.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>The account</p></td><td><p>Shown only when the token reaches more than one Cloudflare account: choose the one for your sites.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Connect</p></td><td><p>SeedPage checks the token with Cloudflare, keeps it on this computer, and publishes.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The token is never shown again or sent anywhere but Cloudflare. Forget the Cloudflare token, in the Publish panel and in the Publishing group of Settings, removes it from this computer; delete it on Cloudflare&#39;s token page too if you no longer need it.</p><h2 id="what-it-makes">What it makes</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/f5e45194aa96-1600.webp" srcset="/assets/img/f5e45194aa96-400.webp 400w, /assets/img/f5e45194aa96-800.webp 800w, /assets/img/f5e45194aa96-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The steps of a first publish on Cloudflare Pages: creating the project, writing the pages.dev address, building, checking which files Cloudflare has, sending 12 of 214 files, and Cloudflare publishing" width="2560" height="1720" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>The project</p></td><td><p>A Cloudflare Pages project named after the site: clear-accounts, or clear-accounts-2 when that name is taken. Made once; later publishes use it again.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>The address</p></td><td><p>Written in the site&#39;s settings: clear-accounts.pages.dev.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Checking</p></td><td><p>Cloudflare keeps the files it already has, so SeedPage asks which ones it lacks.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Sending</p></td><td><p>Only the new and changed files are sent, which makes publishing again quick.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>If the project was deleted on Cloudflare, the next publish makes it again under the same name, and says so.</p><h2 id="the-free-plan-s-limits">The free plan&#39;s limits</h2><p>SeedPage checks them before sending anything:</p><ul><li>At most 20,000 files, and no file bigger than 25 MiB. Past either, nothing is sent and the panel says which.</li><li>At most 100 rules of headers, each line at most 2,000 characters. Past them, the site is still published and the panel warns.</li></ul><p>A site made of pages and photos stays far below these.</p><h2 id="a-domain-of-your-own">A domain of your own</h2><p>SeedPage does not yet connect a domain of your own to a Cloudflare Pages project: each publish writes the pages.dev address in the site&#39;s settings. A site that needs its own domain today is published on GitHub Pages.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>&quot;Cloudflare does not recognize this token&quot;: copy it again from Cloudflare and paste it whole.</li><li>&quot;This token cannot publish on Cloudflare Pages&quot;: the token lacks the permission Account, Cloudflare Pages, Edit. Make another with it.</li><li>&quot;Cloudflare no longer accepts the token kept on this computer&quot;: it was deleted or changed on Cloudflare. Paste a new one; the publish then goes on.</li><li>&quot;Cloudflare refused the publish&quot;: often for a moment. Try again in a few minutes.</li></ul><p>Every message is listed in <a href="/en/docs/reference/errors/">Errors</a>.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/publishing/">Publishing</a></li><li><a href="/en/docs/publishing/github-pages/">GitHub Pages</a></li><li><a href="/en/docs/console/settings/">Settings</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-first-time-a-token">The first time: a token</a></li>
+            <li class="toc__item"><a class="toc__link" href="#what-it-makes">What it makes</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-free-plan-s-limits">The free plan&#39;s limits</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-domain-of-your-own">A domain of your own</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-something-goes-wrong">When something goes wrong</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

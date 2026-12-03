@@ -88,6 +88,7 @@
 - [SeedPage home](https://seedpage.uk/en/docs/getting-started/seedpage-home/): The folder where SeedPage keeps your sites, sign-ins and work on this computer, how to move it and what to back up.
 - [Updating and uninstalling](https://seedpage.uk/en/docs/getting-started/updating/): Get a newer SeedPage without losing your sites, or remove it from this computer.
 - [Publishing](https://seedpage.uk/en/docs/publishing/): What Publish does: SeedPage turns the site into plain files and sends them to a free host, GitHub Pages or Cloudflare Pages, where visitors read them.
+- [Cloudflare Pages](https://seedpage.uk/en/docs/publishing/cloudflare-pages/): Publish a site on Cloudflare Pages for free: the token to make once, the project SeedPage creates, the pages.dev address and the free plan's limits.
 - [GitHub Pages](https://seedpage.uk/en/docs/publishing/github-pages/): Publish a site on GitHub Pages for free: the code GitHub asks for the first time, the repository SeedPage makes, the github.io address and what can go wrong.
 - [Reference](https://seedpage.uk/en/docs/reference/): Reference lists of SeedPage, made from the product itself: warnings, settings, properties and more.
 - [Commands](https://seedpage.uk/en/docs/reference/commands/): Every command that comes with SeedPage: what it does and its options.
