@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "How wide each component is on a phone, a tablet and a desktop: columns, empty columns before it, hiding it, and container widths."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/layout.json"
+    ]
+  ]
+}

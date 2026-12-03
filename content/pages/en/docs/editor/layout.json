@@ -1,0 +1,185 @@
+{
+  "title": "Layout mode",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "2edf23c3d773"
+    },
+    {
+      "h1": "Layout mode"
+    },
+    {
+      "p": "Layout mode arranges the page without changing its content. Each row of the page has 12 columns, and a component takes some of them: 12 is the whole width, 6 is half. The width can differ on a phone, a tablet and a desktop."
+    },
+    {
+      "p": "Choose Layout in the mode menu at the top right. It is there when Advanced is turned on in the user menu."
+    },
+    {
+      "h2": "Columns, on each device"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-layout.png",
+            "alt": "The About us page in Layout mode on Desktop: the opening text framed, with Hide here, a 12/12 badge and handles on its left and right edges"
+          }
+        ]
+      ],
+      "id": "82c13623ec38"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Device",
+          "The screen being arranged: Phone, Tablet or Desktop, with the width where each one starts. The page is shown at that width."
+        ],
+        [
+          "2",
+          "Columns",
+          "How many of the 12 columns the component takes on this device, and after a plus, how many it leaves empty before it."
+        ],
+        [
+          "3",
+          "Right handle",
+          "Drag it to make the component narrower or wider. A grid of the 12 columns shows while dragging."
+        ],
+        [
+          "4",
+          "Left handle",
+          "Drag it to move the component along the row, leaving empty columns before it."
+        ],
+        [
+          "5",
+          "Hide here",
+          "Hides the component on this device only. A hidden one stays framed, with Show here to bring it back."
+        ]
+      ],
+      "id": "e62692029b6b"
+    },
+    {
+      "p": "Components side by side need room for each other: two of 6 columns sit in one row, a third goes to the next one."
+    },
+    {
+      "h2": "From the phone up"
+    },
+    {
+      "p": "A width set on a device also applies to the larger ones, until one of them sets its own. Set 12 columns on Phone and 6 on Desktop, and the tablet uses 12. With nothing set, a component takes the whole row everywhere."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-layout-phone.png",
+            "alt": "The same page on Phone, 375 pixels wide: the Columns component framed with 12/12"
+          }
+        ]
+      ],
+      "id": "1f63bd0ef7c6"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Phone",
+          "The page at a phone's width."
+        ],
+        [
+          "2",
+          "Columns",
+          "Here the whole row, as on most phones."
+        ]
+      ],
+      "id": "509249078142"
+    },
+    {
+      "p": "To undo a width, drag the handle back: to 12 columns, or to the width of the device below."
+    },
+    {
+      "h2": "Containers and fragments"
+    },
+    {
+      "p": "A container of the page and a fragment have one more choice, their width across the screen."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-layout-width.png",
+            "alt": "The yellow band of the Frequent questions page selected in Layout mode, with a menu set to Width: band, background edge to edge"
+          }
+        ]
+      ],
+      "id": "dc96aec59d04"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Width",
+          "Automatic follows the template. Reading width keeps it to the width of the text. Band takes its background from edge to edge with the content at reading width. Edge to edge takes the content across the whole screen too."
+        ]
+      ],
+      "id": "9a4241a65c90"
+    },
+    {
+      "h2": "What layout does not do"
+    },
+    {
+      "p": "Layout decides the box: how wide it is and where it sits. A component's style, chosen in its dialog, decides how things are arranged inside that box, such as an image left or right of the text, but never its width. So a width is set only here, and a style looks right at any width."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Containers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fcontainers.json"
+          }
+        ],
+        [
+          {
+            "link": "The component dialog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fdialog.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "2e4da5111258"
+    }
+  ]
+}
