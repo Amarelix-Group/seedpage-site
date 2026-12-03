@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troubleshooting Google · SeedPage</title>
+  <meta name="description" content="What to do when SeedPage cannot reach Google Drive: an expired sign-in, Google asking to slow down, a Doc it cannot read, a folder it is not shown.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/google/troubleshooting/">
+  <meta property="og:title" content="Troubleshooting Google">
+  <meta property="og:description" content="What to do when SeedPage cannot reach Google Drive: an expired sign-in, Google asking to slow down, a Doc it cannot read, a folder it is not shown.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/google/troubleshooting/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Google Drive","item":"https://seedpage.uk/en/docs/google/"},{"@type":"ListItem","position":4,"name":"Troubleshooting Google","item":"https://seedpage.uk/en/docs/google/troubleshooting/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/identity/">Component identity in a Doc</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/containers/">Containers in a Doc</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/docs-and-seedpage/">Editing in Docs and in SeedPage</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/fragments-and-files/">Fragments and files in Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/setup/">Set up Google access</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/sheets-content/">Settings, tags, types and data Sheets</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/sheets/">The Sheets of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/site-folder/">The site folder in Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/troubleshooting/">Troubleshooting Google</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/write-page/">Writing a page in Google Docs</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Troubleshooting Google</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Troubleshooting Google</h1><p>Most problems with a site in Google Drive come from one of four things: the sign-in, Google&#39;s limits, a file SeedPage cannot read, or Drive&#39;s sharing. The messages below are SeedPage&#39;s own words.</p><h2 id="signing-in">Signing in</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>What SeedPage says</p></th><th scope="col"><p>Why, and what to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Google no longer accepts your sign-in. Sign in again in the list of sites.</p></td><td><p>The sign-in expired or was removed from the Google account. Choose Sign in with Google in the list of sites. If it happens every week, the Google Cloud project&#39;s consent screen is still in Testing: publish it (see Set up Google access).</p></td></tr>
+                            <tr><td><p>You are not signed in to Google.</p></td><td><p>No sign-in on this computer yet: Sign in with Google, or npm run google -- login.</p></td></tr>
+                            <tr><td><p>The Google client file was not found</p></td><td><p>The client of your Google Cloud project was not given to SeedPage on this computer: npm run google -- client --file with the downloaded file.</p></td></tr>
+                            <tr><td><p>This site is read without permission to write.</p></td><td><p>SeedPage reads this site with an account that may only read, such as a service account for publishing. Sign in with your own Google account to edit.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="google-s-limits">Google&#39;s limits</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>What SeedPage says</p></th><th scope="col"><p>Why, and what to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Google asked SeedPage to slow down</p></td><td><p>Too many reads in a minute, often on the first build of a large site. SeedPage waits and goes on by itself; nothing is missing. Building again a few minutes later avoids the wait.</p></td></tr>
+                            <tr><td><p>Google Drive did not answer. Try again in a moment.</p></td><td><p>Google was unreachable or busy for a moment, or this computer is offline. Try again.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The limits belong to your own Google Cloud project, so other SeedPage installations do not use them up. Large sites build faster after the first time: SeedPage reads again only the files that changed.</p><h2 id="files-seedpage-cannot-read">Files SeedPage cannot read</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>What SeedPage says</p></th><th scope="col"><p>Why, and what to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>The Doc of this page could not be read</p></td><td><p>The page is not a Google Doc (a Word file uploaded as it is), or was moved, or you lost access to it. Open it in Drive; for a Word file, File, Save as Google Docs, and delete the Word file.</p></td></tr>
+                            <tr><td><p>These settings could not be read; the page was built without them.</p></td><td><p>Usually a passing error from Google. Build again in a minute. If it stays, the settings Sheet is not a Google Sheet.</p></td></tr>
+                            <tr><td><p>The site has no conf/site Sheet</p></td><td><p>The settings file is missing or is an Excel file. Save it as a Google Sheet.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="sharing">Sharing</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>What SeedPage says</p></th><th scope="col"><p>Why, and what to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Drive does not show you that folder. Ask its owner to share it with you.</p></td><td><p>Adding an existing site: the folder is not shared with the account you signed in with. Ask for access, or sign in with the account it is shared with.</p></td></tr>
+                            <tr><td><p>That folder is not a site: it needs conf/site and content/pages.</p></td><td><p>The address is of a folder inside the site, or of another folder. Use the address of the site&#39;s own folder, the one holding conf and content.</p></td></tr>
+                            <tr><td><p>The change could not be saved. Try again.</p></td><td><p>If it happens on every change, you may only view the page&#39;s folder: ask for Editor on content.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="still-stuck">Still stuck</h2><ul><li>npm run google -- status says how SeedPage reaches Google on this computer, and who is signed in.</li><li>The window that started SeedPage may show more about an error than the message in the browser.</li><li>Open the same file in Drive with the same account: what Drive refuses there, SeedPage cannot do either.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/google/setup/">Set up Google access</a></li><li><a href="/en/docs/google/site-folder/">The site folder in Drive</a></li><li><a href="/en/docs/reference/errors/">Errors</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#signing-in">Signing in</a></li>
+            <li class="toc__item"><a class="toc__link" href="#google-s-limits">Google&#39;s limits</a></li>
+            <li class="toc__item"><a class="toc__link" href="#files-seedpage-cannot-read">Files SeedPage cannot read</a></li>
+            <li class="toc__item"><a class="toc__link" href="#sharing">Sharing</a></li>
+            <li class="toc__item"><a class="toc__link" href="#still-stuck">Still stuck</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
