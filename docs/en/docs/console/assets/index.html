@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assets · SeedPage</title>
+  <meta name="description" content="The Assets section of the console: images and files in folders, uploading and deleting them, and what SeedPage makes of an image.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/console/assets/">
+  <meta property="og:title" content="Assets">
+  <meta property="og:description" content="The Assets section of the console: images and files in folders, uploading and deleting them, and what SeedPage makes of an image.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/console/assets/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/688c7061f263-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Tour of the console","item":"https://seedpage.uk/en/docs/console/"},{"@type":"ListItem","position":4,"name":"Assets","item":"https://seedpage.uk/en/docs/console/assets/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/assets/">Assets</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content/">Content</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content-types/">Content types</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/data/">Data</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/fragments/">Fragments</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings-languages/">Languages settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/pages/">Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings/">Settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/tags/">Tags</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/templates/">Templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/console/">Tour of the console</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Assets</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Assets</h1><p>Assets holds the site’s images and files, such as photos, a logo or a PDF to download. They are kept in the site’s content/assets folder, in folders of your own. Components show an image from here when you choose it in their dialog.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/688c7061f263-1600.webp" srcset="/assets/img/688c7061f263-400.webp 400w, /assets/img/688c7061f263-800.webp 800w, /assets/img/688c7061f263-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Assets section of a site: its images as tiles, with Filter, the view buttons, Create folder and Upload" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Assets</p></td><td><p>The section.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Filter</p></td><td><p>Shows only the files whose name has what you type.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>View</p></td><td><p>Tiles, each image showing itself, or a list.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Create folder</p></td><td><p>A folder inside the one you are in.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Upload</p></td><td><p>Sends files from your computer into the folder you are in. You can pick several at once.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Path</p></td><td><p>Where you are among the folders; choose one to go back to it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A tile opens its file in a new tab, or in Google Drive for a site on Drive. A folder opens it.</p><h2 id="upload">Upload</h2><ul><li>Images: JPEG, PNG, WebP, GIF and SVG. Other files, such as a PDF, are kept as they are, for links to download them.</li><li>Each file can be up to 10 MB. A larger photo can be saved smaller first; SeedPage makes the sizes visitors need when it publishes.</li><li>A file’s name becomes its name in the site, in lowercase with dashes. Two files of the same name in one folder are refused: rename one first.</li></ul><h2 id="delete-a-file">Delete a file</h2><p>In the list view, the box in front of a file selects it; Delete asks first and sends it to the trash. A page that still shows the file warns when the site is published, so check where it is used before you delete it.</p><h2 id="what-seedpage-makes-of-an-image">What SeedPage makes of an image</h2><p>When it publishes, SeedPage does not send your file as it is. For each image a page shows, it:</p><ul><li>makes copies 400, 800 and 1600 pixels wide, in WebP (never wider than your file), and lets each visitor’s browser pick the one that fits its screen;</li><li>names each copy by its content, so the same image on 40 pages is one file, and browsers keep it as long as it does not change;</li><li>loads images only when the visitor scrolls near them, except the first image of the page, which loads at once because it is usually the largest thing on the first screen;</li><li>makes a 1200 by 630 JPEG for link previews, from the page’s share image or, without one, its first image.</li></ul><p>The description of an image (its alt text) is written where the image is shown, in the component’s dialog, not here: the same photo can say different things on different pages. A missing description is a <a href="/en/docs/reference/warnings/">warning</a>.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/">Tour of the console</a></li><li><a href="/en/docs/reference/warnings/">Warnings</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#upload">Upload</a></li>
+            <li class="toc__item"><a class="toc__link" href="#delete-a-file">Delete a file</a></li>
+            <li class="toc__item"><a class="toc__link" href="#what-seedpage-makes-of-an-image">What SeedPage makes of an image</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

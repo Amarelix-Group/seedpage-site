@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tags · SeedPage</title>
+  <meta name="description" content="The Tags section of the console: the site’s tags, a slug that never changes, a title per language, tags under tags, and how lists use them.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/console/tags/">
+  <meta property="og:title" content="Tags">
+  <meta property="og:description" content="The Tags section of the console: the site’s tags, a slug that never changes, a title per language, tags under tags, and how lists use them.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/console/tags/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/fd953a132fb8-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Tour of the console","item":"https://seedpage.uk/en/docs/console/"},{"@type":"ListItem","position":4,"name":"Tags","item":"https://seedpage.uk/en/docs/console/tags/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/assets/">Assets</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content/">Content</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content-types/">Content types</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/data/">Data</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/fragments/">Fragments</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings-languages/">Languages settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/pages/">Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings/">Settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/tags/">Tags</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/templates/">Templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/console/">Tour of the console</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Tags</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Tags</h1><p>Tags group pages by subject, across the tree: a page about VAT and a page about payroll can both have the tag Taxes. A list of pages can then show only the pages with a tag. The site keeps its tags here; a page ticks its own in its properties, under Tags.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/fd953a132fb8-1600.webp" srcset="/assets/img/fd953a132fb8-400.webp 400w, /assets/img/fd953a132fb8-800.webp 800w, /assets/img/fd953a132fb8-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Tags section of a site with no tags yet, and New tag" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Tags</p></td><td><p>The section.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>New tag</p></td><td><p>Makes a tag (below).</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>The tags</p></td><td><p>The site’s tags, with the tags under each one in the next column.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="new-tag">New tag</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/6d38c000cd8d-1600.webp" srcset="/assets/img/6d38c000cd8d-400.webp 400w, /assets/img/6d38c000cd8d-800.webp 800w, /assets/img/6d38c000cd8d-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The New tag dialog: Title Small business, Slug small-business, the title in each language, and Done" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Title</p></td><td><p>The tag’s name, shown where a language has no title of its own.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Slug</p></td><td><p>Made from the title: lowercase, with dashes. Pages name the tag by its slug, so it cannot change later. A slash puts it under another tag (activity/cycling).</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Title in each language</p></td><td><p>The tag’s name in each of the site’s languages. Empty uses the title.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Done</p></td><td><p>Makes the tag.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="a-tag-selected">A tag selected</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/28b2d8522e4c-1600.webp" srcset="/assets/img/28b2d8522e4c-400.webp 400w, /assets/img/28b2d8522e4c-800.webp 800w, /assets/img/28b2d8522e4c-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The tag Taxes selected: New subtag, Edit and Delete, its title, slug and titles per language, and the pages that use it" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>New subtag</p></td><td><p>A tag under this one: its slug starts with this one’s and a slash.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Edit</p></td><td><p>Change its title and its titles per language. The slug stays.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Delete</p></td><td><p>SeedPage asks first. The tag and the tags under it leave the site. Pages that have them keep the slug, shown as not in the site’s tags.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Details</p></td><td><p>Its title, its slug, and its title in each language (a dash where it has none).</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Pages</p></td><td><p>The pages that have it or a tag under it; choose one to open it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="tags-in-lists">Tags in lists</h2><p>The <a href="/en/docs/components/list-pages/">List of pages</a> component has a Tag option: the list shows only the pages with that tag or a tag under it. Its filter variant lets visitors choose a tag on the page. A list of cards also shows each page’s first tag above its title.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/pages/">Pages</a></li><li><a href="/en/docs/console/">Tour of the console</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#new-tag">New tag</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-tag-selected">A tag selected</a></li>
+            <li class="toc__item"><a class="toc__link" href="#tags-in-lists">Tags in lists</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

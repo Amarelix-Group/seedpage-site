@@ -45,7 +45,7 @@
 
           </div>
           <div class="col-12">
-            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
             <ul class="language-switcher__list">
             <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
             <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
@@ -79,7 +79,10 @@
                   <ul class="nav__list" id="nav-2">
                   <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
                   <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
@@ -88,6 +91,7 @@
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
                   <ul class="nav__sublist">
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/commands/">Commands</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/errors/">Errors</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/keyboard-shortcuts/">Keyboard shortcuts</a></li>
@@ -249,6 +253,9 @@
                             <tr><td><p>author.image.open</p></td><td><p>Open</p></td></tr>
                             <tr><td><p>author.image.remove</p></td><td><p>Remove</p></td></tr>
                             <tr><td><p>author.image.address</p></td><td><p>Image address (https://…)</p></td></tr>
+                            <tr><td><p>author.image.alt</p></td><td><p>Description of the image</p></td></tr>
+                            <tr><td><p>author.image.altHint</p></td><td><p>What the image shows, for people who cannot see it and for search engines.</p></td></tr>
+                            <tr><td><p>author.image.altInDocs</p></td><td><p>This image is in the Google Doc: change its description there (right-click it, Alt text).</p></td></tr>
                             <tr><td><p>author.image.select</p></td><td><p>Select</p></td></tr>
                             <tr><td><p>author.image.chooseTitle</p></td><td><p>Choose an image</p></td></tr>
                             <tr><td><p>author.image.useAddress</p></td><td><p>Use a web address</p></td></tr>
@@ -359,7 +366,8 @@
     </div>
   </div>
 </div>
-<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
 <script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
 </body>
 </html>

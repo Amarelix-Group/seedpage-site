@@ -45,7 +45,7 @@
 
           </div>
           <div class="col-12">
-            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
             <ul class="language-switcher__list">
             <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
             <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
@@ -79,7 +79,10 @@
                   <ul class="nav__list" id="nav-2">
                   <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
                   <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
@@ -87,7 +90,8 @@
                   <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
                   <ul class="nav__sublist">
-                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/commands/" aria-current="page">Commands</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/commands/">Commands</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/errors/">Errors</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/keyboard-shortcuts/">Keyboard shortcuts</a></li>
@@ -291,17 +295,27 @@ Converts a site made before the core model (site.config, template Docs, metadata
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3 id="npm-run-docs">npm run docs</h3><p>Writes the generated pages of this documentation (components and reference) into a folder site.</p></div>
+                        <div class="text"><h3 id="npm-run-docs">npm run docs</h3><p>Writes the generated pages of this documentation (components and reference) into a folder site. With the component library built (npm run library), each component page shows the HTML its example writes.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
                           <figcaption class="code__language">shell</figcaption>
-                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run docs -- <span class="code__keyword">--out</span> &lt;site folder&gt; [--library &lt;address of the component library&gt;]</code></pre>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run docs -- <span class="code__keyword">--out</span> &lt;site folder&gt; [--library &lt;address of the component library&gt;] [--library-dir &lt;the library, built&gt;]</code></pre>
                         </figure>
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><h3 id="npm-run-docs-shots">npm run docs:shots</h3><p>Takes the documentation’s screenshots of the console, with numbered marks. Needs Chrome.</p></div>
+                        <div class="text"><h3 id="npm-run-docs-examples">npm run docs:examples</h3><p>Takes a picture of each component’s example in a built component library, for the component pages of this documentation. Needs Chrome.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run docs:examples -- <span class="code__keyword">--library</span> &lt;built library&gt; <span class="code__keyword">--out</span> &lt;site folder&gt; [--only &lt;name&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="npm-run-docs-shots">npm run docs:shots</h3><p>Takes the documentation’s screenshots of the console and the list of sites, with numbered marks. Needs Chrome.</p></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -382,7 +396,7 @@ Converts a site made before the core model (site.config, template Docs, metadata
                       <div class="col-12">
                         <nav class="pager" aria-label="Pages of this guide">
                           <a class="pager__link pager__link--previous" href="/en/docs/reference/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Reference</span></a>
-                          <a class="pager__link pager__link--next" href="/en/docs/reference/field-kinds/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Field kinds</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/reference/errors/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Errors</span></a>
                         </nav>
 
                       </div>
@@ -424,7 +438,8 @@ Converts a site made before the core model (site.config, template Docs, metadata
     </div>
   </div>
 </div>
-<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
 <script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
 <script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
 </body>

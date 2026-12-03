@@ -45,7 +45,7 @@
 
           </div>
           <div class="col-12">
-            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
             <ul class="language-switcher__list">
             <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
             <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
@@ -79,7 +79,10 @@
                   <ul class="nav__list" id="nav-2">
                   <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
                   <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
@@ -88,6 +91,7 @@
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
                   <ul class="nav__sublist">
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/commands/">Commands</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/errors/">Errors</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/reference/keyboard-shortcuts/">Keyboard shortcuts</a></li>
@@ -148,9 +152,9 @@
                             <tr><td><p>author.hub.signInFailed</p></td><td><p>The sign-in did not finish. Try again.</p></td></tr>
                             <tr><td><p>author.hub.path</p></td><td><p>Where you are</p></td></tr>
                             <tr><td><p>author.hub.add</p></td><td><p>Add existing site</p></td></tr>
-                            <tr><td><p>author.hub.addFolder</p></td><td><p>Link to the site&#39;s folder in Drive, or its full path on this computer</p></td></tr>
-                            <tr><td><p>author.hub.addHint</p></td><td><p>Open the site&#39;s folder in Google Drive and copy the address from the browser, or paste the full path of a site folder on this computer. It must hold conf and content.</p></td></tr>
-                            <tr><td><p>author.hub.adding</p></td><td><p>Checking the folder…</p></td></tr>
+                            <tr><td><p>author.hub.addFolder</p></td><td><p>Link to the site&#39;s folder in Drive, its GitHub address, or its full path on this computer</p></td></tr>
+                            <tr><td><p>author.hub.addHint</p></td><td><p>Paste the address of the site&#39;s folder in Google Drive, of its repository on GitHub (https://github.com/owner/name, a fork of a starter for example), or the full path of a site folder on this computer. It must hold conf and content.</p></td></tr>
+                            <tr><td><p>author.hub.adding</p></td><td><p>Checking the site…</p></td></tr>
                             <tr><td><p>author.hub.added</p></td><td><p>{name} is in the list.</p></td></tr>
                             <tr><td><p>author.hub.remove</p></td><td><p>Remove site</p></td></tr>
                             <tr><td><p>author.hub.removeTitle</p></td><td><p>Remove {name}</p></td></tr>
@@ -261,7 +265,8 @@
     </div>
   </div>
 </div>
-<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
 <script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
 </body>
 </html>

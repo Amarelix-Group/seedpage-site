@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Move or remove a site · SeedPage</title>
+  <meta name="description" content="Move a site kept on this computer to GitHub or Google Drive, take a site out of the list, delete it, and restore it within 30 days.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/sites/move-remove/">
+  <meta property="og:title" content="Move or remove a site">
+  <meta property="og:description" content="Move a site kept on this computer to GitHub or Google Drive, take a site out of the list, delete it, and restore it within 30 days.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/sites/move-remove/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/e0d04890e970-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"The list of sites","item":"https://seedpage.uk/en/docs/sites/"},{"@type":"ListItem","position":4,"name":"Move or remove a site","item":"https://seedpage.uk/en/docs/sites/move-remove/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/customize/">Create a site: make it yours</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/create/">Create a site: pick a starter</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/ready/">Create a site: progress and done</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/move-remove/">Move or remove a site</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Move or remove a site</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Move or remove a site</h1><p>A site kept only on this computer can move to GitHub or Google Drive, to be published. Any site can be taken out of the list or deleted; a deleted site can be restored for 30 days.</p><h2 id="move-a-site">Move a site</h2><p>Sites kept on this computer have Move next to This computer in the list of sites. It opens this dialog:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/e0d04890e970-1600.webp" srcset="/assets/img/e0d04890e970-400.webp 400w, /assets/img/e0d04890e970-800.webp 800w, /assets/img/e0d04890e970-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Move dialog: To GitHub with Private sources or Everything public, the organization and repository names, To Google Drive, and Done" width="2560" height="2000" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>To GitHub</p></td><td><p>The site stays in its folder here, with its whole history, kept in sync with GitHub, where it is published.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Private sources</p></td><td><p>Two repositories: the sources private (pages, settings, drafts, images, history), only the published pages public. GitHub Pages on a free plan publishes only from public repositories, so the pages need one of their own.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Everything public</p></td><td><p>One public repository with the sources and the published pages together. Anyone can see drafts and settings.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>GitHub organization</p></td><td><p>Optional. Leave it empty to make the repositories in your own account.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Sources repository</p></td><td><p>Leave it empty and SeedPage picks a free name from the site’s name.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Public repository</p></td><td><p>Only with private sources. Its name is in the site’s address: owner.github.io/name.</p></td></tr>
+                            <tr><td><p>7</p></td><td><p>To Google Drive</p></td><td><p>Its pages become Google Docs and its settings Google Sheets in your Drive. The folder here goes to the trash, where you can restore it for 30 days.</p></td></tr>
+                            <tr><td><p>8</p></td><td><p>Done</p></td><td><p>Starts the move. The steps show in the status line.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>To GitHub, GitHub shows a code to type on the page that opens, so you allow SeedPage; with private sources it asks a second time. Then SeedPage makes the repositories and sends the site with its history. To Google Drive, Google asks you to sign in first. When the move ends, the list shows where the site is now.</p><h2 id="remove-a-site">Remove a site</h2><p>Remove site, on each row of the list, opens this dialog:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/5ca647a3e4f3-1600.webp" srcset="/assets/img/5ca647a3e4f3-400.webp 400w, /assets/img/5ca647a3e4f3-800.webp 800w, /assets/img/5ca647a3e4f3-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Remove dialog: Only take it out of the list, Delete the site, and Done" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Only take it out of the list</p></td><td><p>Its files stay where they are; add it again with Add existing site.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Delete the site</p></td><td><p>The site goes to a trash, where it is kept for 30 days. Which trash depends on where it is kept (below).</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Done</p></td><td><p>Removes or deletes the site.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Where a deleted site goes:</p><ul><li><strong>This computer</strong>: its folder goes to SeedPage’s trash.</li><li><strong>GitHub</strong>: its folder on this computer goes to SeedPage’s trash and its GitHub repository stays as it is.</li><li><strong>Google Drive</strong>: its folder goes to Google Drive’s trash.</li></ul><h2 id="deleted-sites">Deleted sites</h2><p>Deleted sites are listed under the list of sites while they can still be restored:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/5b259ee9b0a5-1600.webp" srcset="/assets/img/5b259ee9b0a5-400.webp 400w, /assets/img/5b259ee9b0a5-800.webp 800w, /assets/img/5b259ee9b0a5-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="Deleted sites under the list: a deleted site with Restore and Delete now" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Deleted sites</p></td><td><p>Kept for 30 days after they are deleted, then gone.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Restore</p></td><td><p>Puts the site back in the list, as it was.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Delete now</p></td><td><p>Deletes the site for good, before the 30 days end. SeedPage asks first.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Delete now cannot be undone. On this computer the site’s folder is deleted. On Google Drive the site’s folder is deleted, with every page, image and setting in it. On GitHub the repository is deleted too (GitHub asks for a code), and the copy on this computer.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/sites/">The list of sites</a></li><li><a href="/en/docs/sites/create/">Create a site: pick a starter</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#move-a-site">Move a site</a></li>
+            <li class="toc__item"><a class="toc__link" href="#remove-a-site">Remove a site</a></li>
+            <li class="toc__item"><a class="toc__link" href="#deleted-sites">Deleted sites</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

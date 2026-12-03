@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content types · SeedPage</title>
+  <meta name="description" content="Defining a content type in the console: its labels, the template of its pages, its fields, what each field is for, and where its pages go.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/console/content-types/">
+  <meta property="og:title" content="Content types">
+  <meta property="og:description" content="Defining a content type in the console: its labels, the template of its pages, its fields, what each field is for, and where its pages go.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/console/content-types/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/61d64d14edeb-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Tour of the console","item":"https://seedpage.uk/en/docs/console/"},{"@type":"ListItem","position":4,"name":"Content types","item":"https://seedpage.uk/en/docs/console/content-types/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/assets/">Assets</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content/">Content</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content-types/">Content types</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/data/">Data</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/fragments/">Fragments</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings-languages/">Languages settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/pages/">Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings/">Settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/tags/">Tags</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/templates/">Templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/console/">Tour of the console</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Content types</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Content types</h1><p>A content type says what an item has: its fields, how its page is laid out and where its page goes. Whoever builds the site defines the types; authors then write items of them in <a href="/en/docs/console/content/">Content</a>.</p><p>Content types are an advanced option: with Show advanced options on in the user menu, Content shows Edit type under each type and New type to make one. The type opens in the place of an item’s form.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/61d64d14edeb-1600.webp" srcset="/assets/img/61d64d14edeb-400.webp 400w, /assets/img/61d64d14edeb-800.webp 800w, /assets/img/61d64d14edeb-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The content type Volunteer day open: its labels per language, the template of its pages, and its fields, each with label, name, type, Required, Translated and the buttons to move or remove it" width="2560" height="3200" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Edit type and New type</p></td><td><p>Open the chosen type, or a new one, in the form beside.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>The type</p></td><td><p>Its name (on a new type: lowercase letters, digits and hyphens, the folder of its items; it cannot change later) and its label in each language, as authors see it.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Template of its pages</p></td><td><p>Every item page is laid out by this template; in it, each locked component says which fields it shows. A new type can have its own template, made from the site’s page template with its fields already placed.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Fields</p></td><td><p>One block per field: its label in each language and its name, which the template and lists use.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Type</p></td><td><p>What the field holds (below).</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Required and Translated</p></td><td><p>A required field must be filled before the item gets a page. A translated field has a value per language; one that is not, such as a date, is the same in every language.</p></td></tr>
+                            <tr><td><p>7</p></td><td><p>Move and Remove</p></td><td><p>The order of the fields in the form. Add a field, under the last one, adds another.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="field-types">Field types</h2><ul><li><strong>Text</strong>: a line of text.</li><li><strong>Formatted text</strong>: paragraphs with headings, lists, links and bold.</li><li><strong>Image</strong>: an image of the site’s assets.</li><li><strong>Link</strong>: a text and an address.</li><li><strong>Date</strong> and <strong>Date and time</strong>: for events, deadlines and sorting.</li><li><strong>Number</strong>: a price, a length, a count.</li><li><strong>Yes or no</strong>: such as “sold out”.</li><li><strong>Choice</strong>: one of the choices written in the field, separated by commas (jazz, blues, rock).</li><li><strong>Tags</strong>: tags of the site.</li><li><strong>Another item</strong>: an item of the type chosen in the field, such as the speaker of a talk.</li></ul><h2 id="what-each-field-is-for-and-where-the-pages-go">What each field is for, and where the pages go</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/a3eeb257c823-1600.webp" srcset="/assets/img/a3eeb257c823-400.webp 400w, /assets/img/a3eeb257c823-800.webp 800w, /assets/img/a3eeb257c823-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The end of the type form: What each field is for (Page title, Description, Image, Date, Tags), Where the item pages go (site, page they go under, main address), and Save type, Cancel, Delete type" width="2560" height="2400" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>What each field is for</p></td><td><p>Which field gives the item’s page its title, its description (for search engines and lists), its image (for lists and link previews), its date (for lists and sorting) and its tags.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Where the item pages go</p></td><td><p>Each item becomes a page under the page chosen here: under Volunteer, the item city-park-lake is at /en/volunteer/city-park-lake/.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>A place</p></td><td><p>The site and the page the items go under. When the type is shared by several sites, each has its place, and the one marked Main address is the address search engines take.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Save type</p></td><td><p>Saves the type. Cancel leaves it as it was; Delete type sends it to the trash, only once it has no items left.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>When a change touches items already written, SeedPage says how many before saving: items that lose a removed field’s value, items whose value no longer fits a field’s new type (left out until corrected), and items without a field that became required (no page until it is filled).</p><h2 id="a-collection-made-into-a-type">A collection made into a type</h2><p>A collection of <a href="/en/docs/console/data/">Data</a> can become a content type with Make it a content type: each column becomes a field, its type read from its values, and each row an item. The collection stays as it is until the pages that show it change.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/content/">Content</a></li><li><a href="/en/docs/console/templates/">Templates</a></li><li><a href="/en/docs/reference/field-kinds/">Field kinds</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#field-types">Field types</a></li>
+            <li class="toc__item"><a class="toc__link" href="#what-each-field-is-for-and-where-the-pages-go">What each field is for, and where the pages go</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-collection-made-into-a-type">A collection made into a type</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

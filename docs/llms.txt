@@ -1,0 +1,132 @@
+# SeedPage
+
+> SeedPage makes websites that are only files: nothing to hack, nothing to patch, no hosting bill. Edit in your browser, publish to GitHub or Cloudflare.
+
+## English
+
+- [Another week, another hacked website. Not yours.](https://seedpage.uk/en/): SeedPage makes websites that are only files: nothing to hack, nothing to patch, no hosting bill. Edit in your browser, publish to GitHub or Cloudflare.
+- [Documentation](https://seedpage.uk/en/docs/): How SeedPage works and how to use it: for authors, developers and administrators, with AI and the component catalog.
+- [For administrators](https://seedpage.uk/en/docs/admins/): Installing SeedPage, where sites are kept, Google and GitHub access, publishing, your own domain and security.
+- [AI](https://seedpage.uk/en/docs/ai/): The AI chat in the SeedPage console, and connecting your own AI agent (Claude, Codex, Gemini and others) through MCP.
+- [For authors](https://seedpage.uk/en/docs/authors/): Writing pages in SeedPage: the page tree, components, images, languages, properties and publishing.
+- [Component catalog](https://seedpage.uk/en/docs/components/): Every component that comes with SeedPage: what it is for, its fields, its variants and how to write it.
+- [Accordion](https://seedpage.uk/en/docs/components/accordion/): Questions and answers that open on click.
+- [Breadcrumb](https://seedpage.uk/en/docs/components/breadcrumb/): The path from the section down to this page.
+- [Button](https://seedpage.uk/en/docs/components/button/): One link shown as a button.
+- [Buttons](https://seedpage.uk/en/docs/components/buttons/): Several links shown as buttons in a row.
+- [Cards](https://seedpage.uk/en/docs/components/cards/): A grid of cards, one per row, or one per item of a collection: image, text and link.
+- [Carousel](https://seedpage.uk/en/docs/components/carousel/): Slides that rotate, one per row.
+- [Code](https://seedpage.uk/en/docs/components/code/): A command or a piece of code, shown as written, with a button to copy it.
+- [Columns](https://seedpage.uk/en/docs/components/columns/): Content side by side, one column per cell.
+- [Call to action](https://seedpage.uk/en/docs/components/cta/): A highlighted call to action: a sentence and a button.
+- [Dishes](https://seedpage.uk/en/docs/components/dishes/): A menu or a price list: items by section with description and price, badges such as new, diet marks with a legend and a link to order or book.
+- [Embed](https://seedpage.uk/en/docs/components/embed/): Content from an allowed service, such as a Google map.
+- [Facts](https://seedpage.uk/en/docs/components/facts/): Key facts as label and value pairs.
+- [Gallery](https://seedpage.uk/en/docs/components/gallery/): A set of images shown as a grid.
+- [Hero](https://seedpage.uk/en/docs/components/hero/): A large opening banner: image, short text and a call to action.
+- [Image](https://seedpage.uk/en/docs/components/image/): One image with an optional caption.
+- [Language switcher](https://seedpage.uk/en/docs/components/language-switcher/): Links to this page in the site's other languages; put it in the header.
+- [Lead](https://seedpage.uk/en/docs/components/lead/): A sentence or two that opens the page or a part of it, larger than the text: what the place is, what it promises.
+- [List of pages](https://seedpage.uk/en/docs/components/list-pages/): A list of pages from a folder, as links, cards or teasers.
+- [Navigation](https://seedpage.uk/en/docs/components/nav/): A menu of links; indented items become a submenu.
+- [Note](https://seedpage.uk/en/docs/components/note/): A short aside the reader should not miss: a note, a tip or a warning.
+- [Previous and next](https://seedpage.uk/en/docs/components/pager/): Links to the previous and next page of a guide, in the order of its menu.
+- [Products](https://seedpage.uk/en/docs/components/products/): A shop window: products with photo, name, price, a button to buy on a payment page and one to order on WhatsApp.
+- [Profile](https://seedpage.uk/en/docs/components/profile/): A person: photo, name, roles and links.
+- [Profiles](https://seedpage.uk/en/docs/components/profiles/): A group of people, each linked to their profile fragment.
+- [Quote](https://seedpage.uk/en/docs/components/quote/): What someone said, with their name, what they do and their photo: a client, a review, the press.
+- [Timetable](https://seedpage.uk/en/docs/components/schedule/): A weekly timetable: classes by day, with time, who teaches, a tag such as the level and a link to book.
+- [Search](https://seedpage.uk/en/docs/components/search/): A search box for the whole site.
+- [Separator](https://seedpage.uk/en/docs/components/separator/): A visible divider between parts of a page.
+- [Share](https://seedpage.uk/en/docs/components/share/): Links to share the page by e-mail or on social networks.
+- [Logo](https://seedpage.uk/en/docs/components/site-logo/): The site's logo, leading to the home page; it shows the logo of the site settings
+- [Steps](https://seedpage.uk/en/docs/components/steps/): Numbered steps of a procedure, each with what to do and an optional screenshot.
+- [Table](https://seedpage.uk/en/docs/components/table/): A data table; the first row is the header. It can also show a collection.
+- [Tabs](https://seedpage.uk/en/docs/components/tabs/): Content in tabs: a label and its content per row.
+- [Teaser](https://seedpage.uk/en/docs/components/teaser/): An image and text leading to another page; a link alone is filled from that page.
+- [Title](https://seedpage.uk/en/docs/components/title/): A heading; the variant sets its level.
+- [Table of contents](https://seedpage.uk/en/docs/components/toc/): A table of contents built from the page's headings.
+- [Video](https://seedpage.uk/en/docs/components/video/): A YouTube or Vimeo video.
+- [Tour of the console](https://seedpage.uk/en/docs/console/): The console is where a site is run: its pages, fragments, tags, images, content, data and settings, one section each.
+- [Assets](https://seedpage.uk/en/docs/console/assets/): The Assets section of the console: images and files in folders, uploading and deleting them, and what SeedPage makes of an image.
+- [Content types](https://seedpage.uk/en/docs/console/content-types/): Defining a content type in the console: its labels, the template of its pages, its fields, what each field is for, and where its pages go.
+- [Content](https://seedpage.uk/en/docs/console/content/): The Content section of the console: items with fixed fields, like events, news or jobs, written in a form, each with a page of its own.
+- [Data](https://seedpage.uk/en/docs/console/data/): Collections in the console: tables of rows such as a menu, products or classes, edited row by row and shown by components on any page.
+- [Fragments](https://seedpage.uk/en/docs/console/fragments/): The Fragments section of the console: parts shared by many pages, such as the header and the footer, in folders by language.
+- [Pages](https://seedpage.uk/en/docs/console/pages/): The Pages section of the console: the site’s pages as a tree, creating, editing, moving, copying and deleting pages, their properties and their translations.
+- [Languages settings](https://seedpage.uk/en/docs/console/settings-languages/): The Languages group of the settings: the main language, the other languages of a site, and the page the site address opens.
+- [Settings](https://seedpage.uk/en/docs/console/settings/): The site’s settings in the console: its name, the address it is published at, the title in the browser tab, and where it is published.
+- [Tags](https://seedpage.uk/en/docs/console/tags/): The Tags section of the console: the site’s tags, a slug that never changes, a title per language, tags under tags, and how lists use them.
+- [Templates](https://seedpage.uk/en/docs/console/templates/): The Templates section of the console: what a template is, making one blank or as a copy, what uses it, and deleting it.
+- [For developers](https://seedpage.uk/en/docs/developers/): How a SeedPage site is made: storage, templates, containers, layout and breakpoints, components, themes and the build.
+- [What SeedPage is](https://seedpage.uk/en/docs/getting-started/): SeedPage makes websites of plain files: what that means, where the content lives and who it is for.
+- [How it works](https://seedpage.uk/en/docs/getting-started/how-it-works/): One change followed from the editor to a visitor: where it is kept, how it is built and where it is served from.
+- [Install on Linux](https://seedpage.uk/en/docs/getting-started/install-linux/): Install Node.js and SeedPage on Linux, start it from a terminal or the file manager and stop it.
+- [Install on macOS](https://seedpage.uk/en/docs/getting-started/install-macos/): Install Node.js and SeedPage on a Mac, start it with a double-click and stop it.
+- [Install on Windows](https://seedpage.uk/en/docs/getting-started/install-windows/): Install Node.js and SeedPage on Windows, start it with a double-click and stop it.
+- [SeedPage home](https://seedpage.uk/en/docs/getting-started/seedpage-home/): The folder where SeedPage keeps your sites, sign-ins and work on this computer, how to move it and what to back up.
+- [Updating and uninstalling](https://seedpage.uk/en/docs/getting-started/updating/): Get a newer SeedPage without losing your sites, or remove it from this computer.
+- [Reference](https://seedpage.uk/en/docs/reference/): Reference lists of SeedPage, made from the product itself: warnings, settings, properties and more.
+- [Commands](https://seedpage.uk/en/docs/reference/commands/): Every command that comes with SeedPage: what it does and its options.
+- [Errors](https://seedpage.uk/en/docs/reference/errors/): Every error the list of sites, the setup wizard and the editor can show, and what to do about it.
+- [Field kinds](https://seedpage.uk/en/docs/reference/field-kinds/): The kinds of a component’s fields and the types of a content model’s fields: what each takes and how it is read.
+- [Interface texts](https://seedpage.uk/en/docs/reference/interface-texts/): Every text of SeedPage’s own screens, screen by screen: to find a button by its words, or to translate SeedPage.
+- [AI texts](https://seedpage.uk/en/docs/reference/interface-texts/ai/): The AI section: the chat and the agents that connect to SeedPage.
+- [Assets texts](https://seedpage.uk/en/docs/reference/interface-texts/assets/): The Assets section.
+- [Console texts](https://seedpage.uk/en/docs/reference/interface-texts/console/): The console’s frame: sections, folders, toolbar, user menu.
+- [Content texts](https://seedpage.uk/en/docs/reference/interface-texts/content/): The Content section: content models and their items.
+- [Data texts](https://seedpage.uk/en/docs/reference/interface-texts/data/): The Data section: tables of data and their columns.
+- [Fragments texts](https://seedpage.uk/en/docs/reference/interface-texts/fragments/): The Fragments section.
+- [List of sites texts](https://seedpage.uk/en/docs/reference/interface-texts/list-of-sites/): The first screen of SeedPage: your sites, new sites, signing in.
+- [Messages and errors texts](https://seedpage.uk/en/docs/reference/interface-texts/messages/): Messages any screen can show: waiting, saved, confirmations and errors.
+- [Page editor texts](https://seedpage.uk/en/docs/reference/interface-texts/page-editor/): Editing a page: modes, devices, the palette, component dialogs, layout, images, links and page properties.
+- [Publishing texts](https://seedpage.uk/en/docs/reference/interface-texts/publishing/): Publishing the site and keeping it in step with its store.
+- [Settings texts](https://seedpage.uk/en/docs/reference/interface-texts/settings/): The Settings section: the site’s settings.
+- [Setup wizard texts](https://seedpage.uk/en/docs/reference/interface-texts/setup-wizard/): The steps that make a new site: starter, name, languages, where it lives and where it is published.
+- [Tags texts](https://seedpage.uk/en/docs/reference/interface-texts/tags/): The Tags section.
+- [Templates texts](https://seedpage.uk/en/docs/reference/interface-texts/templates/): The Templates section and the template editor.
+- [Translate SeedPage texts](https://seedpage.uk/en/docs/reference/interface-texts/translate/): The page where a language of SeedPage is translated or corrected.
+- [Keyboard shortcuts](https://seedpage.uk/en/docs/reference/keyboard-shortcuts/): The keys SeedPage’s screens answer to, screen by screen.
+- [MCP tools](https://seedpage.uk/en/docs/reference/mcp-tools/): The tools SeedPage offers AI agents over MCP: what each does and the arguments it takes.
+- [Page properties](https://seedpage.uk/en/docs/reference/page-properties/): Every property of a page: what it does, what to write and what it is when left empty.
+- [Site settings](https://seedpage.uk/en/docs/reference/site-settings/): Every setting of a site: what it does, what to write and what it is when left empty.
+- [Template columns](https://seedpage.uk/en/docs/reference/templates/): The tabs of a template: its label, its structure and its layout, column by column.
+- [Visitor texts](https://seedpage.uk/en/docs/reference/visitor-texts/): Every text SeedPage writes on published pages for visitors, by component, in English.
+- [Warnings](https://seedpage.uk/en/docs/reference/warnings/): Every warning SeedPage can show while editing or building a site, and what to do about it.
+- [The list of sites](https://seedpage.uk/en/docs/sites/): The first screen of SeedPage: every site on this computer, where each is kept and published, and how to add, move or remove one.
+- [Create a site: pick a starter](https://seedpage.uk/en/docs/sites/create/): The first step of the setup wizard: choose the starter site your new site begins from.
+- [Create a site: make it yours](https://seedpage.uk/en/docs/sites/customize/): The second step of the setup wizard: the site’s name, languages, where it is kept and its colors, with a live preview.
+- [Move or remove a site](https://seedpage.uk/en/docs/sites/move-remove/): Move a site kept on this computer to GitHub or Google Drive, take a site out of the list, delete it, and restore it within 30 days.
+- [Create a site: progress and done](https://seedpage.uk/en/docs/sites/ready/): The last steps of the setup wizard: SeedPage makes the site, step by step, then offers to edit it or see its preview.
+- [Tutorial: your first site](https://seedpage.uk/en/docs/tutorial/): From nothing to a site online with SeedPage in about fifteen minutes.
+- [Features](https://seedpage.uk/en/features/): What SeedPage does: an editor on the page itself, designed starters, components, translations, and publishing to free hosts.
+- [Get started](https://seedpage.uk/en/guide/): From nothing to a site online with SeedPage, step by step.
+- [Open source](https://seedpage.uk/en/open-source/): This site is a public SeedPage site, and SeedPage's own code is open source under the MIT License.
+
+## Português
+
+- [Mais uma semana, mais um site invadido. Não o seu.](https://seedpage.uk/pt-br/): O SeedPage faz sites que são só arquivos: nada para invadir, nada para atualizar, sem hospedagem paga. Edite no navegador e publique no GitHub ou Cloudflare.
+- [Documentação](https://seedpage.uk/pt-br/docs/): Como o SeedPage funciona e como usá-lo: para autores, desenvolvedores e administradores, com IA e o catálogo de componentes.
+- [Para administradores](https://seedpage.uk/pt-br/docs/admins/): Instalar o SeedPage, onde os sites ficam, acesso ao Google e ao GitHub, publicação, domínio próprio e segurança.
+- [IA](https://seedpage.uk/pt-br/docs/ai/): O chat de IA no console do SeedPage e como ligar o seu próprio agente de IA (Claude, Codex, Gemini e outros) pelo MCP.
+- [Para autores](https://seedpage.uk/pt-br/docs/authors/): Escrever páginas no SeedPage: a árvore de páginas, componentes, imagens, idiomas, propriedades e publicação.
+- [Catálogo de componentes](https://seedpage.uk/pt-br/docs/components/): Todos os componentes do SeedPage, para que serve cada um, e um exemplo ao vivo de cada.
+- [Para desenvolvedores](https://seedpage.uk/pt-br/docs/developers/): Como um site SeedPage é feito: armazenamento, templates, containers, layout e breakpoints, componentes, temas e o build.
+- [Tutorial: seu primeiro site](https://seedpage.uk/pt-br/docs/tutorial/): Do zero a um site no ar com o SeedPage em uns quinze minutos.
+- [Recursos](https://seedpage.uk/pt-br/features/): O que o SeedPage faz: um editor na própria página, starters prontos, componentes, traduções e publicação em serviços gratuitos.
+- [Primeiros passos](https://seedpage.uk/pt-br/guide/): Do zero a um site no ar com o SeedPage, passo a passo.
+- [Código aberto](https://seedpage.uk/pt-br/open-source/): Este site é um site SeedPage público, e o código do SeedPage é aberto, sob a licença MIT.
+
+## Español
+
+- [Otra semana, otro sitio hackeado. No el tuyo.](https://seedpage.uk/es/): SeedPage hace sitios que son solo archivos: nada que atacar ni actualizar, sin costo de alojamiento. Edita en el navegador y publica en GitHub o Cloudflare.
+- [Documentación](https://seedpage.uk/es/docs/): Cómo funciona SeedPage y cómo usarlo: para autores, desarrolladores y administradores, con IA y el catálogo de componentes.
+- [Para administradores](https://seedpage.uk/es/docs/admins/): Instalar SeedPage, dónde se guardan los sitios, acceso a Google y GitHub, publicación, dominio propio y seguridad.
+- [IA](https://seedpage.uk/es/docs/ai/): El chat de IA en la consola de SeedPage y cómo conectar tu propio agente de IA (Claude, Codex, Gemini y otros) por MCP.
+- [Para autores](https://seedpage.uk/es/docs/authors/): Escribir páginas en SeedPage: el árbol de páginas, componentes, imágenes, idiomas, propiedades y publicación.
+- [Catálogo de componentes](https://seedpage.uk/es/docs/components/): Todos los componentes de SeedPage, para qué sirve cada uno, y un ejemplo en vivo de cada uno.
+- [Para desarrolladores](https://seedpage.uk/es/docs/developers/): Cómo se hace un sitio SeedPage: almacenamiento, plantillas, contenedores, layout y breakpoints, componentes, temas y el build.
+- [Tutorial: tu primer sitio](https://seedpage.uk/es/docs/tutorial/): De cero a un sitio en línea con SeedPage en unos quince minutos.
+- [Funciones](https://seedpage.uk/es/features/): Lo que hace SeedPage: un editor en la propia página, starters diseñados, componentes, traducciones y publicación en servicios gratuitos.
+- [Primeros pasos](https://seedpage.uk/es/guide/): De cero a un sitio publicado con SeedPage, paso a paso.
+- [Código abierto](https://seedpage.uk/es/open-source/): Este sitio es un sitio SeedPage público, y el código de SeedPage es abierto, bajo la licencia MIT.

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data · SeedPage</title>
+  <meta name="description" content="Collections in the console: tables of rows such as a menu, products or classes, edited row by row and shown by components on any page.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/console/data/">
+  <meta property="og:title" content="Data">
+  <meta property="og:description" content="Collections in the console: tables of rows such as a menu, products or classes, edited row by row and shown by components on any page.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/console/data/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/05797cafba8b-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Tour of the console","item":"https://seedpage.uk/en/docs/console/"},{"@type":"ListItem","position":4,"name":"Data","item":"https://seedpage.uk/en/docs/console/data/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/assets/">Assets</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content/">Content</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content-types/">Content types</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/data/">Data</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/fragments/">Fragments</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings-languages/">Languages settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/pages/">Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings/">Settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/tags/">Tags</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/templates/">Templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/console/">Tour of the console</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Data</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Data</h1><p>A collection is a table the pages show: a menu, a price list, products, a timetable of classes. Each row is one entry and each column one of its values. The rows are written once, in Data, and every page that shows the collection shows them as they are, so a new price is changed in one place.</p><p>On a site with several languages each collection has a copy in each language, listed with its language beside the name. A page shows the copy of its own language.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/05797cafba8b-1600.webp" srcset="/assets/img/05797cafba8b-400.webp 400w, /assets/img/05797cafba8b-800.webp 800w, /assets/img/05797cafba8b-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Data section of the Bistro Verde starter: the collection menu open as a table with the columns Name, Description, Price and Category, and the buttons Add an item, Make it a content type, Delete the collection and Save" width="2560" height="2400" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>The collections</p></td><td><p>One line per collection and language. Choosing one opens it beside.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Columns</p></td><td><p>The names of the values each row has, as the collection was made. A page may show only some of them, in another order.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Long values</p></td><td><p>A column whose values are long, or of several lines, is written in boxes that grow.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Add an item</p></td><td><p>A new empty row at the end, its first box ready to write in.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Make it a content type</p></td><td><p>Only with the advanced options on (below).</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Delete the collection</p></td><td><p>After asking, sends it to the trash in every language. Pages that still show it lose its rows and warn at the next build.</p></td></tr>
+                            <tr><td><p>7</p></td><td><p>Save</p></td><td><p>Saves the whole table. Leaving a table with changes not saved asks first.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="images-and-the-order-of-the-rows">Images and the order of the rows</h2><p>A wide table scrolls sideways. At the end of each row are its buttons.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/f1c4c0881d0f-1600.webp" srcset="/assets/img/f1c4c0881d0f-400.webp 400w, /assets/img/f1c4c0881d0f-800.webp 800w, /assets/img/f1c4c0881d0f-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The right end of the menu table: the Image column with a list of the site’s images on each row, the Favourite column, and on each row the buttons Move up, Move down and Remove" width="2560" height="1200" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Image column</p></td><td><p>A column named for images (image, photo, picture), or whose values are all image files, offers the site’s images, or No image.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Move up, Move down, Remove</p></td><td><p>The order of the rows is the order the pages show them in, unless a page sorts them.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="a-new-collection">A new collection</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/d1e30f69bd1d-1600.webp" srcset="/assets/img/d1e30f69bd1d-400.webp 400w, /assets/img/d1e30f69bd1d-800.webp 800w, /assets/img/d1e30f69bd1d-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The New collection dialog with the name Wines and the columns Name, Region, Glass and Bottle, one per line" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Name</p></td><td><p>How the pages refer to it; it must be new on the site.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Columns</p></td><td><p>One per line, each with its own name. The rows are added after, in the table.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Done</p></td><td><p>Makes the collection, in every language of the site, and opens it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="which-components-show-a-collection">Which components show a collection</h2><p>Five components can take their rows from a collection instead of writing them: <a href="/en/docs/components/cards/">Cards</a>, <a href="/en/docs/components/table/">Table</a>, <a href="/en/docs/components/products/">Products</a>, <a href="/en/docs/components/dishes/">Dishes</a> and <a href="/en/docs/components/schedule/">Schedule</a>. Each one names the collection in its source and reads the columns it knows, such as name, description, price and image. A few more options shape what it shows:</p><ul><li><strong>filter</strong>: only the rows with a value, such as category = Mains.</li><li><strong>sort</strong>: the rows ordered by a column, from the last with a minus sign (-price).</li><li><strong>limit</strong>: at most this many rows.</li><li><strong>columns</strong> and <strong>labels</strong> (Table only): which columns to show, in which order, and their headings.</li></ul><p>A source naming a collection the site does not have shows nothing and raises a warning; see <a href="/en/docs/reference/warnings/">Warnings</a>.</p><h2 id="a-collection-made-into-a-content-type">A collection made into a content type</h2><p>When a collection grows into entries that deserve their own page, such as each product, whoever builds the site can make it a <a href="/en/docs/console/content-types/">content type</a>: each column becomes a field, its type read from its values, and each row an item, in every language the collection has. The dialog asks for the type’s name, its label, its template and the page its items go under, or none for items without pages. The collection stays as it is; change the pages that show it once the items are ready.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/content/">Content</a></li><li><a href="/en/docs/console/content-types/">Content types</a></li><li><a href="/en/docs/console/assets/">Assets</a></li><li><a href="/en/docs/components/table/">Table</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#images-and-the-order-of-the-rows">Images and the order of the rows</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-new-collection">A new collection</a></li>
+            <li class="toc__item"><a class="toc__link" href="#which-components-show-a-collection">Which components show a collection</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-collection-made-into-a-content-type">A collection made into a content type</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

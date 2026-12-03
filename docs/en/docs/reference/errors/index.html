@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Errors · SeedPage</title>
+  <meta name="description" content="Every error the list of sites, the setup wizard and the editor can show, and what to do about it.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/reference/errors/">
+  <meta property="og:title" content="Errors">
+  <meta property="og:description" content="Every error the list of sites, the setup wizard and the editor can show, and what to do about it.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/reference/errors/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Reference","item":"https://seedpage.uk/en/docs/reference/"},{"@type":"ListItem","position":4,"name":"Errors","item":"https://seedpage.uk/en/docs/reference/errors/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/commands/">Commands</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/errors/">Errors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/keyboard-shortcuts/">Keyboard shortcuts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/mcp-tools/">MCP tools</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/page-properties/">Page properties</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/site-settings/">Site settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/templates/">Template columns</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/visitor-texts/">Visitor texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/warnings/">Warnings</a></li>
+                  </ul></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/reference/">Reference</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Errors</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Errors</h1><p>When SeedPage cannot do what was asked, it says why with one of these messages and nothing is changed. Most messages say what to do; the last column adds what a message leaves out. Words in braces are filled in with the name, file or value concerned.</p><h2 id="creating-a-site">Creating a site</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>folder_taken</p></td><td><p>There is already a folder where the site was. Move it away and try again.</p></td><td></td></tr>
+                            <tr><td><p>unknown_palette</p></td><td><p>That color combination is not offered for this starter.</p></td><td><p>The page was left open from an older SeedPage. Reload it and pick again.</p></td></tr>
+                            <tr><td><p>unknown_starter</p></td><td><p>That starting point is not available.</p></td><td><p>The page was left open from an older SeedPage. Reload it and pick again.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="adding-an-existing-site">Adding an existing site</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>invalid_folder</p></td><td><p>That is not a link to a Drive folder, a GitHub repository nor the full path of a folder.</p></td><td></td></tr>
+                            <tr><td><p>no_access</p></td><td><p>Drive does not show you that folder. Ask its owner to share it with you.</p></td><td></td></tr>
+                            <tr><td><p>no_repo</p></td><td><p>GitHub does not show you that repository. Check the address, or sign in to GitHub in Put it online if it is private.</p></td><td></td></tr>
+                            <tr><td><p>not_a_site</p></td><td><p>That folder is not a site: it needs conf/site and content/pages.</p></td><td></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="moving-a-site">Moving a site</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>convert_blocked</p></td><td><p>These files have no place in a Google Drive site, so nothing was moved: {what}.</p></td><td><p>Take those files out of the site, or move it to GitHub, which keeps every file.</p></td></tr>
+                            <tr><td><p>not_local</p></td><td><p>Only a site kept on this computer can be moved.</p></td><td><p>Nothing to move: the site is already on GitHub or Google Drive.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="github">GitHub</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>access_denied</p></td><td><p>GitHub was not allowed. Try again and choose Authorize.</p></td><td></td></tr>
+                            <tr><td><p>expired_token</p></td><td><p>The GitHub code expired. Try again and type the new code.</p></td><td></td></tr>
+                            <tr><td><p>github_owner</p></td><td><p>GitHub did not create the repository in that organization. Check that you are a member who can create repositories there and that the organization allows SeedPage.</p></td><td></td></tr>
+                            <tr><td><p>invalid_owner</p></td><td><p>That is not a GitHub organization name: letters, digits and hyphens only.</p></td><td></td></tr>
+                            <tr><td><p>invalid_repo</p></td><td><p>That is not a repository name: letters, digits, dots, hyphens and underscores only.</p></td><td></td></tr>
+                            <tr><td><p>no_github_client</p></td><td><p>This copy of SeedPage has no GitHub connection set up (SEEDPAGE_GITHUB_CLIENT_ID).</p></td><td></td></tr>
+                            <tr><td><p>partial</p></td><td><p>GitHub stopped halfway. These repositories were made and are used again when you try once more: {repos}.</p></td><td></td></tr>
+                            <tr><td><p>repo_taken</p></td><td><p>The repository {repo} already exists. Choose another name, or leave it empty for a free one.</p></td><td></td></tr>
+                            <tr><td><p>same_repo</p></td><td><p>The two repositories need different names.</p></td><td></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="publishing">Publishing</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>cloudflare_failed</p></td><td><p>Cloudflare refused the publish. Try again in a few minutes.</p></td><td></td></tr>
+                            <tr><td><p>cloudflare_file_too_big</p></td><td><p>The file {path} is bigger than the {max} Cloudflare Pages accepts. Nothing was sent.</p></td><td><p>Make the file smaller, or take it out of the site.</p></td></tr>
+                            <tr><td><p>cloudflare_permission</p></td><td><p>This token cannot publish on Cloudflare Pages. Make one with the permission Account, Cloudflare Pages, Edit.</p></td><td></td></tr>
+                            <tr><td><p>cloudflare_token_invalid</p></td><td><p>Cloudflare does not recognize this token. Copy it again from Cloudflare and paste it whole.</p></td><td></td></tr>
+                            <tr><td><p>cloudflare_token_needed</p></td><td><p>Cloudflare no longer accepts the token kept on this computer. Paste a new one.</p></td><td></td></tr>
+                            <tr><td><p>cloudflare_too_many_files</p></td><td><p>The site has {count} files and Cloudflare Pages accepts at most {max}. Nothing was sent.</p></td><td><p>Take out files the site does not use, or publish it on GitHub Pages.</p></td></tr>
+                            <tr><td><p>move_first</p></td><td><p>This site is only on this computer. Move it to GitHub or Google Drive first, from the list of sites.</p></td><td></td></tr>
+                            <tr><td><p>own_domain_path</p></td><td><p>On GitHub Pages your own domain shows the site at its root: write the address in Settings without a path (for example https://example.com).</p></td><td></td></tr>
+                            <tr><td><p>pages_domain_refused</p></td><td><p>GitHub did not accept the domain {domain}: {message}</p></td><td><p>Check how the domain is written, and that no other GitHub Pages site uses it.</p></td></tr>
+                            <tr><td><p>pages_failed</p></td><td><p>GitHub Pages could not publish the site. Try again in a few minutes.</p></td><td></td></tr>
+                            <tr><td><p>unknown_host</p></td><td><p>That host is not offered.</p></td><td><p>Reload the page and choose GitHub Pages or Cloudflare Pages.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="languages">Languages</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>invalid_language</p></td><td><p>That language is not offered.</p></td><td><p>Reload the page and choose a language from the list.</p></td></tr>
+                            <tr><td><p>main_language</p></td><td><p>That is already the site&#39;s main language.</p></td><td><p>Nothing to do: the main language is always there. Choose another one to add.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="signing-in">Signing in</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>read_only</p></td><td><p>This site is read without permission to write. Sign in with your own Google account (npm run google -- login) to edit it here.</p></td><td></td></tr>
+                            <tr><td><p>signed_out</p></td><td><p>Google no longer accepts your sign-in. Sign in again in the list of sites.</p></td><td></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="editing-pages">Editing pages</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>exists</p></td><td><p>A page with that name is already there.</p></td><td><p>Choose another name.</p></td></tr>
+                            <tr><td><p>has_children</p></td><td><p>This page has pages inside: move or delete them first.</p></td><td></td></tr>
+                            <tr><td><p>invalid_collection</p></td><td><p>The table could not be saved: every column needs a different name.</p></td><td></td></tr>
+                            <tr><td><p>invalid_name</p></td><td><p>Give the page a name with letters or digits.</p></td><td></td></tr>
+                            <tr><td><p>invalid_setting</p></td><td><p>This setting cannot take that value.</p></td><td><p>Look up what the setting takes in Site settings.</p></td></tr>
+                            <tr><td><p>invalid_tag</p></td><td><p>Every tag needs a slug of its own.</p></td><td></td></tr>
+                            <tr><td><p>missing_parent</p></td><td><p>The page above it is missing too: create that one first.</p></td><td></td></tr>
+                            <tr><td><p>not_allowed</p></td><td><p>This container does not take that component.</p></td><td><p>Put the component in another container.</p></td></tr>
+                            <tr><td><p>too_large</p></td><td><p>This file is larger than 10 MB.</p></td><td><p>Make the file smaller (an image can be saved smaller or as JPEG or WebP) and upload it again.</p></td></tr>
+                            <tr><td><p>unknown_component</p></td><td><p>There is no such component.</p></td><td><p>Reload the page and choose a component from the list.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="other">Other</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>bad_request</p></td><td><p>That request was not understood.</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                            <tr><td><p>bad_request</p></td><td><p>The change was not understood.</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                            <tr><td><p>failed</p></td><td><p>Something went wrong: {message}</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                            <tr><td><p>failed</p></td><td><p>The change could not be saved. Try again.</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                            <tr><td><p>forbidden</p></td><td><p>SeedPage was started again since this page opened. Reload the page and try again.</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                            <tr><td><p>forbidden</p></td><td><p>The change was refused: open the author interface from SeedPage.</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                            <tr><td><p>not_found</p></td><td><p>SeedPage was started again since this page opened. Reload the page and try again.</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                            <tr><td><p>not_found</p></td><td><p>That is no longer there; the page was reloaded.</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                            <tr><td><p>unknown_site</p></td><td><p>That site is not on this computer.</p></td><td><p>Reload the page and try again. If it happens again, start SeedPage again.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/reference/commands/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Commands</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/reference/field-kinds/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Field kinds</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#creating-a-site">Creating a site</a></li>
+            <li class="toc__item"><a class="toc__link" href="#adding-an-existing-site">Adding an existing site</a></li>
+            <li class="toc__item"><a class="toc__link" href="#moving-a-site">Moving a site</a></li>
+            <li class="toc__item"><a class="toc__link" href="#github">GitHub</a></li>
+            <li class="toc__item"><a class="toc__link" href="#publishing">Publishing</a></li>
+            <li class="toc__item"><a class="toc__link" href="#languages">Languages</a></li>
+            <li class="toc__item"><a class="toc__link" href="#signing-in">Signing in</a></li>
+            <li class="toc__item"><a class="toc__link" href="#editing-pages">Editing pages</a></li>
+            <li class="toc__item"><a class="toc__link" href="#other">Other</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

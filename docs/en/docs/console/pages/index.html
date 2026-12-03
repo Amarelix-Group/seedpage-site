@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pages · SeedPage</title>
+  <meta name="description" content="The Pages section of the console: the site’s pages as a tree, creating, editing, moving, copying and deleting pages, their properties and their translations.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/console/pages/">
+  <meta property="og:title" content="Pages">
+  <meta property="og:description" content="The Pages section of the console: the site’s pages as a tree, creating, editing, moving, copying and deleting pages, their properties and their translations.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/console/pages/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/f30b21900018-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Tour of the console","item":"https://seedpage.uk/en/docs/console/"},{"@type":"ListItem","position":4,"name":"Pages","item":"https://seedpage.uk/en/docs/console/pages/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/assets/">Assets</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content/">Content</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/content-types/">Content types</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/data/">Data</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/fragments/">Fragments</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings-languages/">Languages settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/pages/">Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/settings/">Settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/tags/">Tags</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/templates/">Templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/console/">Tour of the console</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Pages</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Pages</h1><p>Pages shows the site as a tree. At the top are the home pages, one per language; inside each, the pages under it. A page’s place in the tree is its address: a page named prices inside /en/ is at /en/prices/.</p><p>Choose the arrow of a page to see the pages inside it. Columns shows one column per level; List shows the pages of one level as a list. The path above the pages shows where you are.</p><h2 id="a-page-selected">A page selected</h2><p>The box in front of a page selects it. The bar at the top then shows what you can do with it, and the panel beside the tree shows its details.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/f30b21900018-1600.webp" srcset="/assets/img/f30b21900018-400.webp 400w, /assets/img/f30b21900018-800.webp 800w, /assets/img/f30b21900018-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="A page selected: the bar with Edit, Properties, Create a page in it, Move, Copy, Delete and 1 selected, and the page’s details" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Edit</p></td><td><p>Opens the page in the page editor.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Properties</p></td><td><p>The page’s properties (below).</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Create a page in it</p></td><td><p>A new page under this one.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Move</p></td><td><p>Puts the page under another one, or gives it another name in the address. A page with pages inside it does not move: move or delete those first.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Copy</p></td><td><p>A copy of the page, its content and its properties, under the page and by the name you choose.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Delete</p></td><td><p>SeedPage asks first; a page with pages inside it is not deleted. The page goes to the trash: Google Drive’s trash for a site on Drive, the site’s trash folder (.trash) for the others, where the site’s history keeps it.</p></td></tr>
+                            <tr><td><p>7</p></td><td><p>Clear the selection</p></td><td><p>Back to the tree, nothing selected.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The details show the page’s title, its name and address, its template, its language, when it was last changed and whether it is in the site’s navigation. Under Languages are the same page in the site’s other languages: Show goes to it, Create makes it as a copy of this one, to translate.</p><h2 id="create-a-page">Create a page</h2><p>Create page, at the top of the section, or Create a page in it, opens this dialog:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/a739717722f6-1600.webp" srcset="/assets/img/a739717722f6-400.webp 400w, /assets/img/a739717722f6-800.webp 800w, /assets/img/a739717722f6-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The New page dialog: Under, Title, Name in the address, Template, and Done" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Under</p></td><td><p>The page the new one goes under. Choose… picks another one.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Title</p></td><td><p>The page’s title, as visitors see it.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Name in the address</p></td><td><p>Filled from the title; change it for a shorter address. Letters, digits, spaces and hyphens. It becomes the last part of the page’s address.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Template</p></td><td><p>What kind of page it is: its layout and the parts it starts with.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Done</p></td><td><p>Creates the page. Open it with Edit to fill it in.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="page-properties">Page properties</h2><p>Properties opens the page’s properties, in three tabs. The editor opens the same dialog.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/847c4efac5e1-1600.webp" srcset="/assets/img/847c4efac5e1-400.webp 400w, /assets/img/847c4efac5e1-800.webp 800w, /assets/img/847c4efac5e1-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Page properties dialog, Basic tab: Template, Description, Date, Hide in navigation, Hide from search engines" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Tabs</p></td><td><p>Basic, Tags and Social media.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Template</p></td><td><p>Change what kind of page it is.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Description</p></td><td><p>What search engines and shared links show under the title.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Date</p></td><td><p>The content’s own date, for news and articles; empty uses the date of its last change.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Hide in navigation</p></td><td><p>Leaves the page out of menus and lists of pages. It is still published.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Hide from search engines</p></td><td><p>Asks search engines not to list the page.</p></td></tr>
+                            <tr><td><p>7</p></td><td><p>Done</p></td><td><p>Saves the properties.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li><strong>Tags</strong>: the site’s tags this page has, which lists of pages can filter by. Tags are made in the Tags section.</li><li><strong>Social media</strong>: the image shown when the page is shared (a file of the site’s assets or an https address; empty uses the page’s first image), and the canonical address, only when this page repeats another one.</li></ul><p>Every property, with what to write and what an empty one means, is in <a href="/en/docs/reference/page-properties/">Page properties</a>.</p><h2 id="missing-pages-and-translations">Missing pages and translations</h2><p>A page needs the page above it. When one is missing, the tree shows it as Not created yet, and the pages under it are not published until it exists: Create this page makes it, as a copy of a page you can then change. A page that is in one language and not yet in another shows Not translated yet in that language, with the same way to create it.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/">Tour of the console</a></li><li><a href="/en/docs/reference/page-properties/">Page properties</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#a-page-selected">A page selected</a></li>
+            <li class="toc__item"><a class="toc__link" href="#create-a-page">Create a page</a></li>
+            <li class="toc__item"><a class="toc__link" href="#page-properties">Page properties</a></li>
+            <li class="toc__item"><a class="toc__link" href="#missing-pages-and-translations">Missing pages and translations</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
