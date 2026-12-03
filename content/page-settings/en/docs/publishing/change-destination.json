@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Move a published site from GitHub Pages to Cloudflare Pages or back: what changes, what happens to the old address, and how to remove the old copy."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/publishing/change-destination.json"
+    ]
+  ]
+}

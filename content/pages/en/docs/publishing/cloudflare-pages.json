@@ -197,6 +197,12 @@
             "link": "Settings",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
           }
+        ],
+        [
+          {
+            "link": "Change where a site is published",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fchange-destination.json"
+          }
         ]
       ]
     },

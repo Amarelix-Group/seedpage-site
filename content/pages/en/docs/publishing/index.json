@@ -148,6 +148,12 @@
             "link": "Tutorial: your first site",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
           }
+        ],
+        [
+          {
+            "link": "Change where a site is published",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fchange-destination.json"
+          }
         ]
       ]
     },
