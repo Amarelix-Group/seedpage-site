@@ -1,0 +1,174 @@
+{
+  "title": "Properties, warnings and history",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "0f994b3cd367"
+    },
+    {
+      "h1": "Properties, warnings and history"
+    },
+    {
+      "p": "The information button beside the panel button, at the top left of the editor, opens the page menu: what is done to the page as a whole."
+    },
+    {
+      "h2": "Page properties"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-properties.png",
+            "alt": "The Page properties dialog over the editor: tabs Basic, Tags and Social media, the Template menu, a description, a date and two boxes"
+          }
+        ]
+      ],
+      "id": "ae3176b10009"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Tabs",
+          "Basic, Tags and Social media."
+        ],
+        [
+          "2",
+          "Fields",
+          "The page's template, its description for search engines and shared links, its date, and whether it hides from the navigation or from search engines."
+        ],
+        [
+          "3",
+          "Done",
+          "Saves them. The page is drawn again, with its new template if it changed."
+        ]
+      ],
+      "id": "5e2121a25d83"
+    },
+    {
+      "p": "They are the same properties as in the console, where each field is explained."
+    },
+    {
+      "h2": "Warnings"
+    },
+    {
+      "p": "When something on a page needs fixing, a message says so as the page opens, and the page menu has Warnings with how many there are."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-warnings-menu.png",
+            "alt": "The page menu with Warnings (1) under Page properties, and the message This page has 1 warning"
+          }
+        ]
+      ],
+      "id": "beb0ad5d3510"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Warnings",
+          "Shown only when the page has some. It opens the list."
+        ]
+      ],
+      "id": "e1b5ac238414"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-warnings.png",
+            "alt": "The dialog What to fix on this page, saying an image has no description, team.jpg"
+          }
+        ]
+      ],
+      "id": "52980ee50081"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "A warning",
+          "What is wrong and how to fix it, here an image with no description for people who cannot see it."
+        ]
+      ],
+      "id": "faa77c02bfa6"
+    },
+    {
+      "p": "Warnings do not stop the page from being published: it is published as it is, and the warning stays until the cause is fixed. The most common are an image with no description, a page with no title, and on a Drive site, a Doc whose container tables are out of place."
+    },
+    {
+      "h2": "History"
+    },
+    {
+      "p": "The editor has no Undo button yet. Every change is kept, though, in the history of the place the site is kept in:"
+    },
+    {
+      "ul": [
+        [
+          "On Google Drive, each page is a Google Doc: open it with Open in Google Docs in the page menu (with Advanced on) and use File, Version history to see or restore an earlier version."
+        ],
+        [
+          "On a folder or Git site, every change is a step of the site's Git history, on this computer and, for a Git site, on GitHub too."
+        ],
+        [
+          "A deleted page goes to the trash: Google Drive's trash, or the site's trash folder."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Pages in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fpages.json"
+          }
+        ],
+        [
+          {
+            "link": "Preview",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fpreview.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "079c8da0ed72"
+    }
+  ]
+}
