@@ -5,10 +5,10 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Text and rich text fields · SeedPage</title>
-  <meta name="description" content="The text fields of a component dialog: one line of text, and rich text with headings, bullets, links and bold written as simple marks.">
+  <meta name="description" content="The text fields of a component dialog: one line of text, and rich text, where any words can be bold, italic or a link, with headings and lists.">
   <link rel="canonical" href="https://seedpage.uk/en/docs/editor/text-fields/">
   <meta property="og:title" content="Text and rich text fields">
-  <meta property="og:description" content="The text fields of a component dialog: one line of text, and rich text with headings, bullets, links and bold written as simple marks.">
+  <meta property="og:description" content="The text fields of a component dialog: one line of text, and rich text, where any words can be bold, italic or a link, with headings and lists.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://seedpage.uk/en/docs/editor/text-fields/">
   <meta property="og:site_name" content="SeedPage">
@@ -122,7 +122,7 @@
                   <main class="container container-main">
                     <div class="row">
                       <div class="col-12">
-                        <div class="text"><h1>Text and rich text fields</h1><p>Most of what a component says is typed into a text field. There are two kinds: a single line, for a title or a caption, and rich text, a box of several lines with simple marks for headings, bullets, links and bold.</p><h2 id="text">Text</h2></div>
+                        <div class="text"><h1>Text and rich text fields</h1><p>Most of what a component says is typed into a text field. There are two kinds: a single line, for a title or a caption, and rich text, a box of paragraphs where any words can be bold, italic or a link, as they will look on the page.</p><h2 id="text">Text</h2></div>
                       </div>
                       <div class="col-12">
                         <figure class="image"><img src="/assets/img/ebbbbc5eeced-1600.webp" srcset="/assets/img/ebbbbc5eeced-400.webp 400w, /assets/img/ebbbbc5eeced-800.webp 800w, /assets/img/ebbbbc5eeced-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The dialog of a Title component with one field, Title, holding The people you will talk to" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
@@ -138,37 +138,47 @@
                         </div>
                       </div>
                       <div class="col-12">
-                        <div class="text"><h2 id="rich-text">Rich text</h2><p>A rich text field is a box of several lines, with a hint under it. Each line is a paragraph. A few marks at the start or around a whole line change what it is.</p></div>
+                        <div class="text"><h2 id="rich-text">Rich text</h2><p>A rich text field shows its text as it will look: bold words bold, links as links, headings larger. A bar of controls sits above the box, and a hint below it.</p></div>
                       </div>
                       <div class="col-12">
-                        <figure class="image"><img src="/assets/img/99c7ebdac96e-1600.webp" srcset="/assets/img/99c7ebdac96e-400.webp 400w, /assets/img/99c7ebdac96e-800.webp 800w, /assets/img/99c7ebdac96e-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The dialog of a Columns component with two items, each a Content box whose first line, How we started, is written between two pairs of asterisks, with the hint about marks under each box" width="2560" height="1600" loading="lazy" decoding="async"></figure>
-                      </div>
-                      <div class="col-12">
-                        <div class="table">
-                        <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
-                          <tbody>
-                            <tr><td><p>1</p></td><td><p>Rich text</p></td><td><p>One paragraph a line. Here the first line, between double asterisks, is bold.</p></td></tr>
-                            <tr><td><p>2</p></td><td><p>Hint</p></td><td><p>The marks this field understands.</p></td></tr>
-                          </tbody>
-                        </table>
-                        </div>
+                        <figure class="image"><img src="/assets/img/dc89a41a5205-1600.webp" srcset="/assets/img/dc89a41a5205-400.webp 400w, /assets/img/dc89a41a5205-800.webp 800w, /assets/img/dc89a41a5205-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The dialog of a Columns component: each item has a Content field with a Paragraph menu, the buttons B, I, a bullet and Link, a box with the bold line How we started and a paragraph under it, and the hint Select words to make them bold, italic or a link" width="2560" height="1600" loading="lazy" decoding="async"></figure>
                       </div>
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
                           <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>1</p></td><td><p>## Our services</p></td><td><p>A heading. One # for each level: ## is a section heading, ### one under it.</p></td></tr>
-                            <tr><td><p>2</p></td><td><p>- Bookkeeping</p></td><td><p>A bullet. Lines that follow each other with - make one list.</p></td></tr>
-                            <tr><td><p>3</p></td><td><p>[Book a meeting](/en/contact/)</p></td><td><p>A link: the text in brackets, where it goes in parentheses. A page of the site by its address, or a web address.</p></td></tr>
-                            <tr><td><p>4</p></td><td><p>**How we started**</p></td><td><p>Bold.</p></td></tr>
+                            <tr><td><p>1</p></td><td><p>Paragraph or heading</p></td><td><p>What the paragraph with the cursor is: a plain paragraph, or a heading of level 2, 3 or 4.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Bold</p></td><td><p>Makes the selected words bold, or plain again. Also Ctrl+B, or Cmd+B on a Mac. It shows pressed when the cursor is in bold words.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Italic</p></td><td><p>The same for italic. Also Ctrl+I or Cmd+I.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Bulleted list</p></td><td><p>Turns the paragraph into an item of a bulleted list, or back. Items that follow each other make one list.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Link</p></td><td><p>Links the selected words. Also Ctrl+K or Cmd+K.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Text</p></td><td><p>Type as anywhere else. Enter starts a new paragraph. Pasted text keeps only its paragraphs, headings, lists, bold, italic and links; colours, fonts and tables are left out.</p></td></tr>
+                            <tr><td><p>7</p></td><td><p>Hint</p></td><td><p>A reminder of what the bar does.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
                       </div>
                       <div class="col-12">
-                        <div class="text"><p>A mark covers a whole line: a line is a heading, a bullet, a link or bold, as a whole. A link or a bold word inside a sentence is not possible here; split it into its own line, or write the page in Google Docs on a Drive site, where any part of a sentence can be a link.</p><p>A link to a page of the site is kept as a link to that page, not to its address: if the page later moves, the link follows it. The dialog shows it by its address, the one it has now.</p><h2 id="a-title-and-its-text">A title and its text</h2><p>Some components keep a title and a text in one place, such as a card or a column. Their dialog shows them apart, a Title line and a text box under it, and writes them back together.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/editor/dialog/">The component dialog</a></li><li><a href="/en/docs/editor/link-fields/">Link fields</a></li><li><a href="/en/docs/editor/">The page editor</a></li><li><a href="/en/docs/components/">Component catalog</a></li></ul></div>
+                        <div class="text"><p>A style covers just the words selected, so one sentence can hold a bold word, an italic phrase and a link. How bold, italic, headings and lists look on the page is up to the theme.</p><h3 id="links">Links</h3><p>Select the words, then press Link. A small form opens above the box.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/fee53e5cc75b-1600.webp" srcset="/assets/img/fee53e5cc75b-400.webp 400w, /assets/img/fee53e5cc75b-800.webp 800w, /assets/img/fee53e5cc75b-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The rich text field with the link form open: a Link to field, a Choose page button and an Apply button" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Link to</p></td><td><p>Where the words lead: a page of the site by its address, such as /en/about/, or an address starting with https://, mailto: or tel:.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Choose page</p></td><td><p>Picks a page in the same window as a link field.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Apply</p></td><td><p>Links the words. Enter does the same, Escape closes the form.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>With the cursor in a link, Link opens the form with where it goes, to change it, and a Remove link button. Any other kind of address is refused with a message.</p><p>A link to a page of the site is kept as a link to that page, not to its address: if the page later moves, the link follows it. The form shows it by the address it has now.</p><h2 id="a-title-and-its-text">A title and its text</h2><p>Some components keep a title and a text in one place, such as a card or a column. Their dialog shows them apart, a Title line and a rich text box under it, and writes them back together.</p><h2 id="the-text-between-components">The text between components</h2><p>On a page of a Drive site, text written in the Google Doc between components is edited with the same box: select it in the editor and choose Edit. There a paragraph can also be a heading of level 1, the page&#39;s title.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/editor/dialog/">The component dialog</a></li><li><a href="/en/docs/editor/">The page editor</a></li><li><a href="/en/docs/components/">Component catalog</a></li></ul></div>
                       </div>
                     </div>
                   </main>
@@ -189,6 +199,7 @@
             <li class="toc__item"><a class="toc__link" href="#text">Text</a></li>
             <li class="toc__item"><a class="toc__link" href="#rich-text">Rich text</a></li>
             <li class="toc__item"><a class="toc__link" href="#a-title-and-its-text">A title and its text</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-text-between-components">The text between components</a></li>
             <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
             </ol>
             </nav>
