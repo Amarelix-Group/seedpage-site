@@ -1,0 +1,184 @@
+{
+  "title": "The component dialog",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "6c4d3b4a4c5d"
+    },
+    {
+      "h1": "The component dialog"
+    },
+    {
+      "p": "Edit in a component’s toolbar opens its dialog: a form with the component’s fields, filled with what it shows now. Change them and press Done; the page redraws with the change."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-dialog.png",
+            "alt": "The dialog of the Hero component: its title, the Content and Styles tabs, the image field with its picture and buttons, the description of the image, the title and the text, and the Cancel and Done buttons"
+          }
+        ]
+      ],
+      "id": "41908f05416b"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Title",
+          "The kind of component being changed."
+        ],
+        [
+          "2",
+          "Tabs",
+          "Content, then Options and Styles when the component has them."
+        ],
+        [
+          "3",
+          "Fields",
+          "One per thing the component shows: here an image, its description, a title and a text. Some have a hint under them."
+        ],
+        [
+          "4",
+          "Close",
+          "Leaves without changing anything, like Cancel or the Escape key."
+        ],
+        [
+          "5",
+          "Cancel",
+          "Leaves without changing anything."
+        ],
+        [
+          "6",
+          "Done",
+          "Saves the change and redraws the page."
+        ]
+      ],
+      "id": "e681152667a5"
+    },
+    {
+      "h2": "The tabs"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Content",
+            "bold": true
+          },
+          ": what the component says and shows. Each kind of field has its own page: text, rich text, links, images, choices, lists and code."
+        ],
+        [
+          {
+            "text": "Options",
+            "bold": true
+          },
+          ": settings of how it works rather than what it says, such as which folder a list of pages lists, or how many it shows."
+        ],
+        [
+          {
+            "text": "Styles",
+            "bold": true
+          },
+          ": looks the theme offers for this component, as boxes to tick. Several can be on at once."
+        ]
+      ]
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-dialog-styles.png",
+            "alt": "The Styles tab of the Hero dialog with three boxes: Full width, Dark, and Cover, which is ticked"
+          }
+        ]
+      ],
+      "id": "9717b7dafc8f"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Styles",
+          "The tab of the component’s looks."
+        ],
+        [
+          "2",
+          "Looks",
+          "Tick one or more. Full width and Dark come with SeedPage; Cover comes from this site’s theme."
+        ]
+      ],
+      "id": "a12f99ba4aa7"
+    },
+    {
+      "p": "A style changes how a component looks inside its place on the page: colours, a background, the arrangement of its parts. How wide it is on each device is set in Layout mode, not with a style."
+    },
+    {
+      "h2": "Lists of items"
+    },
+    {
+      "p": "Some components hold a list: the questions of an accordion, the cards of a set of cards, the facts of Facts. Their dialog shows each item as a small form, with buttons to move it up or down or take it out, and Add an item at the end."
+    },
+    {
+      "p": "A list filled from a collection of the site, such as a table of opening hours kept in Data, shows no items here: it says which collection it shows, with Open in Data to change it there."
+    },
+    {
+      "h2": "A component with nothing to fill"
+    },
+    {
+      "p": "A few components make themselves from the site, such as the breadcrumb or the language switcher. Their dialog says so, and may have only Styles."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The component toolbar",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftoolbar.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Data",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fdata.json"
+          }
+        ],
+        [
+          {
+            "link": "Component catalog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "a1bf5dc4445a"
+    }
+  ]
+}
