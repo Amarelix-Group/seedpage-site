@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "A tour of the page editor: the top bar, the panel of components, content tree and assets, the canvas, and the Edit, Layout and Preview modes."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/editor/index.json"
+    ]
+  ]
+}

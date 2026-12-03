@@ -1,0 +1,220 @@
+{
+  "title": "The page editor",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "a728d560989e"
+    },
+    {
+      "h1": "The page editor"
+    },
+    {
+      "p": "The page editor is where a page is written. It opens from the Pages section of the console, in the same tab, and shows the page as it will look, with its theme, in the middle. You add components from the panel on the left and change them right on the page."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor.png",
+            "alt": "The page editor on the home page of Clear Accounts: the top bar with the site name, the panel and page buttons, the page title and address, the Edit mode button and your menu; the components panel on the left; the page on the right"
+          }
+        ]
+      ],
+      "id": "cab1f6f80c70"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Back to the console",
+          "The logo and the site name go back to the site’s console."
+        ],
+        [
+          "2",
+          "Panel",
+          "Shows or hides the panel on the left, for more room on the page."
+        ],
+        [
+          "3",
+          "Page",
+          "Opens the page menu: its properties, its template, the console."
+        ],
+        [
+          "4",
+          "Title and address",
+          "The page you are editing and where it is published."
+        ],
+        [
+          "5",
+          "Mode",
+          "Edit, Layout or Preview. The button names the mode you are in."
+        ],
+        [
+          "6",
+          "Your menu",
+          "Preferences, and Show advanced options."
+        ],
+        [
+          "7",
+          "Panel tabs",
+          "Components, the content tree, and the site’s assets."
+        ],
+        [
+          "8",
+          "Components",
+          "Every component this site has, by group, with a filter. Drag one into a container of the page."
+        ],
+        [
+          "9",
+          "The page",
+          "The canvas: the page as it will be published. Click a component to change it."
+        ]
+      ],
+      "id": "694e805f2761"
+    },
+    {
+      "h2": "The panel"
+    },
+    {
+      "p": "The panel has three tabs. Components lists what can be added, grouped (Text, Media, Lists and the others) and filtered as you type. The content tree shows the page’s containers and the components in each, in order: click one to select it on the page. Assets shows the site’s images and files, to drag onto an image component."
+    },
+    {
+      "h2": "The page menu"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-page-menu.png",
+            "alt": "The page menu open under the page button, with Page properties, Edit template and Open in the console"
+          }
+        ]
+      ],
+      "id": "20f8b61ee358"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Page properties",
+          "Title, description, image, address and the other settings of the page, without leaving the editor."
+        ],
+        [
+          "2",
+          "Edit template",
+          "Opens the template this page uses, in the same editor. A template change reaches every page made from it."
+        ],
+        [
+          "3",
+          "Open in the console",
+          "The page’s place in the console’s Pages section."
+        ]
+      ],
+      "id": "2f6e8473f785"
+    },
+    {
+      "p": "On a site kept in Google Drive, with advanced options on, the menu also has Open in Google Docs: the page’s Doc, where its components are tables."
+    },
+    {
+      "h2": "Modes"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/editor-modes.png",
+            "alt": "The mode menu open under the Edit button, with Edit, Layout and Preview"
+          }
+        ]
+      ],
+      "id": "0b0cd9016730"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Edit",
+          "Add, change, move and remove components. The mode the editor opens in."
+        ],
+        [
+          "2",
+          "Layout",
+          "Widths of components and columns per device (phone, tablet, desktop), with a device switcher above the page. An advanced option."
+        ],
+        [
+          "3",
+          "Preview",
+          "The page without the editor’s outlines and toolbars, links working, as a visitor sees it."
+        ]
+      ],
+      "id": "2fde51c57b4e"
+    },
+    {
+      "p": "Layout appears only with Show advanced options on, in your menu. A style chosen in Edit arranges what is inside a component; its width on each device is set only in Layout."
+    },
+    {
+      "h2": "Saving"
+    },
+    {
+      "p": "There is no Save button. Each change is saved as soon as it is made, and the site’s preview follows it. Publishing puts the saved pages online; until then, visitors see the last published version."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Pages in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fpages.json"
+          }
+        ],
+        [
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "For authors",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fauthors.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "4578ea683a8d"
+    }
+  ]
+}
