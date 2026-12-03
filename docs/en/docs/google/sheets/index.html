@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Sheets of a site · SeedPage</title>
+  <meta name="description" content="Every Google Sheet of a site in Drive and its tabs: the header row rule, conf/site with its theme tab, conf/policies and conf/resources, with examples.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/google/sheets/">
+  <meta property="og:title" content="The Sheets of a site">
+  <meta property="og:description" content="Every Google Sheet of a site in Drive and its tabs: the header row rule, conf/site with its theme tab, conf/policies and conf/resources, with examples.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/google/sheets/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Google Drive","item":"https://seedpage.uk/en/docs/google/"},{"@type":"ListItem","position":4,"name":"The Sheets of a site","item":"https://seedpage.uk/en/docs/google/sheets/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/identity/">Component identity in a Doc</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/containers/">Containers in a Doc</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/docs-and-seedpage/">Editing in Docs and in SeedPage</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/setup/">Set up Google access</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/sheets/">The Sheets of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/site-folder/">The site folder in Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/write-page/">Writing a page in Google Docs</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="breadcrumb__item" aria-current="page">The Sheets of a site</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>The Sheets of a site</h1><p>On a site kept in Google Drive, the configuration is in Google Sheets. SeedPage&#39;s console writes them for you, so most people never open one; this page is for administrators who prefer to work in the Sheet itself, or need to know what a value means.</p><h2 id="every-sheet">Every Sheet</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Sheet</p></th><th scope="col"><p>Tabs</p></th><th scope="col"><p>What it holds</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>conf/site</p></td><td><p>site, theme</p></td><td><p>The site&#39;s settings, and the theme&#39;s colours and fonts changed for this site.</p></td></tr>
+                            <tr><td><p>conf/policies</p></td><td><p>the first tab</p></td><td><p>Which components each container accepts.</p></td></tr>
+                            <tr><td><p>conf/resources</p></td><td><p>the first tab</p></td><td><p>Styles and scripts from other addresses.</p></td></tr>
+                            <tr><td><p>conf/templates/&lt;name&gt;</p></td><td><p>template, structure, layout</p></td><td><p>A template: its name, its components and containers, their widths.</p></td></tr>
+                            <tr><td><p>conf/models/&lt;name&gt;</p></td><td><p>the model&#39;s tabs</p></td><td><p>A content type: its fields and how its pages are made.</p></td></tr>
+                            <tr><td><p>content/page-settings/...</p></td><td><p>properties, layout</p></td><td><p>A page&#39;s properties and the widths of its components.</p></td></tr>
+                            <tr><td><p>content/fragment-settings/...</p></td><td><p>layout</p></td><td><p>The widths of a fragment&#39;s components.</p></td></tr>
+                            <tr><td><p>content/tags</p></td><td><p>the first tab</p></td><td><p>The site&#39;s tags and their names in each language.</p></td></tr>
+                            <tr><td><p>content/data/...</p></td><td><p>the first tab</p></td><td><p>A collection, such as opening hours or prices.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Templates are described in the <a href="/en/docs/reference/templates/">templates reference</a>, page properties in <a href="/en/docs/reference/page-properties/">Page properties</a>.</p><h2 id="the-header-row">The header row</h2><p>Every tab starts with a header row, which SeedPage skips. A tab has one of two shapes:</p><ul><li>key | value: a setting per row, its name in the first column and its value in the second. The header row is key, value.</li><li>Records: a row per thing, under a header naming the columns, such as policy, allowed. Columns are found by their name, so their order does not matter, and other columns are ignored.</li></ul><p>Names are read without regard to capitals or spaces around them. Empty rows are skipped. Where a value is yes or no, yes, true, x and 1 all mean yes. Where a value is a list, it is separated by commas.</p><p>A missing header row is the most common mistake: the first setting is then taken as the header, and skipped.</p><h2 id="conf-site-the-site-tab">conf/site, the site tab</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>key</p></th><th scope="col"><p>value</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>name</p></td><td><p>My Bistro</p></td></tr>
+                            <tr><td><p>domain</p></td><td><p>https://mybistro.com</p></td></tr>
+                            <tr><td><p>default_language</p></td><td><p>en</p></td></tr>
+                            <tr><td><p>other_languages</p></td><td><p>pt-BR, es</p></td></tr>
+                            <tr><td><p>theme</p></td><td><p>bistro</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Every key, what it does and what an empty value means: <a href="/en/docs/reference/site-settings/">Site settings</a>. A key SeedPage does not know is ignored with a warning.</p><h2 id="conf-site-the-theme-tab">conf/site, the theme tab</h2><p>Optional. The theme&#39;s values changed for this site alone, one per row, under the header token, value. Any value the theme defines can be changed; the base values are these:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>token</p></th><th scope="col"><p>value</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>color-primary</p></td><td><p>#1F6F3A</p></td></tr>
+                            <tr><td><p>color-on-primary</p></td><td><p>#ffffff</p></td></tr>
+                            <tr><td><p>color-fg</p></td><td><p>#1a1a1a</p></td></tr>
+                            <tr><td><p>color-bg</p></td><td><p>#ffffff</p></td></tr>
+                            <tr><td><p>font-heading</p></td><td><p>Georgia, serif</p></td></tr>
+                            <tr><td><p>radius</p></td><td><p>8px</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>color-fg, color-bg, color-muted, color-line, color-surface: text, background, quiet text, lines and tinted areas.</li><li>color-primary and color-on-primary: the accent colour, and the text written on it. Keep them contrasting, so the text stays readable.</li><li>font-body, font-heading: font stacks, as in CSS.</li><li>max-width, measure, radius, space, space-lg: the page width, the reading width, corner rounding and spacing.</li></ul><p>The setup wizard writes this tab when a starter site is made with the colours you chose. The console has no screen for it: change it here. The theme itself is chosen in <a href="/en/docs/console/settings-look/">Look</a>.</p><h2 id="conf-policies">conf/policies</h2><p>Optional. Which components a container accepts, so a sidebar takes only short things, for example. Each policy is a row: its name, and the components it allows separated by commas, by their names in the catalog. container and fragment can be allowed too.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>policy</p></th><th scope="col"><p>allowed</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>sidebar</p></td><td><p>cta, text, fragment</p></td></tr>
+                            <tr><td><p>gallery-only</p></td><td><p>gallery, image</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A template gives a policy to a container in the policy column of its structure tab. A container without one, or a site without this Sheet, takes every component. The editor offers only the allowed components, and refuses others dropped there.</p><h2 id="conf-resources">conf/resources</h2><p>Optional. Styles and scripts the site loads from another address: a font service, a booking widget. Each is a row: its address, and where it loads.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>address</p></th><th scope="col"><p>where</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>https://fonts.example.com/inter.css</p></td><td><p>**</p></td></tr>
+                            <tr><td><p>https://widget.example.com/book.js</p></td><td><p>/reservations/**</p></td></tr>
+                            <tr><td><p>https://cdn.example.com/blog.css</p></td><td><p>template:article</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>address: an https address ending in .css or .js. Nothing else is accepted: no code is kept in Drive.</li><li>where: ** for every page; /menu/ for one page; /blog/* for the pages just under /blog/; /blog/** for every page under it; template:article for the pages made from a template. Several, separated by commas. A pattern serves every language: /menu/ also matches /pt-br/menu/.</li></ul><p>The hosts of these addresses are added to the site&#39;s Content Security Policy, so the browser lets them load; nothing else from those hosts is allowed.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>&quot;The resource is not an https address of a .css or .js file&quot;: the address is http, or has no .css or .js at its end.</li><li>&quot;The resource has no place to load&quot;: its where is empty. Write ** for every page.</li><li>&quot;The policy is defined twice&quot;: two rows with the same name; the last one is used.</li><li>&quot;The site settings have a key SeedPage does not know&quot;: a misspelled key in the site tab. It is ignored.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/google/site-folder/">The site folder in Drive</a></li><li><a href="/en/docs/reference/site-settings/">Site settings</a></li><li><a href="/en/docs/console/settings/">Settings</a></li><li><a href="/en/docs/reference/templates/">Templates</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#every-sheet">Every Sheet</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-header-row">The header row</a></li>
+            <li class="toc__item"><a class="toc__link" href="#conf-site-the-site-tab">conf/site, the site tab</a></li>
+            <li class="toc__item"><a class="toc__link" href="#conf-site-the-theme-tab">conf/site, the theme tab</a></li>
+            <li class="toc__item"><a class="toc__link" href="#conf-policies">conf/policies</a></li>
+            <li class="toc__item"><a class="toc__link" href="#conf-resources">conf/resources</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-something-goes-wrong">When something goes wrong</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

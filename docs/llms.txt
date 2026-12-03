@@ -92,6 +92,7 @@
 - [Editing in Docs and in SeedPage](https://seedpage.uk/en/docs/google/docs-and-seedpage/): One site edited both in Google Docs and in SeedPage's editor: what each one writes, the preview, refreshing, history in Drive and two people at once.
 - [Component identity in a Doc](https://seedpage.uk/en/docs/google/identity/): How SeedPage tells the tables of a Doc apart: a hidden named range around each one, what it keeps, and what copying or retyping a table in Docs does.
 - [Set up Google access](https://seedpage.uk/en/docs/google/setup/): Let SeedPage reach Google Drive: your own Google Cloud project, the three APIs, the consent screen, a Desktop app client, signing in, a team and CI.
+- [The Sheets of a site](https://seedpage.uk/en/docs/google/sheets/): Every Google Sheet of a site in Drive and its tabs: the header row rule, conf/site with its theme tab, conf/policies and conf/resources, with examples.
 - [The site folder in Drive](https://seedpage.uk/en/docs/google/site-folder/): What is in a site's folder in Google Drive: conf for administrators, content for editors, every file and folder, sharing, and making one from a starter.
 - [Writing a page in Google Docs](https://seedpage.uk/en/docs/google/write-page/): How a Google Doc becomes a page: the title, text and headings, components as tables, variants, rows, images, links, lists and empty cells.
 - [Publishing](https://seedpage.uk/en/docs/publishing/): What Publish does: SeedPage turns the site into plain files and sends them to a free host, GitHub Pages or Cloudflare Pages, where visitors read them.
