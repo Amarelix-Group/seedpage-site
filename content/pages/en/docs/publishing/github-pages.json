@@ -175,7 +175,14 @@
       "h2": "What GitHub Pages does not do"
     },
     {
-      "p": "GitHub Pages sends every file with its own rules: it ignores the security headers and the cache rules SeedPage writes for the site. The pages still carry their content security policy inside them, and Lighthouse scores do not change. A site that needs the headers can move to Cloudflare Pages, which applies them."
+      "p": [
+        "GitHub Pages sends every file with its own rules: it ignores the security headers and the cache rules SeedPage writes for the site. The pages still carry their content security policy inside them, and Lighthouse scores do not change. A site that needs the headers can move to ",
+        {
+          "link": "Cloudflare Pages",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fcloudflare-pages.json"
+        },
+        ", which applies them."
+      ]
     },
     {
       "h2": "When something goes wrong"

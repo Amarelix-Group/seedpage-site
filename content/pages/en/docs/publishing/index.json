@@ -28,12 +28,16 @@
           ": the pages go to a public repository in your GitHub account, at an address like name.github.io. The simplest: a GitHub account is all it needs."
         ],
         [
-          "Cloudflare Pages: the pages go to a project in your Cloudflare account, at an address like name.pages.dev. It also applies the site's security headers, which GitHub Pages ignores."
+          {
+            "link": "Cloudflare Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fcloudflare-pages.json"
+          },
+          ": the pages go to a project in your Cloudflare account, at an address like name.pages.dev. It also applies the site's security headers, which GitHub Pages ignores."
         ]
       ]
     },
     {
-      "p": "Either one can use your own domain instead of its address."
+      "p": "On GitHub Pages the site can have a domain of your own instead of that address. Cloudflare Pages publishes at its pages.dev address: SeedPage does not set up a domain of your own there yet."
     },
     {
       "h2": "The first time"
@@ -119,6 +123,12 @@
           {
             "link": "GitHub Pages",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fgithub-pages.json"
+          }
+        ],
+        [
+          {
+            "link": "Cloudflare Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fcloudflare-pages.json"
           }
         ],
         [
