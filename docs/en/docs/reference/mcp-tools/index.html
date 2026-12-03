@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCP tools · SeedPage</title>
+  <meta name="description" content="The tools SeedPage offers AI agents over MCP: what each does and the arguments it takes.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/reference/mcp-tools/">
+  <meta property="og:title" content="MCP tools">
+  <meta property="og:description" content="The tools SeedPage offers AI agents over MCP: what each does and the arguments it takes.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/reference/mcp-tools/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Reference","item":"https://seedpage.uk/en/docs/reference/"},{"@type":"ListItem","position":4,"name":"MCP tools","item":"https://seedpage.uk/en/docs/reference/mcp-tools/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-1">Menu</button>
+            <ul class="nav__list" id="nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language">
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="nav-2">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/commands/">Commands</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/field-kinds/">Field kinds</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/interface-texts/">Interface texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/keyboard-shortcuts/">Keyboard shortcuts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/mcp-tools/" aria-current="page">MCP tools</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/page-properties/">Page properties</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/site-settings/">Site settings</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/templates/">Template columns</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/visitor-texts/">Visitor texts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/warnings/">Warnings</a></li>
+                  </ul></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/reference/">Reference</a></li>
+                  <li class="breadcrumb__item" aria-current="page">MCP tools</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>MCP tools</h1><p>SeedPage is an MCP server: an AI agent you already use (Claude, Codex, Gemini, Antigravity and others) can read and change your sites from its own chat, with the same rules as the editor. Turn it on in the console’s AI section, which makes a key and shows the configuration to paste into each agent. It answers only on this computer, only while SeedPage runs and only while it is on.</p><h2 id="how-agents-connect">How agents connect</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Way</p></th><th scope="col"><p>What to configure</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>By command</p></td><td><p>node src/mcp-bridge.js with SEEDPAGE_HOME set to SeedPage’s home folder. The bridge reads the port and the key each time, so a new key needs no new configuration.</p></td></tr>
+                            <tr><td><p>By address</p></td><td><p>POST to /seedpage/mcp on this computer’s address and SeedPage’s port, with the key as Authorization: Bearer &lt;key&gt; (Streamable HTTP, JSON answers). A request from a web page is refused.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-tools">The tools</h2><p>Every tool but list_sites takes the site’s name. Tools that delete tell the agent to ask you first; every change is kept in the site’s history.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Tool</p></th><th scope="col"><p>Kind</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><a class="button" href="#list-sites">list_sites</a></td><td><p>Reads</p></td><td><p>Lists the sites in SeedPage by name.</p></td></tr>
+                            <tr><td><a class="button" href="#get-site">get_site</a></td><td><p>Reads</p></td><td><p>A site&#39;s outline: languages, breakpoints, pages (address, title, template, language), pages not translated yet, templates with the components each container allows, the components with their fields and variants, fragments, tags and image assets. Also the content types (fields with their types, the pages their items go under) and their items (id, title, type, group folder, language, page address).</p></td></tr>
+                            <tr><td><a class="button" href="#get-page">get_page</a></td><td><p>Reads</p></td><td><p>A page (or fragment:&lt;key&gt;): its title, template, properties, layout, and its containers with their components (id, type, variants, fields, items, options).</p></td></tr>
+                            <tr><td><a class="button" href="#create-page">create_page</a></td><td><p>Changes</p></td><td><p>Creates a page under another, with a template and a title.</p></td></tr>
+                            <tr><td><a class="button" href="#translate-page">translate_page</a></td><td><p>Changes</p></td><td><p>Makes the page in another language at the same place of its tree, as a copy to translate there. The page above it must exist in that language.</p></td></tr>
+                            <tr><td><a class="button" href="#insert-component">insert_component</a></td><td><p>Changes</p></td><td><p>Puts a component into a container of a page at a position, with its fields; without fields it gets its example content.</p></td></tr>
+                            <tr><td><a class="button" href="#update-component">update_component</a></td><td><p>Changes</p></td><td><p>Changes a component&#39;s fields, items, options or variants; what is not sent keeps its value.</p></td></tr>
+                            <tr><td><a class="button" href="#update-text">update_text</a></td><td><p>Changes</p></td><td><p>Changes a text between components (its id from get_page), written whole: a line per paragraph, &quot;# &quot; and &quot;## &quot; headings, &quot;- &quot; bullets.</p></td></tr>
+                            <tr><td><a class="button" href="#move-component">move_component</a></td><td><p>Changes</p></td><td><p>Moves a component to a position of a container of the same page.</p></td></tr>
+                            <tr><td><a class="button" href="#set-layout">set_layout</a></td><td><p>Changes</p></td><td><p>Sets how many of the 12 columns a component takes per screen size.</p></td></tr>
+                            <tr><td><a class="button" href="#set-properties">set_properties</a></td><td><p>Changes</p></td><td><p>Changes a page&#39;s properties (description, tags, template, navigation and so on).</p></td></tr>
+                            <tr><td><a class="button" href="#get-template">get_template</a></td><td><p>Reads</p></td><td><p>A template&#39;s structure (its containers and fixed components, with id, type, editable, policy, variants) and layout.</p></td></tr>
+                            <tr><td><a class="button" href="#move-page">move_page</a></td><td><p>Changes</p></td><td><p>Moves or renames a page: it goes under another page with a new name. Not for a page with pages under it.</p></td></tr>
+                            <tr><td><a class="button" href="#set-site-settings">set_site_settings</a></td><td><p>Changes</p></td><td><p>Changes the site&#39;s settings (name, domain, languages, theme, logo, title template, default sharing image, container mode, home page).</p></td></tr>
+                            <tr><td><a class="button" href="#save-tag">save_tag</a></td><td><p>Changes</p></td><td><p>Adds a tag or changes its title and its titles per language.</p></td></tr>
+                            <tr><td><a class="button" href="#save-policy">save_policy</a></td><td><p>Changes</p></td><td><p>Creates or changes a policy: the list of components a container with it takes. Set it on a template&#39;s container with set_template_container.</p></td></tr>
+                            <tr><td><a class="button" href="#create-fragment">create_fragment</a></td><td><p>Changes</p></td><td><p>Creates an empty fragment (a piece of content reused on pages, like a footer); fill it as a page with the address fragment:&lt;key&gt;.</p></td></tr>
+                            <tr><td><a class="button" href="#set-template-container">set_template_container</a></td><td><p>Changes</p></td><td><p>Sets which components a container of a template allows (by an existing policy from get_site) or its variants.</p></td></tr>
+                            <tr><td><a class="button" href="#set-template-layout">set_template_layout</a></td><td><p>Changes</p></td><td><p>Sets how many of the 12 columns a component of a template takes per screen size.</p></td></tr>
+                            <tr><td><a class="button" href="#get-item">get_item</a></td><td><p>Reads</p></td><td><p>A content item (an event, a news story...): its type, group folder, language, page address and its values by field name.</p></td></tr>
+                            <tr><td><a class="button" href="#create-item">create_item</a></td><td><p>Changes</p></td><td><p>Creates an item of a content type in a group folder, with its values; its page appears under the type&#39;s parent page at the next build. Values are checked against the type.</p></td></tr>
+                            <tr><td><a class="button" href="#update-item">update_item</a></td><td><p>Changes</p></td><td><p>Changes an item&#39;s values; the fields not sent keep theirs. Values are checked against the type.</p></td></tr>
+                            <tr><td><a class="button" href="#translate-item">translate_item</a></td><td><p>Changes</p></td><td><p>Makes the item in another language of the site, as a copy to translate there with update_item.</p></td></tr>
+                            <tr><td><a class="button" href="#move-item">move_item</a></td><td><p>Changes</p></td><td><p>Moves an item to another group folder of its type (e.g. from 2026 to 2027). Its address stays.</p></td></tr>
+                            <tr><td><a class="button" href="#remove-component">remove_component</a></td><td><p>Deletes</p></td><td><p>Removes a component from a page. Destructive: ask the person first.</p></td></tr>
+                            <tr><td><a class="button" href="#delete-page">delete_page</a></td><td><p>Deletes</p></td><td><p>Moves a page and its settings to the trash (Google Drive&#39;s, or the site folder&#39;s). Destructive: ask the person first.</p></td></tr>
+                            <tr><td><a class="button" href="#delete-item">delete_item</a></td><td><p>Deletes</p></td><td><p>Moves an item to the trash; its page leaves the site at the next build. Destructive: ask the person first.</p></td></tr>
+                            <tr><td><a class="button" href="#delete-tag">delete_tag</a></td><td><p>Deletes</p></td><td><p>Removes a tag and the tags under it from the site&#39;s list; pages keep naming it. Destructive: ask the person first.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="list-sites">list_sites</h3><p>Lists the sites in SeedPage by name.</p><h3 id="get-site">get_site</h3><p>A site&#39;s outline: languages, breakpoints, pages (address, title, template, language), pages not translated yet, templates with the components each container allows, the components with their fields and variants, fragments, tags and image assets. Also the content types (fields with their types, the pages their items go under) and their items (id, title, type, group folder, language, page address).</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="get-page">get_page</h3><p>A page (or fragment:&lt;key&gt;): its title, template, properties, layout, and its containers with their components (id, type, variants, fields, items, options).</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="create-page">create_page</h3><p>Creates a page under another, with a template and a title.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>parent</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The address of the page it goes under</p></td></tr>
+                            <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>Its name, which makes its address</p></td></tr>
+                            <tr><td><p>template</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A template name from get_site</p></td></tr>
+                            <tr><td><p>title</p></td><td><p>string</p></td><td><p>No</p></td><td><p>Its title (Heading 1)</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="translate-page">translate_page</h3><p>Makes the page in another language at the same place of its tree, as a copy to translate there. The page above it must exist in that language.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>language</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The language tag to make it in, e.g. es</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="insert-component">insert_component</h3><p>Puts a component into a container of a page at a position, with its fields; without fields it gets its example content.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>container</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A container of the page</p></td></tr>
+                            <tr><td><p>index</p></td><td><p>integer</p></td><td><p>No</p></td><td><p>Its position in the container, 0 first (default)</p></td></tr>
+                            <tr><td><p>type</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A component name from get_site</p></td></tr>
+                            <tr><td><p>variants</p></td><td><p>list of string</p></td><td><p>No</p></td><td><p>Variant names of the component, from get_site; an empty list for none</p></td></tr>
+                            <tr><td><p>fields</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line. Link: { text, href } or a page address. Image: { asset: &quot;&lt;asset path&gt;&quot; }.</p></td></tr>
+                            <tr><td><p>items</p></td><td><p>list of object</p></td><td><p>No</p></td><td><p>The repeated items of a list component, each an object of its item fields</p></td></tr>
+                            <tr><td><p>options</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Option values by name</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="update-component">update_component</h3><p>Changes a component&#39;s fields, items, options or variants; what is not sent keeps its value.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The component&#39;s id, from get_page</p></td></tr>
+                            <tr><td><p>variants</p></td><td><p>list of string</p></td><td><p>No</p></td><td><p>Variant names of the component, from get_site; an empty list for none</p></td></tr>
+                            <tr><td><p>fields</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line. Link: { text, href } or a page address. Image: { asset: &quot;&lt;asset path&gt;&quot; }.</p></td></tr>
+                            <tr><td><p>items</p></td><td><p>list of object</p></td><td><p>No</p></td><td><p>The repeated items of a list component, each an object of its item fields</p></td></tr>
+                            <tr><td><p>options</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Option values by name</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="update-text">update_text</h3><p>Changes a text between components (its id from get_page), written whole: a line per paragraph, &quot;# &quot; and &quot;## &quot; headings, &quot;- &quot; bullets.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The text&#39;s id, from get_page</p></td></tr>
+                            <tr><td><p>text</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The whole text: a line per paragraph; &quot;# &quot;, &quot;## &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="move-component">move_component</h3><p>Moves a component to a position of a container of the same page.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The component&#39;s id</p></td></tr>
+                            <tr><td><p>container</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The container it goes into</p></td></tr>
+                            <tr><td><p>index</p></td><td><p>integer</p></td><td><p>No</p></td><td><p>Its position in that container, 0 first (default)</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="set-layout">set_layout</h3><p>Sets how many of the 12 columns a component takes per screen size.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The component&#39;s id</p></td></tr>
+                            <tr><td><p>spans</p></td><td><p>object</p></td><td><p>Yes</p></td><td><p>Columns (1-12) per screen size, by breakpoint name from get_site, e.g. { &quot;md&quot;: 6 }</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="set-properties">set_properties</h3><p>Changes a page&#39;s properties (description, tags, template, navigation and so on).</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>values</p></td><td><p>object</p></td><td><p>Yes</p></td><td><p>Property values by key (title, description, tags, template, ...); an empty value removes the key</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="get-template">get_template</h3><p>A template&#39;s structure (its containers and fixed components, with id, type, editable, policy, variants) and layout.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A template name from get_site</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="move-page">move_page</h3><p>Moves or renames a page: it goes under another page with a new name. Not for a page with pages under it.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>parent</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The address of the page it goes under</p></td></tr>
+                            <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>Its new name, which makes its address</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="set-site-settings">set_site_settings</h3><p>Changes the site&#39;s settings (name, domain, languages, theme, logo, title template, default sharing image, container mode, home page).</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>values</p></td><td><p>object</p></td><td><p>Yes</p></td><td><p>Site settings by key (name, domain, default_language, other_languages, theme, logo, title_template, default_og_image, container_mode, home_page); an empty value goes back to the default</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="save-tag">save_tag</h3><p>Adds a tag or changes its title and its titles per language.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>key</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The tag&#39;s slug, e.g. hiking or region/peru</p></td></tr>
+                            <tr><td><p>title</p></td><td><p>string</p></td><td><p>No</p></td><td><p>Its title</p></td></tr>
+                            <tr><td><p>titles</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Its title per language tag, e.g. { &quot;pt-BR&quot;: &quot;Trilhas&quot; }</p></td></tr>
+                            <tr><td><p>created</p></td><td><p>boolean</p></td><td><p>No</p></td><td><p>true for a new tag: refused when it exists</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="save-policy">save_policy</h3><p>Creates or changes a policy: the list of components a container with it takes. Set it on a template&#39;s container with set_template_container.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The policy&#39;s name; one with this name is replaced</p></td></tr>
+                            <tr><td><p>allowed</p></td><td><p>list of string</p></td><td><p>Yes</p></td><td><p>The component names a container with this policy takes</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="create-fragment">create_fragment</h3><p>Creates an empty fragment (a piece of content reused on pages, like a footer); fill it as a page with the address fragment:&lt;key&gt;.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>folder</p></td><td><p>string</p></td><td><p>No</p></td><td><p>A folder of fragments, empty for the top</p></td></tr>
+                            <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>Its name, which makes its key</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="set-template-container">set_template_container</h3><p>Sets which components a container of a template allows (by an existing policy from get_site) or its variants.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A template name from get_site</p></td></tr>
+                            <tr><td><p>container</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>One of its editable containers</p></td></tr>
+                            <tr><td><p>policy</p></td><td><p>string</p></td><td><p>No</p></td><td><p>A policy name from get_site (the components it allows); empty: any component</p></td></tr>
+                            <tr><td><p>variants</p></td><td><p>list of string</p></td><td><p>No</p></td><td><p>Variant names of the component, from get_site; an empty list for none</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="set-template-layout">set_template_layout</h3><p>Sets how many of the 12 columns a component of a template takes per screen size.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A template name</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A component of its structure</p></td></tr>
+                            <tr><td><p>spans</p></td><td><p>object</p></td><td><p>Yes</p></td><td><p>Columns (1-12) per breakpoint name</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="get-item">get_item</h3><p>A content item (an event, a news story...): its type, group folder, language, page address and its values by field name.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>An item&#39;s id, from get_site</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="create-item">create_item</h3><p>Creates an item of a content type in a group folder, with its values; its page appears under the type&#39;s parent page at the next build. Values are checked against the type.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>model</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A content type name from get_site</p></td></tr>
+                            <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>Its name, which makes its address</p></td></tr>
+                            <tr><td><p>folder</p></td><td><p>string</p></td><td><p>No</p></td><td><p>A group folder of the type, e.g. 2027, empty for the top</p></td></tr>
+                            <tr><td><p>language</p></td><td><p>string</p></td><td><p>No</p></td><td><p>The language tag it is written in (sites with several languages); the main one by default</p></td></tr>
+                            <tr><td><p>values</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line. Link: { text, href } or an address. Picture: { asset: &quot;&lt;asset path&gt;&quot; }. A field left out keeps its value.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="update-item">update_item</h3><p>Changes an item&#39;s values; the fields not sent keep theirs. Values are checked against the type.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>An item&#39;s id, from get_site</p></td></tr>
+                            <tr><td><p>values</p></td><td><p>object</p></td><td><p>Yes</p></td><td><p>Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line. Link: { text, href } or an address. Picture: { asset: &quot;&lt;asset path&gt;&quot; }. A field left out keeps its value.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="translate-item">translate_item</h3><p>Makes the item in another language of the site, as a copy to translate there with update_item.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>An item&#39;s id</p></td></tr>
+                            <tr><td><p>language</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The language tag to make it in, e.g. pt-BR</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="move-item">move_item</h3><p>Moves an item to another group folder of its type (e.g. from 2026 to 2027). Its address stays.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>An item&#39;s id</p></td></tr>
+                            <tr><td><p>folder</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The group folder it goes to, empty for the top</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="remove-component">remove_component</h3><p>Removes a component from a page. Destructive: ask the person first.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The component&#39;s id</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="delete-page">delete_page</h3><p>Moves a page and its settings to the trash (Google Drive&#39;s, or the site folder&#39;s). Destructive: ask the person first.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="delete-item">delete_item</h3><p>Moves an item to the trash; its page leaves the site at the next build. Destructive: ask the person first.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>An item&#39;s id</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="delete-tag">delete_tag</h3><p>Removes a tag and the tags under it from the site&#39;s list; pages keep naming it. Destructive: ask the person first.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Argument</p></th><th scope="col"><p>Type</p></th><th scope="col"><p>Required</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
+                            <tr><td><p>key</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The tag&#39;s slug; the tags under it go too</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="refusals">Refusals</h2><p>When SeedPage refuses a call, the agent is told why and what to do, with a code:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What the agent is told</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>unknown_policy</p></td><td><p>There is no policy with that name; get_site lists the policies and the components each allows.</p></td></tr>
+                            <tr><td><p>failed</p></td><td><p>SeedPage could not do it:</p></td></tr>
+                            <tr><td><p>signed_out</p></td><td><p>Google no longer accepts SeedPage&#39;s sign-in. Ask the person to sign in again in SeedPage&#39;s list of sites.</p></td></tr>
+                            <tr><td><p>unknown_site</p></td><td><p>There is no site with that name; call list_sites.</p></td></tr>
+                            <tr><td><p>not_found</p></td><td><p>That page, component or container is not there; read the site or the page again.</p></td></tr>
+                            <tr><td><p>not_allowed</p></td><td><p>That container does not allow this component; get_site lists what each container allows.</p></td></tr>
+                            <tr><td><p>exists</p></td><td><p>There is already a page at that address.</p></td></tr>
+                            <tr><td><p>has_children</p></td><td><p>That page has pages under it: move or delete them first.</p></td></tr>
+                            <tr><td><p>missing_parent</p></td><td><p>The page above it does not exist yet: create or translate that one first.</p></td></tr>
+                            <tr><td><p>invalid_name</p></td><td><p>A page name needs letters or digits.</p></td></tr>
+                            <tr><td><p>unknown_component</p></td><td><p>There is no such component on this site; get_site lists them.</p></td></tr>
+                            <tr><td><p>read_only</p></td><td><p>This site can be read but not written by SeedPage.</p></td></tr>
+                            <tr><td><p>invalid_setting</p></td><td><p>That property cannot take this value.</p></td></tr>
+                            <tr><td><p>unknown_field</p></td><td><p>The component has no field or option with that name; get_site lists its fields.</p></td></tr>
+                            <tr><td><p>unknown_asset</p></td><td><p>There is no image asset at that path; get_site lists them.</p></td></tr>
+                            <tr><td><p>invalid_value</p></td><td><p>That value cannot go in this field: send text, { text, href } or { asset }.</p></td></tr>
+                            <tr><td><p>invalid_span</p></td><td><p>A span is a whole number from 1 to 12, by a breakpoint name from get_site.</p></td></tr>
+                            <tr><td><p>not_a_component</p></td><td><p>That is text between components: change it with update_text, not with the component tools.</p></td></tr>
+                            <tr><td><p>item_missing_required</p></td><td><p>A required field of the item is empty; get_site lists the type&#39;s fields.</p></td></tr>
+                            <tr><td><p>invalid_item_value</p></td><td><p>A value does not fit its field: dates as YYYY-MM-DD, date and time as YYYY-MM-DDTHH:MM, numbers as digits, yes/no, a choice from the field&#39;s options, another item by its name (get_site lists the items).</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/reference/keyboard-shortcuts/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Keyboard shortcuts</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/reference/page-properties/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Page properties</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#how-agents-connect">How agents connect</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-tools">The tools</a></li>
+            <li class="toc__item"><a class="toc__link" href="#refusals">Refusals</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-518b528424.js" integrity="sha256-UYtShCTfESSn3RI9IBRid/zcpcO9TdmsMBf05+2QCL4="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
