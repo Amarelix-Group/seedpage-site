@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Set up Google access · SeedPage</title>
+  <meta name="description" content="Let SeedPage reach Google Drive: your own Google Cloud project, the three APIs, the consent screen, a Desktop app client, signing in, a team and CI.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/google/setup/">
+  <meta property="og:title" content="Set up Google access">
+  <meta property="og:description" content="Let SeedPage reach Google Drive: your own Google Cloud project, the three APIs, the consent screen, a Desktop app client, signing in, a team and CI.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/google/setup/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Google Drive","item":"https://seedpage.uk/en/docs/google/"},{"@type":"ListItem","position":4,"name":"Set up Google access","item":"https://seedpage.uk/en/docs/google/setup/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/setup/">Set up Google access</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Set up Google access</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Set up Google access</h1><p>A site kept in Google Drive is read and written by SeedPage as you: with your Google sign-in, through your own Google Cloud project. No service of SeedPage sits between your computer and Drive, and Drive&#39;s sharing decides what each person may see and change. Setting this up is done once per installation, by an administrator, and takes about fifteen minutes. Sites on this computer or on GitHub need none of it.</p><h2 id="why-a-project-of-your-own">Why a project of your own</h2><ul><li>Your sites&#39; pages and settings never pass through anyone else&#39;s servers or accounts.</li><li>The limits Google sets on reads and writes are yours alone, not shared with every SeedPage installation.</li><li>If SeedPage stopped existing tomorrow, your access to your sites would not change.</li></ul><h2 id="before-you-start">Before you start</h2><ul><li>A Google account: a Google Workspace account of your company, or a personal Gmail.</li><li>SeedPage installed on this computer.</li></ul><h2 id="create-the-project-and-turn-on-the-apis">Create the project and turn on the APIs</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Open console.cloud.google.com and sign in. The first time, accept Google Cloud&#39;s terms. No payment card is needed.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">In the project picker at the top, choose New project. Give it a name, such as SeedPage, and Create. Make sure it is the project selected at the top.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Open the menu, APIs and services, Library. Search for Google Drive API, open it and choose Enable. Do the same for Google Docs API and Google Sheets API.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-consent-screen">The consent screen</h2><p>The consent screen is what Google shows when someone signs in to SeedPage: the name of the app and what it asks for.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">In APIs and services, open OAuth consent screen and choose Get started.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">App name: SeedPage, or your company&#39;s name for it. User support email: yours. Next.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Audience: Internal if you are on Google Workspace and only people of your organization will sign in. External on a personal Gmail, or to let people outside the organization in. Next.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Contact information: your e-mail. Next, accept the policy, and Create.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">External only: open Audience, and under Publishing status choose Publish app, then Confirm. Do not ask for verification.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>What each choice means:</p><ul><li>Internal: no warning when people sign in, and sign-ins do not expire.</li><li>External, published: the first time each person signs in, Google says it has not verified the app. They choose Advanced, then Go to SeedPage. Up to 100 people can sign in this way, which is plenty for a team. Your project is the app, so the warning is about your own project.</li><li>External, left in Testing: only the test users you list may sign in, and every sign-in expires after 7 days. Avoid it.</li></ul><h2 id="the-client">The client</h2><p>The client is what tells Google that a sign-in comes from SeedPage on your project.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">In the consent screen&#39;s pages, open Clients and choose Create client.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Application type: Desktop app. Name: SeedPage. Create.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Download the JSON file it offers. Its name starts with client_secret_.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">In a terminal, in the SeedPage folder, give it to SeedPage. It is copied to SeedPage home as google-client.json, and the downloaded file can be deleted.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run google -- client <span class="code__keyword">--file</span> ~/Downloads/client_secret_….json</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="sign-in">Sign in</h2><p>Each person signs in with their own Google account. In the list of sites, Sign in with Google opens Google&#39;s page in the browser; or, in a terminal:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run google -- login</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Choose the account, allow SeedPage to see and change Drive files, Docs and Sheets, and the page says you can close it. The sign-in is kept in SeedPage home as google-user.json, readable only by you. To see how SeedPage reaches Google:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run google -- status</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>SeedPage asks for all of Drive because a site is a folder of Docs, Sheets and images that people also make and change in Drive itself. It only opens the sites in its list.</p><h2 id="a-team">A team</h2><p>Give the client file to everyone who will edit the sites, on their own computer: each runs the client command with it, then signs in with their own account. A Desktop app&#39;s client is not a secret for Google; what protects the sites is each person&#39;s sign-in and Drive&#39;s sharing. Share the site&#39;s folder in Drive with each of them: Editor to change pages, Viewer to only read.</p><h2 id="signing-out">Signing out</h2><ul><li>On this computer: delete google-user.json from SeedPage home. SeedPage then asks to sign in again.</li><li>Everywhere: in your Google account, Security, Your connections to third-party apps and services, choose SeedPage and remove its access. Every sign-in made with it stops working.</li></ul><h2 id="publishing-from-ci">Publishing from CI</h2><p>A build on GitHub Actions cannot sign in as a person. It reads the site with a service account of the same project instead, read-only and without a key file: see <a href="/en/docs/publishing/ci/">Publishing from CI</a>.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>&quot;The Google client file was not found&quot;: the client step was not done on this computer. Run it with the downloaded file.</li><li>&quot;Google no longer accepts the sign-in&quot;: it expired (an External app left in Testing), or access was removed from the Google account. Sign in again.</li><li>Access blocked, or the app is not allowed: an Internal app and an account outside the organization, or an External app in Testing and an account not in its test users.</li><li>An API has not been used in this project or is disabled: turn on the API the message names, and wait a minute.</li><li>&quot;Google asked SeedPage to slow down&quot;: too many reads in a minute, usually the first build of a large site. SeedPage waits and goes on by itself.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/google/">Google Drive</a></li><li><a href="/en/docs/getting-started/seedpage-home/">SeedPage home</a></li><li><a href="/en/docs/sites/create/">Create a site</a></li><li><a href="/en/docs/publishing/ci/">Publishing from CI</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#why-a-project-of-your-own">Why a project of your own</a></li>
+            <li class="toc__item"><a class="toc__link" href="#before-you-start">Before you start</a></li>
+            <li class="toc__item"><a class="toc__link" href="#create-the-project-and-turn-on-the-apis">Create the project and turn on the APIs</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-consent-screen">The consent screen</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-client">The client</a></li>
+            <li class="toc__item"><a class="toc__link" href="#sign-in">Sign in</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-team">A team</a></li>
+            <li class="toc__item"><a class="toc__link" href="#signing-out">Signing out</a></li>
+            <li class="toc__item"><a class="toc__link" href="#publishing-from-ci">Publishing from CI</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-something-goes-wrong">When something goes wrong</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
