@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A domain of your own · SeedPage</title>
+  <meta name="description" content="Publish a site at your own domain on GitHub Pages: the address setting, the DNS records SeedPage shows, Cloudflare and other providers, and HTTPS.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/publishing/own-domain/">
+  <meta property="og:title" content="A domain of your own">
+  <meta property="og:description" content="Publish a site at your own domain on GitHub Pages: the address setting, the DNS records SeedPage shows, Cloudflare and other providers, and HTTPS.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/publishing/own-domain/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/5a123192aedc-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Publishing","item":"https://seedpage.uk/en/docs/publishing/"},{"@type":"ListItem","position":4,"name":"A domain of your own","item":"https://seedpage.uk/en/docs/publishing/own-domain/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/own-domain/">A domain of your own</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/change-destination/">Change where a site is published</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/cloudflare-pages/">Cloudflare Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/github-pages/">GitHub Pages</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="breadcrumb__item" aria-current="page">A domain of your own</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>A domain of your own</h1><p>Instead of an address like your-name.github.io/clear-accounts, a site can live at a domain of your own, such as clearaccounts.com. You buy the domain from a registrar, write it in the site&#39;s settings, publish, and point the domain at GitHub with a few DNS records. This works on GitHub Pages; on Cloudflare Pages SeedPage does not set up a domain of your own yet.</p><h2 id="write-it-in-settings">Write it in Settings</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/5a123192aedc-1600.webp" srcset="/assets/img/5a123192aedc-400.webp 400w, /assets/img/5a123192aedc-800.webp 800w, /assets/img/5a123192aedc-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="Settings, General: Address where it is published holding https://clearaccounts.com, and Save" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Address where it is published</p></td><td><p>Your domain, with https:// in front: https://clearaccounts.com, or https://www.clearaccounts.com, or a subdomain such as https://shop.clearaccounts.com.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Save</p></td><td><p>Keeps it. The next publish uses it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The address is the domain alone. A path after it, such as https://example.com/shop, is not possible: GitHub Pages shows a domain&#39;s site at its root, and the publish stops and says so.</p><h2 id="publish">Publish</h2><p>Publish as usual. SeedPage keeps your domain as the site&#39;s address, tells GitHub about it, and at the end shows the DNS records to create:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/8f367f26976f-1600.webp" srcset="/assets/img/8f367f26976f-400.webp 400w, /assets/img/8f367f26976f-800.webp 800w, /assets/img/8f367f26976f-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The end of a publish with a domain: Published, and the last step: four A records for clearaccounts.com to GitHub&#39;s addresses and a CNAME record for www to your-name.github.io" width="2560" height="1720" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Published</p></td><td><p>The site is on GitHub, waiting for the domain to point at it.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>The last step</p></td><td><p>The records to create at your domain&#39;s DNS. They stay in the panel until you close it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-records">The records</h2><p>What to create depends on the kind of address:</p><ul><li>A domain itself (clearaccounts.com): four A records for clearaccounts.com, to 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153, and a CNAME record for www to your-name.github.io. Visitors who type www are sent to the domain.</li><li>A subdomain (www.clearaccounts.com, shop.clearaccounts.com): one CNAME record for it, to your-name.github.io.</li></ul><p>your-name is your GitHub account, or the organization the site&#39;s repositories are in. Remove any other A, AAAA or CNAME record for the same name first: a parking page from the registrar is a common one.</p><h2 id="at-cloudflare">At Cloudflare</h2><p>With the domain&#39;s DNS at Cloudflare: open the domain in your Cloudflare account, then DNS, Records, and Add record for each one. Set Proxy status to DNS only, the grey cloud, until the site opens with https at its domain; turning the proxy on earlier stops GitHub from making the certificate.</p><h2 id="at-other-providers">At other providers</h2><p>Every registrar and DNS provider has a page of DNS records, called DNS, DNS zone or Name servers. Add the same records there. The name field is often written without the domain: @ for the domain itself, www for www.</p><h2 id="waiting-and-https">Waiting, and HTTPS</h2><p>New records take from a few minutes to a few hours to reach everyone. Once they do, GitHub makes a free certificate for the domain, so the site opens with https. That can take up to a day. SeedPage asks GitHub to always use https at each publish; if the site still opens without it once the certificate is ready, publish again.</p><p>If the site does not open after a day, check the records with a DNS lookup tool, and look in the repository of the pages on GitHub, Settings, Pages: GitHub says there what it finds wrong with the domain.</p><h2 id="when-something-goes-wrong">When something goes wrong</h2><ul><li>&quot;On GitHub Pages your own domain shows the site at its root&quot;: the address has a path. Write the domain alone in Settings.</li><li>&quot;GitHub did not accept the domain&quot;: GitHub&#39;s own reason follows. Often the domain is already used by another GitHub Pages site, or is not a valid name.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/publishing/github-pages/">GitHub Pages</a></li><li><a href="/en/docs/console/settings/">Settings</a></li><li><a href="/en/docs/publishing/change-destination/">Change where a site is published</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#write-it-in-settings">Write it in Settings</a></li>
+            <li class="toc__item"><a class="toc__link" href="#publish">Publish</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-records">The records</a></li>
+            <li class="toc__item"><a class="toc__link" href="#at-cloudflare">At Cloudflare</a></li>
+            <li class="toc__item"><a class="toc__link" href="#at-other-providers">At other providers</a></li>
+            <li class="toc__item"><a class="toc__link" href="#waiting-and-https">Waiting, and HTTPS</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-something-goes-wrong">When something goes wrong</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
