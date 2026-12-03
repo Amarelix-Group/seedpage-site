@@ -6,7 +6,7 @@
     ],
     [
       "description",
-      "The text fields of a component dialog: one line of text, and rich text with headings, bullets, links and bold written as simple marks."
+      "The text fields of a component dialog: one line of text, and rich text, where any words can be bold, italic or a link, with headings and lists."
     ],
     [
       "template",
