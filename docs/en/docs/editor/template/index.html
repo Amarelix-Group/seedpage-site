@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The template editor · SeedPage</title>
+  <meta name="description" content="Arrange a template as a page: containers, fragments and fixed components, the padlock that opens a container to pages, and what pages allow.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/editor/template/">
+  <meta property="og:title" content="The template editor">
+  <meta property="og:description" content="Arrange a template as a page: containers, fragments and fixed components, the padlock that opens a container to pages, and what pages allow.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/editor/template/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/1f329469e11b-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"The page editor","item":"https://seedpage.uk/en/docs/editor/"},{"@type":"ListItem","position":4,"name":"The template editor","item":"https://seedpage.uk/en/docs/editor/template/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/choice-fields/">Choices, lists and code</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/containers/">Containers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/linked-fields/">Fields from a linked page</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/image-fields/">Image fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/layout/">Layout mode</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/link-fields/">Link fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/preview/">Preview</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/page/">Properties, warnings and history</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/required-fields/">Required fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/text-fields/">Text and rich text fields</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/text/">Text between components</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/dialog/">The component dialog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/toolbar/">The component toolbar</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/components-panel/">The components panel</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/fragment/">The fragment editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/template/">The template editor</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="breadcrumb__item" aria-current="page">The template editor</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>The template editor</h1><p>A template is drawn as a page, with the site&#39;s theme: the header, the footer and the areas that pages fill. Open it from Templates in the console: select a template and choose Edit. A new template opens here as soon as it is made.</p><h2 id="the-template-as-a-page">The template as a page</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/1f329469e11b-1600.webp" srcset="/assets/img/1f329469e11b-400.webp 400w, /assets/img/1f329469e11b-800.webp 800w, /assets/img/1f329469e11b-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Page template in the editor: the Template badge, the Structure pieces Container and Fragment, the components list, the header and footer fragments, the main container with its padlock, and the Structure mode menu" width="2560" height="1600" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Template</p></td><td><p>The badge and the template&#39;s title, so it is never taken for a page.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Structure</p></td><td><p>The pieces of a template. A Container is an area of the page; a Fragment shows a shared part, such as the header.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Components</p></td><td><p>The same components as in the page editor. Placed in the template, they are fixed: the same on every page.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>A fragment</p></td><td><p>The header and the footer are fragments placed by name. Their toolbar has Edit fragment, which opens the fragment editor.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>The padlock</p></td><td><p>Open: pages add their own components in this container. Closed: the container is the same on every page.</p></td></tr>
+                            <tr><td><p>6</p></td><td><p>Modes</p></td><td><p>Structure to arrange the pieces, Layout to size them, Preview to see the template without marks.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Drag a piece or a component onto the page to add it, in a container or between the pieces already there. The Content tree tab lists every piece, nested as it sits.</p><h2 id="locked-and-open">Locked and open</h2><p>Everything in a template is locked at first: a component or a container placed here shows the same on every page, and pages cannot change it. Only a container can be opened to pages. A template needs at least one open container, or pages have nowhere to put their own content; the Page template has one, called main.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/aba55be9f5dd-1600.webp" srcset="/assets/img/aba55be9f5dd-400.webp 400w, /assets/img/aba55be9f5dd-800.webp 800w, /assets/img/aba55be9f5dd-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The toolbar of the main container: Edit, Lock, Move up, Move down and Delete" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Edit</p></td><td><p>What the container is shown as and which components it allows (below), and its styles.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Lock or Unlock</p></td><td><p>Closes the container or opens it to pages, as its padlock does.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Move up and down</p></td><td><p>Moves the piece before or after the one next to it. Dragging does the same.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Delete</p></td><td><p>Removes the piece and what it holds. SeedPage asks first: pages lose what they put in it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="a-container-s-properties">A container&#39;s properties</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/50f6c890bd10-1600.webp" srcset="/assets/img/50f6c890bd10-400.webp 400w, /assets/img/50f6c890bd10-800.webp 800w, /assets/img/50f6c890bd10-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Container dialog: Shown as, set to The main content, and Components allowed, set to Any component" width="2560" height="1600" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Shown as</p></td><td><p>The kind of area it is on the published page: a block, a section, the main content, a side column, an article, navigation, a header or a footer. Visitors do not see it, but screen readers and search engines do.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Components allowed</p></td><td><p>Any component, or a list the site keeps under a name, such as only text and teasers in a side column. Pages are offered only those components there.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Tabs</p></td><td><p>Content, and Styles when the theme has styles for containers.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The lists of allowed components are shared by every template: changing one changes every container that uses it. They are kept in the site&#39;s settings files, conf/policies, as described in Template columns.</p><h2 id="sizes-and-widths">Sizes and widths</h2><p>Layout mode works as in the page editor: drag a component&#39;s edge to resize it in the 12 columns of the grid, for each device. Sizes set in the template apply to its pieces on every page; pages size their own components inside open containers.</p><h2 id="what-changes-for-pages">What changes for pages</h2><p>A change is saved at once, and every page made from the template shows it once the site is built again. Pages keep their content: what a page put in an open container stays in the page. If that container is locked or deleted, the page&#39;s content there is not shown, and the page gets a warning in the editor.</p><h2 id="templates-of-content-types">Templates of content types</h2><p>On a site with content types, the template editor has a Content types button in its top bar. It chooses which types may have their items as pages under the pages made from this template. A template that lays out the pages of a content type also lets a fixed component show an item&#39;s fields: its Edit dialog has Item fields, where you tick the fields it shows.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/console/templates/">Templates in the console</a></li><li><a href="/en/docs/editor/layout/">Layout mode</a></li><li><a href="/en/docs/editor/fragment/">The fragment editor</a></li><li><a href="/en/docs/reference/templates/">Template columns</a></li><li><a href="/en/docs/console/content-types/">Content types</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-template-as-a-page">The template as a page</a></li>
+            <li class="toc__item"><a class="toc__link" href="#locked-and-open">Locked and open</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-container-s-properties">A container&#39;s properties</a></li>
+            <li class="toc__item"><a class="toc__link" href="#sizes-and-widths">Sizes and widths</a></li>
+            <li class="toc__item"><a class="toc__link" href="#what-changes-for-pages">What changes for pages</a></li>
+            <li class="toc__item"><a class="toc__link" href="#templates-of-content-types">Templates of content types</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
