@@ -154,6 +154,12 @@
             "link": "Change where a site is published",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fchange-destination.json"
           }
+        ],
+        [
+          {
+            "link": "A domain of your own",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fown-domain.json"
+          }
         ]
       ]
     },

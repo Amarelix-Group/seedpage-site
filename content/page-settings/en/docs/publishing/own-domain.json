@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Publish a site at your own domain on GitHub Pages: the address setting, the DNS records SeedPage shows, Cloudflare and other providers, and HTTPS."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/publishing/own-domain.json"
+    ]
+  ]
+}

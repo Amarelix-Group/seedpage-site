@@ -148,6 +148,12 @@
             "link": "Cloudflare Pages",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fcloudflare-pages.json"
           }
+        ],
+        [
+          {
+            "link": "A domain of your own",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fown-domain.json"
+          }
         ]
       ]
     },
