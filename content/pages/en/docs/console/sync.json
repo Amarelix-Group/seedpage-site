@@ -1,0 +1,170 @@
+{
+  "title": "Sync with GitHub",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "bebdedde1247"
+    },
+    {
+      "h1": "Sync with GitHub"
+    },
+    {
+      "p": "A site kept on GitHub is a folder on this computer and a repository on GitHub. Each change made in SeedPage is saved in the folder at once, as a commit, and sent to GitHub a few seconds after the last one. Changes others made come in when SeedPage starts and every five minutes. A button in the top bar of the console says how it stands; it is shown only on GitHub sites."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-sync.png",
+            "alt": "The sync button in the top bar saying 2 changes not sent, and its panel: the changes are saved on this computer and go to GitHub in a few seconds, the time of the last sync and the Sync now button"
+          }
+        ]
+      ],
+      "id": "0e754086d009"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "The state",
+          "Synced; Sending; a number of changes not sent; GitHub out of reach; changes to settle; or a sign-in to renew."
+        ],
+        [
+          "2",
+          "What it means",
+          "The same state in a sentence, with what happens next."
+        ],
+        [
+          "3",
+          "Last synced",
+          "When changes last went out and came in."
+        ],
+        [
+          "4",
+          "Sync now",
+          "Brings in others’ changes and sends this computer’s, without waiting. Publishing does the same first."
+        ]
+      ],
+      "id": "dd60994b9bc0"
+    },
+    {
+      "h2": "Working offline"
+    },
+    {
+      "p": "Without the internet, or when GitHub does not answer, the button says GitHub out of reach. Nothing is lost: the changes wait in a queue on this computer, the outbox, and are sent as soon as GitHub can be reached, even after SeedPage is closed and started again."
+    },
+    {
+      "h2": "When two people change the same thing"
+    },
+    {
+      "p": "Changes to different components, or to different pages, are put together without asking. When you and someone else changed the same component before either was sent, the site keeps your version for now, and the button says how many changes are left to settle."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/console-sync-conflict.png",
+            "alt": "The sync panel with 1 change to settle: the file of the page, a table comparing Yours, Clear numbers, calm decisions, with Theirs, Accounts made simple, and the buttons Keep yours and Keep theirs"
+          }
+        ]
+      ],
+      "id": "ac7118d523d2"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Changes to settle",
+          "How many components both people changed."
+        ],
+        [
+          "2",
+          "The file",
+          "The page or other file the component is in."
+        ],
+        [
+          "3",
+          "Yours and Theirs",
+          "Only what differs, side by side: the component’s name, its style, or each cell by row and column. Removed means that side took it away."
+        ],
+        [
+          "4",
+          "Keep yours",
+          "Your version stays, and is sent."
+        ],
+        [
+          "5",
+          "Keep theirs",
+          "Their version replaces yours, here and on GitHub."
+        ]
+      ],
+      "id": "478f03fe8d43"
+    },
+    {
+      "h2": "When it needs someone"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Sign in to GitHub again",
+            "bold": true
+          },
+          ": GitHub no longer accepts this computer’s sign-in. Changes stay saved here; sign in again from the list of sites and they are sent."
+        ],
+        [
+          {
+            "text": "Cannot bring in changes",
+            "bold": true
+          },
+          ": someone else replaced the same image or file as you. Changes stay saved here; a technical person settles it in the repository."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "SeedPage home",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+          }
+        ],
+        [
+          {
+            "link": "Make it yours",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcustomize.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "2c980baedf64"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "How a site kept on GitHub stays in step: changes saved here and sent, others’ changes brought in, working offline, and settling the same thing changed twice."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/console/sync.json"
+    ]
+  ]
+}

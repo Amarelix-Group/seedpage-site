@@ -260,6 +260,12 @@
         ],
         [
           {
+            "link": "Sync with GitHub",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsync.json"
+          }
+        ],
+        [
+          {
             "link": "Tutorial: your first site",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Ftutorial.json"
           }
