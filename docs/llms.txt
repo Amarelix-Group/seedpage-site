@@ -79,6 +79,7 @@
 - [Text and rich text fields](https://seedpage.uk/en/docs/editor/text-fields/): The text fields of a component dialog: one line of text, and rich text, where any words can be bold, italic or a link, with headings and lists.
 - [Text between components](https://seedpage.uk/en/docs/editor/text/): A page can hold plain text between its components, such as its title: how to select it in the editor and change it.
 - [The component toolbar](https://seedpage.uk/en/docs/editor/toolbar/): What to do with a component on the page: select it, change it, move it up, down or elsewhere, delete it, or open the fragment or template it belongs to.
+- [Translate a page](https://seedpage.uk/en/docs/editor/translate/): Make a page in another language of the site as a copy of it, then translate its components, its text and its properties in the editor, or with an AI agent.
 - [What SeedPage is](https://seedpage.uk/en/docs/getting-started/): SeedPage makes websites of plain files: what that means, where the content lives and who it is for.
 - [How it works](https://seedpage.uk/en/docs/getting-started/how-it-works/): One change followed from the editor to a visitor: where it is kept, how it is built and where it is served from.
 - [Install on Linux](https://seedpage.uk/en/docs/getting-started/install-linux/): Install Node.js and SeedPage on Linux, start it from a terminal or the file manager and stop it.
