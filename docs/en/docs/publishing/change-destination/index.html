@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Change where a site is published · SeedPage</title>
+  <meta name="description" content="Move a published site from GitHub Pages to Cloudflare Pages or back: what changes, what happens to the old address, and how to remove the old copy.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/publishing/change-destination/">
+  <meta property="og:title" content="Change where a site is published">
+  <meta property="og:description" content="Move a published site from GitHub Pages to Cloudflare Pages or back: what changes, what happens to the old address, and how to remove the old copy.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/publishing/change-destination/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/892dda00850a-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"Publishing","item":"https://seedpage.uk/en/docs/publishing/"},{"@type":"ListItem","position":4,"name":"Change where a site is published","item":"https://seedpage.uk/en/docs/publishing/change-destination/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-e873a1e13e.css" integrity="sha256-6HOh4T7fjf4R/eXlFVS34vdxU2bFvLDb/PjyGKeAzwA=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/change-destination/">Change where a site is published</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/cloudflare-pages/">Cloudflare Pages</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/github-pages/">GitHub Pages</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Change where a site is published</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Change where a site is published</h1><p>A site is published on one host at a time. To move it, open the choice of host again: Change where it is published, in the Publishing group of Settings or at the end of a publish in the Publish panel.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/892dda00850a-1600.webp" srcset="/assets/img/892dda00850a-400.webp 400w, /assets/img/892dda00850a-800.webp 800w, /assets/img/892dda00850a-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The Publish panel of a site on GitHub Pages, with Cloudflare Pages chosen and the note that the site moves and its address changes" width="2560" height="1720" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Where it is now</p></td><td><p>The site&#39;s address and its host.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>The other host</p></td><td><p>Choose it. The first time on Cloudflare Pages, SeedPage asks for a token.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>What happens</p></td><td><p>The site moves and its address changes to the new host&#39;s. The copy on the old host stays online until you remove it there.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Publish now publishes the whole site on the new host, as a first publish there would, and writes the new address in the site&#39;s settings. The move counts only once the new host has published: if anything fails on the way, the site keeps its old host and its old address.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/af9c1b289e9f-1600.webp" srcset="/assets/img/af9c1b289e9f-400.webp 400w, /assets/img/af9c1b289e9f-800.webp 800w, /assets/img/af9c1b289e9f-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The end of a move to Cloudflare Pages: Published, Open the site, and the note that the copy on the previous host is still online at its github.io address" width="2560" height="1720" loading="lazy" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>Published</p></td><td><p>The site is on its new host.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Open the site</p></td><td><p>The site at its new address.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>The old copy</p></td><td><p>Still online at the old address, with the pages as they were.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-old-copy">The old copy</h2><p>SeedPage never deletes anything on the host you left: visitors and search engines may still know the old address. Once the new address has replaced it where it was shared, remove the old copy:</p><ul><li>On GitHub Pages: in the repository of the pages on GitHub, Settings, Pages, turn Pages off; or delete the repository, in Settings, Danger Zone. Do not delete a repository that also holds the sources of a site kept on GitHub.</li><li>On Cloudflare Pages: in your Cloudflare account, Workers and Pages, open the project, Settings, Delete project.</li></ul><h2 id="moving-back">Moving back</h2><p>Going back to the first host is another move. SeedPage uses again the repository or project it made before, if it is still there, and the address becomes that host&#39;s again.</p><h2 id="a-domain-of-your-own">A domain of your own</h2><p>A domain of your own works on GitHub Pages only. Moving to Cloudflare Pages replaces it in the settings with the pages.dev address; moving back to GitHub Pages gives the github.io address, so write your domain in <a href="/en/docs/console/settings/">Settings</a> again before publishing.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/publishing/">Publishing</a></li><li><a href="/en/docs/publishing/github-pages/">GitHub Pages</a></li><li><a href="/en/docs/publishing/cloudflare-pages/">Cloudflare Pages</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-old-copy">The old copy</a></li>
+            <li class="toc__item"><a class="toc__link" href="#moving-back">Moving back</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-domain-of-your-own">A domain of your own</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>
