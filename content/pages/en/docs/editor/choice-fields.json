@@ -113,7 +113,7 @@
       "h2": "Code"
     },
     {
-      "p": "A code field, such as the one of the Code component, is a plain box in a fixed-width font. What is typed is kept exactly: every line, space and mark, with no styles. The published page shows it as written, with a button to copy it."
+      "p": "is a box in a fixed-width font. What is typed is kept exactly: every line, space and mark, with no styles. The published page shows it as written, with a button to copy it."
     },
     {
       "h2": "Related"
