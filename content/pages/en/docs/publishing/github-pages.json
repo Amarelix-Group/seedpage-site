@@ -1,0 +1,243 @@
+{
+  "title": "GitHub Pages",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "797cae9eaaea"
+    },
+    {
+      "h1": "GitHub Pages"
+    },
+    {
+      "p": "GitHub Pages serves a site from a public repository on GitHub, for free. SeedPage makes the repository, sends the pages to it and turns Pages on. All it needs is a GitHub account: make one at github.com if you have none."
+    },
+    {
+      "p": "The site must be kept on Google Drive or on GitHub. A site kept only on this computer is moved first, from the list of sites: its pages would be public while its sources stayed on one computer."
+    },
+    {
+      "h2": "The first time: a code"
+    },
+    {
+      "p": "Choose GitHub Pages in the Publish panel and Publish now. GitHub's sign-in page opens in the browser, and the panel shows a code:"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/publish-github-code.png",
+            "alt": "The Publish panel, publishing, with a code to type on GitHub and the link to GitHub's page for it"
+          }
+        ]
+      ],
+      "id": "e3b2eab0e668"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Publishing",
+          "The steps follow as they happen."
+        ],
+        [
+          "2",
+          "The code",
+          "Type it on GitHub's page, then choose Authorize. GitHub then lets SeedPage make and write public repositories in your account."
+        ],
+        [
+          "3",
+          "GitHub's page",
+          "The same page that opened, in case it did not."
+        ]
+      ],
+      "id": "775975bc1821"
+    },
+    {
+      "p": "SeedPage keeps that permission on this computer, so the next publish asks for no code. If GitHub no longer accepts it, because it was revoked or expired, the next publish shows a new code."
+    },
+    {
+      "h2": "What it makes"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/publish-github-steps.png",
+            "alt": "The steps of a first publish: the code, creating the repository, writing the address, building, sending 214 files, turning on GitHub Pages and GitHub publishing the site"
+          }
+        ]
+      ],
+      "id": "40059139bc96"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "The repository",
+          "A public repository named after the site, in your account: clear-accounts, or clear-accounts-2 when that name is taken. Made once; later publishes use it again."
+        ],
+        [
+          "2",
+          "The address",
+          "Written in the site's settings: your-name.github.io/clear-accounts/. A domain of your own in the settings is kept instead."
+        ],
+        [
+          "3",
+          "The files",
+          "The built site, sent as one change of the repository."
+        ],
+        [
+          "4",
+          "GitHub publishing",
+          "GitHub builds its copy, which takes a minute or two the first time. The panel waits for it."
+        ]
+      ],
+      "id": "b5d6e18995e8"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/publish-github-done.png",
+            "alt": "The end of a publish: Published, Open the site, Change where it is published and Close"
+          }
+        ]
+      ],
+      "id": "1d6c828f040c"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Published",
+          "The site is online. A change can take a few minutes to show, as browsers and GitHub keep copies for a while."
+        ],
+        [
+          "2",
+          "Open the site",
+          "The live site, in a new tab."
+        ],
+        [
+          "3",
+          "Change where it is published",
+          "Back to the choice of host."
+        ]
+      ],
+      "id": "0c27f6cde6d6"
+    },
+    {
+      "h2": "Publishing again"
+    },
+    {
+      "p": "Publish sends the site again to the same repository, as a new change, and GitHub publishes it. The repository's history keeps every publish."
+    },
+    {
+      "h2": "Sites kept on GitHub"
+    },
+    {
+      "p": "A site whose sources are on GitHub publishes from its own repositories, made when it was created or moved there:"
+    },
+    {
+      "ul": [
+        [
+          "Everything public: the pages are published from the same repository as the sources."
+        ],
+        [
+          "Private sources: the pages go to their own public repository, as GitHub Pages on a free plan publishes only public repositories. GitHub asks a second time the first time, for permission to write private repositories."
+        ],
+        [
+          "In an organization: the repositories are made there when the site is created or moved, if your account may create repositories in it."
+        ]
+      ]
+    },
+    {
+      "h2": "What GitHub Pages does not do"
+    },
+    {
+      "p": "GitHub Pages sends every file with its own rules: it ignores the security headers and the cache rules SeedPage writes for the site. The pages still carry their content security policy inside them, and Lighthouse scores do not change. A site that needs the headers can move to Cloudflare Pages, which applies them."
+    },
+    {
+      "h2": "When something goes wrong"
+    },
+    {
+      "ul": [
+        [
+          "\"GitHub was not authorized\": Authorize was not chosen on GitHub's page. Publish again."
+        ],
+        [
+          "\"GitHub's code expired\": the code lasts about fifteen minutes. Publish again and type the new one."
+        ],
+        [
+          "\"GitHub Pages could not publish the site\": GitHub failed to build its copy after several tries. Wait a few minutes and publish again."
+        ],
+        [
+          "\"GitHub refused the publish\": GitHub turned the request down, often for a moment. Try again later."
+        ],
+        [
+          "\"This site is only on this computer\": move it to GitHub or Google Drive first, from the list of sites."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "Every message is listed in ",
+        {
+          "link": "Errors",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Publishing",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Move or remove a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fmove-remove.json"
+          }
+        ],
+        [
+          {
+            "link": "Settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsettings.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "3493fb3b710f"
+    }
+  ]
+}

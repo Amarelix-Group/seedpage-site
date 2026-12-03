@@ -21,7 +21,11 @@
     {
       "ul": [
         [
-          "GitHub Pages: the pages go to a public repository in your GitHub account, at an address like name.github.io. The simplest: a GitHub account is all it needs."
+          {
+            "link": "GitHub Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fgithub-pages.json"
+          },
+          ": the pages go to a public repository in your GitHub account, at an address like name.github.io. The simplest: a GitHub account is all it needs."
         ],
         [
           "Cloudflare Pages: the pages go to a project in your Cloudflare account, at an address like name.pages.dev. It also applies the site's security headers, which GitHub Pages ignores."
@@ -111,6 +115,12 @@
     },
     {
       "ul": [
+        [
+          {
+            "link": "GitHub Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fgithub-pages.json"
+          }
+        ],
         [
           {
             "link": "Preview",
