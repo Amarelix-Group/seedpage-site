@@ -128,6 +128,7 @@
 - [Writing a page in Google Docs](https://seedpage.uk/en/docs/google/write-page/): How a Google Doc becomes a page: the title, text and headings, components as tables, variants, rows, images, links, lists and empty cells.
 - [Help](https://seedpage.uk/en/docs/help/): Help with SeedPage: troubleshooting by symptom, the messages SeedPage shows, and where to ask.
 - [Questions and answers](https://seedpage.uk/en/docs/help/faq/): Short answers about SeedPage: what it costs, where your content lives, hosting, domains, editing together, languages, AI, forms and leaving.
+- [Glossary](https://seedpage.uk/en/docs/help/glossary/): The words SeedPage uses, from asset to variant, each in one or two sentences with the page that explains it.
 - [Troubleshooting](https://seedpage.uk/en/docs/help/troubleshooting/): What to do when SeedPage does not start, a sign-in fails, a publish fails, your domain or HTTPS does not work, sync stops or Google refuses.
 - [Publishing](https://seedpage.uk/en/docs/publishing/): What Publish does: SeedPage turns the site into plain files and sends them to a free host, GitHub Pages or Cloudflare Pages, where visitors read them.
 - [Change where a site is published](https://seedpage.uk/en/docs/publishing/change-destination/): Move a published site from GitHub Pages to Cloudflare Pages or back: what changes, what happens to the old address, and how to remove the old copy.
