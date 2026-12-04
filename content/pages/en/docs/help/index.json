@@ -23,6 +23,13 @@
         ],
         [
           {
+            "link": "Questions and answers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ffaq.json"
+          },
+          ": short answers about cost, hosting, your content, editing together, languages, AI and more."
+        ],
+        [
+          {
             "link": "Errors",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
           },

@@ -1,0 +1,247 @@
+{
+  "title": "Questions and answers",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "4a454cac1673"
+    },
+    {
+      "h1": "Questions and answers"
+    },
+    {
+      "h2": "The basics"
+    },
+    {
+      "h3": "What is SeedPage?"
+    },
+    {
+      "p": "A content management system that runs on your computer and publishes your site as plain static pages on a free host. You edit pages in your browser, or in Google Docs if the site lives in Google Drive."
+    },
+    {
+      "h3": "What does it cost?"
+    },
+    {
+      "p": "SeedPage is free and open source under the MIT licence. Publishing on GitHub Pages or Cloudflare Pages is free for most sites. You pay only for a domain of your own, if you want one, and for an AI provider, if you use the AI chat with a key."
+    },
+    {
+      "h3": "Do I need to know how to code?"
+    },
+    {
+      "p": [
+        "No. You pick a starter site, change its words and photos, and publish. Code is only for people who want new components or a theme of their own: see ",
+        {
+          "link": "For developers",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h3": "Which computers does it run on?"
+    },
+    {
+      "p": [
+        "macOS, Windows and Linux, with Node.js 22 or later. See ",
+        {
+          "link": "Getting started",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Findex.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h3": "Is there a server I have to run?"
+    },
+    {
+      "p": "No. SeedPage runs on your computer while you edit and publish. The published site is files on a host: nothing of yours runs when someone opens a page, so there is nothing to update, patch or keep online."
+    },
+    {
+      "h2": "Your content"
+    },
+    {
+      "h3": "Where is my site kept?"
+    },
+    {
+      "p": [
+        "Where you choose when you make it: in a folder on this computer, in a GitHub repository, or in a folder in your Google Drive. It is yours and readable without SeedPage: JSON files, or Google Docs and Sheets. See ",
+        {
+          "link": "Create a site",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcreate.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h3": "Can I stop using SeedPage?"
+    },
+    {
+      "p": "Yes. The published site is plain HTML that keeps working on its host. The content stays in your files, your repository or your Drive, in formats any program can read."
+    },
+    {
+      "h3": "Can I move a site later?"
+    },
+    {
+      "p": [
+        "A site only on this computer can move to GitHub or to Google Drive at any time. See ",
+        {
+          "link": "Move or remove a site",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fmove-remove.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h3": "Do I need a Google account?"
+    },
+    {
+      "p": "Only for a site kept in Google Drive. A site on this computer or on GitHub needs none."
+    },
+    {
+      "h2": "Publishing"
+    },
+    {
+      "h3": "Where is my site published?"
+    },
+    {
+      "p": [
+        "On GitHub Pages or Cloudflare Pages, under their free address or your own domain. See ",
+        {
+          "link": "Publishing",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h3": "Can I use my own domain?"
+    },
+    {
+      "p": [
+        "Yes: write it in the settings, publish, and add the records SeedPage shows at your domain's provider. HTTPS comes free. See ",
+        {
+          "link": "A domain of your own",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fown-domain.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h3": "Is the site fast and found by search engines?"
+    },
+    {
+      "p": "Pages are static, with images in several sizes, and SeedPage's own pages and starters score 100 in every Lighthouse category. Each page gets its title, description, share image, structured data and a sitemap, and SeedPage warns about a missing description or a repeated title."
+    },
+    {
+      "h3": "Is it secure?"
+    },
+    {
+      "p": [
+        "A published site has no login, database or server code to attack, and each page carries a strict Content Security Policy. See ",
+        {
+          "link": "Scripts",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fscripts.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Working together"
+    },
+    {
+      "h3": "Can several people edit the same site?"
+    },
+    {
+      "p": "Yes. On Google Drive, share the site's folder: everyone signs in with their own account, and Drive's sharing decides who may change what. On GitHub, everyone signs in to GitHub; changes are merged component by component, and the rare change both made to the same component is settled in the console."
+    },
+    {
+      "h3": "Can I edit from a phone?"
+    },
+    {
+      "p": "The editor is made for a computer. On a site in Google Drive, the text of a page can be changed in the Google Docs app; the preview then follows."
+    },
+    {
+      "h3": "Is there an approval step before publishing?"
+    },
+    {
+      "p": "Not yet. Whoever can publish a site publishes it as it is in the editor."
+    },
+    {
+      "h2": "Features"
+    },
+    {
+      "h3": "Can my site be in several languages?"
+    },
+    {
+      "p": [
+        "Yes: each language has its own pages, and the site links them so visitors and search engines find each version. The editor is in English, Spanish and Portuguese, and SeedPage can be translated into more. See ",
+        {
+          "link": "Translate a page",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftranslate.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h3": "Do I need AI?"
+    },
+    {
+      "p": [
+        "No. The AI chat and the connection for AI agents are optional, and off until you set them up with your own provider. See ",
+        {
+          "link": "AI",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h3": "Can I add a contact form?"
+    },
+    {
+      "p": "Not as a component yet. You can embed a Google Form with the embed component, or link to a form page elsewhere."
+    },
+    {
+      "h3": "Can I sell things?"
+    },
+    {
+      "p": "The products component shows products with their price and a button that goes to a payment page you already have (such as a payment link) or to WhatsApp. There is no cart or checkout in SeedPage itself."
+    },
+    {
+      "h3": "Can I add analytics?"
+    },
+    {
+      "p": "Not yet. The pages do not let scripts send data to other servers, which analytics services need, so an analytics script added to a site is blocked."
+    },
+    {
+      "h3": "Can visitors search the site?"
+    },
+    {
+      "p": "Yes: the search component searches every page of the site in the visitor's browser, with no outside service."
+    },
+    {
+      "h2": "More"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Troubleshooting",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ftroubleshooting.json"
+          }
+        ],
+        [
+          {
+            "link": "Help",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "40c8f143cc2a"
+    }
+  ]
+}

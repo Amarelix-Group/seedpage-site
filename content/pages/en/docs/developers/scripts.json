@@ -243,7 +243,7 @@
         ],
         [
           "frame-src",
-          "only the embed component's hosts: YouTube, Vimeo, Google Maps and Forms"
+          "only the embed component's hosts: YouTube, Vimeo, Google Maps, Docs and Forms, Spotify and SoundCloud"
         ],
         [
           "object-src",
