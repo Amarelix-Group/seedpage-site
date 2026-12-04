@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Connect Google's Gemini CLI to SeedPage by adding SeedPage to its settings.json, so it can change your sites from its chat."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/agents/gemini-cli.json"
+    ]
+  ]
+}

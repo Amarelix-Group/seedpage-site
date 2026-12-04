@@ -1,0 +1,155 @@
+{
+  "title": "Any other agent",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "9d5329386fa6"
+    },
+    {
+      "h1": "Any other agent"
+    },
+    {
+      "p": [
+        "Connect Any other agent to SeedPage, so you can ask it for changes to your sites in its own chat. First turn agents on in SeedPage: ",
+        {
+          "link": "Your own agent, through MCP",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Connect it"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "In SeedPage's AI section, turn agents on and pick Other (address)."
+        ],
+        [
+          "Give your agent the address, and the key as a bearer token in the Authorization header."
+        ]
+      ],
+      "id": "bc043fca3f70"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "URL: http://127.0.0.1:<port>/seedpage/mcp"
+            },
+            {
+              "text": "Header: Authorization: Bearer <key>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "HTTP"
+        ]
+      ],
+      "id": "1ebfd4120be7"
+    },
+    {
+      "p": "The address and the key are this computer's: the console shows them."
+    },
+    {
+      "p": "SeedPage speaks MCP over Streamable HTTP at that address, while it runs on that port. A new key in SeedPage has to be given to the agent again."
+    },
+    {
+      "p": "An agent that starts a program instead can use the bridge, as Claude Desktop does:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"mcpServers\": {"
+            },
+            {
+              "text": "    \"seedpage\": {"
+            },
+            {
+              "text": "      \"command\": \"node\","
+            },
+            {
+              "text": "      \"args\": ["
+            },
+            {
+              "text": "        \"<SeedPage folder>/src/mcp-bridge.js\""
+            },
+            {
+              "text": "      ],"
+            },
+            {
+              "text": "      \"env\": {"
+            },
+            {
+              "text": "        \"SEEDPAGE_HOME\": \"<SeedPage home>\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    }"
+            },
+            {
+              "text": "  }"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "MCP client configuration"
+        ]
+      ],
+      "id": "ccd8abbd320c"
+    },
+    {
+      "p": "The console fills in this computer's paths: copy the text from there rather than from here. <SeedPage folder> is where SeedPage is installed; <SeedPage home> is the folder with your sites and settings."
+    },
+    {
+      "h2": "A first request"
+    },
+    {
+      "p": "Then, in the agent, try: \"In the site, list the pages and the components the templates allow\", or \"Create a FAQ page under About with three questions; show me the plan first\"."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Your own agent, through MCP",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9a7cb0801a5c"
+    }
+  ]
+}

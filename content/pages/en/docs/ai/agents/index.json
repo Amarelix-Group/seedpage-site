@@ -1,0 +1,282 @@
+{
+  "title": "Your own agent, through MCP",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "694100d0fa2c"
+    },
+    {
+      "h1": "Your own agent, through MCP"
+    },
+    {
+      "p": "SeedPage on your computer is also an MCP server: the standard way AI agents reach other programs. Connect the agent you already use, and ask it in its own chat for new pages, translations or layout changes. It works with the site's components and rules, as you do in the editor, on your agent's subscription, with no key from an AI company in SeedPage."
+    },
+    {
+      "p": [
+        "This is for people who already use an agent. Anyone else is better served by ",
+        {
+          "link": "the chat in the console",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Turn agents on"
+    },
+    {
+      "p": "The connection is in the console's AI section, under For technical people. It shows only with Advanced turned on in the user menu, at the top right."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/ai-agents-off.png",
+            "alt": "The AI section with For technical people open: AI agents cannot connect, and Turn on"
+          }
+        ]
+      ],
+      "id": "d023bcab18ab"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "For technical people",
+          "Opens the connection for agents."
+        ],
+        [
+          "2",
+          "State",
+          "Whether agents can connect now."
+        ],
+        [
+          "3",
+          "Turn on",
+          "Makes a key, kept on this computer, and lets agents in."
+        ]
+      ],
+      "id": "70e2b80a4c08"
+    },
+    {
+      "h2": "The key and what to paste"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/ai-agents-on.png",
+            "alt": "Agents turned on: the key hidden with Show, Copy and New key, tabs for six agents, and the command for Claude Code with Copy"
+          }
+        ]
+      ],
+      "id": "cb3e4d3c028a"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "State",
+          "Agents can connect."
+        ],
+        [
+          "2",
+          "Turn off",
+          "Cuts every agent off at once. Turn on again and they are back, with the same key."
+        ],
+        [
+          "3",
+          "Key",
+          "The secret an agent shows SeedPage. Show reveals it; Copy copies it."
+        ],
+        [
+          "4",
+          "New key",
+          "Replaces the key. Agents connected by address stop until they are given the new one; agents connected by command keep working."
+        ],
+        [
+          "5",
+          "Agents",
+          "One tab per agent, and Other for any agent that connects by address."
+        ],
+        [
+          "6",
+          "How",
+          "Where the text goes in that agent."
+        ],
+        [
+          "7",
+          "What to paste",
+          "This computer's configuration for that agent."
+        ],
+        [
+          "8",
+          "Copy",
+          "Copies it."
+        ],
+        [
+          "9",
+          "A first request",
+          "Something to ask, to see that it works."
+        ]
+      ],
+      "id": "4cd929592b81"
+    },
+    {
+      "h2": "By command or by address"
+    },
+    {
+      "p": "Most agents start a program of their own for each MCP server. For them, SeedPage has a small bridge, src/mcp-bridge.js: it passes each message to the running SeedPage, reading the port and the key from SeedPage home every time. So the bridge never needs the key in its configuration, and keeps working after a new key or a new port."
+    },
+    {
+      "p": "Other agents connect to an address. They need the address and the key, and a new key has to be given to them again:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "URL: http://127.0.0.1:<port>/seedpage/mcp"
+            },
+            {
+              "text": "Header: Authorization: Bearer <key>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "HTTP"
+        ]
+      ],
+      "id": "7975443a680f"
+    },
+    {
+      "p": "Either way, SeedPage must be running: start it before the agent."
+    },
+    {
+      "h2": "Each agent"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Claude Code",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Fclaude-code.json"
+          }
+        ],
+        [
+          {
+            "link": "Claude Desktop",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Fclaude-desktop.json"
+          }
+        ],
+        [
+          {
+            "link": "Codex",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Fcodex.json"
+          }
+        ],
+        [
+          {
+            "link": "Gemini CLI",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Fgemini-cli.json"
+          }
+        ],
+        [
+          {
+            "link": "Antigravity",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Fantigravity.json"
+          }
+        ],
+        [
+          {
+            "link": "Any other agent",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Fother.json"
+          }
+        ]
+      ]
+    },
+    {
+      "h2": "What an agent can do"
+    },
+    {
+      "p": [
+        "The same as the chat in the console, on every site in this SeedPage: read sites and pages; create, translate, move and delete pages and items; insert, change, move and remove components; set layouts, page properties, site settings, tags, policies, fragments and templates. Each tool is in the ",
+        {
+          "link": "MCP tools reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+        },
+        "."
+      ]
+    },
+    {
+      "p": "It cannot publish, change components, themes or code, or upload files. Agents are told to show a plan and wait for your agreement; your agent decides how it asks you."
+    },
+    {
+      "h2": "Safety"
+    },
+    {
+      "ul": [
+        [
+          "Only programs on this computer can connect: SeedPage answers on 127.0.0.1 only, and refuses requests from web pages and from any other host name."
+        ],
+        [
+          "Only while SeedPage runs, and only while agents are turned on."
+        ],
+        [
+          "Every change is kept in the site's history: Google Drive's versions, or the folder's and Git's history. A deleted page goes to the trash."
+        ],
+        [
+          "Anything on this computer that has the key can change your sites. If it may have leaked, choose New key."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          }
+        ],
+        [
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          }
+        ],
+        [
+          {
+            "link": "AI",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "d8a4238fdae0"
+    }
+  ]
+}

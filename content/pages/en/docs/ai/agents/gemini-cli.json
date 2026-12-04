@@ -1,0 +1,128 @@
+{
+  "title": "Gemini CLI",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c278c8b20264"
+    },
+    {
+      "h1": "Gemini CLI"
+    },
+    {
+      "p": [
+        "Connect Gemini CLI to SeedPage, so you can ask it for changes to your sites in its own chat. First turn agents on in SeedPage: ",
+        {
+          "link": "Your own agent, through MCP",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Connect it"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "In SeedPage's AI section, turn agents on and pick the Gemini CLI tab. Copy the text."
+        ],
+        [
+          "Add it to ~/.gemini/settings.json. If the file already has mcpServers, add only the seedpage entry inside it."
+        ],
+        [
+          "Start Gemini CLI again."
+        ]
+      ],
+      "id": "408a029c8ec7"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"mcpServers\": {"
+            },
+            {
+              "text": "    \"seedpage\": {"
+            },
+            {
+              "text": "      \"command\": \"node\","
+            },
+            {
+              "text": "      \"args\": ["
+            },
+            {
+              "text": "        \"<SeedPage folder>/src/mcp-bridge.js\""
+            },
+            {
+              "text": "      ],"
+            },
+            {
+              "text": "      \"env\": {"
+            },
+            {
+              "text": "        \"SEEDPAGE_HOME\": \"<SeedPage home>\""
+            },
+            {
+              "text": "      }"
+            },
+            {
+              "text": "    }"
+            },
+            {
+              "text": "  }"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "settings.json"
+        ]
+      ],
+      "id": "187176b6d8f0"
+    },
+    {
+      "p": "The console fills in this computer's paths: copy the text from there rather than from here. <SeedPage folder> is where SeedPage is installed; <SeedPage home> is the folder with your sites and settings."
+    },
+    {
+      "h2": "A first request"
+    },
+    {
+      "p": "Then, in the agent, try: \"In the site, list the pages and the components the templates allow\", or \"Create a FAQ page under About with three questions; show me the plan first\"."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Your own agent, through MCP",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "64a75ddcc65e"
+    }
+  ]
+}

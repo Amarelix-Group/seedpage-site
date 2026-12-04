@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Connect Google's Antigravity to SeedPage through its MCP configuration, so its agent can change your sites."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/agents/antigravity.json"
+    ]
+  ]
+}

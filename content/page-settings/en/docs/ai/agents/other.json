@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Connect any MCP client to SeedPage: by command through the bridge, or by address over Streamable HTTP with the key."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/agents/other.json"
+    ]
+  ]
+}

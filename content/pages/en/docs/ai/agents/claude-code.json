@@ -1,0 +1,95 @@
+{
+  "title": "Claude Code",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "996c707f2a22"
+    },
+    {
+      "h1": "Claude Code"
+    },
+    {
+      "p": [
+        "Connect Claude Code to SeedPage, so you can ask it for changes to your sites in its own chat. First turn agents on in SeedPage: ",
+        {
+          "link": "Your own agent, through MCP",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Connect it"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "In SeedPage's AI section, turn agents on and pick the Claude Code tab. Copy the command."
+        ],
+        [
+          "Run it once in a terminal."
+        ],
+        [
+          "Start Claude Code. /mcp lists seedpage."
+        ]
+      ],
+      "id": "274ea8a58a26"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "claude mcp add --scope user seedpage -e \"SEEDPAGE_HOME=<SeedPage home>\" -- \"node\" \"<SeedPage folder>/src/mcp-bridge.js\""
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "3f1493bf6b4f"
+    },
+    {
+      "p": "The console fills in this computer's paths: copy the text from there rather than from here. <SeedPage folder> is where SeedPage is installed; <SeedPage home> is the folder with your sites and settings."
+    },
+    {
+      "p": "--scope user makes SeedPage available in every folder you open Claude Code in."
+    },
+    {
+      "h2": "A first request"
+    },
+    {
+      "p": "Then, in the agent, try: \"In the site, list the pages and the components the templates allow\", or \"Create a FAQ page under About with three questions; show me the plan first\"."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Your own agent, through MCP",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "8324d8bfe912"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Connect OpenAI's Codex to SeedPage by adding SeedPage to its config.toml, so it can change your sites from its chat."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/agents/codex.json"
+    ]
+  ]
+}

@@ -164,6 +164,16 @@
       ]
     },
     {
+      "p": [
+        "Turning it on, the key, and what to paste in each agent: ",
+        {
+          "link": "Your own agent, through MCP",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+        },
+        "."
+      ]
+    },
+    {
       "h2": "What an agent can do"
     },
     {

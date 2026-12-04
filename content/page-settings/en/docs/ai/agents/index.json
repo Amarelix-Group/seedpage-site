@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Let the AI agent you already use, such as Claude Code, Codex or Gemini CLI, work on your sites: turning agents on, the key, connecting by command or by address."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/agents/index.json"
+    ]
+  ]
+}
