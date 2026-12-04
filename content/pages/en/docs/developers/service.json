@@ -1,0 +1,271 @@
+{
+  "title": "The service",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "b7c5f22f3272"
+    },
+    {
+      "h1": "The service"
+    },
+    {
+      "p": "npm start runs the SeedPage service: one Node.js process that serves the list of sites, the author interface, each site's preview, the setup wizard and the MCP server for AI agents, and builds the previews when something changes. It runs on your computer and answers only there."
+    },
+    {
+      "h2": "The port"
+    },
+    {
+      "p": "The service asks for port 8787. If something else already listens on it, here or on this computer's own address, it takes a free port the system gives and uses that one in every address. The port it got is kept in SeedPage home, in workspace/service.json, so the MCP bridge for AI agents finds it."
+    },
+    {
+      "h2": "Addresses"
+    },
+    {
+      "p": "Each site has two addresses of its own, under localhost, which every browser sends to this computer without any setting:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Address",
+          "What it serves"
+        ],
+        [
+          "http://author.localhost:8787",
+          "The list of sites, the setup wizard"
+        ],
+        [
+          "http://author.<site>.localhost:8787",
+          "The site's console and editor"
+        ],
+        [
+          "http://<site>.localhost:8787",
+          "The site's preview, at the root, as on its own domain"
+        ]
+      ],
+      "id": "fd880d620433"
+    },
+    {
+      "p": "The preview and the editor are kept on separate addresses on purpose. A site's scripts (its theme's, and external ones from conf/resources) run in the preview; the editor can change the site's files. Browsers keep the two apart, so a script on the preview cannot reach the editor. No other address may frame the editor, and the preview tells search engines not to index it."
+    },
+    {
+      "p": "While a site builds, its preview shows a waiting screen instead of an old page, and reloads by itself when the build ends."
+    },
+    {
+      "h2": "Keys"
+    },
+    {
+      "p": "Every address needs a key, so another program or a web page you open cannot read your site through the service. Each site has its own key, made the first time and kept in SeedPage home, in workspace/<site>/key; the list of sites has one too."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "http://author.bistro.localhost:8787/seedpage/enter?key=<key>&to=/"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Address"
+        ]
+      ],
+      "id": "0f0a5db48685"
+    },
+    {
+      "ul": [
+        [
+          "/seedpage/enter checks the key and gives the browser a cookie for that address only, then goes on to the page in to."
+        ],
+        [
+          "Without the cookie, every path answers not found."
+        ],
+        [
+          "The list of sites opens each site with that site's key, so you never type one."
+        ],
+        [
+          "npm start prints the list's address with its key, and opens it in your browser unless you pass --no-open."
+        ]
+      ]
+    },
+    {
+      "p": "A change sent to the editor's API must come from the editor's own address, as JSON, so a page on another site cannot make one even with the cookie."
+    },
+    {
+      "h2": "Paths under /seedpage/"
+    },
+    {
+      "p": "The service's own paths start with /seedpage/, which is why a site cannot have a page at /seedpage."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Path",
+          "On",
+          "What it does"
+        ],
+        [
+          "/seedpage/enter",
+          "every address",
+          "Lets the browser in with a key"
+        ],
+        [
+          "/seedpage/status",
+          "a preview",
+          "Whether the site is building, and how the last build ended"
+        ],
+        [
+          "/seedpage/open",
+          "the list",
+          "Opens a site's editor with its key"
+        ],
+        [
+          "/seedpage/sites",
+          "an editor",
+          "Back to the list of sites"
+        ],
+        [
+          "/seedpage/preview",
+          "an editor",
+          "A page of the site on its preview address"
+        ],
+        [
+          "/seedpage/api/…",
+          "an editor",
+          "The editor's and console's API"
+        ],
+        [
+          "/seedpage/api/sites, add, create, removed, shutdown",
+          "the list",
+          "The sites, adding and creating one, the trash, shutting SeedPage down"
+        ],
+        [
+          "/seedpage/api/publish, cloudflare",
+          "an editor",
+          "Publishing, and the Cloudflare token"
+        ],
+        [
+          "/seedpage/api/sync",
+          "an editor",
+          "A GitHub site's sync and its conflicts"
+        ],
+        [
+          "/seedpage/api/ai, chat",
+          "an editor",
+          "The AI chat's settings, conversation and plans"
+        ],
+        [
+          "/seedpage/mcp",
+          "this computer only",
+          "The MCP server for AI agents"
+        ]
+      ],
+      "id": "d816be04bf4d"
+    },
+    {
+      "p": "The editor's API reads with GET (site, page, template, item, a page rendered) and writes with POST, one path per operation: insert, update, move and remove a component, change a layout or properties, make, move, copy, translate and delete pages and fragments, save settings, tags, policies and content types. The console, the AI chat and the MCP tools all go through these same operations."
+    },
+    {
+      "p": [
+        "These paths serve SeedPage's own interface and may change between versions. A program that works with a site should use the MCP server, which is stable and documented in ",
+        {
+          "link": "MCP tools",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "The MCP server"
+    },
+    {
+      "p": [
+        "POST /seedpage/mcp answers only on this computer's own address, with the agents' key, and only after you turn agents on in the console. Any request from a browser page is refused, and so is one sent with another host name, which stops a web page from reaching it through DNS tricks. Agents usually reach it through the stdio bridge, node src/mcp-bridge.js. See ",
+        {
+          "link": "AI agents",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Previews that follow changes"
+    },
+    {
+      "ul": [
+        [
+          "A change made in the editor or by an agent builds the site's preview again."
+        ],
+        [
+          "For a site in Google Drive, the service asks Drive for changes every 3 seconds, so an edit in Google Docs also rebuilds the preview."
+        ],
+        [
+          "For a site on GitHub, others' commits are brought in every 5 minutes and rebuild it."
+        ],
+        [
+          "Builds of one site run one at a time; a build asked while one runs waits and runs once."
+        ]
+      ]
+    },
+    {
+      "h2": "SeedPage home"
+    },
+    {
+      "p": [
+        "The service keeps everything in SeedPage home: the list of sites (sites.json), folder sites (sites/), each site's key, build state and preview (workspace/), the outbox, sign-ins and the trash. See ",
+        {
+          "link": "SeedPage home",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Stopping it"
+    },
+    {
+      "p": "Press Ctrl+C in the terminal, or choose Shut down in the list of sites. Nothing is lost: changes not yet sent to GitHub wait in the outbox for the next start."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "SeedPage home",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+          }
+        ],
+        [
+          {
+            "link": "Storage",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstorage.json"
+          }
+        ],
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          }
+        ],
+        [
+          {
+            "link": "Commands",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fcommands.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "ac9a4d1758e0"
+    }
+  ]
+}

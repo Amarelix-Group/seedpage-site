@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The SeedPage service on your computer: its port, the localhost addresses of each site, the keys that let a browser in, and the APIs under /seedpage/."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/service.json"
+    ]
+  ]
+}

@@ -393,6 +393,19 @@
       ]
     },
     {
+      "h2": "The service"
+    },
+    {
+      "p": [
+        "npm start runs one service on this computer: the list of sites, each site's editor and preview on its own localhost address, behind a key. Ports, addresses, keys and paths: ",
+        {
+          "link": "The service",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fservice.json"
+        },
+        "."
+      ]
+    },
+    {
       "name": "/main",
       "rows": [],
       "id": "3adf71bfddd4"
