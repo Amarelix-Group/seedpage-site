@@ -131,22 +131,22 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>broken_link</p></td><td><p>Link to a file outside the site: {fileId}</p></td></tr>
-                            <tr><td><p>duplicate_url</p></td><td><p>Two Docs map to {path}: {files}</p></td></tr>
-                            <tr><td><p>empty_list_pages</p></td><td><p>No pages to list under {prefix}</p></td></tr>
-                            <tr><td><p>invalid_date</p></td><td><p>The date &quot;{value}&quot; is not written as YYYY-MM-DD; the Doc&#39;s last change is used.</p></td></tr>
-                            <tr><td><p>invalid_list_setting</p></td><td><p>Page list setting &quot;{setting}&quot; has an invalid value &quot;{value}&quot;; it was ignored.</p></td></tr>
-                            <tr><td><p>max_depth_exceeded</p></td><td><p>Folders nested too deep at {path}; deeper levels are ignored.</p></td></tr>
-                            <tr><td><p>missing_folder</p></td><td><p>Folder /{folder} is missing.</p></td></tr>
-                            <tr><td><p>missing_template</p></td><td><p>The template {template} does not exist; the page uses the template page.</p></td></tr>
-                            <tr><td><p>missing_title</p></td><td><p>The page has no Heading 1, so it has no title: write its title as a Heading 1 in the Doc.</p></td></tr>
-                            <tr><td><p>page_outside_language</p></td><td><p>The page {path} is not inside a language folder of the site; it is not published.</p></td></tr>
-                            <tr><td><p>page_settings_moved</p></td><td><p>The settings of {path} are at {settings}; the Doc moved without them. Open the page in the author interface to put them back beside it.</p></td></tr>
-                            <tr><td><p>page_without_parent</p></td><td><p>The page {path} is not published: the page above it, {parent}, does not exist. Create it first.</p></td></tr>
-                            <tr><td><p>unknown_page_property</p></td><td><p>The page settings have a property &quot;{key}&quot; SeedPage does not know; it is ignored.</p></td></tr>
-                            <tr><td><p>unreadable_page</p></td><td><p>The Doc of this page could not be read: {detail}</p></td></tr>
+                            <tr><td><p>broken_link</p></td><td><p>Link to a file outside the site: {fileId}</p></td><td><p>Link to a page or file of the site instead, or to its public address.</p></td></tr>
+                            <tr><td><p>duplicate_url</p></td><td><p>Two Docs map to {path}: {files}</p></td><td><p>Rename or move one of the pages so each has its own address.</p></td></tr>
+                            <tr><td><p>empty_list_pages</p></td><td><p>No pages to list under {prefix}</p></td><td><p>Add pages under that folder, or point the list at another one.</p></td></tr>
+                            <tr><td><p>invalid_date</p></td><td><p>The date &quot;{value}&quot; is not written as YYYY-MM-DD; the Doc&#39;s last change is used.</p></td><td><p>Write the date as YYYY-MM-DD, such as 2026-12-04.</p></td></tr>
+                            <tr><td><p>invalid_list_setting</p></td><td><p>Page list setting &quot;{setting}&quot; has an invalid value &quot;{value}&quot;; it was ignored.</p></td><td><p>Pick one of the values the list&#39;s dialog offers.</p></td></tr>
+                            <tr><td><p>max_depth_exceeded</p></td><td><p>Folders nested too deep at {path}; deeper levels are ignored.</p></td><td><p>Move the deepest pages up a level.</p></td></tr>
+                            <tr><td><p>missing_folder</p></td><td><p>Folder /{folder} is missing.</p></td><td><p>Create the folder named.</p></td></tr>
+                            <tr><td><p>missing_template</p></td><td><p>The template {template} does not exist; the page uses the template page.</p></td><td><p>Choose a template that exists in the page&#39;s properties, or create the template.</p></td></tr>
+                            <tr><td><p>missing_title</p></td><td><p>The page has no Heading 1, so it has no title: write its title as a Heading 1 in the Doc.</p></td><td><p>Give the page a title: a Heading 1 at the top of its Google Doc, or its title in a folder or Git site.</p></td></tr>
+                            <tr><td><p>page_outside_language</p></td><td><p>The page {path} is not inside a language folder of the site; it is not published.</p></td><td><p>Move the page into a language folder, such as pages/en/.</p></td></tr>
+                            <tr><td><p>page_settings_moved</p></td><td><p>The settings of {path} are at {settings}; the Doc moved without them. Open the page in the author interface to put them back beside it.</p></td><td><p>Open the page in the editor, which puts its settings back beside it.</p></td></tr>
+                            <tr><td><p>page_without_parent</p></td><td><p>The page {path} is not published: the page above it, {parent}, does not exist. Create it first.</p></td><td><p>Create the page above it first.</p></td></tr>
+                            <tr><td><p>unknown_page_property</p></td><td><p>The page settings have a property &quot;{key}&quot; SeedPage does not know; it is ignored.</p></td><td><p>Remove the row, or correct the key to one listed in Page properties.</p></td></tr>
+                            <tr><td><p>unreadable_page</p></td><td><p>The Doc of this page could not be read: {detail}</p></td><td><p>Check that the page&#39;s file still exists and can be opened, then build again.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -157,16 +157,16 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>broken_internal_link</p></td><td><p>A link goes to {href}, and no page of the site has that address: link to an existing page.</p></td></tr>
-                            <tr><td><p>duplicate_title</p></td><td><p>Several pages have the title &quot;{title}&quot;: {paths}. Give each page its own title.</p></td></tr>
-                            <tr><td><p>invalid_link_rule</p></td><td><p>{key} has &quot;{value}&quot;, which is not a domain. It is left out.</p></td></tr>
-                            <tr><td><p>long_description</p></td><td><p>The description has {length} characters; search engines show about {max}.</p></td></tr>
-                            <tr><td><p>long_title</p></td><td><p>The title has {length} characters; search engines show about {max}. Shorten the Heading 1 of the Doc.</p></td></tr>
-                            <tr><td><p>missing_alt</p></td><td><p>An image has no description ({image}): describe it for people who cannot see it and for search engines.</p></td></tr>
-                            <tr><td><p>missing_description</p></td><td><p>The page has no description: add a description to its page properties. Search engines and shared links show it.</p></td></tr>
-                            <tr><td><p>sponsored_internal_domain</p></td><td><p>sponsored_links names {value}, the site&#39;s own domain. Links inside the site are never marked.</p></td></tr>
+                            <tr><td><p>broken_internal_link</p></td><td><p>A link goes to {href}, and no page of the site has that address: link to an existing page.</p></td><td><p>Link to a page that exists, or create the page.</p></td></tr>
+                            <tr><td><p>duplicate_title</p></td><td><p>Several pages have the title &quot;{title}&quot;: {paths}. Give each page its own title.</p></td><td><p>Give each page its own title.</p></td></tr>
+                            <tr><td><p>invalid_link_rule</p></td><td><p>{key} has &quot;{value}&quot;, which is not a domain. It is left out.</p></td><td><p>Write a domain, such as example.com, or external for nofollow_links.</p></td></tr>
+                            <tr><td><p>long_description</p></td><td><p>The description has {length} characters; search engines show about {max}.</p></td><td><p>Shorten the description to about 160 characters.</p></td></tr>
+                            <tr><td><p>long_title</p></td><td><p>The title has {length} characters; search engines show about {max}. Shorten the Heading 1 of the Doc.</p></td><td><p>Shorten the page&#39;s title to about 60 characters.</p></td></tr>
+                            <tr><td><p>missing_alt</p></td><td><p>An image has no description ({image}): describe it for people who cannot see it and for search engines.</p></td><td><p>Describe the image in the description field of its component.</p></td></tr>
+                            <tr><td><p>missing_description</p></td><td><p>The page has no description: add a description to its page properties. Search engines and shared links show it.</p></td><td><p>Write a description in the page&#39;s properties, of about 150 characters.</p></td></tr>
+                            <tr><td><p>sponsored_internal_domain</p></td><td><p>sponsored_links names {value}, the site&#39;s own domain. Links inside the site are never marked.</p></td><td><p>Remove the site&#39;s own domain from sponsored_links.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -177,13 +177,13 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>empty_image</p></td><td><p>Image is empty: {source}</p></td></tr>
-                            <tr><td><p>image_download_failed</p></td><td><p>Image could not be downloaded: {source}</p></td></tr>
-                            <tr><td><p>invalid_favicon</p></td><td><p>The favicon &quot;{favicon}&quot; was not used: name a PNG or ICO file of content/assets (SVG is not accepted).</p></td></tr>
-                            <tr><td><p>invalid_image</p></td><td><p>Image is not valid: {source}</p></td></tr>
-                            <tr><td><p>invalid_logo</p></td><td><p>The logo &quot;{value}&quot; is not an image in the assets folder; the site name is shown instead.</p></td></tr>
+                            <tr><td><p>empty_image</p></td><td><p>Image is empty: {source}</p></td><td><p>Replace the image with a file that has content.</p></td></tr>
+                            <tr><td><p>image_download_failed</p></td><td><p>Image could not be downloaded: {source}</p></td><td><p>Check that the image still exists and that the site&#39;s account can open it, then build again.</p></td></tr>
+                            <tr><td><p>invalid_favicon</p></td><td><p>The favicon &quot;{favicon}&quot; was not used: name a PNG or ICO file of content/assets (SVG is not accepted).</p></td><td><p>Upload a PNG or ICO file named favicon to content/assets.</p></td></tr>
+                            <tr><td><p>invalid_image</p></td><td><p>Image is not valid: {source}</p></td><td><p>Replace it with a JPEG, PNG, WebP, GIF or SVG file.</p></td></tr>
+                            <tr><td><p>invalid_logo</p></td><td><p>The logo &quot;{value}&quot; is not an image in the assets folder; the site name is shown instead.</p></td><td><p>Set logo to the name of an image in content/assets.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -194,14 +194,14 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>fragment_cycle</p></td><td><p>The fragment {fragment} shows itself, directly or through another fragment; it is left out there.</p></td></tr>
-                            <tr><td><p>fragment_outside_language</p></td><td><p>The fragment {path} is not inside a language folder of the site; no page uses it.</p></td></tr>
-                            <tr><td><p>fragment_too_deep</p></td><td><p>The fragment {fragment} is inside too many fragments (more than three); it is left out.</p></td></tr>
-                            <tr><td><p>fragment_without_link</p></td><td><p>A fragment component names no fragment: link it to the fragment&#39;s Doc.</p></td></tr>
-                            <tr><td><p>fragment_without_name</p></td><td><p>Template {template}: the fragment component &quot;{component}&quot; names no fragment.</p></td></tr>
-                            <tr><td><p>missing_fragment</p></td><td><p>The fragment {fragment} does not exist in this page&#39;s language.</p></td></tr>
+                            <tr><td><p>fragment_cycle</p></td><td><p>The fragment {fragment} shows itself, directly or through another fragment; it is left out there.</p></td><td><p>Remove the fragment from inside itself, or from the fragment that leads back to it.</p></td></tr>
+                            <tr><td><p>fragment_outside_language</p></td><td><p>The fragment {path} is not inside a language folder of the site; no page uses it.</p></td><td><p>Move the fragment into a language folder, such as fragments/en/.</p></td></tr>
+                            <tr><td><p>fragment_too_deep</p></td><td><p>The fragment {fragment} is inside too many fragments (more than three); it is left out.</p></td><td><p>Put the fragment directly in a page or in a fragment fewer levels down.</p></td></tr>
+                            <tr><td><p>fragment_without_link</p></td><td><p>A fragment component names no fragment: link it to the fragment&#39;s Doc.</p></td><td><p>Open the component and choose the fragment it shows.</p></td></tr>
+                            <tr><td><p>fragment_without_name</p></td><td><p>Template {template}: the fragment component &quot;{component}&quot; names no fragment.</p></td><td><p>Name the fragment the template row shows.</p></td></tr>
+                            <tr><td><p>missing_fragment</p></td><td><p>The fragment {fragment} does not exist in this page&#39;s language.</p></td><td><p>Create the fragment in this language, or translate it from the Fragments section.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -212,22 +212,22 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>closing_marker_in_simple_mode</p></td><td><p>The site uses simple containers, which have no closing marker: &quot;/{container}&quot; (block {at}) is ignored.</p></td></tr>
-                            <tr><td><p>component_not_allowed</p></td><td><p>The container {container} does not take {type} components (policy {policy}); it is not shown.</p></td></tr>
-                            <tr><td><p>container_named_like_component</p></td><td><p>Template {template}: the container &quot;{component}&quot; has the name of a component; rename it so the Doc can tell them apart.</p></td></tr>
-                            <tr><td><p>content_outside_container</p></td><td><p>Content before any container marker (block {at}) is not shown: put it after the marker of the container it belongs to.</p></td></tr>
-                            <tr><td><p>duplicate_container_marker</p></td><td><p>The container {container} is marked twice (block {at}); its content continues in the same container.</p></td></tr>
-                            <tr><td><p>editable_not_container</p></td><td><p>Template {template}: only containers can be editable; &quot;{component}&quot; stays locked.</p></td></tr>
-                            <tr><td><p>invalid_container_mode</p></td><td><p>container_mode is &quot;{value}&quot;; it must be simple or nested. Simple is used.</p></td></tr>
-                            <tr><td><p>misplaced_container_marker</p></td><td><p>The template container {container} (block {at}) is inside another container; template containers must be at the top of the Doc.</p></td></tr>
-                            <tr><td><p>missing_container_marker</p></td><td><p>The Doc has no marker for the container {container}: add a one-cell table with &quot;{container}&quot; before its content.</p></td></tr>
-                            <tr><td><p>nested_container_in_simple_mode</p></td><td><p>The site uses simple containers, which do not nest: the container marker at block {at} is ignored.</p></td></tr>
-                            <tr><td><p>template_without_editable_container</p></td><td><p>Template {template} has no editable container, so pages made from it show no content of their own.</p></td></tr>
-                            <tr><td><p>unclosed_container</p></td><td><p>The container {container} is never closed: add &quot;/{container}&quot; where it ends.</p></td></tr>
-                            <tr><td><p>unexpected_closing_marker</p></td><td><p>&quot;/{container}&quot; (block {at}) does not close the open container ({expected}); it is ignored.</p></td></tr>
-                            <tr><td><p>unknown_container</p></td><td><p>&quot;{container}&quot; (block {at}) is not an editable container of this page&#39;s template; the content after it is not shown.</p></td></tr>
+                            <tr><td><p>closing_marker_in_simple_mode</p></td><td><p>The site uses simple containers, which have no closing marker: &quot;/{container}&quot; (block {at}) is ignored.</p></td><td><p>Remove the closing marker, or set container_mode to nested.</p></td></tr>
+                            <tr><td><p>component_not_allowed</p></td><td><p>The container {container} does not take {type} components (policy {policy}); it is not shown.</p></td><td><p>Move the component to a container that takes it, or add its kind to the container&#39;s policy.</p></td></tr>
+                            <tr><td><p>container_named_like_component</p></td><td><p>Template {template}: the container &quot;{component}&quot; has the name of a component; rename it so the Doc can tell them apart.</p></td><td><p>Rename the container, such as main or sidebar.</p></td></tr>
+                            <tr><td><p>content_outside_container</p></td><td><p>Content before any container marker (block {at}) is not shown: put it after the marker of the container it belongs to.</p></td><td><p>Move the content after the marker of its container, or add the marker above it.</p></td></tr>
+                            <tr><td><p>duplicate_container_marker</p></td><td><p>The container {container} is marked twice (block {at}); its content continues in the same container.</p></td><td><p>Remove the second marker.</p></td></tr>
+                            <tr><td><p>editable_not_container</p></td><td><p>Template {template}: only containers can be editable; &quot;{component}&quot; stays locked.</p></td><td><p>Set editable only on container rows.</p></td></tr>
+                            <tr><td><p>invalid_container_mode</p></td><td><p>container_mode is &quot;{value}&quot;; it must be simple or nested. Simple is used.</p></td><td><p>Set container_mode to simple or nested.</p></td></tr>
+                            <tr><td><p>misplaced_container_marker</p></td><td><p>The template container {container} (block {at}) is inside another container; template containers must be at the top of the Doc.</p></td><td><p>Move the template container&#39;s marker to the top level of the Doc.</p></td></tr>
+                            <tr><td><p>missing_container_marker</p></td><td><p>The Doc has no marker for the container {container}: add a one-cell table with &quot;{container}&quot; before its content.</p></td><td><p>Add a one-cell table with the container&#39;s name before its content.</p></td></tr>
+                            <tr><td><p>nested_container_in_simple_mode</p></td><td><p>The site uses simple containers, which do not nest: the container marker at block {at} is ignored.</p></td><td><p>Move the marker to the top of the Doc, or set container_mode to nested.</p></td></tr>
+                            <tr><td><p>template_without_editable_container</p></td><td><p>Template {template} has no editable container, so pages made from it show no content of their own.</p></td><td><p>Mark one container of the template as editable.</p></td></tr>
+                            <tr><td><p>unclosed_container</p></td><td><p>The container {container} is never closed: add &quot;/{container}&quot; where it ends.</p></td><td><p>Add the closing marker where the container ends.</p></td></tr>
+                            <tr><td><p>unexpected_closing_marker</p></td><td><p>&quot;/{container}&quot; (block {at}) does not close the open container ({expected}); it is ignored.</p></td><td><p>Close the containers in the order they were opened.</p></td></tr>
+                            <tr><td><p>unknown_container</p></td><td><p>&quot;{container}&quot; (block {at}) is not an editable container of this page&#39;s template; the content after it is not shown.</p></td><td><p>Rename the marker to an editable container of the page&#39;s template.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -238,25 +238,25 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>duplicate_component_id</p></td><td><p>Template {template}: component_id &quot;{component}&quot; appears twice; the second row is ignored.</p></td></tr>
-                            <tr><td><p>duplicate_layout_row</p></td><td><p>The layout has two rows for {component}; the last one is used.</p></td></tr>
-                            <tr><td><p>duplicate_policy</p></td><td><p>The policy &quot;{policy}&quot; is defined twice; the last row is used.</p></td></tr>
-                            <tr><td><p>invalid_component_id</p></td><td><p>Template {template}: &quot;{value}&quot; is not a valid component_id (lowercase letters, digits and hyphens, starting with a letter).</p></td></tr>
-                            <tr><td><p>invalid_custom_class</p></td><td><p>&quot;{value}&quot; is not a valid CSS class for {component}; it is ignored.</p></td></tr>
-                            <tr><td><p>invalid_element</p></td><td><p>&quot;{value}&quot; is not an element a component can use (div, section, article, aside, nav, main, header, footer).</p></td></tr>
-                            <tr><td><p>invalid_element_id</p></td><td><p>&quot;{value}&quot; is not a valid element id for {component} (letters, digits, hyphens and underscores, starting with a letter).</p></td></tr>
-                            <tr><td><p>invalid_grid_breakpoint</p></td><td><p>The theme sets the breakpoint {name} to &quot;{value}&quot;; only the framework&#39;s breakpoints can change, in pixels (1280px).</p></td></tr>
-                            <tr><td><p>invalid_hidden_breakpoint</p></td><td><p>{component} is hidden at &quot;{breakpoint}&quot;, which is not a breakpoint of the theme&#39;s grid.</p></td></tr>
-                            <tr><td><p>invalid_offset</p></td><td><p>The offset &quot;{value}&quot; of {component} is not valid; write a breakpoint and the empty columns before it, as md:1 (0 to 11).</p></td></tr>
-                            <tr><td><p>invalid_parent</p></td><td><p>Template {template}: &quot;{component}&quot; names &quot;{parent}&quot; as its parent, which is not a container of the template; it is placed at the top.</p></td></tr>
-                            <tr><td><p>invalid_span</p></td><td><p>The span of {component} at {breakpoint} is &quot;{value}&quot;; it must be a number from 1 to 12.</p></td></tr>
-                            <tr><td><p>invalid_width</p></td><td><p>&quot;{value}&quot; is not a width: content (the reading width), band (its background edge to edge) or full (all of it edge to edge).</p></td></tr>
-                            <tr><td><p>unknown_grid_adapter</p></td><td><p>The theme asks for the grid &quot;{name}&quot;, which SeedPage does not have; Bootstrap is used.</p></td></tr>
-                            <tr><td><p>unknown_layout_column</p></td><td><p>The layout has a column &quot;{column}&quot;, which is not a breakpoint of the theme&#39;s grid nor a setting; it is ignored.</p></td></tr>
-                            <tr><td><p>unknown_layout_component</p></td><td><p>Template {template}: the layout has a row for &quot;{component}&quot;, which is not in the structure.</p></td></tr>
-                            <tr><td><p>unknown_policy</p></td><td><p>Template {template}: the container {container} uses the policy &quot;{policy}&quot;, which conf/policies does not define; it takes every component.</p></td></tr>
+                            <tr><td><p>duplicate_component_id</p></td><td><p>Template {template}: component_id &quot;{component}&quot; appears twice; the second row is ignored.</p></td><td><p>Give each row of the structure its own component_id.</p></td></tr>
+                            <tr><td><p>duplicate_layout_row</p></td><td><p>The layout has two rows for {component}; the last one is used.</p></td><td><p>Keep one layout row per component.</p></td></tr>
+                            <tr><td><p>duplicate_policy</p></td><td><p>The policy &quot;{policy}&quot; is defined twice; the last row is used.</p></td><td><p>Keep one row per policy in conf/policies.</p></td></tr>
+                            <tr><td><p>invalid_component_id</p></td><td><p>Template {template}: &quot;{value}&quot; is not a valid component_id (lowercase letters, digits and hyphens, starting with a letter).</p></td><td><p>Rename the row with lowercase letters, digits and hyphens, starting with a letter.</p></td></tr>
+                            <tr><td><p>invalid_custom_class</p></td><td><p>&quot;{value}&quot; is not a valid CSS class for {component}; it is ignored.</p></td><td><p>Use letters, digits, hyphens and underscores, starting with a letter or hyphen.</p></td></tr>
+                            <tr><td><p>invalid_element</p></td><td><p>&quot;{value}&quot; is not an element a component can use (div, section, article, aside, nav, main, header, footer).</p></td><td><p>Choose one of the elements the message lists.</p></td></tr>
+                            <tr><td><p>invalid_element_id</p></td><td><p>&quot;{value}&quot; is not a valid element id for {component} (letters, digits, hyphens and underscores, starting with a letter).</p></td><td><p>Use letters, digits, hyphens and underscores, starting with a letter.</p></td></tr>
+                            <tr><td><p>invalid_grid_breakpoint</p></td><td><p>The theme sets the breakpoint {name} to &quot;{value}&quot;; only the framework&#39;s breakpoints can change, in pixels (1280px).</p></td><td><p>Change only the framework&#39;s breakpoints, in pixels, such as &quot;xl&quot;: &quot;1280px&quot;.</p></td></tr>
+                            <tr><td><p>invalid_hidden_breakpoint</p></td><td><p>{component} is hidden at &quot;{breakpoint}&quot;, which is not a breakpoint of the theme&#39;s grid.</p></td><td><p>Use a breakpoint of the theme&#39;s grid.</p></td></tr>
+                            <tr><td><p>invalid_offset</p></td><td><p>The offset &quot;{value}&quot; of {component} is not valid; write a breakpoint and the empty columns before it, as md:1 (0 to 11).</p></td><td><p>Write a breakpoint and a number of columns from 0 to 11, such as md:1.</p></td></tr>
+                            <tr><td><p>invalid_parent</p></td><td><p>Template {template}: &quot;{component}&quot; names &quot;{parent}&quot; as its parent, which is not a container of the template; it is placed at the top.</p></td><td><p>Name a container of the same template as the parent, or leave it empty.</p></td></tr>
+                            <tr><td><p>invalid_span</p></td><td><p>The span of {component} at {breakpoint} is &quot;{value}&quot;; it must be a number from 1 to 12.</p></td><td><p>Write a number from 1 to 12.</p></td></tr>
+                            <tr><td><p>invalid_width</p></td><td><p>&quot;{value}&quot; is not a width: content (the reading width), band (its background edge to edge) or full (all of it edge to edge).</p></td><td><p>Choose content, band or full.</p></td></tr>
+                            <tr><td><p>unknown_grid_adapter</p></td><td><p>The theme asks for the grid &quot;{name}&quot;, which SeedPage does not have; Bootstrap is used.</p></td><td><p>Set the theme&#39;s grid to bootstrap or tailwind.</p></td></tr>
+                            <tr><td><p>unknown_layout_column</p></td><td><p>The layout has a column &quot;{column}&quot;, which is not a breakpoint of the theme&#39;s grid nor a setting; it is ignored.</p></td><td><p>Rename the column to a breakpoint of the theme&#39;s grid (sm, md, lg...) or remove it.</p></td></tr>
+                            <tr><td><p>unknown_layout_component</p></td><td><p>Template {template}: the layout has a row for &quot;{component}&quot;, which is not in the structure.</p></td><td><p>Remove the layout row, or add the component to the structure.</p></td></tr>
+                            <tr><td><p>unknown_policy</p></td><td><p>Template {template}: the container {container} uses the policy &quot;{policy}&quot;, which conf/policies does not define; it takes every component.</p></td><td><p>Define the policy in conf/policies, or correct its name in the template.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -267,13 +267,13 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>invalid_nav_setting</p></td><td><p>The menu&#39;s {setting} is &quot;{value}&quot;; depth is 0, 1 or 2, order is title or manual, and open is all or current.</p></td></tr>
-                            <tr><td><p>nav_item_hidden</p></td><td><p>The menu lists {path}, which is hidden from navigation; it is not shown.</p></td></tr>
-                            <tr><td><p>nav_item_not_page</p></td><td><p>The menu lists {href}, which is not a page of the site.</p></td></tr>
-                            <tr><td><p>nav_root_not_page</p></td><td><p>The menu&#39;s navigation root, {href}, is not a page of the site.</p></td></tr>
-                            <tr><td><p>nav_too_many_links</p></td><td><p>The menu has {count} links (more than {max}): every page carries them all. Set its depth to 0 or list fewer pages.</p></td></tr>
+                            <tr><td><p>invalid_nav_setting</p></td><td><p>The menu&#39;s {setting} is &quot;{value}&quot;; depth is 0, 1 or 2, order is title or manual, and open is all or current.</p></td><td><p>Pick one of the values the menu&#39;s dialog offers.</p></td></tr>
+                            <tr><td><p>nav_item_hidden</p></td><td><p>The menu lists {path}, which is hidden from navigation; it is not shown.</p></td><td><p>Show the page in navigation in its properties, or remove it from the menu.</p></td></tr>
+                            <tr><td><p>nav_item_not_page</p></td><td><p>The menu lists {href}, which is not a page of the site.</p></td><td><p>Link the menu entry to a page of the site.</p></td></tr>
+                            <tr><td><p>nav_root_not_page</p></td><td><p>The menu&#39;s navigation root, {href}, is not a page of the site.</p></td><td><p>Choose a page of the site as the menu&#39;s root.</p></td></tr>
+                            <tr><td><p>nav_too_many_links</p></td><td><p>The menu has {count} links (more than {max}): every page carries them all. Set its depth to 0 or list fewer pages.</p></td><td><p>Set the menu&#39;s depth to 0, or list fewer pages by hand.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -284,39 +284,39 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>channel_without_parent</p></td><td><p>The page {parent}, under which the items of &quot;{model}&quot; go, does not exist.</p></td></tr>
-                            <tr><td><p>duplicate_channel</p></td><td><p>The model &quot;{model}&quot; has two channels for the site &quot;{site}&quot;: only the first is used.</p></td></tr>
-                            <tr><td><p>duplicate_item_slug</p></td><td><p>The item &quot;{path}&quot; has the address {address}, already taken by &quot;{first}&quot;: give it another name.</p></td></tr>
-                            <tr><td><p>duplicate_model_field</p></td><td><p>The model &quot;{model}&quot; has the field &quot;{field}&quot; twice: only the first counts.</p></td></tr>
-                            <tr><td><p>invalid_binding</p></td><td><p>The component &quot;{component}&quot; of the template cannot show the item fields given for &quot;{field}&quot;.</p></td></tr>
-                            <tr><td><p>invalid_field_name</p></td><td><p>The field &quot;{value}&quot; of the model &quot;{model}&quot; needs a name of lowercase letters, digits, hyphens or underscores.</p></td></tr>
-                            <tr><td><p>invalid_item_value</p></td><td><p>The value of &quot;{field}&quot; is not a valid {type}: it is left out.</p></td></tr>
-                            <tr><td><p>invalid_model_name</p></td><td><p>The content model &quot;{model}&quot; needs a name of lowercase letters, digits and hyphens.</p></td></tr>
-                            <tr><td><p>item_extra_content</p></td><td><p>This item has content besides its table of fields: only the table is shown.</p></td></tr>
-                            <tr><td><p>item_field_without_model</p></td><td><p>The field &quot;{field}&quot; of the model &quot;{model}&quot; points at other items: name their model in its options column.</p></td></tr>
-                            <tr><td><p>item_missing_required</p></td><td><p>The required field &quot;{field}&quot; is empty: this item gets no page until it is filled in.</p></td></tr>
-                            <tr><td><p>item_model_mismatch</p></td><td><p>This item&#39;s table is named &quot;{table}&quot; but it is in the folder of the model &quot;{model}&quot;: it is read as {model}.</p></td></tr>
-                            <tr><td><p>item_not_on_site</p></td><td><p>&quot;{target}&quot;, chosen for this list, has no page on this site: it is left out.</p></td></tr>
-                            <tr><td><p>item_outside_language</p></td><td><p>The item &quot;{path}&quot; is not in a language folder of the items.</p></td></tr>
-                            <tr><td><p>item_reference_not_found</p></td><td><p>The field &quot;{field}&quot; names &quot;{target}&quot;, which is no complete item of the site: it is left empty.</p></td></tr>
-                            <tr><td><p>item_slug_taken</p></td><td><p>The address {address} of the item &quot;{path}&quot; is already a page&#39;s: the page keeps it.</p></td></tr>
-                            <tr><td><p>item_without_table</p></td><td><p>This item has no table with its fields.</p></td></tr>
-                            <tr><td><p>model_data_clash</p></td><td><p>The collection {path} has the name of the model &quot;{model}&quot;: the model&#39;s items are published there instead.</p></td></tr>
-                            <tr><td><p>model_named_like_component</p></td><td><p>The content model &quot;{model}&quot; has a component&#39;s name: give it another one.</p></td></tr>
-                            <tr><td><p>model_not_allowed</p></td><td><p>The template of the page {parent} does not take items of &quot;{model}&quot;: add it to that template&#39;s allowed models.</p></td></tr>
-                            <tr><td><p>model_without_fields</p></td><td><p>The content model &quot;{model}&quot; has no fields.</p></td></tr>
-                            <tr><td><p>model_without_template</p></td><td><p>The content model &quot;{model}&quot; names no template: its items get no pages.</p></td></tr>
-                            <tr><td><p>no_canonical_channel</p></td><td><p>The model &quot;{model}&quot; goes to several sites and none is marked canonical: the first one is.</p></td></tr>
-                            <tr><td><p>option_without_choices</p></td><td><p>The field &quot;{field}&quot; of the model &quot;{model}&quot; is a choice without options: list them in its options column.</p></td></tr>
-                            <tr><td><p>unknown_field_type</p></td><td><p>The field &quot;{field}&quot; of the model &quot;{model}&quot; has an unknown type &quot;{type}&quot;: it is read as text.</p></td></tr>
-                            <tr><td><p>unknown_item_field</p></td><td><p>The field &quot;{field}&quot; is not one of the model &quot;{model}&quot;: it is kept but not shown.</p></td></tr>
-                            <tr><td><p>unknown_item_model</p></td><td><p>The item &quot;{path}&quot; is in the folder of &quot;{model}&quot;, which is no content model of the site.</p></td></tr>
-                            <tr><td><p>unknown_item_source</p></td><td><p>The site &quot;{site}&quot; is not among the sites built with this one: its items cannot be read here.</p></td></tr>
-                            <tr><td><p>unknown_list_field</p></td><td><p>The list sorts or filters by &quot;{field}&quot;, which is no field of the model &quot;{model}&quot;.</p></td></tr>
-                            <tr><td><p>unknown_model_template</p></td><td><p>The template &quot;{template}&quot; of the model &quot;{model}&quot; does not exist: its items get no pages.</p></td></tr>
-                            <tr><td><p>unknown_referenced_model</p></td><td><p>The field &quot;{field}&quot; of the model &quot;{model}&quot; points at items of &quot;{target}&quot;, which is no content model of the site.</p></td></tr>
+                            <tr><td><p>channel_without_parent</p></td><td><p>The page {parent}, under which the items of &quot;{model}&quot; go, does not exist.</p></td><td><p>Create the page named, or choose another parent in the channel.</p></td></tr>
+                            <tr><td><p>duplicate_channel</p></td><td><p>The model &quot;{model}&quot; has two channels for the site &quot;{site}&quot;: only the first is used.</p></td><td><p>Keep one channel per site in the content type&#39;s channels.</p></td></tr>
+                            <tr><td><p>duplicate_item_slug</p></td><td><p>The item &quot;{path}&quot; has the address {address}, already taken by &quot;{first}&quot;: give it another name.</p></td><td><p>Rename one of the two items.</p></td></tr>
+                            <tr><td><p>duplicate_model_field</p></td><td><p>The model &quot;{model}&quot; has the field &quot;{field}&quot; twice: only the first counts.</p></td><td><p>Rename or remove one of the two fields.</p></td></tr>
+                            <tr><td><p>invalid_binding</p></td><td><p>The component &quot;{component}&quot; of the template cannot show the item fields given for &quot;{field}&quot;.</p></td><td><p>Bind the field to a component that can show its kind of value, in the template.</p></td></tr>
+                            <tr><td><p>invalid_field_name</p></td><td><p>The field &quot;{value}&quot; of the model &quot;{model}&quot; needs a name of lowercase letters, digits, hyphens or underscores.</p></td><td><p>Rename the field with lowercase letters, digits, hyphens or underscores.</p></td></tr>
+                            <tr><td><p>invalid_item_value</p></td><td><p>The value of &quot;{field}&quot; is not a valid {type}: it is left out.</p></td><td><p>Correct the value to the field&#39;s type: a date as YYYY-MM-DD, a number with digits, an address with https.</p></td></tr>
+                            <tr><td><p>invalid_model_name</p></td><td><p>The content model &quot;{model}&quot; needs a name of lowercase letters, digits and hyphens.</p></td><td><p>Rename the content type with lowercase letters, digits and hyphens.</p></td></tr>
+                            <tr><td><p>item_extra_content</p></td><td><p>This item has content besides its table of fields: only the table is shown.</p></td><td><p>Move the extra content into the item&#39;s fields, or remove it.</p></td></tr>
+                            <tr><td><p>item_field_without_model</p></td><td><p>The field &quot;{field}&quot; of the model &quot;{model}&quot; points at other items: name their model in its options column.</p></td><td><p>Name the content type it points at in the field&#39;s options column.</p></td></tr>
+                            <tr><td><p>item_missing_required</p></td><td><p>The required field &quot;{field}&quot; is empty: this item gets no page until it is filled in.</p></td><td><p>Fill in the field in the item.</p></td></tr>
+                            <tr><td><p>item_model_mismatch</p></td><td><p>This item&#39;s table is named &quot;{table}&quot; but it is in the folder of the model &quot;{model}&quot;: it is read as {model}.</p></td><td><p>Move the item to its content type&#39;s folder, or rename its table.</p></td></tr>
+                            <tr><td><p>item_not_on_site</p></td><td><p>&quot;{target}&quot;, chosen for this list, has no page on this site: it is left out.</p></td><td><p>Choose items that have a page on this site, or give their type a channel here.</p></td></tr>
+                            <tr><td><p>item_outside_language</p></td><td><p>The item &quot;{path}&quot; is not in a language folder of the items.</p></td><td><p>Move the item into a language folder, such as items/&lt;type&gt;/en/.</p></td></tr>
+                            <tr><td><p>item_reference_not_found</p></td><td><p>The field &quot;{field}&quot; names &quot;{target}&quot;, which is no complete item of the site: it is left empty.</p></td><td><p>Choose an item that exists and has its required fields filled in.</p></td></tr>
+                            <tr><td><p>item_slug_taken</p></td><td><p>The address {address} of the item &quot;{path}&quot; is already a page&#39;s: the page keeps it.</p></td><td><p>Rename the item or the page so their addresses differ.</p></td></tr>
+                            <tr><td><p>item_without_table</p></td><td><p>This item has no table with its fields.</p></td><td><p>Add the table of the item&#39;s fields; an item made in the console has it.</p></td></tr>
+                            <tr><td><p>model_data_clash</p></td><td><p>The collection {path} has the name of the model &quot;{model}&quot;: the model&#39;s items are published there instead.</p></td><td><p>Rename the collection or the content type.</p></td></tr>
+                            <tr><td><p>model_named_like_component</p></td><td><p>The content model &quot;{model}&quot; has a component&#39;s name: give it another one.</p></td><td><p>Rename the content type so it does not take a component&#39;s name.</p></td></tr>
+                            <tr><td><p>model_not_allowed</p></td><td><p>The template of the page {parent} does not take items of &quot;{model}&quot;: add it to that template&#39;s allowed models.</p></td><td><p>Add the content type to the allowed models of that page&#39;s template.</p></td></tr>
+                            <tr><td><p>model_without_fields</p></td><td><p>The content model &quot;{model}&quot; has no fields.</p></td><td><p>Add fields to the content type.</p></td></tr>
+                            <tr><td><p>model_without_template</p></td><td><p>The content model &quot;{model}&quot; names no template: its items get no pages.</p></td><td><p>Choose the template its items use in the content type&#39;s settings.</p></td></tr>
+                            <tr><td><p>no_canonical_channel</p></td><td><p>The model &quot;{model}&quot; goes to several sites and none is marked canonical: the first one is.</p></td><td><p>Mark one channel as canonical, the one search engines should show.</p></td></tr>
+                            <tr><td><p>option_without_choices</p></td><td><p>The field &quot;{field}&quot; of the model &quot;{model}&quot; is a choice without options: list them in its options column.</p></td><td><p>List the choices in the field&#39;s options column, separated by commas.</p></td></tr>
+                            <tr><td><p>unknown_field_type</p></td><td><p>The field &quot;{field}&quot; of the model &quot;{model}&quot; has an unknown type &quot;{type}&quot;: it is read as text.</p></td><td><p>Choose one of the field types listed in Field kinds.</p></td></tr>
+                            <tr><td><p>unknown_item_field</p></td><td><p>The field &quot;{field}&quot; is not one of the model &quot;{model}&quot;: it is kept but not shown.</p></td><td><p>Add the field to the content type, or remove it from the item.</p></td></tr>
+                            <tr><td><p>unknown_item_model</p></td><td><p>The item &quot;{path}&quot; is in the folder of &quot;{model}&quot;, which is no content model of the site.</p></td><td><p>Create the content type, or move the item to the folder of one that exists.</p></td></tr>
+                            <tr><td><p>unknown_item_source</p></td><td><p>The site &quot;{site}&quot; is not among the sites built with this one: its items cannot be read here.</p></td><td><p>Build the other site together with this one, or remove the source.</p></td></tr>
+                            <tr><td><p>unknown_list_field</p></td><td><p>The list sorts or filters by &quot;{field}&quot;, which is no field of the model &quot;{model}&quot;.</p></td><td><p>Sort or filter by a field the content type has.</p></td></tr>
+                            <tr><td><p>unknown_model_template</p></td><td><p>The template &quot;{template}&quot; of the model &quot;{model}&quot; does not exist: its items get no pages.</p></td><td><p>Choose a template that exists in the content type&#39;s settings.</p></td></tr>
+                            <tr><td><p>unknown_referenced_model</p></td><td><p>The field &quot;{field}&quot; of the model &quot;{model}&quot; points at items of &quot;{target}&quot;, which is no content model of the site.</p></td><td><p>Name a content type that exists, or create it.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -327,11 +327,11 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>collection_outside_language</p></td><td><p>The collection {path} is not inside a language folder of the site; no page uses it.</p></td></tr>
-                            <tr><td><p>invalid_data_source</p></td><td><p>The collection &quot;{source}&quot; could not be read: use a Sheet with column names in the first row, or a JSON list of objects.</p></td></tr>
-                            <tr><td><p>unknown_data_source</p></td><td><p>No collection named &quot;{source}&quot; in the data folder.</p></td></tr>
+                            <tr><td><p>collection_outside_language</p></td><td><p>The collection {path} is not inside a language folder of the site; no page uses it.</p></td><td><p>Move the collection into a language folder, such as data/en/.</p></td></tr>
+                            <tr><td><p>invalid_data_source</p></td><td><p>The collection &quot;{source}&quot; could not be read: use a Sheet with column names in the first row, or a JSON list of objects.</p></td><td><p>Make the collection a Sheet with column names in its first row, or a JSON list of objects.</p></td></tr>
+                            <tr><td><p>unknown_data_source</p></td><td><p>No collection named &quot;{source}&quot; in the data folder.</p></td><td><p>Choose a collection that exists in content/data, or create it.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -342,26 +342,26 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>button_without_link</p></td><td><p>A button cell has no link and was skipped: &quot;{text}&quot;</p></td></tr>
-                            <tr><td><p>empty_teaser</p></td><td><p>A teaser has no image, title, text or link and was left out.</p></td></tr>
-                            <tr><td><p>empty_toc</p></td><td><p>The table of contents found no section headings on this page.</p></td></tr>
-                            <tr><td><p>incomplete_fact</p></td><td><p>The fact &quot;{label}&quot; has no value.</p></td></tr>
-                            <tr><td><p>invalid_component</p></td><td><p>Component &quot;{name}&quot; in the components tab was ignored: {detail}</p></td></tr>
-                            <tr><td><p>invalid_component_template</p></td><td><p>The component template &quot;{template}&quot; could not be used ({detail}); the standard markup is shown instead.</p></td></tr>
-                            <tr><td><p>invalid_title_level</p></td><td><p>Title level &quot;{value}&quot; is not between 1 and 6; level 2 is used.</p></td></tr>
-                            <tr><td><p>legacy_component_file</p></td><td><p>The component file &quot;{file}&quot; uses the old flat name; move it into the component folder as {expected} (for example conf/components/teaser/title.liquid). It still works for now.</p></td></tr>
-                            <tr><td><p>missing_component_template</p></td><td><p>The component &quot;{template}&quot; is declared but its template file {detail} is missing; its blocks show as written.</p></td></tr>
-                            <tr><td><p>not_a_profile</p></td><td><p>The linked file {fileId} is not a fragment with a profile.</p></td></tr>
-                            <tr><td><p>share_without_domain</p></td><td><p>A share component needs the site&#39;s address: set domain in the site settings.</p></td></tr>
-                            <tr><td><p>single_item_container</p></td><td><p>A {block} has a single item; a simpler component would do.</p></td></tr>
-                            <tr><td><p>unknown_component</p></td><td><p>There is no component &quot;{type}&quot;; it is ignored.</p></td></tr>
-                            <tr><td><p>unknown_share_network</p></td><td><p>Unknown share network &quot;{network}&quot; was skipped.</p></td></tr>
-                            <tr><td><p>unknown_variant</p></td><td><p>The component {type} has no variation &quot;{variant}&quot;; it is ignored.</p></td></tr>
-                            <tr><td><p>unnamed_item</p></td><td><p>Item {index} of a {block} has no title; a generic name is used.</p></td></tr>
-                            <tr><td><p>unsafe_component_template</p></td><td><p>The component template &quot;{template}&quot; was refused because it contains &quot;{detail}&quot;; templates cannot add scripts, event handlers or frames. The standard markup is shown instead.</p></td></tr>
-                            <tr><td><p>untitled_step</p></td><td><p>Step {number} has no title, so it is left out. Write what the step is in its first cell.</p></td></tr>
+                            <tr><td><p>button_without_link</p></td><td><p>A button cell has no link and was skipped: &quot;{text}&quot;</p></td><td><p>Add a link to the button, or remove it.</p></td></tr>
+                            <tr><td><p>empty_teaser</p></td><td><p>A teaser has no image, title, text or link and was left out.</p></td><td><p>Fill in at least a title or a link, or remove the teaser.</p></td></tr>
+                            <tr><td><p>empty_toc</p></td><td><p>The table of contents found no section headings on this page.</p></td><td><p>Add Heading 2 sections to the page, or remove the table of contents.</p></td></tr>
+                            <tr><td><p>incomplete_fact</p></td><td><p>The fact &quot;{label}&quot; has no value.</p></td><td><p>Fill in the fact&#39;s value, or remove the fact.</p></td></tr>
+                            <tr><td><p>invalid_component</p></td><td><p>Component &quot;{name}&quot; in the components tab was ignored: {detail}</p></td><td><p>Correct the row the message names in the theme&#39;s component.json.</p></td></tr>
+                            <tr><td><p>invalid_component_template</p></td><td><p>The component template &quot;{template}&quot; could not be used ({detail}); the standard markup is shown instead.</p></td><td><p>Correct the Liquid file the message names; the build output shows the line.</p></td></tr>
+                            <tr><td><p>invalid_title_level</p></td><td><p>Title level &quot;{value}&quot; is not between 1 and 6; level 2 is used.</p></td><td><p>Choose a level from 1 to 6.</p></td></tr>
+                            <tr><td><p>legacy_component_file</p></td><td><p>The component file &quot;{file}&quot; uses the old flat name; move it into the component folder as {expected} (for example conf/components/teaser/title.liquid). It still works for now.</p></td><td><p>Move the file into the component&#39;s folder under the name given.</p></td></tr>
+                            <tr><td><p>missing_component_template</p></td><td><p>The component &quot;{template}&quot; is declared but its template file {detail} is missing; its blocks show as written.</p></td><td><p>Add the component&#39;s Liquid file to its folder, or remove the component&#39;s declaration.</p></td></tr>
+                            <tr><td><p>not_a_profile</p></td><td><p>The linked file {fileId} is not a fragment with a profile.</p></td><td><p>Link to a fragment that holds a profile component.</p></td></tr>
+                            <tr><td><p>share_without_domain</p></td><td><p>A share component needs the site&#39;s address: set domain in the site settings.</p></td><td><p>Set the site&#39;s address in the settings (domain).</p></td></tr>
+                            <tr><td><p>single_item_container</p></td><td><p>A {block} has a single item; a simpler component would do.</p></td><td><p>Add more items, or use the simpler component (a teaser instead of cards, a text instead of tabs).</p></td></tr>
+                            <tr><td><p>unknown_component</p></td><td><p>There is no component &quot;{type}&quot;; it is ignored.</p></td><td><p>Correct the component&#39;s name, or add the component to the theme.</p></td></tr>
+                            <tr><td><p>unknown_share_network</p></td><td><p>Unknown share network &quot;{network}&quot; was skipped.</p></td><td><p>Use one of the networks the share component offers.</p></td></tr>
+                            <tr><td><p>unknown_variant</p></td><td><p>The component {type} has no variation &quot;{variant}&quot;; it is ignored.</p></td><td><p>Choose a variation the component offers, in its dialog&#39;s style menu.</p></td></tr>
+                            <tr><td><p>unnamed_item</p></td><td><p>Item {index} of a {block} has no title; a generic name is used.</p></td><td><p>Give the item a title.</p></td></tr>
+                            <tr><td><p>unsafe_component_template</p></td><td><p>The component template &quot;{template}&quot; was refused because it contains &quot;{detail}&quot;; templates cannot add scripts, event handlers or frames. The standard markup is shown instead.</p></td><td><p>Remove the script, event handler or frame from the Liquid file; behaviour belongs in a component script.</p></td></tr>
+                            <tr><td><p>untitled_step</p></td><td><p>Step {number} has no title, so it is left out. Write what the step is in its first cell.</p></td><td><p>Write the step&#39;s title in its first cell.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -372,13 +372,13 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>invalid_resource</p></td><td><p>The resource &quot;{address}&quot; is not an https address of a .css or .js file; it is ignored.</p></td></tr>
-                            <tr><td><p>invalid_resource_where</p></td><td><p>The resource {address} loads at &quot;{value}&quot;, which is not a path pattern (/blog/*, /blog/**, **) nor template:&lt;name&gt;.</p></td></tr>
-                            <tr><td><p>invalid_theme_texts</p></td><td><p>The theme&#39;s texts file &quot;{file}&quot; is not valid JSON; its texts are ignored.</p></td></tr>
-                            <tr><td><p>resource_loads_nowhere</p></td><td><p>The resource {address} has no place to load (its where is empty); write ** for every page.</p></td></tr>
-                            <tr><td><p>unknown_theme_entry</p></td><td><p>The theme has no optional {kind} entry &quot;{id}&quot;; it was not loaded.</p></td></tr>
+                            <tr><td><p>invalid_resource</p></td><td><p>The resource &quot;{address}&quot; is not an https address of a .css or .js file; it is ignored.</p></td><td><p>Use an https address that ends in .css or .js.</p></td></tr>
+                            <tr><td><p>invalid_resource_where</p></td><td><p>The resource {address} loads at &quot;{value}&quot;, which is not a path pattern (/blog/*, /blog/**, **) nor template:&lt;name&gt;.</p></td><td><p>Write ** for every page, a path such as /blog/*, or template:&lt;name&gt;.</p></td></tr>
+                            <tr><td><p>invalid_theme_texts</p></td><td><p>The theme&#39;s texts file &quot;{file}&quot; is not valid JSON; its texts are ignored.</p></td><td><p>Correct the JSON of the theme&#39;s locales file.</p></td></tr>
+                            <tr><td><p>resource_loads_nowhere</p></td><td><p>The resource {address} has no place to load (its where is empty); write ** for every page.</p></td><td><p>Write where it loads: ** for every page.</p></td></tr>
+                            <tr><td><p>unknown_theme_entry</p></td><td><p>The theme has no optional {kind} entry &quot;{id}&quot;; it was not loaded.</p></td><td><p>Remove the entry from the page&#39;s list, or use an id the theme declares.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -389,17 +389,17 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>base_path_mismatch</p></td><td><p>The base path &quot;{basePath}&quot; differs from the domain path &quot;{domainPath}&quot;; the base path is used.</p></td></tr>
-                            <tr><td><p>duplicate_language</p></td><td><p>In the site settings, the language &quot;{value}&quot; is listed twice or repeats the default language; it is ignored.</p></td></tr>
-                            <tr><td><p>duplicate_tag</p></td><td><p>Tag {tag} is in the tags Sheet twice; the first row counts.</p></td></tr>
-                            <tr><td><p>invalid_language</p></td><td><p>In the site settings, &quot;{value}&quot; is not a language tag (use tags such as en, pt-BR, es).</p></td></tr>
-                            <tr><td><p>invalid_message_override</p></td><td><p>The text for {key} in the messages tab has different placeholders; the default text is used.</p></td></tr>
-                            <tr><td><p>missing_site_settings</p></td><td><p>The site has no conf/site Sheet; every setting uses its default.</p></td></tr>
-                            <tr><td><p>unknown_message_override</p></td><td><p>Unknown text key in the messages tab: {key}</p></td></tr>
-                            <tr><td><p>unknown_site_setting</p></td><td><p>The site settings have a key &quot;{key}&quot; SeedPage does not know; it is ignored.</p></td></tr>
-                            <tr><td><p>unreadable_settings</p></td><td><p>These settings could not be read ({detail}); the page was built without them. Build again in a minute.</p></td></tr>
+                            <tr><td><p>base_path_mismatch</p></td><td><p>The base path &quot;{basePath}&quot; differs from the domain path &quot;{domainPath}&quot;; the base path is used.</p></td><td><p>Make the base path and the path of the domain the same, or leave one of them empty.</p></td></tr>
+                            <tr><td><p>duplicate_language</p></td><td><p>In the site settings, the language &quot;{value}&quot; is listed twice or repeats the default language; it is ignored.</p></td><td><p>List each language once, and the default language only in default_language.</p></td></tr>
+                            <tr><td><p>duplicate_tag</p></td><td><p>Tag {tag} is in the tags Sheet twice; the first row counts.</p></td><td><p>Remove one of the two rows.</p></td></tr>
+                            <tr><td><p>invalid_language</p></td><td><p>In the site settings, &quot;{value}&quot; is not a language tag (use tags such as en, pt-BR, es).</p></td><td><p>Write a language tag, such as en, pt-BR or es.</p></td></tr>
+                            <tr><td><p>invalid_message_override</p></td><td><p>The text for {key} in the messages tab has different placeholders; the default text is used.</p></td><td><p>Keep the words in braces exactly as in the original text.</p></td></tr>
+                            <tr><td><p>missing_site_settings</p></td><td><p>The site has no conf/site Sheet; every setting uses its default.</p></td><td><p>Add the site settings: a conf/site Sheet on Google Drive, conf/site.json in a folder or Git site.</p></td></tr>
+                            <tr><td><p>unknown_message_override</p></td><td><p>Unknown text key in the messages tab: {key}</p></td><td><p>Remove the row, or correct its key to one of SeedPage&#39;s texts.</p></td></tr>
+                            <tr><td><p>unknown_site_setting</p></td><td><p>The site settings have a key &quot;{key}&quot; SeedPage does not know; it is ignored.</p></td><td><p>Remove the row, or correct the key to one listed in Site settings.</p></td></tr>
+                            <tr><td><p>unreadable_settings</p></td><td><p>These settings could not be read ({detail}); the page was built without them. Build again in a minute.</p></td><td><p>Build again in a minute; if it repeats, open the file and check it is still a Sheet or valid JSON.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -410,9 +410,9 @@
                       <div class="col-12">
                         <div class="table">
                         <table class="table__grid">
-                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th></tr></thead>
+                          <thead><tr><th scope="col"><p>Code</p></th><th scope="col"><p>What it says</p></th><th scope="col"><p>How to fix</p></th></tr></thead>
                           <tbody>
-                            <tr><td><p>google_slow_down</p></td><td><p>Google asked SeedPage to slow down {count} times during this build (too many reads in a minute), so it took longer. Nothing is missing; building again a few minutes later avoids the wait.</p></td></tr>
+                            <tr><td><p>google_slow_down</p></td><td><p>Google asked SeedPage to slow down {count} times during this build (too many reads in a minute), so it took longer. Nothing is missing; building again a few minutes later avoids the wait.</p></td><td><p>Nothing to fix; build again a few minutes later to avoid the wait.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
