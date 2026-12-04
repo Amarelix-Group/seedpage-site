@@ -1,0 +1,578 @@
+{
+  "title": "Themes",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "04e0a86ec28a"
+    },
+    {
+      "h1": "Themes"
+    },
+    {
+      "p": "A theme is everything about how a site looks: tokens, stylesheets, fonts, scripts, variants of components and components of its own. It is a folder of files in Git, never in Google Drive, so a change to it is reviewed and versioned like code. A site names its theme in the theme setting of conf/site; with none, it is base."
+    },
+    {
+      "h2": "A theme folder"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "themes/bistro/"
+            },
+            {
+              "text": "  theme.json            the manifest"
+            },
+            {
+              "text": "  css/                  stylesheets"
+            },
+            {
+              "text": "  fonts/                .woff2 files"
+            },
+            {
+              "text": "  components/<name>/    components of its own, and CSS for existing ones"
+            },
+            {
+              "text": "  locales/<lang>.json   texts its markup uses"
+            },
+            {
+              "text": "  images/               images its CSS uses"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Folder"
+        ]
+      ],
+      "id": "0c9a70b00ed4"
+    },
+    {
+      "p": "Only theme.json is required. Files are referred to by their path inside the theme, and a path that leaves the theme is refused."
+    },
+    {
+      "h2": "theme.json"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "What it holds"
+        ],
+        [
+          "name",
+          "The theme's name, the same as its folder: lowercase letters, digits and hyphens. Required."
+        ],
+        [
+          "version",
+          "Its version, such as 2.0.0."
+        ],
+        [
+          "extends",
+          "The theme it builds on."
+        ],
+        [
+          "tokens",
+          "Values of the design tokens: colours, fonts, sizes."
+        ],
+        [
+          "palettes",
+          "Colour combinations offered when a site is made."
+        ],
+        [
+          "contrast",
+          "Pairs of colours that must stay readable, with the least ratio."
+        ],
+        [
+          "fonts",
+          "Font files: id and src, .woff2 only; preload: true to preload one."
+        ],
+        [
+          "styles",
+          "Stylesheets: id and src; templates, blocks or media to narrow where they load."
+        ],
+        [
+          "scripts",
+          "Scripts: id and src; load (module or async) and position (head or body-end)."
+        ],
+        [
+          "variants",
+          "For each component, the variants the author can choose."
+        ],
+        [
+          "components",
+          "Components that extend another, with their own variants and defaults."
+        ],
+        [
+          "grid",
+          "The CSS framework of the grid: bootstrap (the default) or tailwind, or an object with use and breakpoints."
+        ],
+        [
+          "navCollapse",
+          "The breakpoint under which the menu folds into a button, such as lg. Default md."
+        ]
+      ],
+      "id": "64f45b734ce7"
+    },
+    {
+      "p": [
+        "Tokens, palettes, contrast, styles and variants are explained in ",
+        {
+          "link": "Styling",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstyling.json"
+        },
+        "; components and variants in ",
+        {
+          "link": "Extending a component",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
+        },
+        "; the grid in ",
+        {
+          "link": "Layout",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Flayout.json"
+        },
+        "."
+      ]
+    },
+    {
+      "p": "A smaller example, Bistro's, cut short:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"bistro\","
+            },
+            {
+              "text": "  \"version\": \"2.0.0\","
+            },
+            {
+              "text": "  \"extends\": \"clean\","
+            },
+            {
+              "text": "  \"tokens\": {"
+            },
+            {
+              "text": "    \"color-primary\": \"#56735f\","
+            },
+            {
+              "text": "    \"font-heading\": \"Marcellus, Georgia, serif\""
+            },
+            {
+              "text": "  },"
+            },
+            {
+              "text": "  \"fonts\": ["
+            },
+            {
+              "text": "    { \"id\": \"marcellus\", \"src\": \"fonts/marcellus-latin-400-normal.woff2\" }"
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"variants\": { \"hero\": [\"panel\"] },"
+            },
+            {
+              "text": "  \"styles\": ["
+            },
+            {
+              "text": "    { \"id\": \"fonts\", \"src\": \"css/fonts.css\" },"
+            },
+            {
+              "text": "    { \"id\": \"bistro\", \"src\": \"css/bistro.css\" }"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "b496b58b7ea1"
+    },
+    {
+      "p": "A mistake in theme.json stops the build with a message that names the theme and the key: an unknown component in variants, a missing file, two entries with the same id."
+    },
+    {
+      "h2": "Extending a theme"
+    },
+    {
+      "p": "A theme that extends another starts from all of it and changes only what it lists. Every starter theme extends clean, which extends base. What each key does along the chain:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "The child"
+        ],
+        [
+          "tokens",
+          "Replaces the tokens it names; the others stay."
+        ],
+        [
+          "styles, scripts, fonts",
+          "An entry with the same id replaces the parent's; a new id is added after the parent's."
+        ],
+        [
+          "variants",
+          "Adds to the parent's."
+        ],
+        [
+          "contrast",
+          "Adds to the parent's."
+        ],
+        [
+          "palettes",
+          "Replaces the parent's list."
+        ],
+        [
+          "grid, navCollapse",
+          "Replaces the parent's value."
+        ],
+        [
+          "components/ files",
+          "A file with the same path replaces the parent's file."
+        ]
+      ],
+      "id": "b3b653188882"
+    },
+    {
+      "p": "So the lightest theme of your own is a theme.json that extends one of SeedPage's, changes a few tokens and adds one stylesheet:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"name\": \"acme\","
+            },
+            {
+              "text": "  \"version\": \"1.0.0\","
+            },
+            {
+              "text": "  \"extends\": \"ledger\","
+            },
+            {
+              "text": "  \"tokens\": { \"color-primary\": \"#1d4e89\", \"color-dark\": \"#14365f\" },"
+            },
+            {
+              "text": "  \"styles\": [{ \"id\": \"acme\", \"src\": \"css/acme.css\" }]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "b8f5dd35a2a8"
+    },
+    {
+      "h2": "Where your own theme lives"
+    },
+    {
+      "p": "SeedPage looks for a theme in its own themes first, so no theme can replace base or another of SeedPage's. After them it looks in the sources listed in the sites file: a folder on this computer, or a Git repository pinned to a tag or a branch. A repository is cloned once per version and kept."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"themes\": [{ \"git\": \"https://github.com/acme/web-commons.git\", \"ref\": \"v1.2.0\" }],"
+            },
+            {
+              "text": "  \"sites\": ["
+            },
+            {
+              "text": "    { \"name\": \"shop\", \"themes\": [{ \"path\": \"../shop-theme\" }] }"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "sites.json"
+        ]
+      ],
+      "id": "ea6f3679ffe2"
+    },
+    {
+      "ul": [
+        [
+          "themes at the top apply to every site; a site's own come after them."
+        ],
+        [
+          "Each folder of a source that holds a theme.json is a theme, so one repository can hold a company's shared theme and each site's theme over it."
+        ],
+        [
+          "Only the sites file names sources, never the site's settings in Drive: a theme is code, and only the people who run SeedPage choose code."
+        ],
+        [
+          "To move a site to a new version of the shared theme, change ref and build again."
+        ]
+      ]
+    },
+    {
+      "h2": "Fonts"
+    },
+    {
+      "p": "A theme carries its fonts as files, so pages never call a font service and nothing is sent to anyone when a page opens. Two steps:"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Put the .woff2 files in fonts/ and list each under fonts in theme.json, with preload: true for the one the first screen needs, if any."
+        ],
+        [
+          "Write the @font-face rules in a stylesheet such as css/fonts.css, with paths from the stylesheet to the file, and use the family in a token."
+        ]
+      ],
+      "id": "e6ae1e5ac1eb"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "@font-face {"
+            },
+            {
+              "text": "  font-family: \"Marcellus\";"
+            },
+            {
+              "text": "  font-weight: 400;"
+            },
+            {
+              "text": "  font-display: optional;"
+            },
+            {
+              "text": "  src: url(\"../fonts/marcellus-latin-400-normal.woff2\") format(\"woff2\");"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "css/fonts.css"
+        ]
+      ],
+      "id": "6eeacbe4e6ee"
+    },
+    {
+      "p": "font-display: optional keeps the page from moving when the font arrives late; the text then stays in the fallback font for that visit. Keep a fallback in the token close in width to the font, such as Georgia, serif after a serif. Fonts with an open licence, such as those of Google Fonts, can be copied into a theme."
+    },
+    {
+      "h2": "Theme texts"
+    },
+    {
+      "p": "Words a theme's markup writes by itself, such as a button's \"More dates\", go in locales/<language>.json, a key and its text, one file per language. Liquid reads them with the t filter; see Creating a component."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{ \"more-dates\": \"More dates\" }"
+            }
+          ]
+        ],
+        [
+          "language",
+          "locales/en.json"
+        ]
+      ],
+      "id": "4c8143b909a1"
+    },
+    {
+      "h2": "Seeing a theme"
+    },
+    {
+      "p": "The component library shows every component of a theme with each variant, as the site would. Build it after a change to check it:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run library -- --theme bistro --out dist/library"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "140978392bb3"
+    },
+    {
+      "h2": "The themes that come with SeedPage"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Theme",
+          "Starter",
+          "The look"
+        ],
+        [
+          "base",
+          "none",
+          "Neutral and plain, the default of every site. Every other theme builds on it."
+        ],
+        [
+          "clean",
+          "none",
+          "The page at a reading width, the logo and menu on one line, a quiet footer. The starter themes extend it."
+        ],
+        [
+          "atelier",
+          "portfolio",
+          "A dark studio portfolio: large type, big frameless photos, one orange for what can be clicked."
+        ],
+        [
+          "bistro",
+          "restaurant",
+          "Airy art deco for restaurants and cafés: white and sage, gold line work, Marcellus capitals."
+        ],
+        [
+          "brass",
+          "barber",
+          "A barbershop: navy and brass on bone, a slab serif, black and white photos in brass frames."
+        ],
+        [
+          "canteen",
+          "menu",
+          "A menu read on a phone: heavy headings, white sheets on a warm page, one bright accent."
+        ],
+        [
+          "clay",
+          "shop",
+          "A shop for handmade things: sand and terracotta, soft round shapes, photos in arches."
+        ],
+        [
+          "current",
+          "ngo",
+          "A cause that asks you to join: river teal and sun yellow, waves, big numbers for impact."
+        ],
+        [
+          "journal",
+          "blog",
+          "A printed magazine: a masthead between rules, Playfair Display headlines, one red."
+        ],
+        [
+          "launch",
+          "product",
+          "A software product: Inter, a dark cover with the product's screen, feature tiles, prices."
+        ],
+        [
+          "ledger",
+          "business",
+          "Professional offices: a serif for headings, linen backgrounds, deep green bands."
+        ],
+        [
+          "serene",
+          "wellness",
+          "Yoga, pilates and care: lilac and plum on warm milk, a soft serif, photos in pill shapes."
+        ],
+        [
+          "seedpage",
+          "none",
+          "This site: SeedPage's brand over launch."
+        ],
+        [
+          "senda",
+          "none",
+          "Senda, the sample travel site: its own components, Bootstrap grid and Source Sans."
+        ]
+      ],
+      "id": "994985295c32"
+    },
+    {
+      "p": "Each starter theme offers five palettes. Any installed theme can be named in a site's settings, whatever starter the site came from."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Styling",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstyling.json"
+          }
+        ],
+        [
+          {
+            "link": "Extending a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Creating a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Layout",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Flayout.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "4bd150bcf8de"
+    }
+  ]
+}

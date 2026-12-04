@@ -294,6 +294,12 @@
           "link": "Styling",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstyling.json"
         },
+        ".",
+        " Every theme.json key, extending a theme and the themes that come with SeedPage: ",
+        {
+          "link": "Themes",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fthemes.json"
+        },
         "."
       ]
     },

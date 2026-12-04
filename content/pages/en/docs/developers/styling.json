@@ -610,6 +610,12 @@
       "ul": [
         [
           {
+            "link": "Themes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fthemes.json"
+          }
+        ],
+        [
+          {
             "link": "Extending a component",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
           }

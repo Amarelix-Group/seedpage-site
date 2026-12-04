@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "SeedPage themes: every theme.json key, extending a theme, fonts, palettes, where your own theme lives, and the 14 themes that come with SeedPage."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/themes.json"
+    ]
+  ]
+}
