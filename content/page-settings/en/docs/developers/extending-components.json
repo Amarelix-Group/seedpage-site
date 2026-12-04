@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Change a SeedPage component from a theme: add a variant, restyle it, replace one Liquid part, keep the core with core, or make a new component that extends it."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/extending-components.json"
+    ]
+  ]
+}

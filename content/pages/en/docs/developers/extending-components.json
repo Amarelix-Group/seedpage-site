@@ -1,0 +1,347 @@
+{
+  "title": "Extending a component",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "e876b562c6aa"
+    },
+    {
+      "h1": "Extending a component"
+    },
+    {
+      "p": "Most design work changes existing components rather than making new ones. A theme can change any SeedPage component without copying it, so the component keeps its fields, its editor dialog, its warnings and its accessibility, and gets SeedPage's fixes when SeedPage is updated. The examples are from the Senda theme."
+    },
+    {
+      "h2": "Layers"
+    },
+    {
+      "p": "Components come in layers, lowest first: SeedPage's core, then the theme chain (a theme that extends another, such as a company's shared theme under a site's own). A file in a higher layer replaces the file of the same path below it, and only that file, as an overlay does in AEM."
+    },
+    {
+      "p": "Choose the lightest change that does the job, in this order:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "You want",
+          "Do this",
+          "Code"
+        ],
+        [
+          "Another look the author can choose",
+          "Add a variant",
+          "CSS"
+        ],
+        [
+          "A different look everywhere",
+          "Add the component's CSS in the theme",
+          "CSS"
+        ],
+        [
+          "Different markup in one part",
+          "Replace one Liquid part",
+          "Liquid"
+        ],
+        [
+          "Something added around the core markup",
+          "Replace a part and keep {{ core }}",
+          "Liquid"
+        ],
+        [
+          "A second kind with its own name and defaults",
+          "A component that extends it",
+          "JSON"
+        ],
+        [
+          "Different behaviour in the browser",
+          "A decorate script",
+          "JavaScript"
+        ],
+        [
+          "Different fields",
+          "A new component",
+          "See Creating a component"
+        ]
+      ],
+      "id": "8e95a1ba55b2"
+    },
+    {
+      "h2": "Add a variant"
+    },
+    {
+      "p": "A variant is a class the author picks in the editor, written as teaser (featured) in a Google Doc. Declare it in theme.json, then style it:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"variants\": {"
+            },
+            {
+              "text": "  \"title\": [\"underline\"],"
+            },
+            {
+              "text": "  \"button\": [\"primary\"]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "eb107fd7752f"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": ".title--underline { border-bottom: 3px solid var(--color-primary); }"
+            }
+          ]
+        ],
+        [
+          "language",
+          "CSS"
+        ]
+      ],
+      "id": "4e712cb075d2"
+    },
+    {
+      "p": "A variant arranges what is inside the component, never its width: widths belong to the page's layout."
+    },
+    {
+      "h2": "Restyle it"
+    },
+    {
+      "p": "A stylesheet at components/<name>/<name>.css in the theme loads after SeedPage's own CSS for that component, on the pages that use it. Use the component's classes, which its library page lists:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": ".quote__text { font-style: italic; }"
+            },
+            {
+              "text": ".quote__photo { border-radius: var(--radius); }"
+            }
+          ]
+        ],
+        [
+          "language",
+          "themes/<your theme>/components/quote/quote.css"
+        ]
+      ],
+      "id": "6ac7c2b729f8"
+    },
+    {
+      "h2": "Replace one part of the markup"
+    },
+    {
+      "p": "Many components are written in parts. The teaser has media, pretitle, title, text and actions, each a Liquid file; its library page lists them under Extending it. A file of the same name in the theme replaces that part alone:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "themes/<your theme>/components/teaser/title.liquid"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Path"
+        ]
+      ],
+      "id": "6cc0aa8266a1"
+    },
+    {
+      "p": "The part gets the same values as the core one. Copy the core part from src/components/teaser/ to start from, and change what you need."
+    },
+    {
+      "h2": "Keep the core markup"
+    },
+    {
+      "p": "{{ core }} writes the file being replaced, as calling the parent would. So a part can add to the core markup instead of copying it, and still follow SeedPage's changes. Senda's trip-teaser adds a line above the teaser's title:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{{ core }}"
+            },
+            {
+              "text": "<p class=\"teaser__pretitle\">✦ {{ 'featured-trip' | t }}</p>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "themes/senda/components/trip-teaser/title.liquid"
+        ]
+      ],
+      "id": "70a5c7272551"
+    },
+    {
+      "h2": "A component that extends another"
+    },
+    {
+      "p": "A new name for an existing component, with its own variants and default values, needs no markup. Editors find it in the list of components under its own name:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"extends\": \"teaser\","
+            },
+            {
+              "text": "  \"variants\": [\"wide\"],"
+            },
+            {
+              "text": "  \"defaults\": { \"action\": \"See trip\" }"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "themes/senda/components/trip-teaser/component.json"
+        ]
+      ],
+      "id": "0cc154047dfa"
+    },
+    {
+      "ul": [
+        [
+          "extends: the component it builds on: a SeedPage component, or another that extends one, in as many steps as needed."
+        ],
+        [
+          "variants: always on, added to the ones the author chooses."
+        ],
+        [
+          "defaults: values the base component accepts, such as a teaser's action text. A default the base does not know is refused with a warning."
+        ]
+      ]
+    },
+    {
+      "p": "Its root has both names as classes (trip-teaser teaser), so the theme can style it apart. Its files are looked up in its own folder first, then the base's: that is how trip-teaser has its own title part. A theme can also declare one without a folder, in theme.json:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"components\": {"
+            },
+            {
+              "text": "  \"article-teaser\": { \"extends\": \"teaser\", \"variants\": [\"featured\"], \"defaults\": { \"action\": \"Full article\" } }"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "861eeb6c1801"
+    },
+    {
+      "p": "A component that extends another keeps the base's fields. To have other fields, make a new component."
+    },
+    {
+      "h2": "Different behaviour in the browser"
+    },
+    {
+      "p": [
+        "A script at components/<name>/<name>.js exporting decorate(block) runs on each of the component's elements, as in ",
+        {
+          "link": "Creating a component",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
+        },
+        ". Some SeedPage components, such as the carousel, have a script of their own; check that yours works with it, with a keyboard as well as a mouse."
+      ]
+    },
+    {
+      "h2": "Updates and undoing"
+    },
+    {
+      "ul": [
+        [
+          "A variant, the component's CSS and a component that extends another survive any update of SeedPage: they rely only on the class names, which SeedPage keeps."
+        ],
+        [
+          "A replaced part freezes that part: SeedPage's later changes to it do not reach you. Keep parts small, and use {{ core }} where you can."
+        ],
+        [
+          "After updating SeedPage, open the component's library page with your theme to check it."
+        ],
+        [
+          "To undo an extension, delete its file: the layer below takes over again."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Understanding a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Funderstanding-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Creating a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Components",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "ad25ec432f63"
+    }
+  ]
+}

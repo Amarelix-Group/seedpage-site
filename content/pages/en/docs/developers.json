@@ -282,6 +282,12 @@
           "link": "Creating a component",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
         },
+        ".",
+        " Changing one from a theme: ",
+        {
+          "link": "Extending a component",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
+        },
         "."
       ]
     },

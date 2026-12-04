@@ -19,7 +19,12 @@
           "link": "component library",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
         },
-        ": a variant of an existing component, or a component that extends one, is often enough."
+        ": a variant of an existing component, or a component that extends one, is often enough: see ",
+        {
+          "link": "Extending a component",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
+        },
+        "."
       ]
     },
     {
@@ -359,6 +364,12 @@
           {
             "link": "Understanding a component",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Funderstanding-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Extending a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
           }
         ],
         [
