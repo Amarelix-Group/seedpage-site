@@ -1,0 +1,528 @@
+{
+  "title": "The files of a site",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "68021b9cfed9"
+    },
+    {
+      "h1": "The files of a site"
+    },
+    {
+      "p": "A site kept in a folder or a Git repository is plain JSON and files you can read, diff and review. A site in Google Drive has the same folders, with Google Docs where a folder has page files and Google Sheets where it has settings files."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "conf/site.json                         site settings and the theme tab"
+            },
+            {
+              "text": "conf/policies.json                     what each container accepts"
+            },
+            {
+              "text": "conf/resources.json                    styles and scripts from other addresses"
+            },
+            {
+              "text": "conf/templates/<name>.json             a template"
+            },
+            {
+              "text": "conf/models/<name>.json                a content type"
+            },
+            {
+              "text": "conf/components/<name>/                a component of this site only"
+            },
+            {
+              "text": "content/pages/<lang>/<path>.json       a page"
+            },
+            {
+              "text": "content/page-settings/<lang>/<path>.json   its properties and layout"
+            },
+            {
+              "text": "content/fragments/<lang>/<path>.json   a fragment"
+            },
+            {
+              "text": "content/fragment-settings/...          a fragment's layout"
+            },
+            {
+              "text": "content/items/<type>/<path>.json       an item of a content type"
+            },
+            {
+              "text": "content/data/<lang>/<name>.json        a collection"
+            },
+            {
+              "text": "content/tags.json                      the site's tags"
+            },
+            {
+              "text": "content/assets/...                     images and other files"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Site folder"
+        ]
+      ],
+      "id": "26b1a044bf32"
+    },
+    {
+      "p": "A file's path is its identity: a page's address comes from its path under content/pages, index.json being the page of its folder."
+    },
+    {
+      "h2": "Settings files"
+    },
+    {
+      "p": "Every file that is a Google Sheet on Drive is a JSON object of tabs. Each tab is a list of rows, and its first row is a header: key and value for settings, or column names for records."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"properties\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"key\","
+            },
+            {
+              "text": "      \"value\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"description\","
+            },
+            {
+              "text": "      \"How to find us: address, phone and opening hours.\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"template\","
+            },
+            {
+              "text": "      \"page\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ],"
+            },
+            {
+              "text": "  \"layout\": ["
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"component_type\","
+            },
+            {
+              "text": "      \"component_id\","
+            },
+            {
+              "text": "      \"md\","
+            },
+            {
+              "text": "      \"lg\","
+            },
+            {
+              "text": "      \"offset\","
+            },
+            {
+              "text": "      \"width\""
+            },
+            {
+              "text": "    ],"
+            },
+            {
+              "text": "    ["
+            },
+            {
+              "text": "      \"facts\","
+            },
+            {
+              "text": "      \"hours\","
+            },
+            {
+              "text": "      \"8\","
+            },
+            {
+              "text": "      \"6\","
+            },
+            {
+              "text": "      \"md:2, lg:3\","
+            },
+            {
+              "text": "      \"\""
+            },
+            {
+              "text": "    ]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "content/page-settings/en/contact.json"
+        ]
+      ],
+      "id": "b275d3a99d6c"
+    },
+    {
+      "p": [
+        "Every key of every tab: ",
+        {
+          "link": "Site settings",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+        },
+        ", ",
+        {
+          "link": "Page properties",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+        },
+        ", ",
+        {
+          "link": "Template columns",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ftemplates.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "The page file"
+    },
+    {
+      "p": "A page file has a title and a content list. The list holds, in order, running text and components:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"title\": \"About us\","
+            },
+            {
+              "text": "  \"content\": ["
+            },
+            {
+              "text": "    {"
+            },
+            {
+              "text": "      \"name\": \"main\","
+            },
+            {
+              "text": "      \"rows\": []"
+            },
+            {
+              "text": "    },"
+            },
+            {
+              "text": "    {"
+            },
+            {
+              "text": "      \"h1\": \"About us\""
+            },
+            {
+              "text": "    },"
+            },
+            {
+              "text": "    {"
+            },
+            {
+              "text": "      \"p\": ["
+            },
+            {
+              "text": "        \"We opened in 2015. \","
+            },
+            {
+              "text": "        {"
+            },
+            {
+              "text": "          \"link\": \"Book a table\","
+            },
+            {
+              "text": "          \"page\": \"en/contact\""
+            },
+            {
+              "text": "        },"
+            },
+            {
+              "text": "        \".\""
+            },
+            {
+              "text": "      ]"
+            },
+            {
+              "text": "    },"
+            },
+            {
+              "text": "    {"
+            },
+            {
+              "text": "      \"name\": \"image\","
+            },
+            {
+              "text": "      \"variants\": ["
+            },
+            {
+              "text": "        \"wide\""
+            },
+            {
+              "text": "      ],"
+            },
+            {
+              "text": "      \"id\": \"a1b2c3\","
+            },
+            {
+              "text": "      \"rows\": ["
+            },
+            {
+              "text": "        ["
+            },
+            {
+              "text": "          {"
+            },
+            {
+              "text": "            \"image\": \"dining-room.jpg\","
+            },
+            {
+              "text": "            \"alt\": \"Our dining room\""
+            },
+            {
+              "text": "          },"
+            },
+            {
+              "text": "          \"The dining room, ready for the evening.\""
+            },
+            {
+              "text": "        ]"
+            },
+            {
+              "text": "      ]"
+            },
+            {
+              "text": "    },"
+            },
+            {
+              "text": "    {"
+            },
+            {
+              "text": "      \"name\": \"/main\","
+            },
+            {
+              "text": "      \"rows\": []"
+            },
+            {
+              "text": "    }"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "content/pages/en/about.json"
+        ]
+      ],
+      "id": "aaafdeee7fad"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Entry",
+          "What it is"
+        ],
+        [
+          "{ \"h1\": text }, h2, h3",
+          "A heading."
+        ],
+        [
+          "{ \"p\": text }",
+          "A paragraph."
+        ],
+        [
+          "{ \"ul\": [text, ...] }",
+          "A bulleted list, one entry per item."
+        ],
+        [
+          "{ \"hr\": true }",
+          "A horizontal line."
+        ],
+        [
+          "{ \"name\", \"variants\"?, \"id\"?, \"rows\" }",
+          "A component: its name, its variants, a stable id the console gives it, and its rows of cells, as the table in a Google Doc."
+        ],
+        [
+          "{ \"name\": \"main\", \"rows\": [] } and \"/main\"",
+          "The start and end of a container. Between them, what the page writes in it."
+        ]
+      ],
+      "id": "c4f11efeefd1"
+    },
+    {
+      "p": "Text, here and in a cell, is a string, or a list of strings and links. A link is { \"link\": text, \"page\": \"en/contact\" } for a page of the site, { \"link\", \"fragment\" } for a fragment, or { \"link\", \"href\" } for any other address. A written part can also be { \"text\", \"bold\", \"italic\", \"href\" }."
+    },
+    {
+      "h2": "Cells"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Cell",
+          "Written as"
+        ],
+        [
+          "Text",
+          "A string, or a list of strings and links."
+        ],
+        [
+          "Paragraphs",
+          "A list of paragraphs: a string, or { \"text\", \"style\": \"HEADING_2\", \"bullet\": true, \"runs\": [...] }."
+        ],
+        [
+          "Link",
+          "{ \"link\": text, \"page\" | \"fragment\" | \"href\" }"
+        ],
+        [
+          "Image",
+          "{ \"image\": file name in content/assets, \"alt\": description }"
+        ],
+        [
+          "List",
+          "{ \"list\": [text or link, ...] }"
+        ],
+        [
+          "Title and text",
+          "{ \"title\", \"text\", \"level\"? }, a heading when it has a level."
+        ]
+      ],
+      "id": "6c56af7045b7"
+    },
+    {
+      "p": [
+        "Which cell each field of a component takes is in its component.json; ",
+        {
+          "link": "Field kinds",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ffield-kinds.json"
+        },
+        " lists them all. When SeedPage reads a page, a page or asset written by path is turned into a reference of the store (cms-ref:), so a page can be renamed or moved without breaking what links to it."
+      ]
+    },
+    {
+      "h2": "Collections"
+    },
+    {
+      "p": "A collection is a list of rows, each an object of column and value:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "["
+            },
+            {
+              "text": "  {"
+            },
+            {
+              "text": "    \"Name\": \"Pumpkin soup\","
+            },
+            {
+              "text": "    \"Description\": \"Roasted pumpkin, ginger and toasted seeds.\","
+            },
+            {
+              "text": "    \"Price\": \"7.50\","
+            },
+            {
+              "text": "    \"Category\": \"Starters\","
+            },
+            {
+              "text": "    \"Image\": \"soup.jpg\""
+            },
+            {
+              "text": "  }"
+            },
+            {
+              "text": "]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "content/data/en/menu.json"
+        ]
+      ],
+      "id": "03d28cee7f12"
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The model",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fmodel.json"
+          }
+        ],
+        [
+          {
+            "link": "The site folder in Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
+          }
+        ],
+        [
+          {
+            "link": "Developers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "15d413ca2705"
+    }
+  ]
+}

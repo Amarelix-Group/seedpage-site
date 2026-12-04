@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "SeedPage's concepts for developers: pages, templates, containers, components, fragments, collections, content types, themes, with AEM and Edge Delivery terms."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/model.json"
+    ]
+  ]
+}

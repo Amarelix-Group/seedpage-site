@@ -13,6 +13,21 @@
       "p": "SeedPage is a CMS whose output is static HTML. There is no server at request time: the site is built from its pages and settings, and the files are served by a CDN. This page explains the model; the code is on GitHub."
     },
     {
+      "p": [
+        "The concepts and their AEM and Edge Delivery names: ",
+        {
+          "link": "The model",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fmodel.json"
+        },
+        ". Every file of a site and the page format: ",
+        {
+          "link": "The files of a site",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fsite-files.json"
+        },
+        "."
+      ]
+    },
+    {
       "h2": "Where a site lives"
     },
     {

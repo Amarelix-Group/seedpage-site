@@ -1,0 +1,183 @@
+{
+  "title": "The model",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "2c536c1e01f5"
+    },
+    {
+      "h1": "The model"
+    },
+    {
+      "p": "SeedPage has few concepts, each with one job. Most are named after their equivalent in Adobe Experience Manager (AEM), which SeedPage takes as a reference; the table also gives the Edge Delivery Services (EDS) term where there is one."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "SeedPage",
+          "Its job",
+          "AEM",
+          "EDS",
+          "Kept as"
+        ],
+        [
+          "Page",
+          "The content of one address: components and running text, nothing else.",
+          "Page",
+          "Document",
+          "A Google Doc, or a JSON file"
+        ],
+        [
+          "Page properties",
+          "Template, description, tags, social image, noindex, hide in navigation; the page's layout.",
+          "Page properties",
+          "Metadata block",
+          "A settings file beside the page"
+        ],
+        [
+          "Template",
+          "The structure every page made from it shares: fixed components and containers.",
+          "Editable template",
+          "Template metadata",
+          "conf/templates/<name>"
+        ],
+        [
+          "Container",
+          "A named area of a template where a page writes, or a container inside a page.",
+          "Layout container (parsys)",
+          "Section",
+          "Part of the template; a marker in the page"
+        ],
+        [
+          "Policy",
+          "Which components a container accepts, shared by templates.",
+          "Policy",
+          "None",
+          "conf/policies"
+        ],
+        [
+          "Component",
+          "A typed piece of content with fields, its markup and its CSS.",
+          "Component",
+          "Block",
+          "Code; in a page, a table or a JSON entry"
+        ],
+        [
+          "Fragment",
+          "Reusable content: header, footer, a promotion.",
+          "Experience fragment",
+          "Fragment",
+          "content/fragments"
+        ],
+        [
+          "Tag",
+          "A label pages share, with a title per language.",
+          "Tag",
+          "Taxonomy",
+          "content/tags"
+        ],
+        [
+          "Collection",
+          "Rows of data shown by components: prices, hours, a menu.",
+          "List",
+          "Spreadsheet (sheet JSON)",
+          "content/data/<language>/<name>"
+        ],
+        [
+          "Content type",
+          "The fields of a kind of content and how its pages are made.",
+          "Content fragment model",
+          "None",
+          "conf/models/<name>"
+        ],
+        [
+          "Item",
+          "One piece of content of a type; its pages are generated.",
+          "Content fragment",
+          "None",
+          "content/items/<type>/"
+        ],
+        [
+          "Theme",
+          "The look: CSS, design tokens, breakpoints, scripts.",
+          "Client library and style system",
+          "styles.css and block CSS",
+          "themes/<name>"
+        ],
+        [
+          "Site settings",
+          "The few things only the site knows: name, address, languages, theme.",
+          "Site root properties",
+          "Configuration sheet",
+          "conf/site"
+        ]
+      ],
+      "id": "913027f57b7f"
+    },
+    {
+      "h2": "Content and configuration"
+    },
+    {
+      "p": "A site has two folders. conf holds what administrators change: settings, templates, policies, content types. content holds what editors change: pages, fragments, assets, data, items, tags. On Google Drive, sharing the two folders separately decides who may do what."
+    },
+    {
+      "p": "Pages hold only content. Everything about a page that is not its content, such as its template, description or the widths of its components, is in its settings file beside it. So an editor writing a page never touches configuration, and a template can change without opening every page."
+    },
+    {
+      "h2": "Where a site lives"
+    },
+    {
+      "p": "The same model is kept in three places behind one interface: a folder on a computer, a Git repository, or Google Drive. A folder and a repository hold JSON files; Drive holds Google Docs for pages and Google Sheets for configuration. The build and the console read all three the same way, and a site made on this computer can later be moved to GitHub or Drive."
+    },
+    {
+      "h2": "The rule of components"
+    },
+    {
+      "p": "The editor knows almost nothing about a component beyond what its component.json says: its fields and their kinds, its variants and its example. Everything a component does on the page is in its own folder. That is why a site can add or change components without changing SeedPage."
+    },
+    {
+      "h2": "From content to HTML"
+    },
+    {
+      "p": "The build reads the site, composes each page from its template and its content, renders each component with its Liquid markup, and writes static HTML, CSS and images. Nothing runs on a server when a visitor opens a page."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The files of a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fsite-files.json"
+          }
+        ],
+        [
+          {
+            "link": "Template columns",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "Field kinds",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ffield-kinds.json"
+          }
+        ],
+        [
+          {
+            "link": "Developers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "34f16e1c77d7"
+    }
+  ]
+}

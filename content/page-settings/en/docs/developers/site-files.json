@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "A site folder or Git repository file by file: settings, templates, pages, page settings, fragments, data, items, tags and assets, and the page file format."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/site-files.json"
+    ]
+  ]
+}
