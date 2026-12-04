@@ -172,7 +172,7 @@
           "No"
         ],
         [
-          "Open submenus (all, or current: only the section of this page)",
+          "Open submenus",
           "open",
           "A value from a short list, or a setting",
           "No"
@@ -444,7 +444,7 @@
               "text": "<li class=\"nav__item\"><a class=\"nav__link\" href=\"/components/list-pages/\">list-pages</a></li>"
             },
             {
-              "text": "<li class=\"nav__item\"><a class=\"nav__link\" href=\"/components/nav/\" aria-current=\"page\">nav</a></li>"
+              "text": "<li class=\"nav__item\"><a class=\"nav__link\" href=\"/components/nav/\">nav</a></li>"
             },
             {
               "text": "<li class=\"nav__item\"><a class=\"nav__link\" href=\"/components/note/\">note</a></li>"

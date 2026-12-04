@@ -54,12 +54,6 @@
         ],
         [
           {
-            "text": "author.settings.publishing.unknown"
-          },
-          "Where the site is published could not be read."
-        ],
-        [
-          {
             "text": "author.settings.title"
           },
           "Settings"

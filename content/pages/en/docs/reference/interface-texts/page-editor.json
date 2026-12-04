@@ -44,7 +44,19 @@
           {
             "text": "author.page.warnings"
           },
-          "This page has {count} warnings; see the build report."
+          "one: This page has {count} warning; see it in the page menu.; other: This page has {count} warnings; see them in the page menu."
+        ],
+        [
+          {
+            "text": "author.page.showWarnings"
+          },
+          "Warnings ({count})"
+        ],
+        [
+          {
+            "text": "author.warnings.title"
+          },
+          "What to fix on this page"
         ],
         [
           {
@@ -69,6 +81,12 @@
             "text": "author.page.openConsole"
           },
           "Open in the console"
+        ],
+        [
+          {
+            "text": "author.page.openPreview"
+          },
+          "See the preview in a new tab"
         ],
         [
           {
@@ -374,6 +392,12 @@
         ],
         [
           {
+            "text": "author.component.required"
+          },
+          "Required"
+        ],
+        [
+          {
             "text": "author.component.picked"
           },
           "Chosen by hand"
@@ -404,6 +428,127 @@
         ]
       ],
       "id": "89f13477b35d"
+    },
+    {
+      "h2": "Rich text"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Text"
+        ],
+        [
+          {
+            "text": "author.richText.toolbar"
+          },
+          "Text style"
+        ],
+        [
+          {
+            "text": "author.richText.kind"
+          },
+          "Paragraph or heading"
+        ],
+        [
+          {
+            "text": "author.richText.paragraph"
+          },
+          "Paragraph"
+        ],
+        [
+          {
+            "text": "author.richText.heading"
+          },
+          "Heading {level}"
+        ],
+        [
+          {
+            "text": "author.richText.bold"
+          },
+          "Bold (Ctrl+B or ⌘B)"
+        ],
+        [
+          {
+            "text": "author.richText.boldShort"
+          },
+          "B"
+        ],
+        [
+          {
+            "text": "author.richText.italic"
+          },
+          "Italic (Ctrl+I or ⌘I)"
+        ],
+        [
+          {
+            "text": "author.richText.italicShort"
+          },
+          "I"
+        ],
+        [
+          {
+            "text": "author.richText.list"
+          },
+          "Bulleted list"
+        ],
+        [
+          {
+            "text": "author.richText.listShort"
+          },
+          "•"
+        ],
+        [
+          {
+            "text": "author.richText.link"
+          },
+          "Link (Ctrl+K or ⌘K)"
+        ],
+        [
+          {
+            "text": "author.richText.linkShort"
+          },
+          "Link"
+        ],
+        [
+          {
+            "text": "author.richText.address"
+          },
+          "Link to"
+        ],
+        [
+          {
+            "text": "author.richText.addressHint"
+          },
+          "A page (/en/about/), https://…, mailto:… or tel:…"
+        ],
+        [
+          {
+            "text": "author.richText.apply"
+          },
+          "Apply"
+        ],
+        [
+          {
+            "text": "author.richText.remove"
+          },
+          "Remove link"
+        ],
+        [
+          {
+            "text": "author.richText.badAddress"
+          },
+          "Use a page of the site, or an address starting with https://, mailto: or tel:."
+        ],
+        [
+          {
+            "text": "author.richText.keys"
+          },
+          "Select words to make them bold, italic or a link."
+        ]
+      ],
+      "id": "e4c63fa475a2"
     },
     {
       "h2": "Layout"
@@ -470,7 +615,7 @@
           "Width: edge to edge"
         ]
       ],
-      "id": "e4c63fa475a2"
+      "id": "dd1b6cd61fbb"
     },
     {
       "h2": "Images"
@@ -579,7 +724,7 @@
           "No image yet"
         ]
       ],
-      "id": "dd1b6cd61fbb"
+      "id": "2d6c7aa5a8b6"
     },
     {
       "h2": "Linked pages"
@@ -652,7 +797,7 @@
           "Open the link"
         ]
       ],
-      "id": "2d6c7aa5a8b6"
+      "id": "05e6079caf67"
     },
     {
       "h2": "Page properties"
@@ -755,7 +900,7 @@
           "Only when this page repeats another one."
         ]
       ],
-      "id": "05e6079caf67"
+      "id": "a96314fe1854"
     },
     {
       "name": "/main",

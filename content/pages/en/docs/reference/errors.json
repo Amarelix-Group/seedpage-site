@@ -298,10 +298,24 @@
         ],
         [
           {
+            "text": "first_language"
+          },
+          "This site keeps its pages without a folder per language, so another language cannot be added here yet: its pages would stop being published.",
+          ""
+        ],
+        [
+          {
             "text": "invalid_language"
           },
           "That language is not offered.",
           "Reload the page and choose a language from the list."
+        ],
+        [
+          {
+            "text": "last_language"
+          },
+          "A site with languages keeps at least one besides the main one: taking the last away would publish every language's pages as the main one's.",
+          ""
         ],
         [
           {

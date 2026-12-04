@@ -187,13 +187,16 @@
           "code",
           [
             {
-              "text": "usage: build-site.js --demo | --root <folderId> [options]"
+              "text": "usage: build-site.js --demo | --root <folderId> | --folder <dir> [options]"
             },
             {
               "text": ""
             },
             {
               "text": "  --out <dir>      output directory (default: dist)"
+            },
+            {
+              "text": "  --folder <dir>   a site kept in a folder or a Git checkout, instead of Drive"
             },
             {
               "text": "  --force          ignore the cache and rebuild everything"
@@ -343,7 +346,7 @@
           "code",
           [
             {
-              "text": "usage: build-library.js [--theme <name>] [--out <dir>] [--locale <tag>] [--address <url>]"
+              "text": "usage: build-library.js [--theme <name>] [--out <dir>] [--locale <tag>] [--address <url>] [--sitemap <file>]"
             },
             {
               "text": ""
@@ -359,6 +362,9 @@
             },
             {
               "text": "  --address <url>  its public address, a path allowed (default: https://example.com)"
+            },
+            {
+              "text": "  --sitemap <file> the sitemap of the site it is served under, its pages added there"
             }
           ]
         ],
@@ -683,6 +689,30 @@
         ]
       ],
       "id": "e324e1ac2ca7"
+    },
+    {
+      "h3": "npm run vendor:tiptap"
+    },
+    {
+      "p": "Bundles the rich text editor of the author interface (Tiptap) into author/tiptap.js again, after its versions in package.json change."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run vendor:tiptap"
+            }
+          ]
+        ],
+        [
+          "language",
+          "shell"
+        ]
+      ],
+      "id": "43a6f818cd84"
     },
     {
       "h2": "For agents"

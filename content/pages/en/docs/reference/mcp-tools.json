@@ -509,7 +509,7 @@
           },
           "object",
           "No",
-          "Field values by name. Text: lines, with \"# \" headings, \"- \" bullets, **bold** or [text](url) per whole line. Link: { text, href } or a page address. Image: { asset: \"<asset path>\" }."
+          "Field values by name. Text: lines, with \"# \" headings, \"- \" bullets, and inside a line **bold**, *italic* and [text](url). Link: { text, href } or a page address. Image: { asset: \"<asset path>\" }."
         ],
         [
           {
@@ -583,7 +583,7 @@
           },
           "object",
           "No",
-          "Field values by name. Text: lines, with \"# \" headings, \"- \" bullets, **bold** or [text](url) per whole line. Link: { text, href } or a page address. Image: { asset: \"<asset path>\" }."
+          "Field values by name. Text: lines, with \"# \" headings, \"- \" bullets, and inside a line **bold**, *italic* and [text](url). Link: { text, href } or a page address. Image: { asset: \"<asset path>\" }."
         ],
         [
           {
@@ -649,7 +649,7 @@
           },
           "string",
           "Yes",
-          "The whole text: a line per paragraph; \"# \", \"## \" headings, \"- \" bullets, **bold** or [text](url) per whole line"
+          "The whole text: a line per paragraph; \"# \", \"## \" headings, \"- \" bullets, and inside a line **bold**, *italic* and [text](url)"
         ]
       ],
       "id": "8ed0a47bf4bd"
@@ -1267,7 +1267,7 @@
           },
           "object",
           "No",
-          "Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with \"# \" headings, \"- \" bullets, **bold** or [text](url) per whole line. Link: { text, href } or an address. Picture: { asset: \"<asset path>\" }. A field left out keeps its value."
+          "Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with \"# \" headings, \"- \" bullets, and inside a line **bold**, *italic* and [text](url). Link: { text, href } or an address. Picture: { asset: \"<asset path>\" }. A field left out keeps its value."
         ]
       ],
       "id": "1469f9b43747"
@@ -1309,7 +1309,7 @@
           },
           "object",
           "Yes",
-          "Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with \"# \" headings, \"- \" bullets, **bold** or [text](url) per whole line. Link: { text, href } or an address. Picture: { asset: \"<asset path>\" }. A field left out keeps its value."
+          "Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with \"# \" headings, \"- \" bullets, and inside a line **bold**, *italic* and [text](url). Link: { text, href } or an address. Picture: { asset: \"<asset path>\" }. A field left out keeps its value."
         ]
       ],
       "id": "ed43e93d825f"
