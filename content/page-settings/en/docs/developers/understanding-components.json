@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "How a component turns a table in a page into HTML: parse, prepare, resolve, render; what is in a component's folder; and its library page as its spec."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/understanding-components.json"
+    ]
+  ]
+}

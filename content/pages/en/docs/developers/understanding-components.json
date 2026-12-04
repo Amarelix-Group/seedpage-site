@@ -1,0 +1,244 @@
+{
+  "title": "Understanding a component",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "d1b544715bae"
+    },
+    {
+      "h1": "Understanding a component"
+    },
+    {
+      "p": "A component is a typed piece of content: a quote, a set of cards, a hero. On a page it is a table, or an entry in a page file, with a name and rows of cells. Its folder says what fields it has and how it becomes HTML. Read one before you write or extend one."
+    },
+    {
+      "h2": "From a table to HTML"
+    },
+    {
+      "p": "The build takes every component through four steps:"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Parse. The page, a Google Doc or a page file, is read into blocks: a component's name, its variants from the parentheses (quote (dark)), its id and its rows of cells. A cell is text, paragraphs, a link, an image or a list."
+        ],
+        [
+          "Prepare. A component can check what it was given and report warnings for the editor, such as an image that is missing or a list with nothing to show. A derived component is replaced by the component it extends, with its own name kept as a class."
+        ],
+        [
+          "Resolve. Links to pages and fragments become addresses, images become published files in several sizes, and data a component reads, such as a collection or a list of pages, is found."
+        ],
+        [
+          "Render. The component finds its fields in the cells and passes them to its Liquid markup, which writes the HTML. The page's template and layout place it."
+        ]
+      ],
+      "id": "dc7b3a76d7fe"
+    },
+    {
+      "p": "Nothing of this runs when a visitor opens the page: the result is static HTML, with the component's CSS in the site's stylesheet and its script, if it has one, loaded only on pages that use it."
+    },
+    {
+      "h2": "The folder of a component"
+    },
+    {
+      "p": "Every component, in SeedPage's core, in a theme or in a site, has the same parts:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "File",
+          "What it holds",
+          "Like, in AEM or EDS"
+        ],
+        [
+          "component.json",
+          "Its fields and their kinds, variants, example, group, form, and what it extends.",
+          "The dialog; sling:resourceSuperType"
+        ],
+        [
+          "<name>.liquid",
+          "Its whole markup.",
+          "The HTL script"
+        ],
+        [
+          "<part>.liquid",
+          "One part of the markup, which another layer can replace alone.",
+          "An HTL include"
+        ],
+        [
+          "<name>.css",
+          "Its styles, with its own classes.",
+          "The block's CSS, a client library"
+        ],
+        [
+          "<name>.js",
+          "An optional decorate(block) that runs in the browser.",
+          "An EDS block's decorate()"
+        ]
+      ],
+      "id": "51c856b02bd4"
+    },
+    {
+      "p": "SeedPage's own components are modules in src/components, with their markup in src/components/<name>/; a theme's are in themes/<name>/components/<name>/; a site's in conf/components/<name>/."
+    },
+    {
+      "h2": "Reading one: quote"
+    },
+    {
+      "p": "The quote component has four fields:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{ \"name\": \"text\", \"kind\": \"richtext\", \"required\": true }"
+            },
+            {
+              "text": "{ \"name\": \"name\", \"kind\": \"text\" }"
+            },
+            {
+              "text": "{ \"name\": \"roles\", \"kind\": \"text\" }"
+            },
+            {
+              "text": "{ \"name\": \"photo\", \"kind\": \"image\" }"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Fields"
+        ]
+      ],
+      "id": "8fbaa121e86d"
+    },
+    {
+      "p": "Its code finds them in the cells, by name when the rows have names (text | ...) or in order when they do not, and gives them to its markup:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<figure class=\"{{ classes }}\">"
+            },
+            {
+              "text": "  <blockquote class=\"quote__text\">{{ text }}</blockquote>"
+            },
+            {
+              "text": "{%- if name != \"\" or photo %}"
+            },
+            {
+              "text": "  <figcaption class=\"quote__by\">{% if photo %}{{ photo.html }}{% endif %}<span class=\"quote__who\"><span class=\"quote__name\">{{ name }}</span>{% if roles != \"\" %}<span class=\"quote__roles\">{{ roles }}</span>{% endif %}</span></figcaption>"
+            },
+            {
+              "text": "{%- endif %}"
+            },
+            {
+              "text": "</figure>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "quote.liquid"
+        ]
+      ],
+      "id": "5a2e57d0a2a5"
+    },
+    {
+      "ul": [
+        [
+          "classes is the component's class list: quote, plus quote--dark and so on for its variants."
+        ],
+        [
+          "Every value is escaped unless the component marked it as HTML it made itself, such as the formatted text and the photo's img element."
+        ],
+        [
+          "Classes follow one rule: the component's name for its root, name__part for its parts, name--variant for its variants. A test checks it for every component."
+        ]
+      ]
+    },
+    {
+      "h2": "The library page is its spec"
+    },
+    {
+      "p": [
+        "Every component has a page in the ",
+        {
+          "link": "component library",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+        },
+        " made from its own definition, so it is always current. It shows:"
+      ]
+    },
+    {
+      "ul": [
+        [
+          "what it is for and when not to use it, and its accessibility;"
+        ],
+        [
+          "every variant, live, with the site's theme;"
+        ],
+        [
+          "its fields and their kinds;"
+        ],
+        [
+          "the table to write in a Google Doc, and the entry in a page file;"
+        ],
+        [
+          "the HTML it writes and its classes: the part a theme styles;"
+        ],
+        [
+          "how to extend it."
+        ]
+      ]
+    },
+    {
+      "p": "When you change or extend a component, check its library page: if the example still renders and the classes are the ones your CSS expects, the component is right."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Components",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ],
+        [
+          {
+            "link": "Field kinds",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ffield-kinds.json"
+          }
+        ],
+        [
+          {
+            "link": "The files of a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fsite-files.json"
+          }
+        ],
+        [
+          {
+            "link": "The model",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fmodel.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "36119a838a13"
+    }
+  ]
+}
