@@ -126,6 +126,8 @@
 - [The site folder in Drive](https://seedpage.uk/en/docs/google/site-folder/): What is in a site's folder in Google Drive: conf for administrators, content for editors, every file and folder, sharing, and making one from a starter.
 - [Troubleshooting Google](https://seedpage.uk/en/docs/google/troubleshooting/): What to do when SeedPage cannot reach Google Drive: an expired sign-in, Google asking to slow down, a Doc it cannot read, a folder it is not shown.
 - [Writing a page in Google Docs](https://seedpage.uk/en/docs/google/write-page/): How a Google Doc becomes a page: the title, text and headings, components as tables, variants, rows, images, links, lists and empty cells.
+- [Help](https://seedpage.uk/en/docs/help/): Help with SeedPage: troubleshooting by symptom, the messages SeedPage shows, and where to ask.
+- [Troubleshooting](https://seedpage.uk/en/docs/help/troubleshooting/): What to do when SeedPage does not start, a sign-in fails, a publish fails, your domain or HTTPS does not work, sync stops or Google refuses.
 - [Publishing](https://seedpage.uk/en/docs/publishing/): What Publish does: SeedPage turns the site into plain files and sends them to a free host, GitHub Pages or Cloudflare Pages, where visitors read them.
 - [Change where a site is published](https://seedpage.uk/en/docs/publishing/change-destination/): Move a published site from GitHub Pages to Cloudflare Pages or back: what changes, what happens to the old address, and how to remove the old copy.
 - [Publishing from CI](https://seedpage.uk/en/docs/publishing/ci/): Build and publish a SeedPage site with GitHub Actions, without SeedPage open: for a site kept on GitHub and for a site kept in Google Drive.
