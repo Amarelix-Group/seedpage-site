@@ -30,6 +30,20 @@
         ],
         [
           {
+            "link": "Getting help",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fgetting-help.json"
+          },
+          ": where to ask, and what to include in a bug report."
+        ],
+        [
+          {
+            "link": "Reporting a vulnerability",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fsecurity.json"
+          },
+          ": a security problem, reported privately."
+        ],
+        [
+          {
             "link": "Known limits",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fknown-limits.json"
           },
@@ -73,7 +87,17 @@
           "link": "GitHub Issues",
           "href": "https://github.com/concriz-group/seedpage/issues"
         },
-        ". A security problem is reported privately, never in an issue: see Contributing."
+        ". What to include: ",
+        {
+          "link": "Getting help",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fgetting-help.json"
+        },
+        ". A security problem is reported privately, never in an issue: ",
+        {
+          "link": "Reporting a vulnerability",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fsecurity.json"
+        },
+        "."
       ]
     },
     {

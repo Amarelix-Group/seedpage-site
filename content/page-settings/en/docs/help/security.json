@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "How to report a security problem in SeedPage privately, what to include, what happens next, and what SeedPage protects."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/help/security.json"
+    ]
+  ]
+}

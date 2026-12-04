@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Where to ask a question, share an idea or report a bug in SeedPage, and what to include so someone can help you quickly."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/help/getting-help.json"
+    ]
+  ]
+}

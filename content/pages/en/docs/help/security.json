@@ -1,0 +1,105 @@
+{
+  "title": "Reporting a vulnerability",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "d8f4cd95457f"
+    },
+    {
+      "h1": "Reporting a vulnerability"
+    },
+    {
+      "p": "If you found a way to make SeedPage do something it should not, such as reading files it was not given, running code from a page, or reaching a Google or GitHub account without permission, please tell us privately first, so it can be fixed before anyone else learns of it."
+    },
+    {
+      "h2": "How to report"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Do not open a public issue or discussion about it."
+        ],
+        [
+          "Open a private security advisory on GitHub (the address is below). Only the people who look after SeedPage can read it."
+        ],
+        [
+          "Describe the steps to reproduce it, what an attacker could do with it, and the version of SeedPage you tested."
+        ]
+      ],
+      "id": "26f00df405a1"
+    },
+    {
+      "p": [
+        "Open ",
+        {
+          "link": "a private security advisory",
+          "href": "https://github.com/concriz-group/seedpage/security/advisories/new"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "What happens next"
+    },
+    {
+      "ul": [
+        [
+          "You get an answer within a week."
+        ],
+        [
+          "We agree with you on the problem and its fix in the advisory, and tell you when it is released."
+        ],
+        [
+          "You are credited in the fix, unless you prefer otherwise."
+        ],
+        [
+          "Fixes go into the latest version on the main branch; update SeedPage to get them."
+        ]
+      ]
+    },
+    {
+      "h2": "What SeedPage protects"
+    },
+    {
+      "p": [
+        "A published site is static files: there is no server or sign-in to attack, and each page carries a policy that limits what scripts can do. The parts that run are SeedPage on your computer, the editor and the builder, and the Google and GitHub access it holds for you. Reports about those matter most. See ",
+        {
+          "link": "What is published",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fwhat-is-published.json"
+        },
+        " and ",
+        {
+          "link": "Scripts",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fscripts.json"
+        },
+        " for what a page may and may not do."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Getting help",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fgetting-help.json"
+          }
+        ],
+        [
+          {
+            "link": "Known limits",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fknown-limits.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "87638d7b93f9"
+    }
+  ]
+}

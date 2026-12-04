@@ -1,0 +1,190 @@
+{
+  "title": "Getting help",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "591afbee8d6d"
+    },
+    {
+      "h1": "Getting help"
+    },
+    {
+      "p": [
+        "SeedPage is open source, and help happens in the open, on GitHub. Before asking, look at ",
+        {
+          "link": "Troubleshooting",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ftroubleshooting.json"
+        },
+        ", ",
+        {
+          "link": "Questions and answers",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ffaq.json"
+        },
+        " and ",
+        {
+          "link": "Known limits",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fknown-limits.json"
+        },
+        ": many answers are already there."
+      ]
+    },
+    {
+      "h2": "Where to go"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "A question, an idea or a site you made",
+            "bold": true
+          },
+          ": ",
+          {
+            "link": "GitHub Discussions",
+            "href": "https://github.com/concriz-group/seedpage/discussions"
+          },
+          ". Search first; someone may have asked already."
+        ],
+        [
+          {
+            "text": "Something that does not work as these pages say",
+            "bold": true
+          },
+          ": ",
+          {
+            "link": "GitHub Issues",
+            "href": "https://github.com/concriz-group/seedpage/issues"
+          },
+          ". One problem per issue."
+        ],
+        [
+          {
+            "text": "A security problem",
+            "bold": true
+          },
+          ": never in public. See ",
+          {
+            "link": "Reporting a vulnerability",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fsecurity.json"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "p": "A GitHub account is free and is all you need to write in either place. Write in English if you can; otherwise write in your own language and someone will help translate."
+    },
+    {
+      "h2": "What to include in a bug report"
+    },
+    {
+      "ul": [
+        [
+          "What you did, step by step, from opening SeedPage."
+        ],
+        [
+          "What you expected, and what happened instead."
+        ],
+        [
+          "The exact message SeedPage showed, or a screenshot of it. Warnings and errors have a code, such as missing_alt; include it."
+        ],
+        [
+          "Where the site lives: on this computer, on GitHub or in Google Drive; and where it is published."
+        ],
+        [
+          "The lines shown in the window where SeedPage runs, around the time it went wrong."
+        ],
+        [
+          "Your system, your browser, and the versions of SeedPage and Node.js:"
+        ]
+      ]
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "node --version"
+            },
+            {
+              "text": "git log -1 --format=\"%h %cd\""
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "85f2b3310ebf"
+    },
+    {
+      "p": "Run them in the SeedPage folder; the second line names the version of SeedPage you have."
+    },
+    {
+      "h2": "What to leave out"
+    },
+    {
+      "ul": [
+        [
+          "Keys and passwords: your AI provider's key, a GitHub token, google-user.json or google-client.json. If one ended up in a post by mistake, remove the post and change the key."
+        ],
+        [
+          "Private content of a site that is not published yet. A small example that shows the same problem is better."
+        ]
+      ]
+    },
+    {
+      "h2": "Helping others"
+    },
+    {
+      "p": [
+        "Answering a question in Discussions, confirming a bug on your own computer, or fixing a page of these docs all help. See ",
+        {
+          "link": "Contributing",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcontributing.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Troubleshooting",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ftroubleshooting.json"
+          }
+        ],
+        [
+          {
+            "link": "Errors",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+          }
+        ],
+        [
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          }
+        ],
+        [
+          {
+            "link": "Reporting a vulnerability",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fsecurity.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "c2bbd0dbb2fc"
+    }
+  ]
+}
