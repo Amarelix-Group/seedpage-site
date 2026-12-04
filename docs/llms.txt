@@ -82,6 +82,7 @@
 - [Layout and the grid](https://seedpage.uk/en/docs/developers/layout/): The 12-column grid for developers: spans, offsets and hiding per breakpoint, container widths, nested containers, Bootstrap or Tailwind classes, breakpoints.
 - [The model](https://seedpage.uk/en/docs/developers/model/): SeedPage's concepts for developers: pages, templates, containers, components, fragments, collections, content types, themes, with AEM and Edge Delivery terms.
 - [Scripts](https://seedpage.uk/en/docs/developers/scripts/): JavaScript on a SeedPage site: component scripts, theme scripts, external scripts in conf/resources, the Content Security Policy, and what is allowed and why.
+- [The service](https://seedpage.uk/en/docs/developers/service/): The SeedPage service on your computer: its port, the localhost addresses of each site, the keys that let a browser in, and the APIs under /seedpage/.
 - [The files of a site](https://seedpage.uk/en/docs/developers/site-files/): A site folder or Git repository file by file: settings, templates, pages, page settings, fragments, data, items, tags and assets, and the page file format.
 - [Storage](https://seedpage.uk/en/docs/developers/storage/): How SeedPage keeps a site: one store interface over a folder, Git and Google Drive, Git sync with GitHub, the outbox, merging and conflicts.
 - [Styling](https://seedpage.uk/en/docs/developers/styling/): Where a CSS rule goes in SeedPage: tokens, a theme stylesheet, a variant, a component's CSS or an external stylesheet, with load order, scopes and contrast.

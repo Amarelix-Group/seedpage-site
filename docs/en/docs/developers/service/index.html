@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The service · SeedPage</title>
+  <meta name="description" content="The SeedPage service on your computer: its port, the localhost addresses of each site, the keys that let a browser in, and the APIs under /seedpage/.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/service/">
+  <meta property="og:title" content="The service">
+  <meta property="og:description" content="The SeedPage service on your computer: its port, the localhost addresses of each site, the keys that let a browser in, and the APIs under /seedpage/.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/service/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"The service","item":"https://seedpage.uk/en/docs/developers/service/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/build/">Build and output</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/scripts/">Scripts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/storage/">Storage</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/styling/">Styling</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/service/">The service</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/themes/">Themes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">The service</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>The service</h1><p>npm start runs the SeedPage service: one Node.js process that serves the list of sites, the author interface, each site&#39;s preview, the setup wizard and the MCP server for AI agents, and builds the previews when something changes. It runs on your computer and answers only there.</p><h2 id="the-port">The port</h2><p>The service asks for port 8787. If something else already listens on it, here or on this computer&#39;s own address, it takes a free port the system gives and uses that one in every address. The port it got is kept in SeedPage home, in workspace/service.json, so the MCP bridge for AI agents finds it.</p><h2 id="addresses">Addresses</h2><p>Each site has two addresses of its own, under localhost, which every browser sends to this computer without any setting:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Address</p></th><th scope="col"><p>What it serves</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>http://author.localhost:8787</p></td><td><p>The list of sites, the setup wizard</p></td></tr>
+                            <tr><td><p>http://author.&lt;site&gt;.localhost:8787</p></td><td><p>The site&#39;s console and editor</p></td></tr>
+                            <tr><td><p>http://&lt;site&gt;.localhost:8787</p></td><td><p>The site&#39;s preview, at the root, as on its own domain</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The preview and the editor are kept on separate addresses on purpose. A site&#39;s scripts (its theme&#39;s, and external ones from conf/resources) run in the preview; the editor can change the site&#39;s files. Browsers keep the two apart, so a script on the preview cannot reach the editor. No other address may frame the editor, and the preview tells search engines not to index it.</p><p>While a site builds, its preview shows a waiting screen instead of an old page, and reloads by itself when the build ends.</p><h2 id="keys">Keys</h2><p>Every address needs a key, so another program or a web page you open cannot read your site through the service. Each site has its own key, made the first time and kept in SeedPage home, in workspace/&lt;site&gt;/key; the list of sites has one too.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Address</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">http://author.bistro.localhost:8787/seedpage/enter?key=&lt;key&gt;&amp;to=/</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>/seedpage/enter checks the key and gives the browser a cookie for that address only, then goes on to the page in to.</li><li>Without the cookie, every path answers not found.</li><li>The list of sites opens each site with that site&#39;s key, so you never type one.</li><li>npm start prints the list&#39;s address with its key, and opens it in your browser unless you pass --no-open.</li></ul><p>A change sent to the editor&#39;s API must come from the editor&#39;s own address, as JSON, so a page on another site cannot make one even with the cookie.</p><h2 id="paths-under-seedpage">Paths under /seedpage/</h2><p>The service&#39;s own paths start with /seedpage/, which is why a site cannot have a page at /seedpage.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Path</p></th><th scope="col"><p>On</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>/seedpage/enter</p></td><td><p>every address</p></td><td><p>Lets the browser in with a key</p></td></tr>
+                            <tr><td><p>/seedpage/status</p></td><td><p>a preview</p></td><td><p>Whether the site is building, and how the last build ended</p></td></tr>
+                            <tr><td><p>/seedpage/open</p></td><td><p>the list</p></td><td><p>Opens a site&#39;s editor with its key</p></td></tr>
+                            <tr><td><p>/seedpage/sites</p></td><td><p>an editor</p></td><td><p>Back to the list of sites</p></td></tr>
+                            <tr><td><p>/seedpage/preview</p></td><td><p>an editor</p></td><td><p>A page of the site on its preview address</p></td></tr>
+                            <tr><td><p>/seedpage/api/…</p></td><td><p>an editor</p></td><td><p>The editor&#39;s and console&#39;s API</p></td></tr>
+                            <tr><td><p>/seedpage/api/sites, add, create, removed, shutdown</p></td><td><p>the list</p></td><td><p>The sites, adding and creating one, the trash, shutting SeedPage down</p></td></tr>
+                            <tr><td><p>/seedpage/api/publish, cloudflare</p></td><td><p>an editor</p></td><td><p>Publishing, and the Cloudflare token</p></td></tr>
+                            <tr><td><p>/seedpage/api/sync</p></td><td><p>an editor</p></td><td><p>A GitHub site&#39;s sync and its conflicts</p></td></tr>
+                            <tr><td><p>/seedpage/api/ai, chat</p></td><td><p>an editor</p></td><td><p>The AI chat&#39;s settings, conversation and plans</p></td></tr>
+                            <tr><td><p>/seedpage/mcp</p></td><td><p>this computer only</p></td><td><p>The MCP server for AI agents</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The editor&#39;s API reads with GET (site, page, template, item, a page rendered) and writes with POST, one path per operation: insert, update, move and remove a component, change a layout or properties, make, move, copy, translate and delete pages and fragments, save settings, tags, policies and content types. The console, the AI chat and the MCP tools all go through these same operations.</p><p>These paths serve SeedPage&#39;s own interface and may change between versions. A program that works with a site should use the MCP server, which is stable and documented in <a href="/en/docs/reference/mcp-tools/">MCP tools</a>.</p><h2 id="the-mcp-server">The MCP server</h2><p>POST /seedpage/mcp answers only on this computer&#39;s own address, with the agents&#39; key, and only after you turn agents on in the console. Any request from a browser page is refused, and so is one sent with another host name, which stops a web page from reaching it through DNS tricks. Agents usually reach it through the stdio bridge, node src/mcp-bridge.js. See <a href="/en/docs/ai/agents/">AI agents</a>.</p><h2 id="previews-that-follow-changes">Previews that follow changes</h2><ul><li>A change made in the editor or by an agent builds the site&#39;s preview again.</li><li>For a site in Google Drive, the service asks Drive for changes every 3 seconds, so an edit in Google Docs also rebuilds the preview.</li><li>For a site on GitHub, others&#39; commits are brought in every 5 minutes and rebuild it.</li><li>Builds of one site run one at a time; a build asked while one runs waits and runs once.</li></ul><h2 id="seedpage-home">SeedPage home</h2><p>The service keeps everything in SeedPage home: the list of sites (sites.json), folder sites (sites/), each site&#39;s key, build state and preview (workspace/), the outbox, sign-ins and the trash. See <a href="/en/docs/getting-started/seedpage-home/">SeedPage home</a>.</p><h2 id="stopping-it">Stopping it</h2><p>Press Ctrl+C in the terminal, or choose Shut down in the list of sites. Nothing is lost: changes not yet sent to GitHub wait in the outbox for the next start.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/getting-started/seedpage-home/">SeedPage home</a></li><li><a href="/en/docs/developers/storage/">Storage</a></li><li><a href="/en/docs/reference/mcp-tools/">MCP tools</a></li><li><a href="/en/docs/reference/commands/">Commands</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/model/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">The model</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/themes/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Themes</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-port">The port</a></li>
+            <li class="toc__item"><a class="toc__link" href="#addresses">Addresses</a></li>
+            <li class="toc__item"><a class="toc__link" href="#keys">Keys</a></li>
+            <li class="toc__item"><a class="toc__link" href="#paths-under-seedpage">Paths under /seedpage/</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-mcp-server">The MCP server</a></li>
+            <li class="toc__item"><a class="toc__link" href="#previews-that-follow-changes">Previews that follow changes</a></li>
+            <li class="toc__item"><a class="toc__link" href="#seedpage-home">SeedPage home</a></li>
+            <li class="toc__item"><a class="toc__link" href="#stopping-it">Stopping it</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
