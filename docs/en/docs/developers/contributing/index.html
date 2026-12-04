@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contributing · SeedPage</title>
+  <meta name="description" content="How to contribute to SeedPage: tests and the coverage gate, Spec Kit, commits, translating it, adding a starter or a theme, and reporting a security issue.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/contributing/">
+  <meta property="og:title" content="Contributing">
+  <meta property="og:description" content="How to contribute to SeedPage: tests and the coverage gate, Spec Kit, commits, translating it, adding a starter or a theme, and reporting a security issue.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/contributing/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Contributing","item":"https://seedpage.uk/en/docs/developers/contributing/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/build/">Build and output</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/contributing/">Contributing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/scripts/">Scripts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/storage/">Storage</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/styling/">Styling</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/service/">The service</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/themes/">Themes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Contributing</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Contributing</h1><p>SeedPage is open source under the MIT licence, on GitHub at concriz-group/seedpage. Questions, ideas and sites you made go to Discussions; bugs go to Issues. For anything larger than a fix, open a discussion first, so the design is agreed before the code.</p><h2 id="ways-to-help">Ways to help</h2><ul><li>Try a starter and say what got in your way.</li><li>Translate SeedPage into your language.</li><li>Make a component or a theme.</li><li>Fix a bug or build a feature from an issue.</li></ul><h2 id="getting-the-code">Getting the code</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">git clone https://github.com/concriz-group/seedpage.git
+cd seedpage
+npm ci
+npm test
+npm start</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>SeedPage needs Node.js 22 or later and nothing else: no database, no git installed, no build step. npm run author:demo opens the editor on a demo site kept in memory, which is handy to try a change without any account.</p><h2 id="the-rules">The rules</h2><p>The project&#39;s rules are in .specify/memory/constitution.md, which wins over anything else in the repository. In short:</p><ul><li>One responsibility per module; the core is pure, and anything that touches the disk, the network or Google is an adapter passed in.</li><li>Tests first. npm test runs every test offline in a few seconds.</li><li>Code, comments and commit messages in English; every text a person reads is a key in every file of locales/, English first.</li><li>Comments only for a reason the code cannot show: an API&#39;s quirk, a security rule, a trade-off.</li><li>A problem in a site&#39;s content never breaks a build: it is a warning that says where to fix it. A mistake in code or configuration fails at once with a clear message.</li><li>Pages SeedPage makes keep 100 in every Lighthouse category.</li><li>No keys, tokens or passwords in the repository.</li></ul><h2 id="before-a-pull-request">Before a pull request</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Run npm run test:coverage. It fails when lines, functions or branches covered fall under 90%; the limits only go up.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">If the change touches what sites look like, run npm run lighthouse, which builds every starter and fails under 100.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Add every new text to each file of locales/; the catalog test fails otherwise. A new warning code needs its editor.warning.&lt;code&gt; text.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Update the module table in README.md if you added or changed a module, and record a new design decision in docs/design/ with the alternatives you set aside.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>CI runs the same coverage gate, Lighthouse on the starters, the tests on Windows, and gitleaks over the history for anything that looks like a secret.</p><h2 id="commits">Commits</h2><ul><li>One logical change per commit, with its tests. A refactor, a change of behaviour and a change of formatting never share one.</li><li>One line in English, in the imperative, up to 72 characters, no period, no body, no trailers.</li><li>Every commit passes npm run test:coverage, so main is always green.</li></ul></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Commit message</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">Add pagination to the list-pages component</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="features-spec-kit">Features: Spec Kit</h2><p>A feature goes through Spec Kit, one folder per feature under specs/: a specification of what and why (spec.md), a plan of how, with a check against the rules (plan.md), and the tasks in order (tasks.md), then the code. Read a recent folder in specs/ to see the shape. A fix does not need one.</p><h2 id="translating-seedpage">Translating SeedPage</h2><p>SeedPage speaks English, Spanish and Portuguese (Brazil). A site can only be made in a language SeedPage speaks, since the texts its visitors read (menus, search, buttons) come from SeedPage.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Start SeedPage and open the address /translate in the list of sites, or the link &quot;Don&#39;t see your language?&quot; when creating a site.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Choose New language and type its code, such as fr, de or pt-PT.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Fill each row, starting with the part named site, which visitors read. Keep words in braces, such as {name}, as they are. A text with plural forms has a row per form.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Your work is saved on this computer as you go. When every row is done, Use in this SeedPage installs it; Download file gives the file.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Send locales/&lt;code&gt;.json as a pull request, or attach it to an issue or discussion.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>By hand: copy locales/en.json to locales/&lt;code&gt;.json and translate every value, keeping the keys and the placeholders. npm test checks that every key is there with the same placeholders.</p><h2 id="adding-a-starter">Adding a starter</h2><p>A starter is a designed example site, made from real content, in starters/&lt;name&gt;/:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">starters/&lt;name&gt;/
+  starter.json       name, title, kind, segment, description, language, image credits, translations
+  conf/              site.json (its theme) and templates/
+  pages/&lt;lang&gt;/      page files
+  page-settings/&lt;lang&gt;/
+  fragments/&lt;lang&gt;/  header, footer
+  data/&lt;lang&gt;/       collections
+  images/            photos with a free licence, credited in starter.json
+  thumbs/&lt;lang&gt;.webp the picture in the wizard (npm run thumbs -- --only &lt;name&gt;)</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>A starter is a real site, not a list of components: its own theme, photos that fit it and texts a business of that kind would write.</li><li>Write it in every language it offers. starters.test.js builds each starter in each language, alone and together, and fails on any warning; add the new one to the list of starters it expects.</li><li>npm run starters builds the gallery of every starter to look at, and npm run lighthouse measures them.</li></ul><h2 id="adding-a-theme-or-a-component">Adding a theme or a component</h2><p>A theme is a folder in themes/ with a theme.json; see <a href="/en/docs/developers/themes/">Themes</a>. A theme added to SeedPage itself must keep its contrast pairs on every palette (theme-palettes.test.js checks them) and 100 in Lighthouse. A component of SeedPage&#39;s own is a module in src/components/&lt;name&gt;.js with its Liquid markup, added to the registry, with editor fields, variants and an example, and its component.&lt;name&gt;.purpose text in every locale; see <a href="/en/docs/developers/creating-components/">Creating a component</a>.</p><h2 id="reporting-a-security-issue">Reporting a security issue</h2><p>Please do not open a public issue. Report it privately through GitHub&#39;s security advisories on the repository, with the steps to reproduce it and what an attacker could do. You get an answer within a week, and credit in the fix unless you prefer otherwise. Fixes go into the latest release on main.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/reference/commands/">Commands</a></li><li><a href="/en/docs/developers/creating-components/">Creating a component</a></li><li><a href="/en/docs/developers/themes/">Themes</a></li><li><a href="/en/docs/developers/model/">The model</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/build/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Build and output</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/creating-components/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Creating a component</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#ways-to-help">Ways to help</a></li>
+            <li class="toc__item"><a class="toc__link" href="#getting-the-code">Getting the code</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-rules">The rules</a></li>
+            <li class="toc__item"><a class="toc__link" href="#before-a-pull-request">Before a pull request</a></li>
+            <li class="toc__item"><a class="toc__link" href="#commits">Commits</a></li>
+            <li class="toc__item"><a class="toc__link" href="#features-spec-kit">Features: Spec Kit</a></li>
+            <li class="toc__item"><a class="toc__link" href="#translating-seedpage">Translating SeedPage</a></li>
+            <li class="toc__item"><a class="toc__link" href="#adding-a-starter">Adding a starter</a></li>
+            <li class="toc__item"><a class="toc__link" href="#adding-a-theme-or-a-component">Adding a theme or a component</a></li>
+            <li class="toc__item"><a class="toc__link" href="#reporting-a-security-issue">Reporting a security issue</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
