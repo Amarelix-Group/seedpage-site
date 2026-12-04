@@ -1,0 +1,244 @@
+{
+  "title": "Layout and the grid",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "4fdf235ffe94"
+    },
+    {
+      "h1": "Layout and the grid"
+    },
+    {
+      "p": [
+        "Every container is a row of 12 columns, and every component in it spans some of them. Authors set widths by dragging in ",
+        {
+          "link": "Layout mode",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flayout.json"
+        },
+        "; this page is what that writes and what it becomes in HTML."
+      ]
+    },
+    {
+      "h2": "The layout tab"
+    },
+    {
+      "p": "A template, a page's settings and a fragment's settings each have a layout tab, one row per component that needs more than the defaults:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"layout\": ["
+            },
+            {
+              "text": "    [\"component_id\", \"md\", \"lg\", \"offset\", \"hidden\", \"width\"],"
+            },
+            {
+              "text": "    [\"hours\", \"8\", \"6\", \"md:2, lg:3\", \"\", \"\"],"
+            },
+            {
+              "text": "    [\"map\", \"\", \"\", \"\", \"base, sm\", \"\"],"
+            },
+            {
+              "text": "    [\"river\", \"\", \"\", \"\", \"\", \"band\"]"
+            },
+            {
+              "text": "  ]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "content/page-settings/en/contact.json (layout tab)"
+        ]
+      ],
+      "id": "9b175a5e9831"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Column",
+          "What it holds"
+        ],
+        [
+          "component_id",
+          "The component: its id in the page, or its name in the template's structure."
+        ],
+        [
+          "A breakpoint (sm, md, lg...)",
+          "The columns it spans from that width up, 1 to 12."
+        ],
+        [
+          "offset",
+          "Empty columns before it, per breakpoint: md:2, lg:3."
+        ],
+        [
+          "hidden",
+          "The breakpoints where it is hidden: base, sm."
+        ],
+        [
+          "width",
+          "For a container or fragment: content, band or full."
+        ],
+        [
+          "element, element_id, custom_class, background",
+          "A component's HTML element, id, extra class and background, where it has them."
+        ]
+      ],
+      "id": "915d3b0284f8"
+    },
+    {
+      "p": "A row left out spans 12 columns everywhere. A span applies from its breakpoint up, until a larger one sets its own: 12 on phones and 6 from md is written as just md 6. Only what differs from the default is written, so a page nobody resized has no layout tab at all."
+    },
+    {
+      "h2": "Who sets what"
+    },
+    {
+      "p": "The template's layout sets its own structure. A page's layout sets the components inside its editable containers. A page cannot change the template's locked components."
+    },
+    {
+      "h2": "Widths"
+    },
+    {
+      "p": "Nothing is wider than its column unless its layout says so. A container or fragment has a width:"
+    },
+    {
+      "ul": [
+        [
+          "content: at the theme's reading width, centred. The default at the page's root."
+        ],
+        [
+          "band: its background from edge to edge, its content at the reading width."
+        ],
+        [
+          "full: all of it edge to edge."
+        ]
+      ]
+    },
+    {
+      "p": "A theme's variants never change a box's width: a style arranges what is inside a box. That is why a component looks right at any span."
+    },
+    {
+      "h2": "Nested containers"
+    },
+    {
+      "p": "Every container is its own 12-column row. A container of 10 columns with an offset of 1 is centred, and a component of 12 inside it fills those 10. To narrow or centre a group, wrap it in a container and size the container."
+    },
+    {
+      "h2": "The grid in HTML"
+    },
+    {
+      "p": "SeedPage writes no grid of its own. The theme picks a CSS framework's grid, and layouts become its classes:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Grid",
+          "A row",
+          "12, 6 from md, 4 from lg",
+          "Hidden on phones",
+          "Breakpoints"
+        ],
+        [
+          "bootstrap (default)",
+          "row",
+          "col-12 col-md-6 col-lg-4",
+          "d-none d-sm-block",
+          "sm 576, md 768, lg 992, xl 1200, xxl 1400"
+        ],
+        [
+          "tailwind",
+          "grid grid-cols-12",
+          "col-span-12 md:col-span-6 lg:col-span-4",
+          "hidden sm:block",
+          "sm 640, md 768, lg 1024, xl 1280, 2xl 1536"
+        ]
+      ],
+      "id": "a3afa04a80e1"
+    },
+    {
+      "p": "Only the grid comes from the framework, never its typography or components. The build writes the grid's CSS for the theme's breakpoints and adds it to the page."
+    },
+    {
+      "h2": "Breakpoints"
+    },
+    {
+      "p": "A theme chooses its grid in theme.json, and can move the framework's breakpoints:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"grid\": \"bootstrap\""
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "\"grid\": { \"use\": \"bootstrap\", \"breakpoints\": { \"xl\": \"1280px\" } }"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "e131e8b211a9"
+    },
+    {
+      "p": "Only the framework's own breakpoint names can move, in pixels; anything else is a warning. The editor's device widths are the grid's breakpoints, so what an author sees is what the framework does. A grid of your own is not supported: use one of these two, with your breakpoints."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Layout mode",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flayout.json"
+          }
+        ],
+        [
+          {
+            "link": "Writing templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "Template columns",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ftemplates.json"
+          }
+        ],
+        [
+          {
+            "link": "The model",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fmodel.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "263024b6dbc6"
+    }
+  ]
+}

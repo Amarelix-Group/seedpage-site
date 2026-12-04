@@ -169,6 +169,21 @@
       ]
     },
     {
+      "p": [
+        "Writing a template by hand: ",
+        {
+          "link": "Writing templates",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Ftemplates.json"
+        },
+        ". Spans, widths and the grid classes: ",
+        {
+          "link": "Layout and the grid",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Flayout.json"
+        },
+        "."
+      ]
+    },
+    {
       "h2": "Components"
     },
     {

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "The 12-column grid for developers: spans, offsets and hiding per breakpoint, container widths, nested containers, Bootstrap or Tailwind classes, breakpoints."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/layout.json"
+    ]
+  ]
+}
