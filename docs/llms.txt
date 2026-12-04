@@ -8,6 +8,7 @@
 - [Documentation](https://seedpage.uk/en/docs/): How SeedPage works and how to use it: for authors, developers and administrators, with AI and the component catalog.
 - [For administrators](https://seedpage.uk/en/docs/admins/): Installing SeedPage, where sites are kept, Google and GitHub access, publishing, your own domain and security.
 - [AI](https://seedpage.uk/en/docs/ai/): The AI chat in the SeedPage console, and connecting your own AI agent (Claude, Codex, Gemini and others) through MCP.
+- [The chat in the console](https://seedpage.uk/en/docs/ai/chat/): Ask an AI to change your site in plain words: choosing a provider, your own key, the model and its cost, plans you apply or cancel, and where things are kept.
 - [For authors](https://seedpage.uk/en/docs/authors/): Writing pages in SeedPage: the page tree, components, images, languages, properties and publishing.
 - [Component catalog](https://seedpage.uk/en/docs/components/): Every component that comes with SeedPage: what it is for, its fields, its variants and how to write it.
 - [Accordion](https://seedpage.uk/en/docs/components/accordion/): Questions and answers that open on click.
