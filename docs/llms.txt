@@ -131,6 +131,7 @@
 - [Getting help](https://seedpage.uk/en/docs/help/getting-help/): Where to ask a question, share an idea or report a bug in SeedPage, and what to include so someone can help you quickly.
 - [Glossary](https://seedpage.uk/en/docs/help/glossary/): The words SeedPage uses, from asset to variant, each in one or two sentences with the page that explains it.
 - [Known limits](https://seedpage.uk/en/docs/help/known-limits/): What SeedPage does not do yet, and how to work around it: forms, analytics, approval, sign-out, translations, publishing and sync limits.
+- [Release notes](https://seedpage.uk/en/docs/help/release-notes/): What each version of SeedPage brings, newest first, and anything to do when you update to it.
 - [Reporting a vulnerability](https://seedpage.uk/en/docs/help/security/): How to report a security problem in SeedPage privately, what to include, what happens next, and what SeedPage protects.
 - [Troubleshooting](https://seedpage.uk/en/docs/help/troubleshooting/): What to do when SeedPage does not start, a sign-in fails, a publish fails, your domain or HTTPS does not work, sync stops or Google refuses.
 - [Publishing](https://seedpage.uk/en/docs/publishing/): What Publish does: SeedPage turns the site into plain files and sends them to a free host, GitHub Pages or Cloudflare Pages, where visitors read them.
