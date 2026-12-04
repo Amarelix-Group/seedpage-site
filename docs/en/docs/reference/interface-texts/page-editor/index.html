@@ -137,11 +137,14 @@
                             <tr><td><p>author.page.new</p></td><td><p>New page</p></td></tr>
                             <tr><td><p>author.page.properties</p></td><td><p>Page properties</p></td></tr>
                             <tr><td><p>author.page.openDoc</p></td><td><p>Open in Google Docs</p></td></tr>
-                            <tr><td><p>author.page.warnings</p></td><td><p>This page has {count} warnings; see the build report.</p></td></tr>
+                            <tr><td><p>author.page.warnings</p></td><td><p>one: This page has {count} warning; see it in the page menu.; other: This page has {count} warnings; see them in the page menu.</p></td></tr>
+                            <tr><td><p>author.page.showWarnings</p></td><td><p>Warnings ({count})</p></td></tr>
+                            <tr><td><p>author.warnings.title</p></td><td><p>What to fix on this page</p></td></tr>
                             <tr><td><p>author.page.editTemplate</p></td><td><p>Edit template</p></td></tr>
                             <tr><td><p>author.page.notFound</p></td><td><p>This page is not in the site.</p></td></tr>
                             <tr><td><p>author.page.info</p></td><td><p>Page information</p></td></tr>
                             <tr><td><p>author.page.openConsole</p></td><td><p>Open in the console</p></td></tr>
+                            <tr><td><p>author.page.openPreview</p></td><td><p>See the preview in a new tab</p></td></tr>
                             <tr><td><p>author.editor.back</p></td><td><p>Back to the site’s console</p></td></tr>
                             <tr><td><p>author.newPage.parent</p></td><td><p>Under</p></td></tr>
                             <tr><td><p>author.newPage.title</p></td><td><p>Title</p></td></tr>
@@ -212,11 +215,42 @@
                             <tr><td><p>author.component.notListed</p></td><td><p>{value} (not found in the site)</p></td></tr>
                             <tr><td><p>author.component.openLink</p></td><td><p>Open</p></td></tr>
                             <tr><td><p>author.component.choose</p></td><td><p>Choose…</p></td></tr>
+                            <tr><td><p>author.component.required</p></td><td><p>Required</p></td></tr>
                             <tr><td><p>author.component.picked</p></td><td><p>Chosen by hand</p></td></tr>
                             <tr><td><p>author.component.pickedHint</p></td><td><p>Pages and content items shown in this order, in place of the folder, tag or type above.</p></td></tr>
                             <tr><td><p>author.component.pickedNone</p></td><td><p>None: the list shows what the settings above find.</p></td></tr>
                             <tr><td><p>author.component.pickedAdd</p></td><td><p>Add a page or item</p></td></tr>
                             <tr><td><p>author.component.pickedTitle</p></td><td><p>A page or item for the list</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="rich-text">Rich text</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Text</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>author.richText.toolbar</p></td><td><p>Text style</p></td></tr>
+                            <tr><td><p>author.richText.kind</p></td><td><p>Paragraph or heading</p></td></tr>
+                            <tr><td><p>author.richText.paragraph</p></td><td><p>Paragraph</p></td></tr>
+                            <tr><td><p>author.richText.heading</p></td><td><p>Heading {level}</p></td></tr>
+                            <tr><td><p>author.richText.bold</p></td><td><p>Bold (Ctrl+B or ⌘B)</p></td></tr>
+                            <tr><td><p>author.richText.boldShort</p></td><td><p>B</p></td></tr>
+                            <tr><td><p>author.richText.italic</p></td><td><p>Italic (Ctrl+I or ⌘I)</p></td></tr>
+                            <tr><td><p>author.richText.italicShort</p></td><td><p>I</p></td></tr>
+                            <tr><td><p>author.richText.list</p></td><td><p>Bulleted list</p></td></tr>
+                            <tr><td><p>author.richText.listShort</p></td><td><p>•</p></td></tr>
+                            <tr><td><p>author.richText.link</p></td><td><p>Link (Ctrl+K or ⌘K)</p></td></tr>
+                            <tr><td><p>author.richText.linkShort</p></td><td><p>Link</p></td></tr>
+                            <tr><td><p>author.richText.address</p></td><td><p>Link to</p></td></tr>
+                            <tr><td><p>author.richText.addressHint</p></td><td><p>A page (/en/about/), https://…, mailto:… or tel:…</p></td></tr>
+                            <tr><td><p>author.richText.apply</p></td><td><p>Apply</p></td></tr>
+                            <tr><td><p>author.richText.remove</p></td><td><p>Remove link</p></td></tr>
+                            <tr><td><p>author.richText.badAddress</p></td><td><p>Use a page of the site, or an address starting with https://, mailto: or tel:.</p></td></tr>
+                            <tr><td><p>author.richText.keys</p></td><td><p>Select words to make them bold, italic or a link.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -338,6 +372,7 @@
             <li class="toc__item"><a class="toc__link" href="#page">Page</a></li>
             <li class="toc__item"><a class="toc__link" href="#modes-and-devices">Modes and devices</a></li>
             <li class="toc__item"><a class="toc__link" href="#components">Components</a></li>
+            <li class="toc__item"><a class="toc__link" href="#rich-text">Rich text</a></li>
             <li class="toc__item"><a class="toc__link" href="#layout">Layout</a></li>
             <li class="toc__item"><a class="toc__link" href="#images">Images</a></li>
             <li class="toc__item"><a class="toc__link" href="#linked-pages">Linked pages</a></li>

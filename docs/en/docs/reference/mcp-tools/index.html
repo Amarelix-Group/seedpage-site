@@ -252,7 +252,7 @@
                             <tr><td><p>index</p></td><td><p>integer</p></td><td><p>No</p></td><td><p>Its position in the container, 0 first (default)</p></td></tr>
                             <tr><td><p>type</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A component name from get_site</p></td></tr>
                             <tr><td><p>variants</p></td><td><p>list of string</p></td><td><p>No</p></td><td><p>Variant names of the component, from get_site; an empty list for none</p></td></tr>
-                            <tr><td><p>fields</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line. Link: { text, href } or a page address. Image: { asset: &quot;&lt;asset path&gt;&quot; }.</p></td></tr>
+                            <tr><td><p>fields</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, and inside a line **bold**, *italic* and [text](url). Link: { text, href } or a page address. Image: { asset: &quot;&lt;asset path&gt;&quot; }.</p></td></tr>
                             <tr><td><p>items</p></td><td><p>list of object</p></td><td><p>No</p></td><td><p>The repeated items of a list component, each an object of its item fields</p></td></tr>
                             <tr><td><p>options</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Option values by name</p></td></tr>
                           </tbody>
@@ -271,7 +271,7 @@
                             <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
                             <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The component&#39;s id, from get_page</p></td></tr>
                             <tr><td><p>variants</p></td><td><p>list of string</p></td><td><p>No</p></td><td><p>Variant names of the component, from get_site; an empty list for none</p></td></tr>
-                            <tr><td><p>fields</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line. Link: { text, href } or a page address. Image: { asset: &quot;&lt;asset path&gt;&quot; }.</p></td></tr>
+                            <tr><td><p>fields</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, and inside a line **bold**, *italic* and [text](url). Link: { text, href } or a page address. Image: { asset: &quot;&lt;asset path&gt;&quot; }.</p></td></tr>
                             <tr><td><p>items</p></td><td><p>list of object</p></td><td><p>No</p></td><td><p>The repeated items of a list component, each an object of its item fields</p></td></tr>
                             <tr><td><p>options</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Option values by name</p></td></tr>
                           </tbody>
@@ -289,7 +289,7 @@
                             <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
                             <tr><td><p>address</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>A page address, e.g. /en/about/, or fragment:&lt;key&gt; for a fragment</p></td></tr>
                             <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The text&#39;s id, from get_page</p></td></tr>
-                            <tr><td><p>text</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The whole text: a line per paragraph; &quot;# &quot;, &quot;## &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line</p></td></tr>
+                            <tr><td><p>text</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The whole text: a line per paragraph; &quot;# &quot;, &quot;## &quot; headings, &quot;- &quot; bullets, and inside a line **bold**, *italic* and [text](url)</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -493,7 +493,7 @@
                             <tr><td><p>name</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>Its name, which makes its address</p></td></tr>
                             <tr><td><p>folder</p></td><td><p>string</p></td><td><p>No</p></td><td><p>A group folder of the type, e.g. 2027, empty for the top</p></td></tr>
                             <tr><td><p>language</p></td><td><p>string</p></td><td><p>No</p></td><td><p>The language tag it is written in (sites with several languages); the main one by default</p></td></tr>
-                            <tr><td><p>values</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line. Link: { text, href } or an address. Picture: { asset: &quot;&lt;asset path&gt;&quot; }. A field left out keeps its value.</p></td></tr>
+                            <tr><td><p>values</p></td><td><p>object</p></td><td><p>No</p></td><td><p>Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, and inside a line **bold**, *italic* and [text](url). Link: { text, href } or an address. Picture: { asset: &quot;&lt;asset path&gt;&quot; }. A field left out keeps its value.</p></td></tr>
                           </tbody>
                         </table>
                         </div>
@@ -508,7 +508,7 @@
                           <tbody>
                             <tr><td><p>site</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>The site&#39;s name, from list_sites</p></td></tr>
                             <tr><td><p>id</p></td><td><p>string</p></td><td><p>Yes</p></td><td><p>An item&#39;s id, from get_site</p></td></tr>
-                            <tr><td><p>values</p></td><td><p>object</p></td><td><p>Yes</p></td><td><p>Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, **bold** or [text](url) per whole line. Link: { text, href } or an address. Picture: { asset: &quot;&lt;asset path&gt;&quot; }. A field left out keeps its value.</p></td></tr>
+                            <tr><td><p>values</p></td><td><p>object</p></td><td><p>Yes</p></td><td><p>Field values by name. Text, date (YYYY-MM-DD), datetime (YYYY-MM-DDTHH:MM), number, yes/no, choice: text. Tags: a list. Rich text: lines, with &quot;# &quot; headings, &quot;- &quot; bullets, and inside a line **bold**, *italic* and [text](url). Link: { text, href } or an address. Picture: { asset: &quot;&lt;asset path&gt;&quot; }. A field left out keeps its value.</p></td></tr>
                           </tbody>
                         </table>
                         </div>

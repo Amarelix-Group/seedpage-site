@@ -190,8 +190,9 @@ Converts a site made before the core model (site.config, template Docs, metadata
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
                           <figcaption class="code__language">shell</figcaption>
-                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-site.js <span class="code__keyword">--demo</span> | <span class="code__keyword">--root</span> &lt;folderId&gt; [options]
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-site.js <span class="code__keyword">--demo</span> | <span class="code__keyword">--root</span> &lt;folderId&gt; | <span class="code__keyword">--folder</span> &lt;dir&gt; [options]
   <span class="code__keyword">--out</span> &lt;dir&gt;      output directory (default: dist)
+  <span class="code__keyword">--folder</span> &lt;dir&gt;   a site kept in a folder or a Git checkout, instead of Drive
   <span class="code__keyword">--force</span>          ignore the cache and rebuild everything
   <span class="code__keyword">--no-images</span>      skip image processing
   <span class="code__keyword">--watch</span> [sec]    watch Drive and rebuild (default: 60s)
@@ -250,11 +251,12 @@ Converts a site made before the core model (site.config, template Docs, metadata
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
                           <figcaption class="code__language">shell</figcaption>
-                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-library.js [--theme &lt;name&gt;] [--out &lt;dir&gt;] [--locale &lt;tag&gt;] [--address &lt;url&gt;]
+                          <pre class="code__pre" tabindex="0"><code class="code__text">usage: build-library.js [--theme &lt;name&gt;] [--out &lt;dir&gt;] [--locale &lt;tag&gt;] [--address &lt;url&gt;] [--sitemap &lt;file&gt;]
   <span class="code__keyword">--theme</span> &lt;name&gt;   theme to render the components with (default: base)
   <span class="code__keyword">--out</span> &lt;dir&gt;      output directory (default: dist/library)
   <span class="code__keyword">--locale</span> &lt;tag&gt;   language of the library and of these messages (default: LANG, then en)
-  <span class="code__keyword">--address</span> &lt;url&gt;  its public address, a path allowed (default: https://example.com)</code></pre>
+  <span class="code__keyword">--address</span> &lt;url&gt;  its public address, a path allowed (default: https://example.com)
+  <span class="code__keyword">--sitemap</span> &lt;file&gt; the sitemap of the site it is served under, its pages added there</code></pre>
                         </figure>
 
                       </div>
@@ -381,6 +383,16 @@ Converts a site made before the core model (site.config, template Docs, metadata
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
                           <figcaption class="code__language">shell</figcaption>
                           <pre class="code__pre" tabindex="0"><code class="code__text">npm run bench:build [-- <span class="code__keyword">--pages</span> &lt;n&gt;] [--reads-per-minute &lt;n&gt;]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h3 id="npm-run-vendor-tiptap">npm run vendor:tiptap</h3><p>Bundles the rich text editor of the author interface (Tiptap) into author/tiptap.js again, after its versions in package.json change.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">shell</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run vendor:tiptap</code></pre>
                         </figure>
 
                       </div>
