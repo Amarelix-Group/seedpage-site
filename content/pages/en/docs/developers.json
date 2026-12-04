@@ -31,7 +31,14 @@
       "h2": "Where a site lives"
     },
     {
-      "p": "A site is a folder of readable files, a GitHub repository, or a folder in Google Drive, behind one storage interface. In a folder or repository, pages are JSON files and settings are JSON tables; in Drive, pages are Google Docs and settings are Google Sheets."
+      "p": [
+        "A site is a folder of readable files, a GitHub repository, or a folder in Google Drive, behind one storage interface. In a folder or repository, pages are JSON files and settings are JSON tables; in Drive, pages are Google Docs and settings are Google Sheets. The interface, Git sync and conflicts: ",
+        {
+          "link": "Storage",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstorage.json"
+        },
+        "."
+      ]
     },
     {
       "name": "code",

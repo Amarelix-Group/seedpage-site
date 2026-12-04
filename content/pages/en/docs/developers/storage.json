@@ -1,0 +1,306 @@
+{
+  "title": "Storage",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "1c46ef6e9c12"
+    },
+    {
+      "h1": "Storage"
+    },
+    {
+      "p": "A site can live in a folder on this computer, in a GitHub repository, or in a folder in Google Drive. Everything above the storage (the build, the editor, the console, AI tools) talks to one interface, the site store, and never knows which it is. Moving a site from one place to another changes no page."
+    },
+    {
+      "h2": "The site store"
+    },
+    {
+      "p": "One store per site, with a read half and a write half:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Operation",
+          "Returns"
+        ],
+        [
+          "map()",
+          "The site's files: pages, fragments, settings, templates, data and assets, with their paths and stamps"
+        ],
+        [
+          "page(id)",
+          "A page or fragment as components in order, each with its stable id, its images and links"
+        ],
+        [
+          "tabs(id)",
+          "A settings file as tabs of rows"
+        ],
+        [
+          "bytes(id)",
+          "An asset or a data collection"
+        ],
+        [
+          "openUrl(kind, id)",
+          "Where a person opens the raw file (Google Docs, Sheets, Drive), or nothing"
+        ],
+        [
+          "check(id)",
+          "The problems of a page's containers, with fixes (Google Docs only)"
+        ],
+        [
+          "writes()",
+          "The editor's operations: add, change, move and remove components, pages and settings"
+        ],
+        [
+          "writable, concurrency",
+          "Whether it can be written, and how many reads it takes at once"
+        ]
+      ],
+      "id": "3ab2559b5a8f"
+    },
+    {
+      "p": "The editor, the console's routes, the MCP tools and the AI chat all call the same writes, so a change made by an AI agent is the same change a person makes."
+    },
+    {
+      "h2": "A folder of files"
+    },
+    {
+      "p": [
+        "The same folders as a site in Drive, with JSON where Drive has Docs and Sheets. The format of each file is in ",
+        {
+          "link": "The files of a site",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fsite-files.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "conf/site.json                     { \"site\": [[\"key\", \"value\"], …] }"
+            },
+            {
+              "text": "conf/templates/page.json"
+            },
+            {
+              "text": "content/pages/en/index.json        { \"title\": …, \"content\": [components] }"
+            },
+            {
+              "text": "content/page-settings/en/index.json"
+            },
+            {
+              "text": "content/fragments/header.json"
+            },
+            {
+              "text": "content/data/en/menu.json"
+            },
+            {
+              "text": "content/assets/hero.jpg"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Folder"
+        ]
+      ],
+      "id": "6651e935a6fe"
+    },
+    {
+      "ul": [
+        [
+          "A page is one file, and each component in it has a stable id."
+        ],
+        [
+          "Writing is plain JSON, which makes a folder site the fastest to edit and to build."
+        ],
+        [
+          "A folder made in the setup wizard is kept in SeedPage home, in sites/, with its own Git history."
+        ]
+      ]
+    },
+    {
+      "h2": "Git and GitHub"
+    },
+    {
+      "p": "A site on GitHub is a folder site that is also a Git repository, kept in step with its copy on GitHub. No git needs to be installed: SeedPage carries its own (isomorphic-git)."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "When",
+          "What happens"
+        ],
+        [
+          "A change in the console",
+          "One commit, named after it, such as \"Insert /en/\""
+        ],
+        [
+          "5 seconds after the last change",
+          "The commits are sent to GitHub"
+        ],
+        [
+          "SeedPage starts, and every 5 minutes",
+          "Others' commits are brought in and merged; the preview is built again"
+        ],
+        [
+          "A file changed by hand in the folder",
+          "Committed as \"Changes made outside the console\" at the next pull"
+        ],
+        [
+          "Before publishing",
+          "Everything is brought in and sent"
+        ]
+      ],
+      "id": "c17e628d7d4b"
+    },
+    {
+      "p": "With private sources, the default, a site has two repositories: a private one for its pages, settings and images, and a public one with only the published pages, because GitHub Pages on a free plan publishes only from public repositories. With everything public, one repository holds both: the sources at the root, the published site in docs/."
+    },
+    {
+      "h2": "The outbox"
+    },
+    {
+      "p": "Sending and bringing in commits goes through an outbox, a small SQLite file in SeedPage home, so closing SeedPage or a slow connection loses nothing."
+    },
+    {
+      "ul": [
+        [
+          "Each job is \"send site X\" or \"bring in site X\", and is safe to repeat."
+        ],
+        [
+          "The same job asked again while it waits is merged into one."
+        ],
+        [
+          "When GitHub is out of reach or asks to slow down, the job waits 2, 4, 8 seconds and so on, up to 5 minutes, or as long as GitHub asked."
+        ],
+        [
+          "Any other failure is kept as the site's error and shown in the console until it is fixed, such as a sign-in to GitHub that expired."
+        ]
+      ]
+    },
+    {
+      "h2": "Merging and conflicts"
+    },
+    {
+      "p": "When two people changed the same file, SeedPage merges it as JSON, not as lines of text:"
+    },
+    {
+      "ul": [
+        [
+          "What only one side changed is taken."
+        ],
+        [
+          "A page's components are matched by their id, a settings tab's rows by their first cell, a collection's items by their first field. Two people changing different components of one page both keep their changes."
+        ],
+        [
+          "One component, row or item changed by both in different ways is a conflict. Ours stays in the file, and both versions are kept in .git/seedpage-conflicts.json, which is never sent."
+        ],
+        [
+          "An image changed on both sides cannot be merged: bringing in stops with an error, to be settled in Git."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "The console's sync button shows the state (Synced, changes not sent, Sending, GitHub out of reach, changes to settle). Its panel shows each conflict field by field; choosing a version is one more commit. See ",
+        {
+          "link": "Sync with GitHub",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsync.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Google Drive"
+    },
+    {
+      "p": [
+        "On Drive, pages are Google Docs, settings are Google Sheets, and assets are files; the store reads and writes them with the Drive, Docs and Sheets APIs as the person signed in. The layout of the folders is in ",
+        {
+          "link": "The site folder in Drive",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
+        },
+        "."
+      ]
+    },
+    {
+      "ul": [
+        [
+          "Docs and Sheets have no checksum in Drive, so a file's stamp is its last change."
+        ],
+        [
+          "Docs and Sheets already read are kept, and read again only when Drive shows they changed, including edits made in Google Docs."
+        ],
+        [
+          "A Doc's image addresses expire after 30 minutes, so a Doc with images is read again after that."
+        ],
+        [
+          "When Google asks SeedPage to slow down, it waits and tries again by itself, and counts how often."
+        ],
+        [
+          "A component is a table with a named range cms:<id> around it, which keeps its identity when people edit the Doc."
+        ]
+      ]
+    },
+    {
+      "p": "Drive keeps its own version history, so there are no commits or conflicts: two people editing one Doc at once see each other's changes as they type."
+    },
+    {
+      "h2": "Moving a site"
+    },
+    {
+      "p": [
+        "A site only on this computer can move to GitHub (its history is sent to a new repository) or to Google Drive (its files are written as Docs and Sheets, and the folder goes to SeedPage's trash). Every starter builds to the same pages from a folder and from Drive. See ",
+        {
+          "link": "Move or remove a site",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fmove-remove.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The files of a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fsite-files.json"
+          }
+        ],
+        [
+          {
+            "link": "Sync with GitHub",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsync.json"
+          }
+        ],
+        [
+          {
+            "link": "Build and output",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fbuild.json"
+          }
+        ],
+        [
+          {
+            "link": "The site folder in Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsite-folder.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "b0bd0f2c7942"
+    }
+  ]
+}
