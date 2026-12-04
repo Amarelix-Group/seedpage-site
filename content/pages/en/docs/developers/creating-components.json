@@ -1,0 +1,384 @@
+{
+  "title": "Creating a component",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "21bae92e8b45"
+    },
+    {
+      "h1": "Creating a component"
+    },
+    {
+      "p": "A new component is a folder in a theme: a field list, Liquid markup and, if it needs them, CSS and a script. No JavaScript build, no change to SeedPage. This page builds one real component of the Senda theme, departures: a list of upcoming dates for trips."
+    },
+    {
+      "p": [
+        "Before making one, check the ",
+        {
+          "link": "component library",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+        },
+        ": a variant of an existing component, or a component that extends one, is often enough."
+      ]
+    },
+    {
+      "h2": "Make the folder"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "themes/<your theme>/components/departures/"
+            },
+            {
+              "text": "  component.json"
+            },
+            {
+              "text": "  departures.liquid"
+            },
+            {
+              "text": "  departures.css"
+            },
+            {
+              "text": "  departures.js        (optional)"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Folder"
+        ]
+      ],
+      "id": "54eaf269de75"
+    },
+    {
+      "p": "The folder's name is the component's name, the one editors see and write in a Google Doc: lowercase letters, digits and dashes. It cannot be the name of a SeedPage component; to change one of those, extend it."
+    },
+    {
+      "h2": "component.json"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{"
+            },
+            {
+              "text": "  \"fields\": [\"title\"],"
+            },
+            {
+              "text": "  \"items\": [\"date\", \"trip\", \"places\", \"link:link\"],"
+            },
+            {
+              "text": "  \"description\": \"Upcoming departures, one row per date\""
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "component.json"
+        ]
+      ],
+      "id": "35cb45d18341"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "What it is"
+        ],
+        [
+          "fields",
+          "The component's fields, each written name or name:kind. Kinds are text (the default), richtext, image and link. In a Doc, each is a row: the field's name, then its value."
+        ],
+        [
+          "items",
+          "Optional. The cells of a repeated row: every row that is not a field is one item, its cells in this order."
+        ],
+        [
+          "variants",
+          "Optional. Names of variants, chosen in the editor and written in the Doc as departures (compact)."
+        ],
+        [
+          "description",
+          "One line saying what it is for, shown in the editor's list of components and in the library."
+        ]
+      ],
+      "id": "b7263f417f9d"
+    },
+    {
+      "p": "The editor's dialog is made from this list: a field per entry and, with items, a list of rows to add, move and remove. Nothing else is needed for authors to use the component."
+    },
+    {
+      "h2": "The markup"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "<h2 class=\"departures__title\">{{ title }}</h2>"
+            },
+            {
+              "text": "<ul class=\"departures__list\">"
+            },
+            {
+              "text": "{% for d in items %}<li class=\"departures__item\">"
+            },
+            {
+              "text": "<span class=\"departures__date\">{{ d.date }}</span>"
+            },
+            {
+              "text": "<strong class=\"departures__trip\">{{ d.trip }}</strong>"
+            },
+            {
+              "text": "<span class=\"departures__places\">{{ d.places }}</span>"
+            },
+            {
+              "text": "{% if d.link %}{{ d.link.html }}{% endif %}"
+            },
+            {
+              "text": "</li>"
+            },
+            {
+              "text": "{% endfor %}</ul>"
+            }
+          ]
+        ],
+        [
+          "language",
+          "departures.liquid"
+        ]
+      ],
+      "id": "43701d6d544b"
+    },
+    {
+      "p": "SeedPage writes the root element itself, a div with the class departures and a class per variant (departures--compact), so the markup starts inside it. In the template:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Value",
+          "In Liquid"
+        ],
+        [
+          "A text field",
+          "The text: {{ title }}"
+        ],
+        [
+          "A richtext field",
+          "Formatted HTML, already made safe: {{ text }}"
+        ],
+        [
+          "An image field",
+          "{{ photo.html }} for the picture with its sizes and description, or photo.src and photo.alt"
+        ],
+        [
+          "A link field",
+          "{{ link.html }} for a button, or link.href and link.text"
+        ],
+        [
+          "items",
+          "A list to loop over: {% for d in items %} ... {% endfor %}, each with the item fields"
+        ],
+        [
+          "variants",
+          "The chosen variants, to test: {% if variants contains \"compact\" %}"
+        ],
+        [
+          "A theme text",
+          "{{ 'more-dates' | t }}, from the theme's locales"
+        ]
+      ],
+      "id": "c69b421e8298"
+    },
+    {
+      "p": "Every value is escaped. Liquid's usual tags and filters work (if, for, unless, case, date, upcase...). A template is refused, with a warning, if it has a script, iframe, object or embed element, an event attribute such as onclick, a javascript: address, or the echo and liquid tags, which skip escaping. Links may only be http, https, mailto or tel."
+    },
+    {
+      "h2": "The CSS"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "/* Upcoming departures: one line per date */"
+            },
+            {
+              "text": ".departures { margin: var(--space-lg) 0; }"
+            },
+            {
+              "text": ".departures__list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--color-line); }"
+            },
+            {
+              "text": ".departures__item { display: grid; grid-template-columns: 9rem 1fr auto auto; gap: var(--space); align-items: center; padding: 0.75rem 0; border-bottom: 1px solid var(--color-line); }"
+            },
+            {
+              "text": ".departures__date { color: var(--color-muted); font-size: 0.9rem; text-transform: uppercase; }"
+            },
+            {
+              "text": ".departures__places { font-size: 0.9rem; }"
+            },
+            {
+              "text": "@media (max-width: 40rem) {"
+            },
+            {
+              "text": "  .departures__item { grid-template-columns: 1fr auto; }"
+            },
+            {
+              "text": "  .departures__date { grid-column: 1 / -1; }"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "departures.css"
+        ]
+      ],
+      "id": "04265c8ef892"
+    },
+    {
+      "p": "Every class starts with the component's name: departures for the root, departures__part for its parts, departures--variant for its variants. Use the theme's tokens (var(--space), var(--color-line)) so the component follows the theme. A component styles what is inside its box, never its width: the page's layout decides that."
+    },
+    {
+      "h2": "A browser script, if it needs one"
+    },
+    {
+      "p": "Most components need no script. One that does, such as a carousel, exports decorate, called once for each of the component's elements on the page:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "export default function decorate(block) {"
+            },
+            {
+              "text": "  block.classList.add('departures--ready');"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "departures.js"
+        ]
+      ],
+      "id": "e4148f09f800"
+    },
+    {
+      "p": "The page works without it: decorate improves the markup, it never makes it. The script is published as its own file and loaded only on pages that use the component."
+    },
+    {
+      "h2": "Texts in each language"
+    },
+    {
+      "p": "Words the component writes itself, not the author, go in the theme's locales folder, one file per language:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "{ \"more-dates\": \"More dates\" }"
+            }
+          ]
+        ],
+        [
+          "language",
+          "themes/<your theme>/locales/en.json"
+        ]
+      ],
+      "id": "31943d3e6177"
+    },
+    {
+      "p": "A text missing in the page's language (pt-BR) is taken from its base language (pt), then from English."
+    },
+    {
+      "h2": "Check it in the library"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "npm run library -- --theme <your theme> --out dist/library"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "f7d8bcea6146"
+    },
+    {
+      "p": "The library builds a page for every component of the theme, yours included. Open it, write a page with the component in the editor, and look at it at a phone's width as well. A warning in the build names any field list, template or stylesheet SeedPage refused."
+    },
+    {
+      "h2": "Into SeedPage itself"
+    },
+    {
+      "p": "A component every site could use can become part of SeedPage. A core component is a module in src/components/<name>.js with its markup in src/components/<name>/, added to the registry, with tests, an editor entry (fields, variants and an example) and a component.<name>.purpose text in every language. The tests check its class names and build its example in the library. See Contributing."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Understanding a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Funderstanding-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Field kinds",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ffield-kinds.json"
+          }
+        ],
+        [
+          {
+            "link": "Components",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "fea7062355e4"
+    }
+  ]
+}

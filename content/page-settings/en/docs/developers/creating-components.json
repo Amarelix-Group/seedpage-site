@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "A new component step by step, in a theme: component.json with fields and items, Liquid markup, CSS, a browser script, texts, and checking it in the library."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/creating-components.json"
+    ]
+  ]
+}

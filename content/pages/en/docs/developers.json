@@ -276,6 +276,12 @@
           "link": "Understanding a component",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Funderstanding-components.json"
         },
+        ".",
+        " A new one, step by step: ",
+        {
+          "link": "Creating a component",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
+        },
         "."
       ]
     },
