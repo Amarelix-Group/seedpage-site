@@ -1,0 +1,532 @@
+{
+  "title": "Glossary",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "11a15266946d"
+    },
+    {
+      "h1": "Glossary"
+    },
+    {
+      "p": [
+        "The words SeedPage uses, in alphabetical order. The names of the same ideas in Adobe Experience Manager and Edge Delivery Services are in ",
+        {
+          "link": "The model",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fmodel.json"
+        },
+        "."
+      ]
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Agent",
+            "bold": true
+          },
+          ": an AI program you already use, such as Claude or Codex, connected to SeedPage through MCP so it can read and change your sites.",
+          " See ",
+          {
+            "link": "Your own agent, through MCP",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "AI chat",
+            "bold": true
+          },
+          ": the conversation in the console where an AI proposes changes to your site as a plan you apply or not.",
+          " See ",
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Asset",
+            "bold": true
+          },
+          ": a file of the site that is not a page: an image, a PDF, a logo. Assets live in content/assets.",
+          " See ",
+          {
+            "link": "Assets",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fassets.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Breakpoint",
+            "bold": true
+          },
+          ": a screen width at which a layout can change, such as md for tablets and lg for computers.",
+          " See ",
+          {
+            "link": "Layout",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Flayout.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Build",
+            "bold": true
+          },
+          ": turning a site's pages and settings into the static files that are published. The preview is a build too.",
+          " See ",
+          {
+            "link": "Build and output",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fbuild.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Channel",
+            "bold": true
+          },
+          ": where the items of a content type get pages: a site and the page they go under.",
+          " See ",
+          {
+            "link": "Content types",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Collection",
+            "bold": true
+          },
+          ": a table of data, such as a menu or opening hours, kept in content/data and shown by components such as a table or dishes.",
+          " See ",
+          {
+            "link": "Data",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fdata.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Component",
+            "bold": true
+          },
+          ": a part of a page with its own fields: a hero, a text, cards, a button. Pages are made of components.",
+          " See ",
+          {
+            "link": "Component catalog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Conflict",
+            "bold": true
+          },
+          ": on a site on GitHub, a component two people changed in different ways at the same time; you keep one version in the sync panel.",
+          " See ",
+          {
+            "link": "Sync with GitHub",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsync.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Console",
+            "bold": true
+          },
+          ": SeedPage's screen for a site: its pages, fragments, assets, data, templates, settings and publishing.",
+          " See ",
+          {
+            "link": "Tour of the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Container",
+            "bold": true
+          },
+          ": a named area of a template, such as main or sidebar, that holds components. An editable container takes the page's own components.",
+          " See ",
+          {
+            "link": "Containers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fcontainers.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Content type",
+            "bold": true
+          },
+          ": a kind of structured content, such as an event or a recipe, with its own fields; each item of it can get its own page.",
+          " See ",
+          {
+            "link": "Content types",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Editor",
+            "bold": true
+          },
+          ": where you change a page: its components, their fields, layout and properties, with the page shown as it will look.",
+          " See ",
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Fragment",
+            "bold": true
+          },
+          ": a piece of content kept once and shown on many pages, such as a header, a footer or a contact box.",
+          " See ",
+          {
+            "link": "Fragments",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ffragments.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Item",
+            "bold": true
+          },
+          ": one entry of a content type: one event, one recipe.",
+          " See ",
+          {
+            "link": "Content types",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Layout",
+            "bold": true
+          },
+          ": how much of the width each component takes at each breakpoint, out of 12 columns.",
+          " See ",
+          {
+            "link": "Layout mode",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Flayout.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "List of sites",
+            "bold": true
+          },
+          ": the first screen of SeedPage, where you create, open, move and remove sites.",
+          " See ",
+          {
+            "link": "The list of sites",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Locked component",
+            "bold": true
+          },
+          ": a component of a template that is the same on every page made from it, such as the menu; pages cannot change it.",
+          " See ",
+          {
+            "link": "Writing templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Ftemplates.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "MCP",
+            "bold": true
+          },
+          ": Model Context Protocol, the standard AI agents use to call tools. SeedPage offers its operations as MCP tools.",
+          " See ",
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Outbox",
+            "bold": true
+          },
+          ": where changes to a GitHub site wait until GitHub can be reached, so nothing is lost when offline.",
+          " See ",
+          {
+            "link": "Storage",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstorage.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Palette",
+            "bold": true
+          },
+          ": one of the colour combinations a theme offers, chosen when the site is made.",
+          " See ",
+          {
+            "link": "Themes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fthemes.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Plan",
+            "bold": true
+          },
+          ": what the AI chat proposes to change, step by step, before anything is changed.",
+          " See ",
+          {
+            "link": "Plans",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fplans.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Policy",
+            "bold": true
+          },
+          ": the list of components a container accepts.",
+          " See ",
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftemplates.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Preview",
+            "bold": true
+          },
+          ": the site as it will be published, built on this computer at its own localhost address.",
+          " See ",
+          {
+            "link": "Preview",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fpreview.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Properties",
+            "bold": true
+          },
+          ": a page's settings: title, description, share image, template, whether it shows in menus.",
+          " See ",
+          {
+            "link": "Page properties",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Publish",
+            "bold": true
+          },
+          ": build the site and put its files on GitHub Pages or Cloudflare Pages, where visitors see them.",
+          " See ",
+          {
+            "link": "Publishing",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "SeedPage home",
+            "bold": true
+          },
+          ": the folder on your computer where SeedPage keeps its sites, sign-ins, keys and settings.",
+          " See ",
+          {
+            "link": "SeedPage home",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fseedpage-home.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Site settings",
+            "bold": true
+          },
+          ": what applies to the whole site: its name, address, languages, theme, logo.",
+          " See ",
+          {
+            "link": "Site settings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fsite-settings.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Starter",
+            "bold": true
+          },
+          ": a ready-made site, such as a restaurant or a shop, with its own design, pages and photos, that you make yours.",
+          " See ",
+          {
+            "link": "Create a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcreate.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Store",
+            "bold": true
+          },
+          ": where a site is kept: a folder, a GitHub repository or Google Drive. Everything else in SeedPage works the same on each.",
+          " See ",
+          {
+            "link": "Storage",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstorage.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Sync",
+            "bold": true
+          },
+          ": keeping a site on GitHub in step between your computer and GitHub: sending your changes and bringing in others'.",
+          " See ",
+          {
+            "link": "Sync with GitHub",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsync.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Tag",
+            "bold": true
+          },
+          ": a label for pages, such as a topic, used to group and list them.",
+          " See ",
+          {
+            "link": "Tags",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftags.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Template",
+            "bold": true
+          },
+          ": the frame of a kind of page: its containers, its locked components and their layout.",
+          " See ",
+          {
+            "link": "Templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Ftemplates.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Theme",
+            "bold": true
+          },
+          ": the look of a site: colours, fonts, spacing, styles, and the components it adds.",
+          " See ",
+          {
+            "link": "Themes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fthemes.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Token",
+            "bold": true
+          },
+          ": a named value of the look, such as color-primary or font-heading, used by every component.",
+          " See ",
+          {
+            "link": "Styling",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstyling.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Variant",
+            "bold": true
+          },
+          ": another look of a component that you choose in its dialog, such as a dark hero. In a Google Doc it is written in brackets: hero (dark).",
+          " See ",
+          {
+            "link": "The component dialog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Fdialog.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Warning",
+            "bold": true
+          },
+          ": something SeedPage found that needs a fix, shown in the editor and the build; it never stops a build.",
+          " See ",
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Questions and answers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ffaq.json"
+          }
+        ],
+        [
+          {
+            "link": "Help",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "9e78d7924e94"
+    }
+  ]
+}
