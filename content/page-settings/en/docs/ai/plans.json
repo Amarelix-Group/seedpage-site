@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "How the AI proposes changes: reading a plan, what Apply and Cancel do, the result of each step, what to do when one fails, and conversations per site."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/plans.json"
+    ]
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "title": "Plans",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "bb74a02da6b1"
+    },
+    {
+      "h1": "Plans"
+    },
+    {
+      "p": "The AI in the console never changes the site while it talks. To change anything, it writes a plan: one line saying what the plan does, and numbered steps in plain words. The plan waits for you."
+    },
+    {
+      "h2": "Reading a plan"
+    },
+    {
+      "p": "Each step is one change, done in the order shown: create a page, add a component, change a field, set a property. Read them as you would a colleague's list before saying yes:"
+    },
+    {
+      "ul": [
+        [
+          "Is every page named the one you meant? \"Contact\" and \"Contato\" are different pages, one per language."
+        ],
+        [
+          "Is the text what you want on the site? The step shows the words it will write."
+        ],
+        [
+          "Does anything say Deletes? A step that removes a page, a component or a tag starts with Deletes, in red. The AI is told never to delete what you did not ask to delete; check anyway."
+        ]
+      ]
+    },
+    {
+      "p": "If something is wrong, do not apply it: say what to change in your next message, and the AI writes a new plan. Cancel sets the plan aside; the AI learns it was cancelled with your next message."
+    },
+    {
+      "h2": "Apply and the results"
+    },
+    {
+      "p": "Apply runs the steps one by one. Each one gets its result beside it as it finishes."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/ai-plan-applied.png",
+            "alt": "An applied plan of three steps: a deleted page marked Done, a changed Contact page marked Done with a link, and a step marked Not done with the reason, then the AI's report"
+          }
+        ]
+      ],
+      "id": "4754c8da6ba7"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Deletes",
+          "This step removes something. Here, a page."
+        ],
+        [
+          "2",
+          "Done",
+          "The step was made."
+        ],
+        [
+          "3",
+          "Link",
+          "The page the step made or changed. It opens that page in the editor, to see the change in place."
+        ],
+        [
+          "4",
+          "Not done",
+          "The step failed, with the reason. The other steps still run."
+        ],
+        [
+          "5",
+          "State",
+          "Applied, Cancelled, or Waiting for a plan not yet answered."
+        ],
+        [
+          "6",
+          "Report",
+          "The AI gets every result and tells you what changed, what did not, and why."
+        ]
+      ],
+      "id": "6e766174b70e"
+    },
+    {
+      "p": "A step fails when what it needs is not there or not allowed: a page that does not exist, a component the container does not accept, a page address already taken, a value a field cannot hold. The steps before and after it stay done, so the site can be left with part of the plan done. The report says which part; ask for the rest again."
+    },
+    {
+      "p": "Only the latest plan can be applied. Clicking Apply on an older one says it is out of date."
+    },
+    {
+      "h2": "Undoing"
+    },
+    {
+      "p": [
+        "Applied changes are ordinary changes, the same as made in the editor. Undo them as you would those: ask the AI for the opposite, change them in the editor, or go back to an earlier version in the site's history (Git or Drive). Nothing reaches the published site until you ",
+        {
+          "link": "publish",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+        },
+        ", so you can look at every change in the preview first."
+      ]
+    },
+    {
+      "h2": "Conversations"
+    },
+    {
+      "p": "There is one conversation per site, kept in SeedPage home on this computer. It is there when you come back, with its plans and their results, and the AI remembers what was said. Each site has its own: what you discussed for one never reaches another."
+    },
+    {
+      "p": "New conversation clears it and starts over. Start one when the subject changes: a long conversation costs more, because the AI rereads it with every message."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          }
+        ],
+        [
+          {
+            "link": "AI",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai.json"
+          }
+        ],
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "b6f30b54eaa4"
+    }
+  ]
+}
