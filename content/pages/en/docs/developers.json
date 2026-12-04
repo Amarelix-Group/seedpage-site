@@ -288,6 +288,12 @@
           "link": "Extending a component",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
         },
+        ".",
+        " Where a CSS rule goes, tokens and load order: ",
+        {
+          "link": "Styling",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstyling.json"
+        },
         "."
       ]
     },

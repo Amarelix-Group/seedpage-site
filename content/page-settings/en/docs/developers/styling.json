@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Where a CSS rule goes in SeedPage: tokens, a theme stylesheet, a variant, a component's CSS or an external stylesheet, with load order, scopes and contrast."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/styling.json"
+    ]
+  ]
+}

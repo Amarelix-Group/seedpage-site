@@ -1,0 +1,643 @@
+{
+  "title": "Styling",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "10d84086416d"
+    },
+    {
+      "h1": "Styling"
+    },
+    {
+      "p": "A SeedPage site gets its look from its theme: tokens for colours, fonts and sizes, and stylesheets. Every CSS rule lives in a theme, in Git, never in Google Drive. The one exception is an external stylesheet, which a site lists by its address. This page says where each kind of rule goes and how they meet on the page."
+    },
+    {
+      "h2": "Choose the place"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "You want",
+          "Put it in",
+          "Loads on"
+        ],
+        [
+          "A colour, font or size used everywhere",
+          "A token in theme.json",
+          "Every page"
+        ],
+        [
+          "One site with a different colour",
+          "The theme tab of conf/site",
+          "Every page of that site"
+        ],
+        [
+          "Rules for the whole site",
+          "A theme stylesheet",
+          "Every page"
+        ],
+        [
+          "Rules for one template",
+          "A theme stylesheet with templates",
+          "Pages of those templates"
+        ],
+        [
+          "Rules for one component",
+          "The component's CSS in the theme",
+          "Pages that use it"
+        ],
+        [
+          "Another look the author can choose",
+          "A variant",
+          "Pages that use the component"
+        ],
+        [
+          "A stylesheet hosted elsewhere",
+          "conf/resources",
+          "The pages you list"
+        ]
+      ],
+      "id": "799899095660"
+    },
+    {
+      "h2": "Tokens"
+    },
+    {
+      "p": "Tokens are CSS custom properties, such as var(--color-primary). SeedPage's own components use only tokens, so changing a token changes every component that uses it. A theme gives their values in theme.json:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"tokens\": {"
+            },
+            {
+              "text": "  \"color-primary\": \"#56735f\","
+            },
+            {
+              "text": "  \"color-accent\": \"#d4a548\","
+            },
+            {
+              "text": "  \"font-heading\": \"Marcellus, Georgia, serif\","
+            },
+            {
+              "text": "  \"radius\": \"6px\""
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "85ea8cd1394c"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Token",
+          "What it is",
+          "Default"
+        ],
+        [
+          "color-fg",
+          "Text",
+          "#1a1a1a"
+        ],
+        [
+          "color-bg",
+          "Page background",
+          "#ffffff"
+        ],
+        [
+          "color-muted",
+          "Secondary text",
+          "#5c5c5c"
+        ],
+        [
+          "color-line",
+          "Borders and rules",
+          "#e2e2e2"
+        ],
+        [
+          "color-primary",
+          "Buttons and links",
+          "#245b3a"
+        ],
+        [
+          "color-on-primary",
+          "Text on color-primary",
+          "#ffffff"
+        ],
+        [
+          "color-surface",
+          "Panels and cards",
+          "#f6f6f4"
+        ],
+        [
+          "color-accent",
+          "Highlights, when the theme has one",
+          "color-primary"
+        ],
+        [
+          "font-body",
+          "Body text",
+          "the system font"
+        ],
+        [
+          "font-heading",
+          "Headings",
+          "font-body"
+        ],
+        [
+          "max-width",
+          "Widest content",
+          "68rem"
+        ],
+        [
+          "measure",
+          "Widest line of text",
+          "34rem"
+        ],
+        [
+          "radius",
+          "Corner rounding",
+          "4px"
+        ],
+        [
+          "space, space-lg",
+          "Spacing, small and large",
+          "1rem, 3rem"
+        ]
+      ],
+      "id": "fa2e851984cb"
+    },
+    {
+      "p": "SeedPage adds color-accent-text by itself: the accent, darkened or lightened until it can be read on the page background. Use it for text in the accent colour."
+    },
+    {
+      "p": "Keep colours in tokens, not in a stylesheet. A token set in theme.json can be changed by a palette and by a site; a colour written in a stylesheet cannot."
+    },
+    {
+      "h2": "Palettes"
+    },
+    {
+      "p": "A theme can offer several colour combinations, which a person picks in the setup wizard when making a site. Each palette changes only some tokens, and the first is the theme's own colours. The palette chosen is written to the site's theme tab, described next."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"palettes\": ["
+            },
+            {
+              "text": "  { \"name\": \"green-gold\", \"label\": { \"en\": \"Green and gold\", \"pt-BR\": \"Verde e dourado\" },"
+            },
+            {
+              "text": "    \"tokens\": { \"color-primary\": \"#56735f\", \"color-accent\": \"#d4a548\" } },"
+            },
+            {
+              "text": "  { \"name\": \"navy-brass\", \"label\": { \"en\": \"Navy and brass\", \"pt-BR\": \"Azul-marinho e latão\" },"
+            },
+            {
+              "text": "    \"tokens\": { \"color-primary\": \"#2e4a62\", \"color-accent\": \"#c9a25a\" } }"
+            },
+            {
+              "text": "]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "dfa182f6c1bd"
+    },
+    {
+      "h2": "A site's own token values"
+    },
+    {
+      "p": "A site can change any token without a theme of its own, in an optional theme tab of conf/site, a key and a value per row. These values win over the theme's and the palette's."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "token",
+          "value"
+        ],
+        [
+          "color-primary",
+          "#7a3e1d"
+        ]
+      ],
+      "id": "9e73ab7c60f1"
+    },
+    {
+      "h2": "Theme stylesheets"
+    },
+    {
+      "p": "A stylesheet is a file in the theme, listed under styles in theme.json with an id and its src. With no condition it loads on every page:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"styles\": ["
+            },
+            {
+              "text": "  { \"id\": \"fonts\", \"src\": \"css/fonts.css\" },"
+            },
+            {
+              "text": "  { \"id\": \"bistro\", \"src\": \"css/bistro.css\" },"
+            },
+            {
+              "text": "  { \"id\": \"journal\", \"src\": \"css/journal.css\", \"templates\": [\"article\"] },"
+            },
+            {
+              "text": "  { \"id\": \"print\", \"src\": \"css/print.css\", \"media\": \"print\" }"
+            },
+            {
+              "text": "]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "d3b92f34b1ea"
+    },
+    {
+      "p": "Where it loads:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Write",
+          "It loads on"
+        ],
+        [
+          "nothing",
+          "every page"
+        ],
+        [
+          "\"templates\": [\"article\"]",
+          "pages of those templates"
+        ],
+        [
+          "\"blocks\": [\"hero\"]",
+          "pages that use one of those components"
+        ]
+      ],
+      "id": "50388d123786"
+    },
+    {
+      "p": "media passes a media query on, such as print or (min-width: 60rem). The stylesheets a page needs are joined into one file, in the order theme.json lists them; a theme that extends another comes after its parent."
+    },
+    {
+      "h2": "A component's CSS"
+    },
+    {
+      "p": [
+        "CSS for one component goes in the theme's folder for that component, named after it. SeedPage finds it with no entry in theme.json and loads it only on pages that use the component. See ",
+        {
+          "link": "Creating a component",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
+        },
+        " and ",
+        {
+          "link": "Extending a component",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
+        },
+        "."
+      ]
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "themes/<your theme>/components/hero/hero.css"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Folder"
+        ]
+      ],
+      "id": "b3544dc316dd"
+    },
+    {
+      "p": "Name every class after the component: hero for its root, hero__media for a part, hero--panel for a variant. A component styles what is inside its box; its width belongs to the page's layout."
+    },
+    {
+      "h2": "Variants"
+    },
+    {
+      "p": "A variant is a look the author picks for one component in the editor, or writes in a Google Doc as hero (panel). Declare it in theme.json, then style its class:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"variants\": {"
+            },
+            {
+              "text": "  \"hero\": [\"panel\"],"
+            },
+            {
+              "text": "  \"title\": [\"statement\", \"eyebrow\"]"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "538997199ac0"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": ".hero--panel .hero__media { position: relative; min-height: 22rem; }"
+            }
+          ]
+        ],
+        [
+          "language",
+          "CSS"
+        ]
+      ],
+      "id": "8c4d853b5411"
+    },
+    {
+      "h2": "External stylesheets"
+    },
+    {
+      "p": "A stylesheet hosted elsewhere, a font service for instance, is listed in the resources tab of conf/resources: its address, and where it loads. The page's Content Security Policy then lets that host in."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "address",
+          "where"
+        ],
+        [
+          "https://fonts.example.com/css/serif.css",
+          "**"
+        ],
+        [
+          "https://cdn.example.com/charts.css",
+          "/en/reports/*"
+        ],
+        [
+          "https://cdn.example.com/recipe.css",
+          "template:recipe"
+        ]
+      ],
+      "id": "61eefc7c7cad"
+    },
+    {
+      "p": "where takes ** for every page, a path with * for one level or ** for any depth, or template: and a template's name. A row with no where warns and loads nowhere. An external file slows the page and is outside your control; prefer copying it into the theme."
+    },
+    {
+      "h2": "Load order"
+    },
+    {
+      "p": "A page links SeedPage's own stylesheet first, then the theme's, then the external ones. SeedPage's stylesheet is in cascade layers, so anything a theme writes wins over SeedPage's rules without a heavier selector:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "@layer core.base, core.grid, core.blocks, theme.base, theme.templates, theme.blocks, site;"
+            }
+          ]
+        ],
+        [
+          "language",
+          "CSS"
+        ]
+      ],
+      "id": "d9acaf5503fb"
+    },
+    {
+      "ul": [
+        [
+          "core.base, core.grid, core.blocks: SeedPage's defaults, its grid and its components."
+        ],
+        [
+          "theme.base: the theme's tokens."
+        ],
+        [
+          "site: the site's token values from conf/site, which win over the theme's."
+        ],
+        [
+          "The theme's stylesheets are outside the layers, so they win over all of them. That is why colours belong in tokens: a colour written in a stylesheet would also win over the site's values."
+        ]
+      ]
+    },
+    {
+      "h2": "Contrast checks"
+    },
+    {
+      "p": "A theme says which colours must stay readable together, and how much: two tokens or colours and the least contrast ratio, 4.5 for text and 3 for large text and lines. The checks add up along the theme chain."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"contrast\": ["
+            },
+            {
+              "text": "  [\"color-fg\", \"color-bg\", 4.5],"
+            },
+            {
+              "text": "  [\"color-on-primary\", \"color-primary\", 4.5],"
+            },
+            {
+              "text": "  [\"color-fg\", \"color-accent\", 3]"
+            },
+            {
+              "text": "]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "7364c6090c6d"
+    },
+    {
+      "p": "SeedPage's tests check every pair on every palette of its own themes. For a theme of your own, check the pages with Lighthouse: SeedPage's themes keep 100 for accessibility."
+    },
+    {
+      "h2": "Add a CSS rule"
+    },
+    {
+      "p": "For the whole site:"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Open the theme's stylesheet, such as css/bistro.css, or add a file and list it under styles in theme.json."
+        ],
+        [
+          "Write the rule with tokens: .site-footer { background: var(--color-surface); }"
+        ],
+        [
+          "Build the site again and look at the page in the preview."
+        ]
+      ],
+      "id": "bb08eedf4d5b"
+    },
+    {
+      "p": "For one template:"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Add a stylesheet to the theme, such as css/article.css."
+        ],
+        [
+          "List it with templates: { \"id\": \"article\", \"src\": \"css/article.css\", \"templates\": [\"article\"] }."
+        ],
+        [
+          "Open a page of that template in the preview."
+        ]
+      ],
+      "id": "b2b3357387a7"
+    },
+    {
+      "p": "For one component:"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Make components/<name>/<name>.css in the theme, such as components/quote/quote.css."
+        ],
+        [
+          "Write rules for the component's classes only: .quote__text { font-family: var(--font-heading); }"
+        ],
+        [
+          "Open a page that uses the component, or the component library."
+        ]
+      ],
+      "id": "2d48630c0765"
+    },
+    {
+      "p": "For a variant:"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Add its name under variants in theme.json: \"quote\": [\"centered\"]."
+        ],
+        [
+          "Style .quote--centered in the component's CSS."
+        ],
+        [
+          "In the editor, open the component and choose the variant."
+        ]
+      ],
+      "id": "f255eec98a07"
+    },
+    {
+      "p": "From another address:"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Open conf/resources in the site and add a row: the stylesheet's address, and ** or the paths it is for."
+        ],
+        [
+          "Publish, and check that the page still scores 100 in Lighthouse."
+        ]
+      ],
+      "id": "2868b8b964e3"
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Extending a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Creating a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Layout",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Flayout.json"
+          }
+        ],
+        [
+          {
+            "link": "Writing templates",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Ftemplates.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "75c9054c2372"
+    }
+  ]
+}
