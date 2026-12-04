@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A key from OpenAI · SeedPage</title>
+  <meta name="description" content="Use OpenAI&#39;s GPT models in SeedPage&#39;s console: make a secret key, add credit, test and save it, and pick a model from the ones your key can use.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/ai/openai/">
+  <meta property="og:title" content="A key from OpenAI">
+  <meta property="og:description" content="Use OpenAI&#39;s GPT models in SeedPage&#39;s console: make a secret key, add credit, test and save it, and pick a model from the ones your key can use.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/ai/openai/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/7f8a2bce24e7-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"AI","item":"https://seedpage.uk/en/docs/ai/"},{"@type":"ListItem","position":4,"name":"A key from OpenAI","item":"https://seedpage.uk/en/docs/ai/openai/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/anthropic/">A key from Anthropic</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/gemini/">A key from Google Gemini</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/openai/">A key from OpenAI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/openrouter/">A key from OpenRouter</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/anthropic-signin/">Anthropic through ant auth login</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/plans/">Plans</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/chat/">The chat in the console</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="breadcrumb__item" aria-current="page">A key from OpenAI</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>A key from OpenAI</h1><p>OpenAI makes GPT. With a secret key from OpenAI&#39;s platform, the console&#39;s chat uses its models.</p><h2 id="make-the-key">Make the key</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">In SeedPage, open the AI section, pick OpenAI and choose Open the keys page.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Sign in to OpenAI&#39;s platform, or make an account, and add some credit under Billing.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Choose Create new secret key, name it SeedPage, and copy it. It is shown only this once.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Back in SeedPage, paste it and choose Test and save.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <figure class="image"><img src="/assets/img/7f8a2bce24e7-1600.webp" srcset="/assets/img/7f8a2bce24e7-400.webp 400w, /assets/img/7f8a2bce24e7-800.webp 800w, /assets/img/7f8a2bce24e7-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="The AI section with OpenAI picked: the steps, Open the keys page, the key field and Test and save" width="2560" height="2000" fetchpriority="high" decoding="async"></figure>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Number</p></th><th scope="col"><p>Part</p></th><th scope="col"><p>What it does</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>1</p></td><td><p>OpenAI</p></td><td><p>The provider, picked.</p></td></tr>
+                            <tr><td><p>2</p></td><td><p>Steps</p></td><td><p>The same steps, in short.</p></td></tr>
+                            <tr><td><p>3</p></td><td><p>Open the keys page</p></td><td><p>Opens the provider&#39;s keys page in a new tab.</p></td></tr>
+                            <tr><td><p>4</p></td><td><p>Your key</p></td><td><p>Paste the key here.</p></td></tr>
+                            <tr><td><p>5</p></td><td><p>Test and save</p></td><td><p>Checks the key with the provider and saves it only if it works.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="models">Models</h2><p>Test and save asks OpenAI which models the key can use, and the Model menu lists the chat models among them. SeedPage&#39;s preferred general model comes first and is the default; pick another in the menu.</p><p>With OpenAI, the console does not show what a conversation costs: see it on OpenAI&#39;s usage page.</p><h2 id="if-test-and-save-fails">If Test and save fails</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Message</p></th><th scope="col"><p>What to do</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>The key did not work.</p></td><td><p>Copy the whole key again, or make a new one: a key is shown only once on the provider&#39;s site.</p></td></tr>
+                            <tr><td><p>Your AI account has no credit.</p></td><td><p>Add credit on the provider&#39;s billing page, then try again.</p></td></tr>
+                            <tr><td><p>The AI is busy right now.</p></td><td><p>Wait a minute and try again.</p></td></tr>
+                            <tr><td><p>Could not reach the AI.</p></td><td><p>Check this computer&#39;s internet connection.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The key is kept in ai.json in SeedPage home, a file only your computer account can read. To change it, choose Add or change key above the conversation; Remove key forgets it.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/ai/chat/">The chat in the console</a></li><li><a href="/en/docs/ai/openrouter/">OpenRouter</a></li><li><a href="/en/docs/ai/plans/">Plans</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/ai/gemini/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">A key from Google Gemini</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/ai/openrouter/" rel="next"><span class="pager__label">Next</span><span class="pager__title">A key from OpenRouter</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#make-the-key">Make the key</a></li>
+            <li class="toc__item"><a class="toc__link" href="#models">Models</a></li>
+            <li class="toc__item"><a class="toc__link" href="#if-test-and-save-fails">If Test and save fails</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+</body>
+</html>

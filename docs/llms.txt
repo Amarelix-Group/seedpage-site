@@ -8,7 +8,12 @@
 - [Documentation](https://seedpage.uk/en/docs/): How SeedPage works and how to use it: for authors, developers and administrators, with AI and the component catalog.
 - [For administrators](https://seedpage.uk/en/docs/admins/): Installing SeedPage, where sites are kept, Google and GitHub access, publishing, your own domain and security.
 - [AI](https://seedpage.uk/en/docs/ai/): The AI chat in the SeedPage console, and connecting your own AI agent (Claude, Codex, Gemini and others) through MCP.
+- [Anthropic through ant auth login](https://seedpage.uk/en/docs/ai/anthropic-signin/): For people who already use Anthropic's command-line tool: let the console's chat use this computer's Anthropic sign-in, with no key kept by SeedPage.
+- [A key from Anthropic](https://seedpage.uk/en/docs/ai/anthropic/): Use Claude in SeedPage's console: make an Anthropic API key, add credit, test and save it, and choose between Opus, Sonnet and Haiku.
 - [The chat in the console](https://seedpage.uk/en/docs/ai/chat/): Ask an AI to change your site in plain words: choosing a provider, your own key, the model and its cost, plans you apply or cancel, and where things are kept.
+- [A key from Google Gemini](https://seedpage.uk/en/docs/ai/gemini/): Use Google's Gemini models in SeedPage's console: make a key in Google AI Studio, its free tier and limits, test and save it, and pick a model.
+- [A key from OpenAI](https://seedpage.uk/en/docs/ai/openai/): Use OpenAI's GPT models in SeedPage's console: make a secret key, add credit, test and save it, and pick a model from the ones your key can use.
+- [A key from OpenRouter](https://seedpage.uk/en/docs/ai/openrouter/): One key for many AIs: make an OpenRouter key, add credit, test and save it, and pick Claude, GPT, Gemini or another model that can use tools.
 - [Plans](https://seedpage.uk/en/docs/ai/plans/): How the AI proposes changes: reading a plan, what Apply and Cancel do, the result of each step, what to do when one fails, and conversations per site.
 - [For authors](https://seedpage.uk/en/docs/authors/): Writing pages in SeedPage: the page tree, components, images, languages, properties and publishing.
 - [Component catalog](https://seedpage.uk/en/docs/components/): Every component that comes with SeedPage: what it is for, its fields, its variants and how to write it.
