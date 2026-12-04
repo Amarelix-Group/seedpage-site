@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Styling · SeedPage</title>
+  <meta name="description" content="Where a CSS rule goes in SeedPage: tokens, a theme stylesheet, a variant, a component&#39;s CSS or an external stylesheet, with load order, scopes and contrast.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/styling/">
+  <meta property="og:title" content="Styling">
+  <meta property="og:description" content="Where a CSS rule goes in SeedPage: tokens, a theme stylesheet, a variant, a component&#39;s CSS or an external stylesheet, with load order, scopes and contrast.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/styling/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Styling","item":"https://seedpage.uk/en/docs/developers/styling/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/styling/">Styling</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Styling</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Styling</h1><p>A SeedPage site gets its look from its theme: tokens for colours, fonts and sizes, and stylesheets. Every CSS rule lives in a theme, in Git, never in Google Drive. The one exception is an external stylesheet, which a site lists by its address. This page says where each kind of rule goes and how they meet on the page.</p><h2 id="choose-the-place">Choose the place</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>You want</p></th><th scope="col"><p>Put it in</p></th><th scope="col"><p>Loads on</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>A colour, font or size used everywhere</p></td><td><p>A token in theme.json</p></td><td><p>Every page</p></td></tr>
+                            <tr><td><p>One site with a different colour</p></td><td><p>The theme tab of conf/site</p></td><td><p>Every page of that site</p></td></tr>
+                            <tr><td><p>Rules for the whole site</p></td><td><p>A theme stylesheet</p></td><td><p>Every page</p></td></tr>
+                            <tr><td><p>Rules for one template</p></td><td><p>A theme stylesheet with templates</p></td><td><p>Pages of those templates</p></td></tr>
+                            <tr><td><p>Rules for one component</p></td><td><p>The component&#39;s CSS in the theme</p></td><td><p>Pages that use it</p></td></tr>
+                            <tr><td><p>Another look the author can choose</p></td><td><p>A variant</p></td><td><p>Pages that use the component</p></td></tr>
+                            <tr><td><p>A stylesheet hosted elsewhere</p></td><td><p>conf/resources</p></td><td><p>The pages you list</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="tokens">Tokens</h2><p>Tokens are CSS custom properties, such as var(--color-primary). SeedPage&#39;s own components use only tokens, so changing a token changes every component that uses it. A theme gives their values in theme.json:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&quot;tokens&quot;: {
+  &quot;color-primary&quot;: &quot;#56735f&quot;,
+  &quot;color-accent&quot;: &quot;#d4a548&quot;,
+  &quot;font-heading&quot;: &quot;Marcellus, Georgia, serif&quot;,
+  &quot;radius&quot;: &quot;6px&quot;
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Token</p></th><th scope="col"><p>What it is</p></th><th scope="col"><p>Default</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>color-fg</p></td><td><p>Text</p></td><td><p>#1a1a1a</p></td></tr>
+                            <tr><td><p>color-bg</p></td><td><p>Page background</p></td><td><p>#ffffff</p></td></tr>
+                            <tr><td><p>color-muted</p></td><td><p>Secondary text</p></td><td><p>#5c5c5c</p></td></tr>
+                            <tr><td><p>color-line</p></td><td><p>Borders and rules</p></td><td><p>#e2e2e2</p></td></tr>
+                            <tr><td><p>color-primary</p></td><td><p>Buttons and links</p></td><td><p>#245b3a</p></td></tr>
+                            <tr><td><p>color-on-primary</p></td><td><p>Text on color-primary</p></td><td><p>#ffffff</p></td></tr>
+                            <tr><td><p>color-surface</p></td><td><p>Panels and cards</p></td><td><p>#f6f6f4</p></td></tr>
+                            <tr><td><p>color-accent</p></td><td><p>Highlights, when the theme has one</p></td><td><p>color-primary</p></td></tr>
+                            <tr><td><p>font-body</p></td><td><p>Body text</p></td><td><p>the system font</p></td></tr>
+                            <tr><td><p>font-heading</p></td><td><p>Headings</p></td><td><p>font-body</p></td></tr>
+                            <tr><td><p>max-width</p></td><td><p>Widest content</p></td><td><p>68rem</p></td></tr>
+                            <tr><td><p>measure</p></td><td><p>Widest line of text</p></td><td><p>34rem</p></td></tr>
+                            <tr><td><p>radius</p></td><td><p>Corner rounding</p></td><td><p>4px</p></td></tr>
+                            <tr><td><p>space, space-lg</p></td><td><p>Spacing, small and large</p></td><td><p>1rem, 3rem</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>SeedPage adds color-accent-text by itself: the accent, darkened or lightened until it can be read on the page background. Use it for text in the accent colour.</p><p>Keep colours in tokens, not in a stylesheet. A token set in theme.json can be changed by a palette and by a site; a colour written in a stylesheet cannot.</p><h2 id="palettes">Palettes</h2><p>A theme can offer several colour combinations, which a person picks in the setup wizard when making a site. Each palette changes only some tokens, and the first is the theme&#39;s own colours. The palette chosen is written to the site&#39;s theme tab, described next.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&quot;palettes&quot;: [
+  { &quot;name&quot;: &quot;green-gold&quot;, &quot;label&quot;: { &quot;en&quot;: &quot;Green and gold&quot;, &quot;pt-BR&quot;: &quot;Verde e dourado&quot; },
+    &quot;tokens&quot;: { &quot;color-primary&quot;: &quot;#56735f&quot;, &quot;color-accent&quot;: &quot;#d4a548&quot; } },
+  { &quot;name&quot;: &quot;navy-brass&quot;, &quot;label&quot;: { &quot;en&quot;: &quot;Navy and brass&quot;, &quot;pt-BR&quot;: &quot;Azul-marinho e latão&quot; },
+    &quot;tokens&quot;: { &quot;color-primary&quot;: &quot;#2e4a62&quot;, &quot;color-accent&quot;: &quot;#c9a25a&quot; } }
+]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="a-site-s-own-token-values">A site&#39;s own token values</h2><p>A site can change any token without a theme of its own, in an optional theme tab of conf/site, a key and a value per row. These values win over the theme&#39;s and the palette&#39;s.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>token</p></th><th scope="col"><p>value</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>color-primary</p></td><td><p>#7a3e1d</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="theme-stylesheets">Theme stylesheets</h2><p>A stylesheet is a file in the theme, listed under styles in theme.json with an id and its src. With no condition it loads on every page:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&quot;styles&quot;: [
+  { &quot;id&quot;: &quot;fonts&quot;, &quot;src&quot;: &quot;css/fonts.css&quot; },
+  { &quot;id&quot;: &quot;bistro&quot;, &quot;src&quot;: &quot;css/bistro.css&quot; },
+  { &quot;id&quot;: &quot;journal&quot;, &quot;src&quot;: &quot;css/journal.css&quot;, &quot;templates&quot;: [&quot;article&quot;] },
+  { &quot;id&quot;: &quot;print&quot;, &quot;src&quot;: &quot;css/print.css&quot;, &quot;media&quot;: &quot;print&quot; }
+]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Where it loads:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Write</p></th><th scope="col"><p>It loads on</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>nothing</p></td><td><p>every page</p></td></tr>
+                            <tr><td><p>&quot;templates&quot;: [&quot;article&quot;]</p></td><td><p>pages of those templates</p></td></tr>
+                            <tr><td><p>&quot;blocks&quot;: [&quot;hero&quot;]</p></td><td><p>pages that use one of those components</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>media passes a media query on, such as print or (min-width: 60rem). The stylesheets a page needs are joined into one file, in the order theme.json lists them; a theme that extends another comes after its parent.</p><h2 id="a-component-s-css">A component&#39;s CSS</h2><p>CSS for one component goes in the theme&#39;s folder for that component, named after it. SeedPage finds it with no entry in theme.json and loads it only on pages that use the component. See <a href="/en/docs/developers/creating-components/">Creating a component</a> and <a href="/en/docs/developers/extending-components/">Extending a component</a>.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">themes/&lt;your theme&gt;/components/hero/hero.css</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Name every class after the component: hero for its root, hero__media for a part, hero--panel for a variant. A component styles what is inside its box; its width belongs to the page&#39;s layout.</p><h2 id="variants">Variants</h2><p>A variant is a look the author picks for one component in the editor, or writes in a Google Doc as hero (panel). Declare it in theme.json, then style its class:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&quot;variants&quot;: {
+  &quot;hero&quot;: [&quot;panel&quot;],
+  &quot;title&quot;: [&quot;statement&quot;, &quot;eyebrow&quot;]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">CSS</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">.hero--panel .hero__media { <span class="code__key">position</span>: relative; <span class="code__key">min-height</span>: <span class="code__number">22rem</span>; }</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="external-stylesheets">External stylesheets</h2><p>A stylesheet hosted elsewhere, a font service for instance, is listed in the resources tab of conf/resources: its address, and where it loads. The page&#39;s Content Security Policy then lets that host in.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>address</p></th><th scope="col"><p>where</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>https://fonts.example.com/css/serif.css</p></td><td><p>**</p></td></tr>
+                            <tr><td><p>https://cdn.example.com/charts.css</p></td><td><p>/en/reports/*</p></td></tr>
+                            <tr><td><p>https://cdn.example.com/recipe.css</p></td><td><p>template:recipe</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>where takes ** for every page, a path with * for one level or ** for any depth, or template: and a template&#39;s name. A row with no where warns and loads nowhere. An external file slows the page and is outside your control; prefer copying it into the theme.</p><h2 id="load-order">Load order</h2><p>A page links SeedPage&#39;s own stylesheet first, then the theme&#39;s, then the external ones. SeedPage&#39;s stylesheet is in cascade layers, so anything a theme writes wins over SeedPage&#39;s rules without a heavier selector:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">CSS</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text"><span class="code__keyword">@layer</span> core.base, core.grid, core.blocks, theme.base, theme.templates, theme.blocks, site;</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>core.base, core.grid, core.blocks: SeedPage&#39;s defaults, its grid and its components.</li><li>theme.base: the theme&#39;s tokens.</li><li>site: the site&#39;s token values from conf/site, which win over the theme&#39;s.</li><li>The theme&#39;s stylesheets are outside the layers, so they win over all of them. That is why colours belong in tokens: a colour written in a stylesheet would also win over the site&#39;s values.</li></ul><h2 id="contrast-checks">Contrast checks</h2><p>A theme says which colours must stay readable together, and how much: two tokens or colours and the least contrast ratio, 4.5 for text and 3 for large text and lines. The checks add up along the theme chain.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&quot;contrast&quot;: [
+  [&quot;color-fg&quot;, &quot;color-bg&quot;, 4.5],
+  [&quot;color-on-primary&quot;, &quot;color-primary&quot;, 4.5],
+  [&quot;color-fg&quot;, &quot;color-accent&quot;, 3]
+]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>SeedPage&#39;s tests check every pair on every palette of its own themes. For a theme of your own, check the pages with Lighthouse: SeedPage&#39;s themes keep 100 for accessibility.</p><h2 id="add-a-css-rule">Add a CSS rule</h2><p>For the whole site:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Open the theme&#39;s stylesheet, such as css/bistro.css, or add a file and list it under styles in theme.json.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Write the rule with tokens: .site-footer { background: var(--color-surface); }</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Build the site again and look at the page in the preview.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>For one template:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Add a stylesheet to the theme, such as css/article.css.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">List it with templates: { &quot;id&quot;: &quot;article&quot;, &quot;src&quot;: &quot;css/article.css&quot;, &quot;templates&quot;: [&quot;article&quot;] }.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Open a page of that template in the preview.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>For one component:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Make components/&lt;name&gt;/&lt;name&gt;.css in the theme, such as components/quote/quote.css.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Write rules for the component&#39;s classes only: .quote__text { font-family: var(--font-heading); }</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Open a page that uses the component, or the component library.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>For a variant:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Add its name under variants in theme.json: &quot;quote&quot;: [&quot;centered&quot;].</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Style .quote--centered in the component&#39;s CSS.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">In the editor, open the component and choose the variant.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>From another address:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Open conf/resources in the site and add a row: the stylesheet&#39;s address, and ** or the paths it is for.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Publish, and check that the page still scores 100 in Lighthouse.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="related">Related</h2><ul><li><a href="/en/docs/developers/extending-components/">Extending a component</a></li><li><a href="/en/docs/developers/creating-components/">Creating a component</a></li><li><a href="/en/docs/developers/layout/">Layout</a></li><li><a href="/en/docs/developers/templates/">Writing templates</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/layout/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Layout and the grid</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/site-files/" rel="next"><span class="pager__label">Next</span><span class="pager__title">The files of a site</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#choose-the-place">Choose the place</a></li>
+            <li class="toc__item"><a class="toc__link" href="#tokens">Tokens</a></li>
+            <li class="toc__item"><a class="toc__link" href="#palettes">Palettes</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-site-s-own-token-values">A site&#39;s own token values</a></li>
+            <li class="toc__item"><a class="toc__link" href="#theme-stylesheets">Theme stylesheets</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-component-s-css">A component&#39;s CSS</a></li>
+            <li class="toc__item"><a class="toc__link" href="#variants">Variants</a></li>
+            <li class="toc__item"><a class="toc__link" href="#external-stylesheets">External stylesheets</a></li>
+            <li class="toc__item"><a class="toc__link" href="#load-order">Load order</a></li>
+            <li class="toc__item"><a class="toc__link" href="#contrast-checks">Contrast checks</a></li>
+            <li class="toc__item"><a class="toc__link" href="#add-a-css-rule">Add a CSS rule</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
