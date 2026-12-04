@@ -10,186 +10,287 @@
       "h1": "AI"
     },
     {
-      "p": "SeedPage works with AI in two ways: a chat inside the console for whoever edits the site, and an MCP server so the AI agent you already use can work on your sites. In both, the AI changes content and settings, never code, and never publishes on its own."
+      "p": "SeedPage works with AI in two ways, with the same abilities:"
     },
     {
-      "h2": "The chat in the console"
-    },
-    {
-      "p": "Open the console's AI section, pick a provider (Anthropic, OpenAI, Google Gemini or OpenRouter) and paste your own key once; Test and save checks it. Then ask in plain words: \"translate the About page into Spanish\", \"add a page for our new menu\"."
-    },
-    {
-      "p": "The AI reads the site and answers with a plan: the steps in plain words, with Apply and Cancel. Nothing changes until you press Apply."
-    },
-    {
-      "p": [
-        "Every part of it, step by step: ",
-        {
-          "link": "The chat in the console",
-          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
-        },
-        "."
+      "ul": [
+        [
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          },
+          ": for anyone who edits the site, with a key from an AI company. It shows a plan and changes nothing until you click Apply."
+        ],
+        [
+          {
+            "link": "Your own agent, through MCP",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+          },
+          ": for people who already use Claude Code, Codex, Gemini CLI or another agent."
+        ]
       ]
     },
     {
-      "p": [
-        "How to read a plan, and what happens when you apply it: ",
-        {
-          "link": "Plans",
-          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fplans.json"
-        },
-        "."
-      ]
+      "p": "Either way, the AI reads the site first: its languages, templates, the components each container accepts and their fields. So it builds pages from the site's own components, the way you would in the editor."
     },
     {
-      "p": [
-        "Getting a key, provider by provider: ",
-        {
-          "link": "Anthropic",
-          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic.json"
-        },
-        " (or ",
-        {
-          "link": "its sign-in",
-          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic-signin.json"
-        },
-        "), ",
-        {
-          "link": "OpenAI",
-          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenai.json"
-        },
-        ", ",
-        {
-          "link": "Google Gemini",
-          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fgemini.json"
-        },
-        " and ",
-        {
-          "link": "OpenRouter",
-          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenrouter.json"
-        },
-        "."
-      ]
+      "h2": "Pages"
     },
     {
-      "name": "note",
-      "id": "f666865f40b7",
-      "variants": [
-        "tip"
+      "name": "table",
+      "rows": [
+        [
+          "Task",
+          "Ask, for example"
+        ],
+        [
+          "Write a page from a description",
+          "Make an Opening hours page under About, with the hours on the Contact page."
+        ],
+        [
+          "Build a page from components",
+          "Create a Services page with a title, three cards for bookkeeping, payroll and tax returns, and a call to action to Contact."
+        ],
+        [
+          "Rewrite",
+          "Make the opening text of the About page shorter and warmer."
+        ],
+        [
+          "Add to a page",
+          "Add three questions about booking to the Frequent questions page."
+        ],
+        [
+          "Rearrange",
+          "Move the testimonials above the prices on the home page."
+        ],
+        [
+          "Lay out",
+          "Put the two cards on the Services page side by side on desktop."
+        ],
+        [
+          "Move or delete",
+          "Move the Team page under About. Delete the Christmas hours page."
+        ]
       ],
+      "id": "f666865f40b7"
+    },
+    {
+      "h2": "Languages"
+    },
+    {
+      "name": "table",
       "rows": [
         [
-          "text",
-          [
-            {
-              "text": "Your key stays on your computer, readable only by you. It is never sent to the site, to Drive or to the published pages."
-            }
-          ]
-        ]
-      ]
-    },
-    {
-      "h2": "Your own agent, through MCP"
-    },
-    {
-      "p": "SeedPage on your computer is also an MCP server. Turn it on in the console's AI section, under the connection for agents: it shows the key and what to paste in each agent (Claude Code, Claude Desktop, Codex, Gemini CLI, Antigravity or any MCP client)."
-    },
-    {
-      "p": "Agents that speak MCP over HTTP use the local address with the key:"
-    },
-    {
-      "name": "code",
-      "id": "946e9cd5ff72",
-      "rows": [
-        [
-          "code",
-          [
-            {
-              "text": "POST http://127.0.0.1:<port>/seedpage/mcp"
-            },
-            {
-              "text": "Authorization: Bearer <key>"
-            }
-          ]
+          "Task",
+          "Ask, for example"
         ],
         [
-          "language",
-          "HTTP"
-        ]
-      ]
-    },
-    {
-      "p": "Agents that start a local program use the bridge, which relays to the running SeedPage:"
-    },
-    {
-      "name": "code",
-      "id": "6816d51b218e",
-      "rows": [
-        [
-          "code",
-          [
-            {
-              "text": "{"
-            },
-            {
-              "text": "  \"mcpServers\": {"
-            },
-            {
-              "text": "    \"seedpage\": {"
-            },
-            {
-              "text": "      \"command\": \"node\","
-            },
-            {
-              "text": "      \"args\": [\"<seedpage folder>/src/mcp-bridge.js\"],"
-            },
-            {
-              "text": "      \"env\": { \"SEEDPAGE_HOME\": \"<SeedPage home>\" }"
-            },
-            {
-              "text": "    }"
-            },
-            {
-              "text": "  }"
-            },
-            {
-              "text": "}"
-            }
-          ]
+          "Translate a page",
+          "Translate the About page into Spanish."
         ],
         [
-          "language",
-          "MCP client configuration"
+          "Translate a section",
+          "Translate every page under Services into Portuguese."
+        ],
+        [
+          "Check a translation",
+          "Which English pages have no Spanish version yet?"
         ]
-      ]
+      ],
+      "id": "db357126582f"
+    },
+    {
+      "p": "A translation is made as its own page, linked to the original; the parent page must exist in that language first. A whole site is many steps: ask a section at a time."
+    },
+    {
+      "h2": "Content types and items"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Task",
+          "Ask, for example"
+        ],
+        [
+          "Write items",
+          "Add an event for the river cleanup on 14 March 2027, at 9:00, free."
+        ],
+        [
+          "Change items",
+          "Mark every event in 2026 as past."
+        ],
+        [
+          "Translate items",
+          "Translate the three newest articles into Spanish."
+        ]
+      ],
+      "id": "f897fdf1d899"
     },
     {
       "p": [
-        "Turning it on, the key, and what to paste in each agent: ",
+        "Items are written in the types the site already has; see ",
         {
-          "link": "Your own agent, through MCP",
-          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+          "link": "Content types",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
         },
         "."
       ]
     },
     {
-      "h2": "What an agent can do"
+      "h2": "Search engines and tags"
     },
     {
-      "p": "The tools are the console's own operations: list and read sites and pages, create and translate pages, insert, change, move and remove components, set layouts and properties, change site settings, tags, fragments and templates. Agents are told to plan first and wait for your agreement."
-    },
-    {
-      "name": "note",
-      "id": "b7598424d4b3",
+      "name": "table",
       "rows": [
         [
-          "text",
-          [
-            {
-              "text": "Only this computer can connect: other hosts and web pages are refused. Every change stays in the site's history (Git or Drive)."
-            }
-          ]
+          "Task",
+          "Ask, for example"
+        ],
+        [
+          "Descriptions",
+          "Give every page under Menu a description for search engines."
+        ],
+        [
+          "Tags",
+          "Make a tag Vegetarian and add it to the dishes without meat."
+        ],
+        [
+          "Warnings",
+          "Which pages have warnings, and can you fix them?"
+        ]
+      ],
+      "id": "63662d0adcd4"
+    },
+    {
+      "h2": "Settings, fragments and templates"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Task",
+          "Ask, for example"
+        ],
+        [
+          "Site settings",
+          "Change the site's name to Clear Accounts Ltd."
+        ],
+        [
+          "Fragments",
+          "Make a fragment with our address and phone, for the footer."
+        ],
+        [
+          "Templates",
+          "In the Article template, let the main container take videos too."
+        ]
+      ],
+      "id": "d52dc4fe5055"
+    },
+    {
+      "p": "Templates and container rules affect every page made from them: read the plan with care."
+    },
+    {
+      "h2": "Questions"
+    },
+    {
+      "p": "A question gets an answer, not a plan: \"What does the Contact page say about parking?\", \"Which components can go in the sidebar?\", \"Which pages are not in the menu?\""
+    },
+    {
+      "h2": "What the AI does not do"
+    },
+    {
+      "ul": [
+        [
+          "Publish. Changes reach the published site only when you publish."
+        ],
+        [
+          "Change code: components, themes, styles, scripts."
+        ],
+        [
+          "Upload files. It can place images already in Assets; new ones are added in Assets."
+        ],
+        [
+          "Write an image's description, or the rows of a Data collection: do those in the editor and in Data."
+        ],
+        [
+          "Create or change content types: whoever builds the site does that in Content types."
+        ],
+        [
+          "Reach other sites in the chat, or anything outside SeedPage."
+        ]
+      ]
+    },
+    {
+      "p": [
+        "Every change is kept in the site's history, like your own. The full list of what the AI can call is the ",
+        {
+          "link": "MCP tools reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "In this section"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          },
+          ": providers, the key, models and cost."
+        ],
+        [
+          {
+            "link": "Plans",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fplans.json"
+          },
+          ": reading a plan, Apply, Cancel and the results."
+        ],
+        [
+          "Keys: ",
+          {
+            "link": "Anthropic",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic.json"
+          },
+          ", ",
+          {
+            "link": "Anthropic through ant auth login",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic-signin.json"
+          },
+          ", ",
+          {
+            "link": "OpenAI",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenai.json"
+          },
+          ", ",
+          {
+            "link": "Google Gemini",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fgemini.json"
+          },
+          ", ",
+          {
+            "link": "OpenRouter",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenrouter.json"
+          },
+          "."
+        ],
+        [
+          {
+            "link": "Your own agent, through MCP",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fagents%2Findex.json"
+          },
+          ": turning it on, and each agent."
+        ],
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          },
+          ": every tool, its inputs and rules."
         ]
       ]
     },

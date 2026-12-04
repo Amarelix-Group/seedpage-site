@@ -6,7 +6,7 @@
     ],
     [
       "description",
-      "The AI chat in the SeedPage console, and connecting your own AI agent (Claude, Codex, Gemini and others) through MCP."
+      "What AI can do in SeedPage, task by task, with requests to copy: in the console's chat or in the agent you already use. It never publishes or changes code."
     ],
     [
       "template",
