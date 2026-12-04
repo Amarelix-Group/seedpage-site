@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Ask an AI to change your site in plain words: choosing a provider, your own key, the model and its cost, plans you apply or cancel, and where things are kept."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/chat.json"
+    ]
+  ]
+}

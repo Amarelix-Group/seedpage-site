@@ -1,0 +1,248 @@
+{
+  "title": "The chat in the console",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "82dfd69bc142"
+    },
+    {
+      "h1": "The chat in the console"
+    },
+    {
+      "p": "The console's AI section is a chat about the site you have open. You ask in plain words, the AI reads the site, and it answers with a plan. Nothing changes until you click Apply."
+    },
+    {
+      "p": "The AI works on your own account with an AI company, so you pay that company for what you use, usually a few cents per request. SeedPage charges nothing for it."
+    },
+    {
+      "h2": "Connect an AI"
+    },
+    {
+      "p": "The first time, the AI section asks which company to use and for a key: a long code you create once on that company's site and paste here."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/ai-setup.png",
+            "alt": "The AI section before a key is saved: five providers to choose from, the steps to get a key, Open the keys page, the key field and Test and save"
+          }
+        ]
+      ],
+      "id": "3e3d6474e86d"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Provider",
+          "Anthropic (Claude), OpenAI (GPT), Google Gemini, or OpenRouter, which reaches many AIs with one key. Anthropic (ant auth login) is for people who already use Anthropic's command-line tool: it uses this computer's sign-in instead of a key."
+        ],
+        [
+          "2",
+          "Steps",
+          "What to do on the provider's site, which changes with the provider you pick. Most need some credit added under Billing first; Gemini has a free tier, with limits."
+        ],
+        [
+          "3",
+          "Open the keys page",
+          "Opens the provider's page where keys are made, in a new tab."
+        ],
+        [
+          "4",
+          "Your key",
+          "Paste the key here."
+        ],
+        [
+          "5",
+          "Test and save",
+          "Sends a tiny request with the key, and saves it only when the provider accepts it. A key that does not work is not kept, and the message says why."
+        ]
+      ],
+      "id": "162ce21a2aa1"
+    },
+    {
+      "p": "The rough cost under the field is for the default model. Smaller models cost less; you choose one once the key is saved."
+    },
+    {
+      "h2": "Ask for a change"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/ai-chat.png",
+            "alt": "A conversation: the person asks for an Opening hours page, the AI answers with a plan of four steps, with Cancel and Apply"
+          }
+        ]
+      ],
+      "id": "c27da8dc5429"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "AI",
+          "The provider the chat uses. With keys saved for more than one, switch here."
+        ],
+        [
+          "2",
+          "Model",
+          "The provider's model. The first is the default; smaller ones are quicker and cheaper, larger ones better at long or delicate changes."
+        ],
+        [
+          "3",
+          "Key",
+          "The last four characters of the saved key. Add or change key opens the setup again, to replace it or add another provider; Remove key forgets it."
+        ],
+        [
+          "4",
+          "Cost",
+          "About how much this conversation has cost so far, worked out from the model's prices. Your provider's bill is the exact figure. New conversation clears the chat and starts over."
+        ],
+        [
+          "5",
+          "You",
+          "What you asked."
+        ],
+        [
+          "6",
+          "Plan",
+          "What the AI wants to do, as a summary and numbered steps in plain words. A step that deletes something says so."
+        ],
+        [
+          "7",
+          "Cancel and Apply",
+          "Apply runs the steps; Cancel sets the plan aside, and the AI learns it with your next message."
+        ],
+        [
+          "8",
+          "Your message",
+          "Type here. Enter sends; Shift and Enter starts a new line."
+        ]
+      ],
+      "id": "293e0b814cfb"
+    },
+    {
+      "p": "The AI reads the site before it answers: its settings, pages and templates, saying what it reads as it goes. When a page is selected in Pages, the AI is told which one, so \"this page\" means that page."
+    },
+    {
+      "p": "Good requests name what to change and where:"
+    },
+    {
+      "ul": [
+        [
+          "Make an Opening hours page under About, with the hours on the Contact page."
+        ],
+        [
+          "Translate the About page into Spanish."
+        ],
+        [
+          "Add three questions about booking to the Frequent questions page."
+        ],
+        [
+          "Give every page under Menu a description for search engines."
+        ]
+      ]
+    },
+    {
+      "p": "A question gets an answer, not a plan: \"Which pages have no description?\" A very large request is better split in two: the AI reads only so much before it has to answer."
+    },
+    {
+      "h2": "Apply"
+    },
+    {
+      "p": "Apply runs the steps one by one, with Done or Not done beside each. A step that fails does not stop the others. A step that made or changed a page links to it, to open it in the editor. Then the AI tells you what happened and what, if anything, is left."
+    },
+    {
+      "p": "Only the latest plan can be applied. An older one says it is out of date: ask again."
+    },
+    {
+      "p": [
+        "The changes are the same ones you make in the editor, kept in the site's history like any other. They go to the published site only when you ",
+        {
+          "link": "publish",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "What the AI can and cannot do"
+    },
+    {
+      "p": [
+        "The chat uses the same operations as agents connected through MCP: pages, content items, components, layouts, page properties, site settings, tags, fragments, policies and templates. Images already in Assets can be placed; new ones are uploaded in Assets. The full list is in the ",
+        {
+          "link": "MCP tools reference",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+        },
+        "."
+      ]
+    },
+    {
+      "p": "It cannot publish, upload files, change the theme or the components' code, or reach anything beyond this site."
+    },
+    {
+      "h2": "Where things are kept"
+    },
+    {
+      "ul": [
+        [
+          "Keys are in ai.json in SeedPage home, a file only your computer account can read. They are never written to Google Drive, the site's repository or the published site, and never sent anywhere except to the provider they belong to."
+        ],
+        [
+          "The conversation is kept per site, in SeedPage home, so it is there when you come back. New conversation clears it."
+        ],
+        [
+          "What you type and what the AI reads from the site go to the provider you chose, under that company's terms."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "AI",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai.json"
+          }
+        ],
+        [
+          {
+            "link": "MCP tools",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fmcp-tools.json"
+          }
+        ],
+        [
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "4dc8ce671c32"
+    }
+  ]
+}
