@@ -1,0 +1,168 @@
+{
+  "title": "A key from OpenRouter",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "123e8ffa0a56"
+    },
+    {
+      "h1": "A key from OpenRouter"
+    },
+    {
+      "p": "OpenRouter is a service that reaches many AI companies with one key and one bill. With it, the console's chat can use Claude, GPT, Gemini and others, and you can switch between them in the Model menu."
+    },
+    {
+      "h2": "Make the key"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "In SeedPage, open the AI section, pick OpenRouter and choose Open the keys page."
+        ],
+        [
+          "Sign in to OpenRouter, or make an account, and add some credit."
+        ],
+        [
+          "Choose Create Key, name it SeedPage, and copy it."
+        ],
+        [
+          "Back in SeedPage, paste it and choose Test and save."
+        ]
+      ],
+      "id": "635751f15f1e"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/ai-key-openrouter.png",
+            "alt": "The AI section with OpenRouter picked: the steps, Open the keys page, the key field and Test and save"
+          }
+        ]
+      ],
+      "id": "9a38a930d162"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "OpenRouter",
+          "The provider, picked."
+        ],
+        [
+          "2",
+          "Steps",
+          "The same steps, in short."
+        ],
+        [
+          "3",
+          "Open the keys page",
+          "Opens the provider's keys page in a new tab."
+        ],
+        [
+          "4",
+          "Your key",
+          "Paste the key here."
+        ],
+        [
+          "5",
+          "Test and save",
+          "Checks the key with the provider and saves it only if it works."
+        ]
+      ],
+      "id": "4403cb5f905e"
+    },
+    {
+      "h2": "Models"
+    },
+    {
+      "p": "The Model menu lists every model on OpenRouter that can use tools, which the chat needs to read and change the site. Claude Opus and Claude Sonnet come first, Opus as the default. A model that cannot use tools is left out."
+    },
+    {
+      "p": "With OpenRouter, the console does not show what a conversation costs: see it in OpenRouter's activity page."
+    },
+    {
+      "h2": "If Test and save fails"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Message",
+          "What to do"
+        ],
+        [
+          "The key did not work.",
+          "Copy the whole key again, or make a new one: a key is shown only once on the provider's site."
+        ],
+        [
+          "Your AI account has no credit.",
+          "Add credit on the provider's billing page, then try again."
+        ],
+        [
+          "The AI is busy right now.",
+          "Wait a minute and try again."
+        ],
+        [
+          "Could not reach the AI.",
+          "Check this computer's internet connection."
+        ]
+      ],
+      "id": "3a0dae92c0f5"
+    },
+    {
+      "p": "The key is kept in ai.json in SeedPage home, a file only your computer account can read. To change it, choose Add or change key above the conversation; Remove key forgets it."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          }
+        ],
+        [
+          {
+            "link": "A key from Anthropic",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic.json"
+          }
+        ],
+        [
+          {
+            "link": "A key from OpenAI",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenai.json"
+          }
+        ],
+        [
+          {
+            "link": "A key from Google Gemini",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fgemini.json"
+          }
+        ],
+        [
+          {
+            "link": "Plans",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fplans.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "aa0dffce95f4"
+    }
+  ]
+}

@@ -113,7 +113,7 @@
         [
           "4",
           "Cost",
-          "About how much this conversation has cost so far, worked out from the model's prices. Your provider's bill is the exact figure. New conversation clears the chat and starts over."
+          "With Anthropic, about how much this conversation has cost so far, worked out from the model's prices; your bill is the exact figure. Other providers show their costs on their own sites. New conversation clears the chat and starts over."
         ],
         [
           "5",
@@ -223,6 +223,30 @@
           {
             "link": "Plans",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fplans.json"
+          }
+        ],
+        [
+          {
+            "link": "A key from Anthropic",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic.json"
+          }
+        ],
+        [
+          {
+            "link": "A key from OpenAI",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenai.json"
+          }
+        ],
+        [
+          {
+            "link": "A key from Google Gemini",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fgemini.json"
+          }
+        ],
+        [
+          {
+            "link": "A key from OpenRouter",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenrouter.json"
           }
         ],
         [

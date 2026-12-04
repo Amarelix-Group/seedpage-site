@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "For people who already use Anthropic's command-line tool: let the console's chat use this computer's Anthropic sign-in, with no key kept by SeedPage."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/anthropic-signin.json"
+    ]
+  ]
+}

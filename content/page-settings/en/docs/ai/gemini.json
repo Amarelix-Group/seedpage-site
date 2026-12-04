@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Use Google's Gemini models in SeedPage's console: make a key in Google AI Studio, its free tier and limits, test and save it, and pick a model."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/gemini.json"
+    ]
+  ]
+}

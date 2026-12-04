@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "One key for many AIs: make an OpenRouter key, add credit, test and save it, and pick Claude, GPT, Gemini or another model that can use tools."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/openrouter.json"
+    ]
+  ]
+}

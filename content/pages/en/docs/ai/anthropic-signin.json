@@ -1,0 +1,132 @@
+{
+  "title": "Anthropic through ant auth login",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "85b4cb03616f"
+    },
+    {
+      "h1": "Anthropic through ant auth login"
+    },
+    {
+      "p": [
+        "Anthropic's command-line tool, ant, can sign this computer in to your Anthropic account. SeedPage can use that sign-in instead of a key of its own, so it keeps no key at all. This is for people who already use the tool; anyone else is better served by ",
+        {
+          "link": "a key from Anthropic",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Use the sign-in"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "In a terminal on this computer, run the command below and follow what it asks."
+        ],
+        [
+          "In SeedPage's AI section, pick Anthropic (ant auth login) and choose Use this computer's sign-in. SeedPage checks that the sign-in works before it uses it."
+        ]
+      ],
+      "id": "1938e3348c58"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "ant auth login"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "f59d4ecef63a"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/ai-key-anthropic-signin.png",
+            "alt": "The AI section with Anthropic (ant auth login) picked: two steps, How to sign in with ant, and Use this computer's sign-in"
+          }
+        ]
+      ],
+      "id": "a5e84d3e11df"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "Anthropic (ant auth login)",
+          "The provider, picked."
+        ],
+        [
+          "2",
+          "Steps",
+          "Sign in once with ant, then come back."
+        ],
+        [
+          "3",
+          "How to sign in with ant",
+          "Opens Anthropic's instructions for the tool."
+        ],
+        [
+          "4",
+          "Use this computer's sign-in",
+          "Checks the sign-in and uses it. There is no key field."
+        ]
+      ],
+      "id": "d5005cbb48bb"
+    },
+    {
+      "p": "If SeedPage says this computer is not signed in to Anthropic, run ant auth login again: the sign-in is for the computer account that runs SeedPage. The models and their costs are the same as with a key."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          }
+        ],
+        [
+          {
+            "link": "A key from Anthropic",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic.json"
+          }
+        ],
+        [
+          {
+            "link": "Plans",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fplans.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "d4d697a2dfe8"
+    }
+  ]
+}

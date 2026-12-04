@@ -1,0 +1,156 @@
+{
+  "title": "A key from OpenAI",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "368dde546fc8"
+    },
+    {
+      "h1": "A key from OpenAI"
+    },
+    {
+      "p": "OpenAI makes GPT. With a secret key from OpenAI's platform, the console's chat uses its models."
+    },
+    {
+      "h2": "Make the key"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "In SeedPage, open the AI section, pick OpenAI and choose Open the keys page."
+        ],
+        [
+          "Sign in to OpenAI's platform, or make an account, and add some credit under Billing."
+        ],
+        [
+          "Choose Create new secret key, name it SeedPage, and copy it. It is shown only this once."
+        ],
+        [
+          "Back in SeedPage, paste it and choose Test and save."
+        ]
+      ],
+      "id": "ac90c4472cb5"
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "docs/screens/ai-key-openai.png",
+            "alt": "The AI section with OpenAI picked: the steps, Open the keys page, the key field and Test and save"
+          }
+        ]
+      ],
+      "id": "7db14d9def60"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Number",
+          "Part",
+          "What it does"
+        ],
+        [
+          "1",
+          "OpenAI",
+          "The provider, picked."
+        ],
+        [
+          "2",
+          "Steps",
+          "The same steps, in short."
+        ],
+        [
+          "3",
+          "Open the keys page",
+          "Opens the provider's keys page in a new tab."
+        ],
+        [
+          "4",
+          "Your key",
+          "Paste the key here."
+        ],
+        [
+          "5",
+          "Test and save",
+          "Checks the key with the provider and saves it only if it works."
+        ]
+      ],
+      "id": "255058158f66"
+    },
+    {
+      "h2": "Models"
+    },
+    {
+      "p": "Test and save asks OpenAI which models the key can use, and the Model menu lists the chat models among them. SeedPage's preferred general model comes first and is the default; pick another in the menu."
+    },
+    {
+      "p": "With OpenAI, the console does not show what a conversation costs: see it on OpenAI's usage page."
+    },
+    {
+      "h2": "If Test and save fails"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Message",
+          "What to do"
+        ],
+        [
+          "The key did not work.",
+          "Copy the whole key again, or make a new one: a key is shown only once on the provider's site."
+        ],
+        [
+          "Your AI account has no credit.",
+          "Add credit on the provider's billing page, then try again."
+        ],
+        [
+          "The AI is busy right now.",
+          "Wait a minute and try again."
+        ],
+        [
+          "Could not reach the AI.",
+          "Check this computer's internet connection."
+        ]
+      ],
+      "id": "2883dc6dc8b1"
+    },
+    {
+      "p": "The key is kept in ai.json in SeedPage home, a file only your computer account can read. To change it, choose Add or change key above the conversation; Remove key forgets it."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          }
+        ],
+        [
+          {
+            "link": "OpenRouter",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenrouter.json"
+          }
+        ],
+        [
+          {
+            "link": "Plans",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fplans.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "0209b08cac46"
+    }
+  ]
+}

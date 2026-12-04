@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Use Claude in SeedPage's console: make an Anthropic API key, add credit, test and save it, and choose between Opus, Sonnet and Haiku."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/anthropic.json"
+    ]
+  ]
+}

@@ -42,6 +42,36 @@
       ]
     },
     {
+      "p": [
+        "Getting a key, provider by provider: ",
+        {
+          "link": "Anthropic",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic.json"
+        },
+        " (or ",
+        {
+          "link": "its sign-in",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fanthropic-signin.json"
+        },
+        "), ",
+        {
+          "link": "OpenAI",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenai.json"
+        },
+        ", ",
+        {
+          "link": "Google Gemini",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fgemini.json"
+        },
+        " and ",
+        {
+          "link": "OpenRouter",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fopenrouter.json"
+        },
+        "."
+      ]
+    },
+    {
       "name": "note",
       "id": "f666865f40b7",
       "variants": [

@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "Use OpenAI's GPT models in SeedPage's console: make a secret key, add credit, test and save it, and pick a model from the ones your key can use."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/ai/openai.json"
+    ]
+  ]
+}
