@@ -77,6 +77,7 @@
 - [Templates](https://seedpage.uk/en/docs/console/templates/): The Templates section of the console: what a template is, making one blank or as a copy, what uses it, and deleting it.
 - [For developers](https://seedpage.uk/en/docs/developers/): How a SeedPage site is made: storage, templates, containers, layout and breakpoints, components, themes and the build.
 - [Build and output](https://seedpage.uk/en/docs/developers/build/): How SeedPage builds a site: the pipeline, incremental builds, images, head tags, structured data, sitemap, robots.txt, _headers, search index, link rules.
+- [Contributing](https://seedpage.uk/en/docs/developers/contributing/): How to contribute to SeedPage: tests and the coverage gate, Spec Kit, commits, translating it, adding a starter or a theme, and reporting a security issue.
 - [Creating a component](https://seedpage.uk/en/docs/developers/creating-components/): A new component step by step, in a theme: component.json with fields and items, Liquid markup, CSS, a browser script, texts, and checking it in the library.
 - [Extending a component](https://seedpage.uk/en/docs/developers/extending-components/): Change a SeedPage component from a theme: add a variant, restyle it, replace one Liquid part, keep the core with core, or make a new component that extends it.
 - [Layout and the grid](https://seedpage.uk/en/docs/developers/layout/): The 12-column grid for developers: spans, offsets and hiding per breakpoint, container widths, nested containers, Bootstrap or Tailwind classes, breakpoints.
