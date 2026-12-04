@@ -1,0 +1,297 @@
+{
+  "title": "Known limits",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "612406f71a10"
+    },
+    {
+      "h1": "Known limits"
+    },
+    {
+      "p": [
+        "What SeedPage cannot do today, so you know before you need it. Each limit says what to do instead. To ask for one to be lifted, or to see whether someone already did, use ",
+        {
+          "link": "GitHub Discussions",
+          "href": "https://github.com/concriz-group/seedpage/discussions"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "On the published site"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "No forms",
+            "bold": true
+          },
+          ". There is no form component yet. Embed a Google Form with the embed component, or link to a form page elsewhere."
+        ],
+        [
+          {
+            "text": "No analytics",
+            "bold": true
+          },
+          ". The pages do not let scripts send data to other servers, which analytics services need, so an analytics script is blocked."
+        ],
+        [
+          {
+            "text": "No cart or checkout",
+            "bold": true
+          },
+          ". The products component links each product to a payment page you already have, or to WhatsApp."
+        ],
+        [
+          {
+            "text": "Scripts reach only the site",
+            "bold": true
+          },
+          ". A script from another host can be loaded through conf/resources, but it cannot call other servers.",
+          " ",
+          {
+            "link": "Scripts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fscripts.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Embeds from a fixed list",
+            "bold": true
+          },
+          ". The embed component shows only YouTube, Vimeo, Google Maps, Docs and Forms, Spotify and SoundCloud."
+        ],
+        [
+          {
+            "text": "Search for small and medium sites",
+            "bold": true
+          },
+          ". Search runs in the visitor's browser over one file per language, which suits sites of up to a few hundred pages."
+        ],
+        [
+          {
+            "text": "Visitor texts come from SeedPage",
+            "bold": true
+          },
+          ". Words such as \"Read more\" or \"Search\" follow the page's language and cannot yet be changed for one site."
+        ]
+      ]
+    },
+    {
+      "h2": "Editing"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "The editor is for a computer",
+            "bold": true
+          },
+          ". On a site in Google Drive, a page's text can also be changed in the Google Docs app on a phone."
+        ],
+        [
+          {
+            "text": "Changes made in Google Docs need a reload",
+            "bold": true
+          },
+          ". The preview follows them by itself; the editor shows them after you reload it."
+        ],
+        [
+          {
+            "text": "No approval step",
+            "bold": true
+          },
+          ". Whoever can publish a site publishes it as it is. Keep the right to publish to the people who should decide."
+        ],
+        [
+          {
+            "text": "Translations are separate copies",
+            "bold": true
+          },
+          ". A translated page starts as a copy; its links to other pages still lead to the original language's pages until you change them, and there is no side-by-side view.",
+          " ",
+          {
+            "link": "Translate a page",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftranslate.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Interface in three languages",
+            "bold": true
+          },
+          ". SeedPage speaks English, Spanish and Portuguese (Brazil). A site can only be made in a language SeedPage speaks; you can translate SeedPage into yours.",
+          " ",
+          {
+            "link": "Contributing",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcontributing.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Some changes need the files",
+            "bold": true
+          },
+          ". A site's token values (the theme tab of conf/site) are set when the site is made; afterwards they are changed in the file, not in a screen."
+        ]
+      ]
+    },
+    {
+      "h2": "AI"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Not everything is an AI tool",
+            "bold": true
+          },
+          ". The AI chat and agents cannot yet fill a data collection, create or change content types, or write image descriptions. Do these in the console.",
+          " ",
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Cost shown for Anthropic only",
+            "bold": true
+          },
+          ". The chat shows what a conversation cost only with Anthropic; other providers' costs are on their own dashboards."
+        ]
+      ]
+    },
+    {
+      "h2": "Publishing"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "GitHub Pages ignores the site's headers",
+            "bold": true
+          },
+          ". Caching and security headers apply on Cloudflare Pages only; on GitHub Pages the policy is carried inside each page.",
+          " ",
+          {
+            "link": "GitHub Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fgithub-pages.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Cloudflare Pages keeps its own address",
+            "bold": true
+          },
+          ". Publishing there writes the pages.dev address in the settings, and a domain of your own is attached in Cloudflare, not by SeedPage.",
+          " ",
+          {
+            "link": "Cloudflare Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fcloudflare-pages.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Cloudflare's free plan",
+            "bold": true
+          },
+          ". At most 20,000 files and 25 MiB per file. SeedPage checks before sending."
+        ],
+        [
+          {
+            "text": "A site on this computer cannot go online",
+            "bold": true
+          },
+          ". Move it to GitHub or Google Drive first.",
+          " ",
+          {
+            "link": "Move or remove a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fmove-remove.json"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "h2": "Where a site lives"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Moving is one way",
+            "bold": true
+          },
+          ". A site on this computer can move to GitHub or Google Drive, but a site on GitHub or Drive cannot move back or between them from SeedPage."
+        ],
+        [
+          {
+            "text": "Images edited on both sides",
+            "bold": true
+          },
+          ". On a site on GitHub, the same image replaced by two people cannot be merged; someone who knows Git settles it.",
+          " ",
+          {
+            "link": "Sync with GitHub",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsync.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "No sign-out button for Google",
+            "bold": true
+          },
+          ". To sign out of Google on this computer, delete google-user.json from SeedPage home; to remove access everywhere, use your Google account's security settings.",
+          " ",
+          {
+            "link": "Set up Google access",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsetup.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Large Drive sites build slowly the first time",
+            "bold": true
+          },
+          ". Google limits reads per minute; SeedPage waits and goes on. Later builds read only what changed."
+        ]
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Questions and answers",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ffaq.json"
+          }
+        ],
+        [
+          {
+            "link": "Troubleshooting",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ftroubleshooting.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "f1e6dcea8d4b"
+    }
+  ]
+}
