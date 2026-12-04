@@ -5,14 +5,14 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI · SeedPage</title>
-  <meta name="description" content="The AI chat in the SeedPage console, and connecting your own AI agent (Claude, Codex, Gemini and others) through MCP.">
+  <meta name="description" content="What AI can do in SeedPage, task by task, with requests to copy: in the console&#39;s chat or in the agent you already use. It never publishes or changes code.">
   <link rel="canonical" href="https://seedpage.uk/en/docs/ai/">
   <link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/ai/">
   <link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/ai/">
   <link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/ai/">
   <link rel="alternate" hreflang="x-default" href="https://seedpage.uk/en/docs/ai/">
   <meta property="og:title" content="AI">
-  <meta property="og:description" content="The AI chat in the SeedPage console, and connecting your own AI agent (Claude, Codex, Gemini and others) through MCP.">
+  <meta property="og:description" content="What AI can do in SeedPage, task by task, with requests to copy: in the console&#39;s chat or in the agent you already use. It never publishes or changes code.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://seedpage.uk/en/docs/ai/">
   <meta property="og:site_name" content="SeedPage">
@@ -126,51 +126,86 @@
                   <main class="container container-main">
                     <div class="row">
                       <div class="col-12">
-                        <div class="text"><h1>AI</h1><p>SeedPage works with AI in two ways: a chat inside the console for whoever edits the site, and an MCP server so the AI agent you already use can work on your sites. In both, the AI changes content and settings, never code, and never publishes on its own.</p><h2 id="the-chat-in-the-console">The chat in the console</h2><p>Open the console&#39;s AI section, pick a provider (Anthropic, OpenAI, Google Gemini or OpenRouter) and paste your own key once; Test and save checks it. Then ask in plain words: &quot;translate the About page into Spanish&quot;, &quot;add a page for our new menu&quot;.</p><p>The AI reads the site and answers with a plan: the steps in plain words, with Apply and Cancel. Nothing changes until you press Apply.</p><p>Every part of it, step by step: <a href="/en/docs/ai/chat/">The chat in the console</a>.</p><p>How to read a plan, and what happens when you apply it: <a href="/en/docs/ai/plans/">Plans</a>.</p><p>Getting a key, provider by provider: <a href="/en/docs/ai/anthropic/">Anthropic</a> (or <a href="/en/docs/ai/anthropic-signin/">its sign-in</a>), <a href="/en/docs/ai/openai/">OpenAI</a>, <a href="/en/docs/ai/gemini/">Google Gemini</a> and <a href="/en/docs/ai/openrouter/">OpenRouter</a>.</p></div>
+                        <div class="text"><h1>AI</h1><p>SeedPage works with AI in two ways, with the same abilities:</p><ul><li><a href="/en/docs/ai/chat/">The chat in the console</a>: for anyone who edits the site, with a key from an AI company. It shows a plan and changes nothing until you click Apply.</li><li><a href="/en/docs/ai/agents/">Your own agent, through MCP</a>: for people who already use Claude Code, Codex, Gemini CLI or another agent.</li></ul><p>Either way, the AI reads the site first: its languages, templates, the components each container accepts and their fields. So it builds pages from the site&#39;s own components, the way you would in the editor.</p><h2 id="pages">Pages</h2></div>
                       </div>
                       <div class="col-12">
-                        <div class="note note--tip tip" role="note">
-                          <div class="note__text"><p>Your key stays on your computer, readable only by you. It is never sent to the site, to Drive or to the published pages.</p></div>
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Task</p></th><th scope="col"><p>Ask, for example</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Write a page from a description</p></td><td><p>Make an Opening hours page under About, with the hours on the Contact page.</p></td></tr>
+                            <tr><td><p>Build a page from components</p></td><td><p>Create a Services page with a title, three cards for bookkeeping, payroll and tax returns, and a call to action to Contact.</p></td></tr>
+                            <tr><td><p>Rewrite</p></td><td><p>Make the opening text of the About page shorter and warmer.</p></td></tr>
+                            <tr><td><p>Add to a page</p></td><td><p>Add three questions about booking to the Frequent questions page.</p></td></tr>
+                            <tr><td><p>Rearrange</p></td><td><p>Move the testimonials above the prices on the home page.</p></td></tr>
+                            <tr><td><p>Lay out</p></td><td><p>Put the two cards on the Services page side by side on desktop.</p></td></tr>
+                            <tr><td><p>Move or delete</p></td><td><p>Move the Team page under About. Delete the Christmas hours page.</p></td></tr>
+                          </tbody>
+                        </table>
                         </div>
-
                       </div>
                       <div class="col-12">
-                        <div class="text"><h2 id="your-own-agent-through-mcp">Your own agent, through MCP</h2><p>SeedPage on your computer is also an MCP server. Turn it on in the console&#39;s AI section, under the connection for agents: it shows the key and what to paste in each agent (Claude Code, Claude Desktop, Codex, Gemini CLI, Antigravity or any MCP client).</p><p>Agents that speak MCP over HTTP use the local address with the key:</p></div>
+                        <div class="text"><h2 id="languages">Languages</h2></div>
                       </div>
                       <div class="col-12">
-                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
-                          <figcaption class="code__language">HTTP</figcaption>
-                          <pre class="code__pre" tabindex="0"><code class="code__text">POST http://127.0.0.1:&lt;port&gt;/seedpage/mcp
-Authorization: Bearer &lt;key&gt;</code></pre>
-                        </figure>
-
-                      </div>
-                      <div class="col-12">
-                        <div class="text"><p>Agents that start a local program use the bridge, which relays to the running SeedPage:</p></div>
-                      </div>
-                      <div class="col-12">
-                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
-                          <figcaption class="code__language">MCP client configuration</figcaption>
-                          <pre class="code__pre" tabindex="0"><code class="code__text">{
-  &quot;mcpServers&quot;: {
-    &quot;seedpage&quot;: {
-      &quot;command&quot;: &quot;node&quot;,
-      &quot;args&quot;: [&quot;&lt;seedpage folder&gt;/src/mcp-bridge.js&quot;],
-      &quot;env&quot;: { &quot;SEEDPAGE_HOME&quot;: &quot;&lt;SeedPage home&gt;&quot; }
-    }
-  }
-}</code></pre>
-                        </figure>
-
-                      </div>
-                      <div class="col-12">
-                        <div class="text"><p>Turning it on, the key, and what to paste in each agent: <a href="/en/docs/ai/agents/">Your own agent, through MCP</a>.</p><h2 id="what-an-agent-can-do">What an agent can do</h2><p>The tools are the console&#39;s own operations: list and read sites and pages, create and translate pages, insert, change, move and remove components, set layouts and properties, change site settings, tags, fragments and templates. Agents are told to plan first and wait for your agreement.</p></div>
-                      </div>
-                      <div class="col-12">
-                        <div class="note" role="note">
-                          <div class="note__text"><p>Only this computer can connect: other hosts and web pages are refused. Every change stays in the site&#39;s history (Git or Drive).</p></div>
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Task</p></th><th scope="col"><p>Ask, for example</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Translate a page</p></td><td><p>Translate the About page into Spanish.</p></td></tr>
+                            <tr><td><p>Translate a section</p></td><td><p>Translate every page under Services into Portuguese.</p></td></tr>
+                            <tr><td><p>Check a translation</p></td><td><p>Which English pages have no Spanish version yet?</p></td></tr>
+                          </tbody>
+                        </table>
                         </div>
-
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A translation is made as its own page, linked to the original; the parent page must exist in that language first. A whole site is many steps: ask a section at a time.</p><h2 id="content-types-and-items">Content types and items</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Task</p></th><th scope="col"><p>Ask, for example</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Write items</p></td><td><p>Add an event for the river cleanup on 14 March 2027, at 9:00, free.</p></td></tr>
+                            <tr><td><p>Change items</p></td><td><p>Mark every event in 2026 as past.</p></td></tr>
+                            <tr><td><p>Translate items</p></td><td><p>Translate the three newest articles into Spanish.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Items are written in the types the site already has; see <a href="/en/docs/console/content-types/">Content types</a>.</p><h2 id="search-engines-and-tags">Search engines and tags</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Task</p></th><th scope="col"><p>Ask, for example</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Descriptions</p></td><td><p>Give every page under Menu a description for search engines.</p></td></tr>
+                            <tr><td><p>Tags</p></td><td><p>Make a tag Vegetarian and add it to the dishes without meat.</p></td></tr>
+                            <tr><td><p>Warnings</p></td><td><p>Which pages have warnings, and can you fix them?</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="settings-fragments-and-templates">Settings, fragments and templates</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Task</p></th><th scope="col"><p>Ask, for example</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Site settings</p></td><td><p>Change the site&#39;s name to Clear Accounts Ltd.</p></td></tr>
+                            <tr><td><p>Fragments</p></td><td><p>Make a fragment with our address and phone, for the footer.</p></td></tr>
+                            <tr><td><p>Templates</p></td><td><p>In the Article template, let the main container take videos too.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Templates and container rules affect every page made from them: read the plan with care.</p><h2 id="questions">Questions</h2><p>A question gets an answer, not a plan: &quot;What does the Contact page say about parking?&quot;, &quot;Which components can go in the sidebar?&quot;, &quot;Which pages are not in the menu?&quot;</p><h2 id="what-the-ai-does-not-do">What the AI does not do</h2><ul><li>Publish. Changes reach the published site only when you publish.</li><li>Change code: components, themes, styles, scripts.</li><li>Upload files. It can place images already in Assets; new ones are added in Assets.</li><li>Write an image&#39;s description, or the rows of a Data collection: do those in the editor and in Data.</li><li>Create or change content types: whoever builds the site does that in Content types.</li><li>Reach other sites in the chat, or anything outside SeedPage.</li></ul><p>Every change is kept in the site&#39;s history, like your own. The full list of what the AI can call is the <a href="/en/docs/reference/mcp-tools/">MCP tools reference</a>.</p><h2 id="in-this-section">In this section</h2><ul><li><a href="/en/docs/ai/chat/">The chat in the console</a>: providers, the key, models and cost.</li><li><a href="/en/docs/ai/plans/">Plans</a>: reading a plan, Apply, Cancel and the results.</li><li>Keys: <a href="/en/docs/ai/anthropic/">Anthropic</a>, <a href="/en/docs/ai/anthropic-signin/">Anthropic through ant auth login</a>, <a href="/en/docs/ai/openai/">OpenAI</a>, <a href="/en/docs/ai/gemini/">Google Gemini</a>, <a href="/en/docs/ai/openrouter/">OpenRouter</a>.</li><li><a href="/en/docs/ai/agents/">Your own agent, through MCP</a>: turning it on, and each agent.</li><li><a href="/en/docs/reference/mcp-tools/">MCP tools</a>: every tool, its inputs and rules.</li></ul></div>
                       </div>
                     </div>
                   </main>
@@ -194,9 +229,14 @@ Authorization: Bearer &lt;key&gt;</code></pre>
           <div class="col-12 d-none col-lg-2 d-lg-block">
             <nav class="toc" aria-label="On this page">
             <ol class="toc__list">
-            <li class="toc__item"><a class="toc__link" href="#the-chat-in-the-console">The chat in the console</a></li>
-            <li class="toc__item"><a class="toc__link" href="#your-own-agent-through-mcp">Your own agent, through MCP</a></li>
-            <li class="toc__item"><a class="toc__link" href="#what-an-agent-can-do">What an agent can do</a></li>
+            <li class="toc__item"><a class="toc__link" href="#pages">Pages</a></li>
+            <li class="toc__item"><a class="toc__link" href="#languages">Languages</a></li>
+            <li class="toc__item"><a class="toc__link" href="#content-types-and-items">Content types and items</a></li>
+            <li class="toc__item"><a class="toc__link" href="#search-engines-and-tags">Search engines and tags</a></li>
+            <li class="toc__item"><a class="toc__link" href="#settings-fragments-and-templates">Settings, fragments and templates</a></li>
+            <li class="toc__item"><a class="toc__link" href="#questions">Questions</a></li>
+            <li class="toc__item"><a class="toc__link" href="#what-the-ai-does-not-do">What the AI does not do</a></li>
+            <li class="toc__item"><a class="toc__link" href="#in-this-section">In this section</a></li>
             </ol>
             </nav>
           </div>
@@ -224,6 +264,5 @@ Authorization: Bearer &lt;key&gt;</code></pre>
 <script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
 <script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
 <script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
-<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
 </body>
 </html>

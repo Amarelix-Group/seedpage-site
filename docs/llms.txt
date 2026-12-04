@@ -7,7 +7,7 @@
 - [Another week, another hacked website. Not yours.](https://seedpage.uk/en/): SeedPage makes websites that are only files: nothing to hack, nothing to patch, no hosting bill. Edit in your browser, publish to GitHub or Cloudflare.
 - [Documentation](https://seedpage.uk/en/docs/): How SeedPage works and how to use it: for authors, developers and administrators, with AI and the component catalog.
 - [For administrators](https://seedpage.uk/en/docs/admins/): Installing SeedPage, where sites are kept, Google and GitHub access, publishing, your own domain and security.
-- [AI](https://seedpage.uk/en/docs/ai/): The AI chat in the SeedPage console, and connecting your own AI agent (Claude, Codex, Gemini and others) through MCP.
+- [AI](https://seedpage.uk/en/docs/ai/): What AI can do in SeedPage, task by task, with requests to copy: in the console's chat or in the agent you already use. It never publishes or changes code.
 - [Your own agent, through MCP](https://seedpage.uk/en/docs/ai/agents/): Let the AI agent you already use, such as Claude Code, Codex or Gemini CLI, work on your sites: turning agents on, the key, connecting by command or by address.
 - [Antigravity](https://seedpage.uk/en/docs/ai/agents/antigravity/): Connect Google's Antigravity to SeedPage through its MCP configuration, so its agent can change your sites.
 - [Claude Code](https://seedpage.uk/en/docs/ai/agents/claude-code/): Connect Claude Code to SeedPage with one command, so it can create, translate and change pages of your sites from its chat.
