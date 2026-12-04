@@ -80,6 +80,7 @@
 - [The model](https://seedpage.uk/en/docs/developers/model/): SeedPage's concepts for developers: pages, templates, containers, components, fragments, collections, content types, themes, with AEM and Edge Delivery terms.
 - [The files of a site](https://seedpage.uk/en/docs/developers/site-files/): A site folder or Git repository file by file: settings, templates, pages, page settings, fragments, data, items, tags and assets, and the page file format.
 - [Writing templates](https://seedpage.uk/en/docs/developers/templates/): Writing a template by hand: the structure, locked and editable containers, policies, HTML elements, layout, and templates that lay out content types.
+- [Understanding a component](https://seedpage.uk/en/docs/developers/understanding-components/): How a component turns a table in a page into HTML: parse, prepare, resolve, render; what is in a component's folder; and its library page as its spec.
 - [The page editor](https://seedpage.uk/en/docs/editor/): A tour of the page editor: the top bar, the panel of components, content tree and assets, the canvas, and the Edit, Layout and Preview modes.
 - [Choices, lists and code](https://seedpage.uk/en/docs/editor/choice-fields/): The other fields of a component dialog: settings picked from a list, lists of links one a line, and code kept exactly as typed.
 - [The components panel](https://seedpage.uk/en/docs/editor/components-panel/): Adding components to a page: the groups of the components panel, the filter, which containers take which components, and dragging one into place.

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Understanding a component · SeedPage</title>
+  <meta name="description" content="How a component turns a table in a page into HTML: parse, prepare, resolve, render; what is in a component&#39;s folder; and its library page as its spec.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/understanding-components/">
+  <meta property="og:title" content="Understanding a component">
+  <meta property="og:description" content="How a component turns a table in a page into HTML: parse, prepare, resolve, render; what is in a component&#39;s folder; and its library page as its spec.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/understanding-components/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Understanding a component","item":"https://seedpage.uk/en/docs/developers/understanding-components/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Understanding a component</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Understanding a component</h1><p>A component is a typed piece of content: a quote, a set of cards, a hero. On a page it is a table, or an entry in a page file, with a name and rows of cells. Its folder says what fields it has and how it becomes HTML. Read one before you write or extend one.</p><h2 id="from-a-table-to-html">From a table to HTML</h2><p>The build takes every component through four steps:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Parse. The page, a Google Doc or a page file, is read into blocks: a component&#39;s name, its variants from the parentheses (quote (dark)), its id and its rows of cells. A cell is text, paragraphs, a link, an image or a list.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Prepare. A component can check what it was given and report warnings for the editor, such as an image that is missing or a list with nothing to show. A derived component is replaced by the component it extends, with its own name kept as a class.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Resolve. Links to pages and fragments become addresses, images become published files in several sizes, and data a component reads, such as a collection or a list of pages, is found.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Render. The component finds its fields in the cells and passes them to its Liquid markup, which writes the HTML. The page&#39;s template and layout place it.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Nothing of this runs when a visitor opens the page: the result is static HTML, with the component&#39;s CSS in the site&#39;s stylesheet and its script, if it has one, loaded only on pages that use it.</p><h2 id="the-folder-of-a-component">The folder of a component</h2><p>Every component, in SeedPage&#39;s core, in a theme or in a site, has the same parts:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>File</p></th><th scope="col"><p>What it holds</p></th><th scope="col"><p>Like, in AEM or EDS</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>component.json</p></td><td><p>Its fields and their kinds, variants, example, group, form, and what it extends.</p></td><td><p>The dialog; sling:resourceSuperType</p></td></tr>
+                            <tr><td><p>&lt;name&gt;.liquid</p></td><td><p>Its whole markup.</p></td><td><p>The HTL script</p></td></tr>
+                            <tr><td><p>&lt;part&gt;.liquid</p></td><td><p>One part of the markup, which another layer can replace alone.</p></td><td><p>An HTL include</p></td></tr>
+                            <tr><td><p>&lt;name&gt;.css</p></td><td><p>Its styles, with its own classes.</p></td><td><p>The block&#39;s CSS, a client library</p></td></tr>
+                            <tr><td><p>&lt;name&gt;.js</p></td><td><p>An optional decorate(block) that runs in the browser.</p></td><td><p>An EDS block&#39;s decorate()</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>SeedPage&#39;s own components are modules in src/components, with their markup in src/components/&lt;name&gt;/; a theme&#39;s are in themes/&lt;name&gt;/components/&lt;name&gt;/; a site&#39;s in conf/components/&lt;name&gt;/.</p><h2 id="reading-one-quote">Reading one: quote</h2><p>The quote component has four fields:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Fields</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{ &quot;name&quot;: &quot;text&quot;, &quot;kind&quot;: &quot;richtext&quot;, &quot;required&quot;: true }
+{ &quot;name&quot;: &quot;name&quot;, &quot;kind&quot;: &quot;text&quot; }
+{ &quot;name&quot;: &quot;roles&quot;, &quot;kind&quot;: &quot;text&quot; }
+{ &quot;name&quot;: &quot;photo&quot;, &quot;kind&quot;: &quot;image&quot; }</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Its code finds them in the cells, by name when the rows have names (text | ...) or in order when they do not, and gives them to its markup:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">quote.liquid</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&lt;figure class=&quot;{{ classes }}&quot;&gt;
+  &lt;blockquote class=&quot;quote__text&quot;&gt;{{ text }}&lt;/blockquote&gt;
+{%- if name != &quot;&quot; or photo %}
+  &lt;figcaption class=&quot;quote__by&quot;&gt;{% if photo %}{{ photo.html }}{% endif %}&lt;span class=&quot;quote__who&quot;&gt;&lt;span class=&quot;quote__name&quot;&gt;{{ name }}&lt;/span&gt;{% if roles != &quot;&quot; %}&lt;span class=&quot;quote__roles&quot;&gt;{{ roles }}&lt;/span&gt;{% endif %}&lt;/span&gt;&lt;/figcaption&gt;
+{%- endif %}
+&lt;/figure&gt;</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>classes is the component&#39;s class list: quote, plus quote--dark and so on for its variants.</li><li>Every value is escaped unless the component marked it as HTML it made itself, such as the formatted text and the photo&#39;s img element.</li><li>Classes follow one rule: the component&#39;s name for its root, name__part for its parts, name--variant for its variants. A test checks it for every component.</li></ul><h2 id="the-library-page-is-its-spec">The library page is its spec</h2><p>Every component has a page in the <a href="/en/docs/components/">component library</a> made from its own definition, so it is always current. It shows:</p><ul><li>what it is for and when not to use it, and its accessibility;</li><li>every variant, live, with the site&#39;s theme;</li><li>its fields and their kinds;</li><li>the table to write in a Google Doc, and the entry in a page file;</li><li>the HTML it writes and its classes: the part a theme styles;</li><li>how to extend it.</li></ul><p>When you change or extend a component, check its library page: if the example still renders and the classes are the ones your CSS expects, the component is right.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/components/">Components</a></li><li><a href="/en/docs/reference/field-kinds/">Field kinds</a></li><li><a href="/en/docs/developers/site-files/">The files of a site</a></li><li><a href="/en/docs/developers/model/">The model</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/model/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">The model</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/templates/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Writing templates</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#from-a-table-to-html">From a table to HTML</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-folder-of-a-component">The folder of a component</a></li>
+            <li class="toc__item"><a class="toc__link" href="#reading-one-quote">Reading one: quote</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-library-page-is-its-spec">The library page is its spec</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
