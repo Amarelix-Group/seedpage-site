@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Themes · SeedPage</title>
+  <meta name="description" content="SeedPage themes: every theme.json key, extending a theme, fonts, palettes, where your own theme lives, and the 14 themes that come with SeedPage.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/themes/">
+  <meta property="og:title" content="Themes">
+  <meta property="og:description" content="SeedPage themes: every theme.json key, extending a theme, fonts, palettes, where your own theme lives, and the 14 themes that come with SeedPage.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/themes/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Themes","item":"https://seedpage.uk/en/docs/developers/themes/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/styling/">Styling</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/themes/">Themes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Themes</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Themes</h1><p>A theme is everything about how a site looks: tokens, stylesheets, fonts, scripts, variants of components and components of its own. It is a folder of files in Git, never in Google Drive, so a change to it is reviewed and versioned like code. A site names its theme in the theme setting of conf/site; with none, it is base.</p><h2 id="a-theme-folder">A theme folder</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">themes/bistro/
+  theme.json            the manifest
+  css/                  stylesheets
+  fonts/                .woff2 files
+  components/&lt;name&gt;/    components of its own, and CSS for existing ones
+  locales/&lt;lang&gt;.json   texts its markup uses
+  images/               images its CSS uses</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Only theme.json is required. Files are referred to by their path inside the theme, and a path that leaves the theme is refused.</p><h2 id="theme-json">theme.json</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>What it holds</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>name</p></td><td><p>The theme&#39;s name, the same as its folder: lowercase letters, digits and hyphens. Required.</p></td></tr>
+                            <tr><td><p>version</p></td><td><p>Its version, such as 2.0.0.</p></td></tr>
+                            <tr><td><p>extends</p></td><td><p>The theme it builds on.</p></td></tr>
+                            <tr><td><p>tokens</p></td><td><p>Values of the design tokens: colours, fonts, sizes.</p></td></tr>
+                            <tr><td><p>palettes</p></td><td><p>Colour combinations offered when a site is made.</p></td></tr>
+                            <tr><td><p>contrast</p></td><td><p>Pairs of colours that must stay readable, with the least ratio.</p></td></tr>
+                            <tr><td><p>fonts</p></td><td><p>Font files: id and src, .woff2 only; preload: true to preload one.</p></td></tr>
+                            <tr><td><p>styles</p></td><td><p>Stylesheets: id and src; templates, blocks or media to narrow where they load.</p></td></tr>
+                            <tr><td><p>scripts</p></td><td><p>Scripts: id and src; load (module or async) and position (head or body-end).</p></td></tr>
+                            <tr><td><p>variants</p></td><td><p>For each component, the variants the author can choose.</p></td></tr>
+                            <tr><td><p>components</p></td><td><p>Components that extend another, with their own variants and defaults.</p></td></tr>
+                            <tr><td><p>grid</p></td><td><p>The CSS framework of the grid: bootstrap (the default) or tailwind, or an object with use and breakpoints.</p></td></tr>
+                            <tr><td><p>navCollapse</p></td><td><p>The breakpoint under which the menu folds into a button, such as lg. Default md.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Tokens, palettes, contrast, styles and variants are explained in <a href="/en/docs/developers/styling/">Styling</a>; components and variants in <a href="/en/docs/developers/extending-components/">Extending a component</a>; the grid in <a href="/en/docs/developers/layout/">Layout</a>.</p><p>A smaller example, Bistro&#39;s, cut short:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;name&quot;: &quot;bistro&quot;,
+  &quot;version&quot;: &quot;2.0.0&quot;,
+  &quot;extends&quot;: &quot;clean&quot;,
+  &quot;tokens&quot;: {
+    &quot;color-primary&quot;: &quot;#56735f&quot;,
+    &quot;font-heading&quot;: &quot;Marcellus, Georgia, serif&quot;
+  },
+  &quot;fonts&quot;: [
+    { &quot;id&quot;: &quot;marcellus&quot;, &quot;src&quot;: &quot;fonts/marcellus-latin-400-normal.woff2&quot; }
+  ],
+  &quot;variants&quot;: { &quot;hero&quot;: [&quot;panel&quot;] },
+  &quot;styles&quot;: [
+    { &quot;id&quot;: &quot;fonts&quot;, &quot;src&quot;: &quot;css/fonts.css&quot; },
+    { &quot;id&quot;: &quot;bistro&quot;, &quot;src&quot;: &quot;css/bistro.css&quot; }
+  ]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A mistake in theme.json stops the build with a message that names the theme and the key: an unknown component in variants, a missing file, two entries with the same id.</p><h2 id="extending-a-theme">Extending a theme</h2><p>A theme that extends another starts from all of it and changes only what it lists. Every starter theme extends clean, which extends base. What each key does along the chain:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>The child</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>tokens</p></td><td><p>Replaces the tokens it names; the others stay.</p></td></tr>
+                            <tr><td><p>styles, scripts, fonts</p></td><td><p>An entry with the same id replaces the parent&#39;s; a new id is added after the parent&#39;s.</p></td></tr>
+                            <tr><td><p>variants</p></td><td><p>Adds to the parent&#39;s.</p></td></tr>
+                            <tr><td><p>contrast</p></td><td><p>Adds to the parent&#39;s.</p></td></tr>
+                            <tr><td><p>palettes</p></td><td><p>Replaces the parent&#39;s list.</p></td></tr>
+                            <tr><td><p>grid, navCollapse</p></td><td><p>Replaces the parent&#39;s value.</p></td></tr>
+                            <tr><td><p>components/ files</p></td><td><p>A file with the same path replaces the parent&#39;s file.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>So the lightest theme of your own is a theme.json that extends one of SeedPage&#39;s, changes a few tokens and adds one stylesheet:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;name&quot;: &quot;acme&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;extends&quot;: &quot;ledger&quot;,
+  &quot;tokens&quot;: { &quot;color-primary&quot;: &quot;#1d4e89&quot;, &quot;color-dark&quot;: &quot;#14365f&quot; },
+  &quot;styles&quot;: [{ &quot;id&quot;: &quot;acme&quot;, &quot;src&quot;: &quot;css/acme.css&quot; }]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="where-your-own-theme-lives">Where your own theme lives</h2><p>SeedPage looks for a theme in its own themes first, so no theme can replace base or another of SeedPage&#39;s. After them it looks in the sources listed in the sites file: a folder on this computer, or a Git repository pinned to a tag or a branch. A repository is cloned once per version and kept.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">sites.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;themes&quot;: [{ &quot;git&quot;: &quot;https://github.com/acme/web-commons.git&quot;, &quot;ref&quot;: &quot;v1.2.0&quot; }],
+  &quot;sites&quot;: [
+    { &quot;name&quot;: &quot;shop&quot;, &quot;themes&quot;: [{ &quot;path&quot;: &quot;../shop-theme&quot; }] }
+  ]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>themes at the top apply to every site; a site&#39;s own come after them.</li><li>Each folder of a source that holds a theme.json is a theme, so one repository can hold a company&#39;s shared theme and each site&#39;s theme over it.</li><li>Only the sites file names sources, never the site&#39;s settings in Drive: a theme is code, and only the people who run SeedPage choose code.</li><li>To move a site to a new version of the shared theme, change ref and build again.</li></ul><h2 id="fonts">Fonts</h2><p>A theme carries its fonts as files, so pages never call a font service and nothing is sent to anyone when a page opens. Two steps:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Put the .woff2 files in fonts/ and list each under fonts in theme.json, with preload: true for the one the first screen needs, if any.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Write the @font-face rules in a stylesheet such as css/fonts.css, with paths from the stylesheet to the file, and use the family in a token.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">css/fonts.css</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">@font-face {
+  font-family: &quot;Marcellus&quot;;
+  font-weight: 400;
+  font-display: optional;
+  src: url(&quot;../fonts/marcellus-latin-400-normal.woff2&quot;) format(&quot;woff2&quot;);
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>font-display: optional keeps the page from moving when the font arrives late; the text then stays in the fallback font for that visit. Keep a fallback in the token close in width to the font, such as Georgia, serif after a serif. Fonts with an open licence, such as those of Google Fonts, can be copied into a theme.</p><h2 id="theme-texts">Theme texts</h2><p>Words a theme&#39;s markup writes by itself, such as a button&#39;s &quot;More dates&quot;, go in locales/&lt;language&gt;.json, a key and its text, one file per language. Liquid reads them with the t filter; see Creating a component.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">locales/en.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{ &quot;more-dates&quot;: &quot;More dates&quot; }</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="seeing-a-theme">Seeing a theme</h2><p>The component library shows every component of a theme with each variant, as the site would. Build it after a change to check it:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">npm run library -- <span class="code__keyword">--theme</span> bistro <span class="code__keyword">--out</span> dist/library</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-themes-that-come-with-seedpage">The themes that come with SeedPage</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Theme</p></th><th scope="col"><p>Starter</p></th><th scope="col"><p>The look</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>base</p></td><td><p>none</p></td><td><p>Neutral and plain, the default of every site. Every other theme builds on it.</p></td></tr>
+                            <tr><td><p>clean</p></td><td><p>none</p></td><td><p>The page at a reading width, the logo and menu on one line, a quiet footer. The starter themes extend it.</p></td></tr>
+                            <tr><td><p>atelier</p></td><td><p>portfolio</p></td><td><p>A dark studio portfolio: large type, big frameless photos, one orange for what can be clicked.</p></td></tr>
+                            <tr><td><p>bistro</p></td><td><p>restaurant</p></td><td><p>Airy art deco for restaurants and cafés: white and sage, gold line work, Marcellus capitals.</p></td></tr>
+                            <tr><td><p>brass</p></td><td><p>barber</p></td><td><p>A barbershop: navy and brass on bone, a slab serif, black and white photos in brass frames.</p></td></tr>
+                            <tr><td><p>canteen</p></td><td><p>menu</p></td><td><p>A menu read on a phone: heavy headings, white sheets on a warm page, one bright accent.</p></td></tr>
+                            <tr><td><p>clay</p></td><td><p>shop</p></td><td><p>A shop for handmade things: sand and terracotta, soft round shapes, photos in arches.</p></td></tr>
+                            <tr><td><p>current</p></td><td><p>ngo</p></td><td><p>A cause that asks you to join: river teal and sun yellow, waves, big numbers for impact.</p></td></tr>
+                            <tr><td><p>journal</p></td><td><p>blog</p></td><td><p>A printed magazine: a masthead between rules, Playfair Display headlines, one red.</p></td></tr>
+                            <tr><td><p>launch</p></td><td><p>product</p></td><td><p>A software product: Inter, a dark cover with the product&#39;s screen, feature tiles, prices.</p></td></tr>
+                            <tr><td><p>ledger</p></td><td><p>business</p></td><td><p>Professional offices: a serif for headings, linen backgrounds, deep green bands.</p></td></tr>
+                            <tr><td><p>serene</p></td><td><p>wellness</p></td><td><p>Yoga, pilates and care: lilac and plum on warm milk, a soft serif, photos in pill shapes.</p></td></tr>
+                            <tr><td><p>seedpage</p></td><td><p>none</p></td><td><p>This site: SeedPage&#39;s brand over launch.</p></td></tr>
+                            <tr><td><p>senda</p></td><td><p>none</p></td><td><p>Senda, the sample travel site: its own components, Bootstrap grid and Source Sans.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Each starter theme offers five palettes. Any installed theme can be named in a site&#39;s settings, whatever starter the site came from.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/developers/styling/">Styling</a></li><li><a href="/en/docs/developers/extending-components/">Extending a component</a></li><li><a href="/en/docs/developers/creating-components/">Creating a component</a></li><li><a href="/en/docs/developers/layout/">Layout</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/model/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">The model</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/understanding-components/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Understanding a component</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#a-theme-folder">A theme folder</a></li>
+            <li class="toc__item"><a class="toc__link" href="#theme-json">theme.json</a></li>
+            <li class="toc__item"><a class="toc__link" href="#extending-a-theme">Extending a theme</a></li>
+            <li class="toc__item"><a class="toc__link" href="#where-your-own-theme-lives">Where your own theme lives</a></li>
+            <li class="toc__item"><a class="toc__link" href="#fonts">Fonts</a></li>
+            <li class="toc__item"><a class="toc__link" href="#theme-texts">Theme texts</a></li>
+            <li class="toc__item"><a class="toc__link" href="#seeing-a-theme">Seeing a theme</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-themes-that-come-with-seedpage">The themes that come with SeedPage</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>

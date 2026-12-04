@@ -83,6 +83,7 @@
 - [The files of a site](https://seedpage.uk/en/docs/developers/site-files/): A site folder or Git repository file by file: settings, templates, pages, page settings, fragments, data, items, tags and assets, and the page file format.
 - [Styling](https://seedpage.uk/en/docs/developers/styling/): Where a CSS rule goes in SeedPage: tokens, a theme stylesheet, a variant, a component's CSS or an external stylesheet, with load order, scopes and contrast.
 - [Writing templates](https://seedpage.uk/en/docs/developers/templates/): Writing a template by hand: the structure, locked and editable containers, policies, HTML elements, layout, and templates that lay out content types.
+- [Themes](https://seedpage.uk/en/docs/developers/themes/): SeedPage themes: every theme.json key, extending a theme, fonts, palettes, where your own theme lives, and the 14 themes that come with SeedPage.
 - [Understanding a component](https://seedpage.uk/en/docs/developers/understanding-components/): How a component turns a table in a page into HTML: parse, prepare, resolve, render; what is in a component's folder; and its library page as its spec.
 - [The page editor](https://seedpage.uk/en/docs/editor/): A tour of the page editor: the top bar, the panel of components, content tree and assets, the canvas, and the Edit, Layout and Preview modes.
 - [Choices, lists and code](https://seedpage.uk/en/docs/editor/choice-fields/): The other fields of a component dialog: settings picked from a list, lists of links one a line, and code kept exactly as typed.
