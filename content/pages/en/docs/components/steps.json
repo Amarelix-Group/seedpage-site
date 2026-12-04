@@ -140,13 +140,15 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "untitled_step"
           },
-          "Step {number} has no title, so it is left out. Write what the step is in its first cell."
+          "Step {number} has no title, so it is left out. Write what the step is in its first cell.",
+          "Write the step's title in its first cell."
         ]
       ],
       "id": "d458806fc480"

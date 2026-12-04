@@ -208,13 +208,15 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "empty_teaser"
           },
-          "A teaser has no image, title, text or link and was left out."
+          "A teaser has no image, title, text or link and was left out.",
+          "Fill in at least a title or a link, or remove the teaser."
         ]
       ],
       "id": "f32488b63fd0"

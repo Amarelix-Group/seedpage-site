@@ -152,13 +152,15 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "unknown_share_network"
           },
-          "Unknown share network \"{network}\" was skipped."
+          "Unknown share network \"{network}\" was skipped.",
+          "Use one of the networks the share component offers."
         ]
       ],
       "id": "b88304e3ea23"

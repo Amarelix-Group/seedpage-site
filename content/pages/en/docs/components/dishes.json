@@ -247,13 +247,15 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "unknown_data_source"
           },
-          "No collection named \"{source}\" in the data folder."
+          "No collection named \"{source}\" in the data folder.",
+          "Choose a collection that exists in content/data, or create it."
         ]
       ],
       "id": "55eb047a7f20"

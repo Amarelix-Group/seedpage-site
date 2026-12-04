@@ -198,13 +198,15 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "incomplete_fact"
           },
-          "The fact \"{label}\" has no value."
+          "The fact \"{label}\" has no value.",
+          "Fill in the fact's value, or remove the fact."
         ]
       ],
       "id": "1f6f6cfec333"

@@ -20,91 +20,106 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "broken_link"
           },
-          "Link to a file outside the site: {fileId}"
+          "Link to a file outside the site: {fileId}",
+          "Link to a page or file of the site instead, or to its public address."
         ],
         [
           {
             "text": "duplicate_url"
           },
-          "Two Docs map to {path}: {files}"
+          "Two Docs map to {path}: {files}",
+          "Rename or move one of the pages so each has its own address."
         ],
         [
           {
             "text": "empty_list_pages"
           },
-          "No pages to list under {prefix}"
+          "No pages to list under {prefix}",
+          "Add pages under that folder, or point the list at another one."
         ],
         [
           {
             "text": "invalid_date"
           },
-          "The date \"{value}\" is not written as YYYY-MM-DD; the Doc's last change is used."
+          "The date \"{value}\" is not written as YYYY-MM-DD; the Doc's last change is used.",
+          "Write the date as YYYY-MM-DD, such as 2026-12-04."
         ],
         [
           {
             "text": "invalid_list_setting"
           },
-          "Page list setting \"{setting}\" has an invalid value \"{value}\"; it was ignored."
+          "Page list setting \"{setting}\" has an invalid value \"{value}\"; it was ignored.",
+          "Pick one of the values the list's dialog offers."
         ],
         [
           {
             "text": "max_depth_exceeded"
           },
-          "Folders nested too deep at {path}; deeper levels are ignored."
+          "Folders nested too deep at {path}; deeper levels are ignored.",
+          "Move the deepest pages up a level."
         ],
         [
           {
             "text": "missing_folder"
           },
-          "Folder /{folder} is missing."
+          "Folder /{folder} is missing.",
+          "Create the folder named."
         ],
         [
           {
             "text": "missing_template"
           },
-          "The template {template} does not exist; the page uses the template page."
+          "The template {template} does not exist; the page uses the template page.",
+          "Choose a template that exists in the page's properties, or create the template."
         ],
         [
           {
             "text": "missing_title"
           },
-          "The page has no Heading 1, so it has no title: write its title as a Heading 1 in the Doc."
+          "The page has no Heading 1, so it has no title: write its title as a Heading 1 in the Doc.",
+          "Give the page a title: a Heading 1 at the top of its Google Doc, or its title in a folder or Git site."
         ],
         [
           {
             "text": "page_outside_language"
           },
-          "The page {path} is not inside a language folder of the site; it is not published."
+          "The page {path} is not inside a language folder of the site; it is not published.",
+          "Move the page into a language folder, such as pages/en/."
         ],
         [
           {
             "text": "page_settings_moved"
           },
-          "The settings of {path} are at {settings}; the Doc moved without them. Open the page in the author interface to put them back beside it."
+          "The settings of {path} are at {settings}; the Doc moved without them. Open the page in the author interface to put them back beside it.",
+          "Open the page in the editor, which puts its settings back beside it."
         ],
         [
           {
             "text": "page_without_parent"
           },
-          "The page {path} is not published: the page above it, {parent}, does not exist. Create it first."
+          "The page {path} is not published: the page above it, {parent}, does not exist. Create it first.",
+          "Create the page above it first."
         ],
         [
           {
             "text": "unknown_page_property"
           },
-          "The page settings have a property \"{key}\" SeedPage does not know; it is ignored."
+          "The page settings have a property \"{key}\" SeedPage does not know; it is ignored.",
+          "Remove the row, or correct the key to one listed in Page properties."
         ],
         [
           {
             "text": "unreadable_page"
           },
-          "The Doc of this page could not be read: {detail}"
+          "The Doc of this page could not be read: {detail}",
+          "Check that the page's file still exists and can be opened, then build again."
         ]
       ],
       "id": "0a51b1d9fdd0"
@@ -117,55 +132,64 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "broken_internal_link"
           },
-          "A link goes to {href}, and no page of the site has that address: link to an existing page."
+          "A link goes to {href}, and no page of the site has that address: link to an existing page.",
+          "Link to a page that exists, or create the page."
         ],
         [
           {
             "text": "duplicate_title"
           },
-          "Several pages have the title \"{title}\": {paths}. Give each page its own title."
+          "Several pages have the title \"{title}\": {paths}. Give each page its own title.",
+          "Give each page its own title."
         ],
         [
           {
             "text": "invalid_link_rule"
           },
-          "{key} has \"{value}\", which is not a domain. It is left out."
+          "{key} has \"{value}\", which is not a domain. It is left out.",
+          "Write a domain, such as example.com, or external for nofollow_links."
         ],
         [
           {
             "text": "long_description"
           },
-          "The description has {length} characters; search engines show about {max}."
+          "The description has {length} characters; search engines show about {max}.",
+          "Shorten the description to about 160 characters."
         ],
         [
           {
             "text": "long_title"
           },
-          "The title has {length} characters; search engines show about {max}. Shorten the Heading 1 of the Doc."
+          "The title has {length} characters; search engines show about {max}. Shorten the Heading 1 of the Doc.",
+          "Shorten the page's title to about 60 characters."
         ],
         [
           {
             "text": "missing_alt"
           },
-          "An image has no description ({image}): describe it for people who cannot see it and for search engines."
+          "An image has no description ({image}): describe it for people who cannot see it and for search engines.",
+          "Describe the image in the description field of its component."
         ],
         [
           {
             "text": "missing_description"
           },
-          "The page has no description: add a description to its page properties. Search engines and shared links show it."
+          "The page has no description: add a description to its page properties. Search engines and shared links show it.",
+          "Write a description in the page's properties, of about 150 characters."
         ],
         [
           {
             "text": "sponsored_internal_domain"
           },
-          "sponsored_links names {value}, the site's own domain. Links inside the site are never marked."
+          "sponsored_links names {value}, the site's own domain. Links inside the site are never marked.",
+          "Remove the site's own domain from sponsored_links."
         ]
       ],
       "id": "77f113617356"
@@ -178,37 +202,43 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "empty_image"
           },
-          "Image is empty: {source}"
+          "Image is empty: {source}",
+          "Replace the image with a file that has content."
         ],
         [
           {
             "text": "image_download_failed"
           },
-          "Image could not be downloaded: {source}"
+          "Image could not be downloaded: {source}",
+          "Check that the image still exists and that the site's account can open it, then build again."
         ],
         [
           {
             "text": "invalid_favicon"
           },
-          "The favicon \"{favicon}\" was not used: name a PNG or ICO file of content/assets (SVG is not accepted)."
+          "The favicon \"{favicon}\" was not used: name a PNG or ICO file of content/assets (SVG is not accepted).",
+          "Upload a PNG or ICO file named favicon to content/assets."
         ],
         [
           {
             "text": "invalid_image"
           },
-          "Image is not valid: {source}"
+          "Image is not valid: {source}",
+          "Replace it with a JPEG, PNG, WebP, GIF or SVG file."
         ],
         [
           {
             "text": "invalid_logo"
           },
-          "The logo \"{value}\" is not an image in the assets folder; the site name is shown instead."
+          "The logo \"{value}\" is not an image in the assets folder; the site name is shown instead.",
+          "Set logo to the name of an image in content/assets."
         ]
       ],
       "id": "f9f2c5958c82"
@@ -221,43 +251,50 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "fragment_cycle"
           },
-          "The fragment {fragment} shows itself, directly or through another fragment; it is left out there."
+          "The fragment {fragment} shows itself, directly or through another fragment; it is left out there.",
+          "Remove the fragment from inside itself, or from the fragment that leads back to it."
         ],
         [
           {
             "text": "fragment_outside_language"
           },
-          "The fragment {path} is not inside a language folder of the site; no page uses it."
+          "The fragment {path} is not inside a language folder of the site; no page uses it.",
+          "Move the fragment into a language folder, such as fragments/en/."
         ],
         [
           {
             "text": "fragment_too_deep"
           },
-          "The fragment {fragment} is inside too many fragments (more than three); it is left out."
+          "The fragment {fragment} is inside too many fragments (more than three); it is left out.",
+          "Put the fragment directly in a page or in a fragment fewer levels down."
         ],
         [
           {
             "text": "fragment_without_link"
           },
-          "A fragment component names no fragment: link it to the fragment's Doc."
+          "A fragment component names no fragment: link it to the fragment's Doc.",
+          "Open the component and choose the fragment it shows."
         ],
         [
           {
             "text": "fragment_without_name"
           },
-          "Template {template}: the fragment component \"{component}\" names no fragment."
+          "Template {template}: the fragment component \"{component}\" names no fragment.",
+          "Name the fragment the template row shows."
         ],
         [
           {
             "text": "missing_fragment"
           },
-          "The fragment {fragment} does not exist in this page's language."
+          "The fragment {fragment} does not exist in this page's language.",
+          "Create the fragment in this language, or translate it from the Fragments section."
         ]
       ],
       "id": "0eac0e802621"
@@ -270,91 +307,106 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "closing_marker_in_simple_mode"
           },
-          "The site uses simple containers, which have no closing marker: \"/{container}\" (block {at}) is ignored."
+          "The site uses simple containers, which have no closing marker: \"/{container}\" (block {at}) is ignored.",
+          "Remove the closing marker, or set container_mode to nested."
         ],
         [
           {
             "text": "component_not_allowed"
           },
-          "The container {container} does not take {type} components (policy {policy}); it is not shown."
+          "The container {container} does not take {type} components (policy {policy}); it is not shown.",
+          "Move the component to a container that takes it, or add its kind to the container's policy."
         ],
         [
           {
             "text": "container_named_like_component"
           },
-          "Template {template}: the container \"{component}\" has the name of a component; rename it so the Doc can tell them apart."
+          "Template {template}: the container \"{component}\" has the name of a component; rename it so the Doc can tell them apart.",
+          "Rename the container, such as main or sidebar."
         ],
         [
           {
             "text": "content_outside_container"
           },
-          "Content before any container marker (block {at}) is not shown: put it after the marker of the container it belongs to."
+          "Content before any container marker (block {at}) is not shown: put it after the marker of the container it belongs to.",
+          "Move the content after the marker of its container, or add the marker above it."
         ],
         [
           {
             "text": "duplicate_container_marker"
           },
-          "The container {container} is marked twice (block {at}); its content continues in the same container."
+          "The container {container} is marked twice (block {at}); its content continues in the same container.",
+          "Remove the second marker."
         ],
         [
           {
             "text": "editable_not_container"
           },
-          "Template {template}: only containers can be editable; \"{component}\" stays locked."
+          "Template {template}: only containers can be editable; \"{component}\" stays locked.",
+          "Set editable only on container rows."
         ],
         [
           {
             "text": "invalid_container_mode"
           },
-          "container_mode is \"{value}\"; it must be simple or nested. Simple is used."
+          "container_mode is \"{value}\"; it must be simple or nested. Simple is used.",
+          "Set container_mode to simple or nested."
         ],
         [
           {
             "text": "misplaced_container_marker"
           },
-          "The template container {container} (block {at}) is inside another container; template containers must be at the top of the Doc."
+          "The template container {container} (block {at}) is inside another container; template containers must be at the top of the Doc.",
+          "Move the template container's marker to the top level of the Doc."
         ],
         [
           {
             "text": "missing_container_marker"
           },
-          "The Doc has no marker for the container {container}: add a one-cell table with \"{container}\" before its content."
+          "The Doc has no marker for the container {container}: add a one-cell table with \"{container}\" before its content.",
+          "Add a one-cell table with the container's name before its content."
         ],
         [
           {
             "text": "nested_container_in_simple_mode"
           },
-          "The site uses simple containers, which do not nest: the container marker at block {at} is ignored."
+          "The site uses simple containers, which do not nest: the container marker at block {at} is ignored.",
+          "Move the marker to the top of the Doc, or set container_mode to nested."
         ],
         [
           {
             "text": "template_without_editable_container"
           },
-          "Template {template} has no editable container, so pages made from it show no content of their own."
+          "Template {template} has no editable container, so pages made from it show no content of their own.",
+          "Mark one container of the template as editable."
         ],
         [
           {
             "text": "unclosed_container"
           },
-          "The container {container} is never closed: add \"/{container}\" where it ends."
+          "The container {container} is never closed: add \"/{container}\" where it ends.",
+          "Add the closing marker where the container ends."
         ],
         [
           {
             "text": "unexpected_closing_marker"
           },
-          "\"/{container}\" (block {at}) does not close the open container ({expected}); it is ignored."
+          "\"/{container}\" (block {at}) does not close the open container ({expected}); it is ignored.",
+          "Close the containers in the order they were opened."
         ],
         [
           {
             "text": "unknown_container"
           },
-          "\"{container}\" (block {at}) is not an editable container of this page's template; the content after it is not shown."
+          "\"{container}\" (block {at}) is not an editable container of this page's template; the content after it is not shown.",
+          "Rename the marker to an editable container of the page's template."
         ]
       ],
       "id": "1dd2ad5abc66"
@@ -367,109 +419,127 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "duplicate_component_id"
           },
-          "Template {template}: component_id \"{component}\" appears twice; the second row is ignored."
+          "Template {template}: component_id \"{component}\" appears twice; the second row is ignored.",
+          "Give each row of the structure its own component_id."
         ],
         [
           {
             "text": "duplicate_layout_row"
           },
-          "The layout has two rows for {component}; the last one is used."
+          "The layout has two rows for {component}; the last one is used.",
+          "Keep one layout row per component."
         ],
         [
           {
             "text": "duplicate_policy"
           },
-          "The policy \"{policy}\" is defined twice; the last row is used."
+          "The policy \"{policy}\" is defined twice; the last row is used.",
+          "Keep one row per policy in conf/policies."
         ],
         [
           {
             "text": "invalid_component_id"
           },
-          "Template {template}: \"{value}\" is not a valid component_id (lowercase letters, digits and hyphens, starting with a letter)."
+          "Template {template}: \"{value}\" is not a valid component_id (lowercase letters, digits and hyphens, starting with a letter).",
+          "Rename the row with lowercase letters, digits and hyphens, starting with a letter."
         ],
         [
           {
             "text": "invalid_custom_class"
           },
-          "\"{value}\" is not a valid CSS class for {component}; it is ignored."
+          "\"{value}\" is not a valid CSS class for {component}; it is ignored.",
+          "Use letters, digits, hyphens and underscores, starting with a letter or hyphen."
         ],
         [
           {
             "text": "invalid_element"
           },
-          "\"{value}\" is not an element a component can use (div, section, article, aside, nav, main, header, footer)."
+          "\"{value}\" is not an element a component can use (div, section, article, aside, nav, main, header, footer).",
+          "Choose one of the elements the message lists."
         ],
         [
           {
             "text": "invalid_element_id"
           },
-          "\"{value}\" is not a valid element id for {component} (letters, digits, hyphens and underscores, starting with a letter)."
+          "\"{value}\" is not a valid element id for {component} (letters, digits, hyphens and underscores, starting with a letter).",
+          "Use letters, digits, hyphens and underscores, starting with a letter."
         ],
         [
           {
             "text": "invalid_grid_breakpoint"
           },
-          "The theme sets the breakpoint {name} to \"{value}\"; only the framework's breakpoints can change, in pixels (1280px)."
+          "The theme sets the breakpoint {name} to \"{value}\"; only the framework's breakpoints can change, in pixels (1280px).",
+          "Change only the framework's breakpoints, in pixels, such as \"xl\": \"1280px\"."
         ],
         [
           {
             "text": "invalid_hidden_breakpoint"
           },
-          "{component} is hidden at \"{breakpoint}\", which is not a breakpoint of the theme's grid."
+          "{component} is hidden at \"{breakpoint}\", which is not a breakpoint of the theme's grid.",
+          "Use a breakpoint of the theme's grid."
         ],
         [
           {
             "text": "invalid_offset"
           },
-          "The offset \"{value}\" of {component} is not valid; write a breakpoint and the empty columns before it, as md:1 (0 to 11)."
+          "The offset \"{value}\" of {component} is not valid; write a breakpoint and the empty columns before it, as md:1 (0 to 11).",
+          "Write a breakpoint and a number of columns from 0 to 11, such as md:1."
         ],
         [
           {
             "text": "invalid_parent"
           },
-          "Template {template}: \"{component}\" names \"{parent}\" as its parent, which is not a container of the template; it is placed at the top."
+          "Template {template}: \"{component}\" names \"{parent}\" as its parent, which is not a container of the template; it is placed at the top.",
+          "Name a container of the same template as the parent, or leave it empty."
         ],
         [
           {
             "text": "invalid_span"
           },
-          "The span of {component} at {breakpoint} is \"{value}\"; it must be a number from 1 to 12."
+          "The span of {component} at {breakpoint} is \"{value}\"; it must be a number from 1 to 12.",
+          "Write a number from 1 to 12."
         ],
         [
           {
             "text": "invalid_width"
           },
-          "\"{value}\" is not a width: content (the reading width), band (its background edge to edge) or full (all of it edge to edge)."
+          "\"{value}\" is not a width: content (the reading width), band (its background edge to edge) or full (all of it edge to edge).",
+          "Choose content, band or full."
         ],
         [
           {
             "text": "unknown_grid_adapter"
           },
-          "The theme asks for the grid \"{name}\", which SeedPage does not have; Bootstrap is used."
+          "The theme asks for the grid \"{name}\", which SeedPage does not have; Bootstrap is used.",
+          "Set the theme's grid to bootstrap or tailwind."
         ],
         [
           {
             "text": "unknown_layout_column"
           },
-          "The layout has a column \"{column}\", which is not a breakpoint of the theme's grid nor a setting; it is ignored."
+          "The layout has a column \"{column}\", which is not a breakpoint of the theme's grid nor a setting; it is ignored.",
+          "Rename the column to a breakpoint of the theme's grid (sm, md, lg...) or remove it."
         ],
         [
           {
             "text": "unknown_layout_component"
           },
-          "Template {template}: the layout has a row for \"{component}\", which is not in the structure."
+          "Template {template}: the layout has a row for \"{component}\", which is not in the structure.",
+          "Remove the layout row, or add the component to the structure."
         ],
         [
           {
             "text": "unknown_policy"
           },
-          "Template {template}: the container {container} uses the policy \"{policy}\", which conf/policies does not define; it takes every component."
+          "Template {template}: the container {container} uses the policy \"{policy}\", which conf/policies does not define; it takes every component.",
+          "Define the policy in conf/policies, or correct its name in the template."
         ]
       ],
       "id": "4de0bc80a4f0"
@@ -482,37 +552,43 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "invalid_nav_setting"
           },
-          "The menu's {setting} is \"{value}\"; depth is 0, 1 or 2, order is title or manual, and open is all or current."
+          "The menu's {setting} is \"{value}\"; depth is 0, 1 or 2, order is title or manual, and open is all or current.",
+          "Pick one of the values the menu's dialog offers."
         ],
         [
           {
             "text": "nav_item_hidden"
           },
-          "The menu lists {path}, which is hidden from navigation; it is not shown."
+          "The menu lists {path}, which is hidden from navigation; it is not shown.",
+          "Show the page in navigation in its properties, or remove it from the menu."
         ],
         [
           {
             "text": "nav_item_not_page"
           },
-          "The menu lists {href}, which is not a page of the site."
+          "The menu lists {href}, which is not a page of the site.",
+          "Link the menu entry to a page of the site."
         ],
         [
           {
             "text": "nav_root_not_page"
           },
-          "The menu's navigation root, {href}, is not a page of the site."
+          "The menu's navigation root, {href}, is not a page of the site.",
+          "Choose a page of the site as the menu's root."
         ],
         [
           {
             "text": "nav_too_many_links"
           },
-          "The menu has {count} links (more than {max}): every page carries them all. Set its depth to 0 or list fewer pages."
+          "The menu has {count} links (more than {max}): every page carries them all. Set its depth to 0 or list fewer pages.",
+          "Set the menu's depth to 0, or list fewer pages by hand."
         ]
       ],
       "id": "0ba030e912fc"
@@ -525,193 +601,225 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "channel_without_parent"
           },
-          "The page {parent}, under which the items of \"{model}\" go, does not exist."
+          "The page {parent}, under which the items of \"{model}\" go, does not exist.",
+          "Create the page named, or choose another parent in the channel."
         ],
         [
           {
             "text": "duplicate_channel"
           },
-          "The model \"{model}\" has two channels for the site \"{site}\": only the first is used."
+          "The model \"{model}\" has two channels for the site \"{site}\": only the first is used.",
+          "Keep one channel per site in the content type's channels."
         ],
         [
           {
             "text": "duplicate_item_slug"
           },
-          "The item \"{path}\" has the address {address}, already taken by \"{first}\": give it another name."
+          "The item \"{path}\" has the address {address}, already taken by \"{first}\": give it another name.",
+          "Rename one of the two items."
         ],
         [
           {
             "text": "duplicate_model_field"
           },
-          "The model \"{model}\" has the field \"{field}\" twice: only the first counts."
+          "The model \"{model}\" has the field \"{field}\" twice: only the first counts.",
+          "Rename or remove one of the two fields."
         ],
         [
           {
             "text": "invalid_binding"
           },
-          "The component \"{component}\" of the template cannot show the item fields given for \"{field}\"."
+          "The component \"{component}\" of the template cannot show the item fields given for \"{field}\".",
+          "Bind the field to a component that can show its kind of value, in the template."
         ],
         [
           {
             "text": "invalid_field_name"
           },
-          "The field \"{value}\" of the model \"{model}\" needs a name of lowercase letters, digits, hyphens or underscores."
+          "The field \"{value}\" of the model \"{model}\" needs a name of lowercase letters, digits, hyphens or underscores.",
+          "Rename the field with lowercase letters, digits, hyphens or underscores."
         ],
         [
           {
             "text": "invalid_item_value"
           },
-          "The value of \"{field}\" is not a valid {type}: it is left out."
+          "The value of \"{field}\" is not a valid {type}: it is left out.",
+          "Correct the value to the field's type: a date as YYYY-MM-DD, a number with digits, an address with https."
         ],
         [
           {
             "text": "invalid_model_name"
           },
-          "The content model \"{model}\" needs a name of lowercase letters, digits and hyphens."
+          "The content model \"{model}\" needs a name of lowercase letters, digits and hyphens.",
+          "Rename the content type with lowercase letters, digits and hyphens."
         ],
         [
           {
             "text": "item_extra_content"
           },
-          "This item has content besides its table of fields: only the table is shown."
+          "This item has content besides its table of fields: only the table is shown.",
+          "Move the extra content into the item's fields, or remove it."
         ],
         [
           {
             "text": "item_field_without_model"
           },
-          "The field \"{field}\" of the model \"{model}\" points at other items: name their model in its options column."
+          "The field \"{field}\" of the model \"{model}\" points at other items: name their model in its options column.",
+          "Name the content type it points at in the field's options column."
         ],
         [
           {
             "text": "item_missing_required"
           },
-          "The required field \"{field}\" is empty: this item gets no page until it is filled in."
+          "The required field \"{field}\" is empty: this item gets no page until it is filled in.",
+          "Fill in the field in the item."
         ],
         [
           {
             "text": "item_model_mismatch"
           },
-          "This item's table is named \"{table}\" but it is in the folder of the model \"{model}\": it is read as {model}."
+          "This item's table is named \"{table}\" but it is in the folder of the model \"{model}\": it is read as {model}.",
+          "Move the item to its content type's folder, or rename its table."
         ],
         [
           {
             "text": "item_not_on_site"
           },
-          "\"{target}\", chosen for this list, has no page on this site: it is left out."
+          "\"{target}\", chosen for this list, has no page on this site: it is left out.",
+          "Choose items that have a page on this site, or give their type a channel here."
         ],
         [
           {
             "text": "item_outside_language"
           },
-          "The item \"{path}\" is not in a language folder of the items."
+          "The item \"{path}\" is not in a language folder of the items.",
+          "Move the item into a language folder, such as items/<type>/en/."
         ],
         [
           {
             "text": "item_reference_not_found"
           },
-          "The field \"{field}\" names \"{target}\", which is no complete item of the site: it is left empty."
+          "The field \"{field}\" names \"{target}\", which is no complete item of the site: it is left empty.",
+          "Choose an item that exists and has its required fields filled in."
         ],
         [
           {
             "text": "item_slug_taken"
           },
-          "The address {address} of the item \"{path}\" is already a page's: the page keeps it."
+          "The address {address} of the item \"{path}\" is already a page's: the page keeps it.",
+          "Rename the item or the page so their addresses differ."
         ],
         [
           {
             "text": "item_without_table"
           },
-          "This item has no table with its fields."
+          "This item has no table with its fields.",
+          "Add the table of the item's fields; an item made in the console has it."
         ],
         [
           {
             "text": "model_data_clash"
           },
-          "The collection {path} has the name of the model \"{model}\": the model's items are published there instead."
+          "The collection {path} has the name of the model \"{model}\": the model's items are published there instead.",
+          "Rename the collection or the content type."
         ],
         [
           {
             "text": "model_named_like_component"
           },
-          "The content model \"{model}\" has a component's name: give it another one."
+          "The content model \"{model}\" has a component's name: give it another one.",
+          "Rename the content type so it does not take a component's name."
         ],
         [
           {
             "text": "model_not_allowed"
           },
-          "The template of the page {parent} does not take items of \"{model}\": add it to that template's allowed models."
+          "The template of the page {parent} does not take items of \"{model}\": add it to that template's allowed models.",
+          "Add the content type to the allowed models of that page's template."
         ],
         [
           {
             "text": "model_without_fields"
           },
-          "The content model \"{model}\" has no fields."
+          "The content model \"{model}\" has no fields.",
+          "Add fields to the content type."
         ],
         [
           {
             "text": "model_without_template"
           },
-          "The content model \"{model}\" names no template: its items get no pages."
+          "The content model \"{model}\" names no template: its items get no pages.",
+          "Choose the template its items use in the content type's settings."
         ],
         [
           {
             "text": "no_canonical_channel"
           },
-          "The model \"{model}\" goes to several sites and none is marked canonical: the first one is."
+          "The model \"{model}\" goes to several sites and none is marked canonical: the first one is.",
+          "Mark one channel as canonical, the one search engines should show."
         ],
         [
           {
             "text": "option_without_choices"
           },
-          "The field \"{field}\" of the model \"{model}\" is a choice without options: list them in its options column."
+          "The field \"{field}\" of the model \"{model}\" is a choice without options: list them in its options column.",
+          "List the choices in the field's options column, separated by commas."
         ],
         [
           {
             "text": "unknown_field_type"
           },
-          "The field \"{field}\" of the model \"{model}\" has an unknown type \"{type}\": it is read as text."
+          "The field \"{field}\" of the model \"{model}\" has an unknown type \"{type}\": it is read as text.",
+          "Choose one of the field types listed in Field kinds."
         ],
         [
           {
             "text": "unknown_item_field"
           },
-          "The field \"{field}\" is not one of the model \"{model}\": it is kept but not shown."
+          "The field \"{field}\" is not one of the model \"{model}\": it is kept but not shown.",
+          "Add the field to the content type, or remove it from the item."
         ],
         [
           {
             "text": "unknown_item_model"
           },
-          "The item \"{path}\" is in the folder of \"{model}\", which is no content model of the site."
+          "The item \"{path}\" is in the folder of \"{model}\", which is no content model of the site.",
+          "Create the content type, or move the item to the folder of one that exists."
         ],
         [
           {
             "text": "unknown_item_source"
           },
-          "The site \"{site}\" is not among the sites built with this one: its items cannot be read here."
+          "The site \"{site}\" is not among the sites built with this one: its items cannot be read here.",
+          "Build the other site together with this one, or remove the source."
         ],
         [
           {
             "text": "unknown_list_field"
           },
-          "The list sorts or filters by \"{field}\", which is no field of the model \"{model}\"."
+          "The list sorts or filters by \"{field}\", which is no field of the model \"{model}\".",
+          "Sort or filter by a field the content type has."
         ],
         [
           {
             "text": "unknown_model_template"
           },
-          "The template \"{template}\" of the model \"{model}\" does not exist: its items get no pages."
+          "The template \"{template}\" of the model \"{model}\" does not exist: its items get no pages.",
+          "Choose a template that exists in the content type's settings."
         ],
         [
           {
             "text": "unknown_referenced_model"
           },
-          "The field \"{field}\" of the model \"{model}\" points at items of \"{target}\", which is no content model of the site."
+          "The field \"{field}\" of the model \"{model}\" points at items of \"{target}\", which is no content model of the site.",
+          "Name a content type that exists, or create it."
         ]
       ],
       "id": "80aec47e0e72"
@@ -724,25 +832,29 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "collection_outside_language"
           },
-          "The collection {path} is not inside a language folder of the site; no page uses it."
+          "The collection {path} is not inside a language folder of the site; no page uses it.",
+          "Move the collection into a language folder, such as data/en/."
         ],
         [
           {
             "text": "invalid_data_source"
           },
-          "The collection \"{source}\" could not be read: use a Sheet with column names in the first row, or a JSON list of objects."
+          "The collection \"{source}\" could not be read: use a Sheet with column names in the first row, or a JSON list of objects.",
+          "Make the collection a Sheet with column names in its first row, or a JSON list of objects."
         ],
         [
           {
             "text": "unknown_data_source"
           },
-          "No collection named \"{source}\" in the data folder."
+          "No collection named \"{source}\" in the data folder.",
+          "Choose a collection that exists in content/data, or create it."
         ]
       ],
       "id": "b892a65d6b3d"
@@ -755,115 +867,134 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "button_without_link"
           },
-          "A button cell has no link and was skipped: \"{text}\""
+          "A button cell has no link and was skipped: \"{text}\"",
+          "Add a link to the button, or remove it."
         ],
         [
           {
             "text": "empty_teaser"
           },
-          "A teaser has no image, title, text or link and was left out."
+          "A teaser has no image, title, text or link and was left out.",
+          "Fill in at least a title or a link, or remove the teaser."
         ],
         [
           {
             "text": "empty_toc"
           },
-          "The table of contents found no section headings on this page."
+          "The table of contents found no section headings on this page.",
+          "Add Heading 2 sections to the page, or remove the table of contents."
         ],
         [
           {
             "text": "incomplete_fact"
           },
-          "The fact \"{label}\" has no value."
+          "The fact \"{label}\" has no value.",
+          "Fill in the fact's value, or remove the fact."
         ],
         [
           {
             "text": "invalid_component"
           },
-          "Component \"{name}\" in the components tab was ignored: {detail}"
+          "Component \"{name}\" in the components tab was ignored: {detail}",
+          "Correct the row the message names in the theme's component.json."
         ],
         [
           {
             "text": "invalid_component_template"
           },
-          "The component template \"{template}\" could not be used ({detail}); the standard markup is shown instead."
+          "The component template \"{template}\" could not be used ({detail}); the standard markup is shown instead.",
+          "Correct the Liquid file the message names; the build output shows the line."
         ],
         [
           {
             "text": "invalid_title_level"
           },
-          "Title level \"{value}\" is not between 1 and 6; level 2 is used."
+          "Title level \"{value}\" is not between 1 and 6; level 2 is used.",
+          "Choose a level from 1 to 6."
         ],
         [
           {
             "text": "legacy_component_file"
           },
-          "The component file \"{file}\" uses the old flat name; move it into the component folder as {expected} (for example conf/components/teaser/title.liquid). It still works for now."
+          "The component file \"{file}\" uses the old flat name; move it into the component folder as {expected} (for example conf/components/teaser/title.liquid). It still works for now.",
+          "Move the file into the component's folder under the name given."
         ],
         [
           {
             "text": "missing_component_template"
           },
-          "The component \"{template}\" is declared but its template file {detail} is missing; its blocks show as written."
+          "The component \"{template}\" is declared but its template file {detail} is missing; its blocks show as written.",
+          "Add the component's Liquid file to its folder, or remove the component's declaration."
         ],
         [
           {
             "text": "not_a_profile"
           },
-          "The linked file {fileId} is not a fragment with a profile."
+          "The linked file {fileId} is not a fragment with a profile.",
+          "Link to a fragment that holds a profile component."
         ],
         [
           {
             "text": "share_without_domain"
           },
-          "A share component needs the site's address: set domain in the site settings."
+          "A share component needs the site's address: set domain in the site settings.",
+          "Set the site's address in the settings (domain)."
         ],
         [
           {
             "text": "single_item_container"
           },
-          "A {block} has a single item; a simpler component would do."
+          "A {block} has a single item; a simpler component would do.",
+          "Add more items, or use the simpler component (a teaser instead of cards, a text instead of tabs)."
         ],
         [
           {
             "text": "unknown_component"
           },
-          "There is no component \"{type}\"; it is ignored."
+          "There is no component \"{type}\"; it is ignored.",
+          "Correct the component's name, or add the component to the theme."
         ],
         [
           {
             "text": "unknown_share_network"
           },
-          "Unknown share network \"{network}\" was skipped."
+          "Unknown share network \"{network}\" was skipped.",
+          "Use one of the networks the share component offers."
         ],
         [
           {
             "text": "unknown_variant"
           },
-          "The component {type} has no variation \"{variant}\"; it is ignored."
+          "The component {type} has no variation \"{variant}\"; it is ignored.",
+          "Choose a variation the component offers, in its dialog's style menu."
         ],
         [
           {
             "text": "unnamed_item"
           },
-          "Item {index} of a {block} has no title; a generic name is used."
+          "Item {index} of a {block} has no title; a generic name is used.",
+          "Give the item a title."
         ],
         [
           {
             "text": "unsafe_component_template"
           },
-          "The component template \"{template}\" was refused because it contains \"{detail}\"; templates cannot add scripts, event handlers or frames. The standard markup is shown instead."
+          "The component template \"{template}\" was refused because it contains \"{detail}\"; templates cannot add scripts, event handlers or frames. The standard markup is shown instead.",
+          "Remove the script, event handler or frame from the Liquid file; behaviour belongs in a component script."
         ],
         [
           {
             "text": "untitled_step"
           },
-          "Step {number} has no title, so it is left out. Write what the step is in its first cell."
+          "Step {number} has no title, so it is left out. Write what the step is in its first cell.",
+          "Write the step's title in its first cell."
         ]
       ],
       "id": "6cc3e8459c98"
@@ -876,37 +1007,43 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "invalid_resource"
           },
-          "The resource \"{address}\" is not an https address of a .css or .js file; it is ignored."
+          "The resource \"{address}\" is not an https address of a .css or .js file; it is ignored.",
+          "Use an https address that ends in .css or .js."
         ],
         [
           {
             "text": "invalid_resource_where"
           },
-          "The resource {address} loads at \"{value}\", which is not a path pattern (/blog/*, /blog/**, **) nor template:<name>."
+          "The resource {address} loads at \"{value}\", which is not a path pattern (/blog/*, /blog/**, **) nor template:<name>.",
+          "Write ** for every page, a path such as /blog/*, or template:<name>."
         ],
         [
           {
             "text": "invalid_theme_texts"
           },
-          "The theme's texts file \"{file}\" is not valid JSON; its texts are ignored."
+          "The theme's texts file \"{file}\" is not valid JSON; its texts are ignored.",
+          "Correct the JSON of the theme's locales file."
         ],
         [
           {
             "text": "resource_loads_nowhere"
           },
-          "The resource {address} has no place to load (its where is empty); write ** for every page."
+          "The resource {address} has no place to load (its where is empty); write ** for every page.",
+          "Write where it loads: ** for every page."
         ],
         [
           {
             "text": "unknown_theme_entry"
           },
-          "The theme has no optional {kind} entry \"{id}\"; it was not loaded."
+          "The theme has no optional {kind} entry \"{id}\"; it was not loaded.",
+          "Remove the entry from the page's list, or use an id the theme declares."
         ]
       ],
       "id": "eb6b3df739fd"
@@ -919,61 +1056,71 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "base_path_mismatch"
           },
-          "The base path \"{basePath}\" differs from the domain path \"{domainPath}\"; the base path is used."
+          "The base path \"{basePath}\" differs from the domain path \"{domainPath}\"; the base path is used.",
+          "Make the base path and the path of the domain the same, or leave one of them empty."
         ],
         [
           {
             "text": "duplicate_language"
           },
-          "In the site settings, the language \"{value}\" is listed twice or repeats the default language; it is ignored."
+          "In the site settings, the language \"{value}\" is listed twice or repeats the default language; it is ignored.",
+          "List each language once, and the default language only in default_language."
         ],
         [
           {
             "text": "duplicate_tag"
           },
-          "Tag {tag} is in the tags Sheet twice; the first row counts."
+          "Tag {tag} is in the tags Sheet twice; the first row counts.",
+          "Remove one of the two rows."
         ],
         [
           {
             "text": "invalid_language"
           },
-          "In the site settings, \"{value}\" is not a language tag (use tags such as en, pt-BR, es)."
+          "In the site settings, \"{value}\" is not a language tag (use tags such as en, pt-BR, es).",
+          "Write a language tag, such as en, pt-BR or es."
         ],
         [
           {
             "text": "invalid_message_override"
           },
-          "The text for {key} in the messages tab has different placeholders; the default text is used."
+          "The text for {key} in the messages tab has different placeholders; the default text is used.",
+          "Keep the words in braces exactly as in the original text."
         ],
         [
           {
             "text": "missing_site_settings"
           },
-          "The site has no conf/site Sheet; every setting uses its default."
+          "The site has no conf/site Sheet; every setting uses its default.",
+          "Add the site settings: a conf/site Sheet on Google Drive, conf/site.json in a folder or Git site."
         ],
         [
           {
             "text": "unknown_message_override"
           },
-          "Unknown text key in the messages tab: {key}"
+          "Unknown text key in the messages tab: {key}",
+          "Remove the row, or correct its key to one of SeedPage's texts."
         ],
         [
           {
             "text": "unknown_site_setting"
           },
-          "The site settings have a key \"{key}\" SeedPage does not know; it is ignored."
+          "The site settings have a key \"{key}\" SeedPage does not know; it is ignored.",
+          "Remove the row, or correct the key to one listed in Site settings."
         ],
         [
           {
             "text": "unreadable_settings"
           },
-          "These settings could not be read ({detail}); the page was built without them. Build again in a minute."
+          "These settings could not be read ({detail}); the page was built without them. Build again in a minute.",
+          "Build again in a minute; if it repeats, open the file and check it is still a Sheet or valid JSON."
         ]
       ],
       "id": "ff2dd157e862"
@@ -986,13 +1133,15 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "google_slow_down"
           },
-          "Google asked SeedPage to slow down {count} times during this build (too many reads in a minute), so it took longer. Nothing is missing; building again a few minutes later avoids the wait."
+          "Google asked SeedPage to slow down {count} times during this build (too many reads in a minute), so it took longer. Nothing is missing; building again a few minutes later avoids the wait.",
+          "Nothing to fix; build again a few minutes later to avoid the wait."
         ]
       ],
       "id": "8cad9b2742c1"

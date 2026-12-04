@@ -158,19 +158,22 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "single_item_container"
           },
-          "A {block} has a single item; a simpler component would do."
+          "A {block} has a single item; a simpler component would do.",
+          "Add more items, or use the simpler component (a teaser instead of cards, a text instead of tabs)."
         ],
         [
           {
             "text": "unnamed_item"
           },
-          "Item {index} of a {block} has no title; a generic name is used."
+          "Item {index} of a {block} has no title; a generic name is used.",
+          "Give the item a title."
         ]
       ],
       "id": "2516fda7df3b"

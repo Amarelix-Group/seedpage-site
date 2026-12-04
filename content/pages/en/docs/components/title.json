@@ -220,13 +220,15 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "invalid_title_level"
           },
-          "Title level \"{value}\" is not between 1 and 6; level 2 is used."
+          "Title level \"{value}\" is not between 1 and 6; level 2 is used.",
+          "Choose a level from 1 to 6."
         ]
       ],
       "id": "836abd331d2a"

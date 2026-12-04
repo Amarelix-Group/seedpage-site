@@ -128,13 +128,15 @@
       "rows": [
         [
           "Code",
-          "What it says"
+          "What it says",
+          "How to fix"
         ],
         [
           {
             "text": "button_without_link"
           },
-          "A button cell has no link and was skipped: \"{text}\""
+          "A button cell has no link and was skipped: \"{text}\"",
+          "Add a link to the button, or remove it."
         ]
       ],
       "id": "4effb5501c73"
