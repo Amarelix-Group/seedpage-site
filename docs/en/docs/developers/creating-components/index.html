@@ -89,6 +89,7 @@
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
                   <ul class="nav__sublist">
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
                   <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
@@ -121,7 +122,7 @@
                   <main class="container container-main">
                     <div class="row">
                       <div class="col-12">
-                        <div class="text"><h1>Creating a component</h1><p>A new component is a folder in a theme: a field list, Liquid markup and, if it needs them, CSS and a script. No JavaScript build, no change to SeedPage. This page builds one real component of the Senda theme, departures: a list of upcoming dates for trips.</p><p>Before making one, check the <a href="/en/docs/components/">component library</a>: a variant of an existing component, or a component that extends one, is often enough.</p><h2 id="make-the-folder">Make the folder</h2></div>
+                        <div class="text"><h1>Creating a component</h1><p>A new component is a folder in a theme: a field list, Liquid markup and, if it needs them, CSS and a script. No JavaScript build, no change to SeedPage. This page builds one real component of the Senda theme, departures: a list of upcoming dates for trips.</p><p>Before making one, check the <a href="/en/docs/components/">component library</a>: a variant of an existing component, or a component that extends one, is often enough: see <a href="/en/docs/developers/extending-components/">Extending a component</a>.</p><h2 id="make-the-folder">Make the folder</h2></div>
                       </div>
                       <div class="col-12">
                         <figure class="code" data-code data-copy="Copy" data-copied="Copied">
@@ -250,7 +251,7 @@
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><p>The library builds a page for every component of the theme, yours included. Open it, write a page with the component in the editor, and look at it at a phone&#39;s width as well. A warning in the build names any field list, template or stylesheet SeedPage refused.</p><h2 id="into-seedpage-itself">Into SeedPage itself</h2><p>A component every site could use can become part of SeedPage. A core component is a module in src/components/&lt;name&gt;.js with its markup in src/components/&lt;name&gt;/, added to the registry, with tests, an editor entry (fields, variants and an example) and a component.&lt;name&gt;.purpose text in every language. The tests check its class names and build its example in the library. See Contributing.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/developers/understanding-components/">Understanding a component</a></li><li><a href="/en/docs/reference/field-kinds/">Field kinds</a></li><li><a href="/en/docs/components/">Components</a></li></ul></div>
+                        <div class="text"><p>The library builds a page for every component of the theme, yours included. Open it, write a page with the component in the editor, and look at it at a phone&#39;s width as well. A warning in the build names any field list, template or stylesheet SeedPage refused.</p><h2 id="into-seedpage-itself">Into SeedPage itself</h2><p>A component every site could use can become part of SeedPage. A core component is a module in src/components/&lt;name&gt;.js with its markup in src/components/&lt;name&gt;/, added to the registry, with tests, an editor entry (fields, variants and an example) and a component.&lt;name&gt;.purpose text in every language. The tests check its class names and build its example in the library. See Contributing.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/developers/understanding-components/">Understanding a component</a></li><li><a href="/en/docs/developers/extending-components/">Extending a component</a></li><li><a href="/en/docs/reference/field-kinds/">Field kinds</a></li><li><a href="/en/docs/components/">Components</a></li></ul></div>
                       </div>
                     </div>
                   </main>
@@ -261,7 +262,7 @@
                       <div class="col-12">
                         <nav class="pager" aria-label="Pages of this guide">
                           <a class="pager__link pager__link--previous" href="/en/docs/developers/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">For developers</span></a>
-                          <a class="pager__link pager__link--next" href="/en/docs/developers/layout/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Layout and the grid</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/extending-components/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Extending a component</span></a>
                         </nav>
 
                       </div>

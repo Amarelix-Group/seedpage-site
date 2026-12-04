@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extending a component · SeedPage</title>
+  <meta name="description" content="Change a SeedPage component from a theme: add a variant, restyle it, replace one Liquid part, keep the core with core, or make a new component that extends it.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/extending-components/">
+  <meta property="og:title" content="Extending a component">
+  <meta property="og:description" content="Change a SeedPage component from a theme: add a variant, restyle it, replace one Liquid part, keep the core with core, or make a new component that extends it.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/extending-components/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Extending a component","item":"https://seedpage.uk/en/docs/developers/extending-components/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Extending a component</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Extending a component</h1><p>Most design work changes existing components rather than making new ones. A theme can change any SeedPage component without copying it, so the component keeps its fields, its editor dialog, its warnings and its accessibility, and gets SeedPage&#39;s fixes when SeedPage is updated. The examples are from the Senda theme.</p><h2 id="layers">Layers</h2><p>Components come in layers, lowest first: SeedPage&#39;s core, then the theme chain (a theme that extends another, such as a company&#39;s shared theme under a site&#39;s own). A file in a higher layer replaces the file of the same path below it, and only that file, as an overlay does in AEM.</p><p>Choose the lightest change that does the job, in this order:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>You want</p></th><th scope="col"><p>Do this</p></th><th scope="col"><p>Code</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Another look the author can choose</p></td><td><p>Add a variant</p></td><td><p>CSS</p></td></tr>
+                            <tr><td><p>A different look everywhere</p></td><td><p>Add the component&#39;s CSS in the theme</p></td><td><p>CSS</p></td></tr>
+                            <tr><td><p>Different markup in one part</p></td><td><p>Replace one Liquid part</p></td><td><p>Liquid</p></td></tr>
+                            <tr><td><p>Something added around the core markup</p></td><td><p>Replace a part and keep {{ core }}</p></td><td><p>Liquid</p></td></tr>
+                            <tr><td><p>A second kind with its own name and defaults</p></td><td><p>A component that extends it</p></td><td><p>JSON</p></td></tr>
+                            <tr><td><p>Different behaviour in the browser</p></td><td><p>A decorate script</p></td><td><p>JavaScript</p></td></tr>
+                            <tr><td><p>Different fields</p></td><td><p>A new component</p></td><td><p>See Creating a component</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="add-a-variant">Add a variant</h2><p>A variant is a class the author picks in the editor, written as teaser (featured) in a Google Doc. Declare it in theme.json, then style it:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&quot;variants&quot;: {
+  &quot;title&quot;: [&quot;underline&quot;],
+  &quot;button&quot;: [&quot;primary&quot;]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">CSS</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">.title--underline { <span class="code__key">border-bottom</span>: <span class="code__number">3px</span> solid var(--color-primary); }</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A variant arranges what is inside the component, never its width: widths belong to the page&#39;s layout.</p><h2 id="restyle-it">Restyle it</h2><p>A stylesheet at components/&lt;name&gt;/&lt;name&gt;.css in the theme loads after SeedPage&#39;s own CSS for that component, on the pages that use it. Use the component&#39;s classes, which its library page lists:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">themes/&lt;your theme&gt;/components/quote/quote.css</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">.quote__text { font-style: italic; }
+.quote__photo { border-radius: var(--radius); }</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="replace-one-part-of-the-markup">Replace one part of the markup</h2><p>Many components are written in parts. The teaser has media, pretitle, title, text and actions, each a Liquid file; its library page lists them under Extending it. A file of the same name in the theme replaces that part alone:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Path</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">themes/&lt;your theme&gt;/components/teaser/title.liquid</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The part gets the same values as the core one. Copy the core part from src/components/teaser/ to start from, and change what you need.</p><h2 id="keep-the-core-markup">Keep the core markup</h2><p>{{ core }} writes the file being replaced, as calling the parent would. So a part can add to the core markup instead of copying it, and still follow SeedPage&#39;s changes. Senda&#39;s trip-teaser adds a line above the teaser&#39;s title:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">themes/senda/components/trip-teaser/title.liquid</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{{ core }}
+&lt;p class=&quot;teaser__pretitle&quot;&gt;✦ {{ &#39;featured-trip&#39; | t }}&lt;/p&gt;</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="a-component-that-extends-another">A component that extends another</h2><p>A new name for an existing component, with its own variants and default values, needs no markup. Editors find it in the list of components under its own name:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">themes/senda/components/trip-teaser/component.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;extends&quot;: &quot;teaser&quot;,
+  &quot;variants&quot;: [&quot;wide&quot;],
+  &quot;defaults&quot;: { &quot;action&quot;: &quot;See trip&quot; }
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>extends: the component it builds on: a SeedPage component, or another that extends one, in as many steps as needed.</li><li>variants: always on, added to the ones the author chooses.</li><li>defaults: values the base component accepts, such as a teaser&#39;s action text. A default the base does not know is refused with a warning.</li></ul><p>Its root has both names as classes (trip-teaser teaser), so the theme can style it apart. Its files are looked up in its own folder first, then the base&#39;s: that is how trip-teaser has its own title part. A theme can also declare one without a folder, in theme.json:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&quot;components&quot;: {
+  &quot;article-teaser&quot;: { &quot;extends&quot;: &quot;teaser&quot;, &quot;variants&quot;: [&quot;featured&quot;], &quot;defaults&quot;: { &quot;action&quot;: &quot;Full article&quot; } }
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A component that extends another keeps the base&#39;s fields. To have other fields, make a new component.</p><h2 id="different-behaviour-in-the-browser">Different behaviour in the browser</h2><p>A script at components/&lt;name&gt;/&lt;name&gt;.js exporting decorate(block) runs on each of the component&#39;s elements, as in <a href="/en/docs/developers/creating-components/">Creating a component</a>. Some SeedPage components, such as the carousel, have a script of their own; check that yours works with it, with a keyboard as well as a mouse.</p><h2 id="updates-and-undoing">Updates and undoing</h2><ul><li>A variant, the component&#39;s CSS and a component that extends another survive any update of SeedPage: they rely only on the class names, which SeedPage keeps.</li><li>A replaced part freezes that part: SeedPage&#39;s later changes to it do not reach you. Keep parts small, and use {{ core }} where you can.</li><li>After updating SeedPage, open the component&#39;s library page with your theme to check it.</li><li>To undo an extension, delete its file: the layer below takes over again.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/developers/understanding-components/">Understanding a component</a></li><li><a href="/en/docs/developers/creating-components/">Creating a component</a></li><li><a href="/en/docs/components/">Components</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/creating-components/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Creating a component</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/layout/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Layout and the grid</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#layers">Layers</a></li>
+            <li class="toc__item"><a class="toc__link" href="#add-a-variant">Add a variant</a></li>
+            <li class="toc__item"><a class="toc__link" href="#restyle-it">Restyle it</a></li>
+            <li class="toc__item"><a class="toc__link" href="#replace-one-part-of-the-markup">Replace one part of the markup</a></li>
+            <li class="toc__item"><a class="toc__link" href="#keep-the-core-markup">Keep the core markup</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-component-that-extends-another">A component that extends another</a></li>
+            <li class="toc__item"><a class="toc__link" href="#different-behaviour-in-the-browser">Different behaviour in the browser</a></li>
+            <li class="toc__item"><a class="toc__link" href="#updates-and-undoing">Updates and undoing</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
