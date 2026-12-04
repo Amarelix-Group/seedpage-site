@@ -76,6 +76,8 @@
 - [Tags](https://seedpage.uk/en/docs/console/tags/): The Tags section of the console: the site’s tags, a slug that never changes, a title per language, tags under tags, and how lists use them.
 - [Templates](https://seedpage.uk/en/docs/console/templates/): The Templates section of the console: what a template is, making one blank or as a copy, what uses it, and deleting it.
 - [For developers](https://seedpage.uk/en/docs/developers/): How a SeedPage site is made: storage, templates, containers, layout and breakpoints, components, themes and the build.
+- [The model](https://seedpage.uk/en/docs/developers/model/): SeedPage's concepts for developers: pages, templates, containers, components, fragments, collections, content types, themes, with AEM and Edge Delivery terms.
+- [The files of a site](https://seedpage.uk/en/docs/developers/site-files/): A site folder or Git repository file by file: settings, templates, pages, page settings, fragments, data, items, tags and assets, and the page file format.
 - [The page editor](https://seedpage.uk/en/docs/editor/): A tour of the page editor: the top bar, the panel of components, content tree and assets, the canvas, and the Edit, Layout and Preview modes.
 - [Choices, lists and code](https://seedpage.uk/en/docs/editor/choice-fields/): The other fields of a component dialog: settings picked from a list, lists of links one a line, and code kept exactly as typed.
 - [The components panel](https://seedpage.uk/en/docs/editor/components-panel/): Adding components to a page: the groups of the components panel, the filter, which containers take which components, and dragging one into place.

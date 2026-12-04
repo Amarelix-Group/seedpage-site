@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The files of a site · SeedPage</title>
+  <meta name="description" content="A site folder or Git repository file by file: settings, templates, pages, page settings, fragments, data, items, tags and assets, and the page file format.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/site-files/">
+  <meta property="og:title" content="The files of a site">
+  <meta property="og:description" content="A site folder or Git repository file by file: settings, templates, pages, page settings, fragments, data, items, tags and assets, and the page file format.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/site-files/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"The files of a site","item":"https://seedpage.uk/en/docs/developers/site-files/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">The files of a site</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>The files of a site</h1><p>A site kept in a folder or a Git repository is plain JSON and files you can read, diff and review. A site in Google Drive has the same folders, with Google Docs where a folder has page files and Google Sheets where it has settings files.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Site folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">conf/site.json                         site settings and the theme tab
+conf/policies.json                     what each container accepts
+conf/resources.json                    styles and scripts from other addresses
+conf/templates/&lt;name&gt;.json             a template
+conf/models/&lt;name&gt;.json                a content type
+conf/components/&lt;name&gt;/                a component of this site only
+content/pages/&lt;lang&gt;/&lt;path&gt;.json       a page
+content/page-settings/&lt;lang&gt;/&lt;path&gt;.json   its properties and layout
+content/fragments/&lt;lang&gt;/&lt;path&gt;.json   a fragment
+content/fragment-settings/...          a fragment&#39;s layout
+content/items/&lt;type&gt;/&lt;path&gt;.json       an item of a content type
+content/data/&lt;lang&gt;/&lt;name&gt;.json        a collection
+content/tags.json                      the site&#39;s tags
+content/assets/...                     images and other files</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A file&#39;s path is its identity: a page&#39;s address comes from its path under content/pages, index.json being the page of its folder.</p><h2 id="settings-files">Settings files</h2><p>Every file that is a Google Sheet on Drive is a JSON object of tabs. Each tab is a list of rows, and its first row is a header: key and value for settings, or column names for records.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">content/page-settings/en/contact.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;properties&quot;: [
+    [
+      &quot;key&quot;,
+      &quot;value&quot;
+    ],
+    [
+      &quot;description&quot;,
+      &quot;How to find us: address, phone and opening hours.&quot;
+    ],
+    [
+      &quot;template&quot;,
+      &quot;page&quot;
+    ]
+  ],
+  &quot;layout&quot;: [
+    [
+      &quot;component_type&quot;,
+      &quot;component_id&quot;,
+      &quot;md&quot;,
+      &quot;lg&quot;,
+      &quot;offset&quot;,
+      &quot;width&quot;
+    ],
+    [
+      &quot;facts&quot;,
+      &quot;hours&quot;,
+      &quot;8&quot;,
+      &quot;6&quot;,
+      &quot;md:2, lg:3&quot;,
+      &quot;&quot;
+    ]
+  ]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Every key of every tab: <a href="/en/docs/reference/site-settings/">Site settings</a>, <a href="/en/docs/reference/page-properties/">Page properties</a>, <a href="/en/docs/reference/templates/">Template columns</a>.</p><h2 id="the-page-file">The page file</h2><p>A page file has a title and a content list. The list holds, in order, running text and components:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">content/pages/en/about.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;title&quot;: &quot;About us&quot;,
+  &quot;content&quot;: [
+    {
+      &quot;name&quot;: &quot;main&quot;,
+      &quot;rows&quot;: []
+    },
+    {
+      &quot;h1&quot;: &quot;About us&quot;
+    },
+    {
+      &quot;p&quot;: [
+        &quot;We opened in 2015. &quot;,
+        {
+          &quot;link&quot;: &quot;Book a table&quot;,
+          &quot;page&quot;: &quot;en/contact&quot;
+        },
+        &quot;.&quot;
+      ]
+    },
+    {
+      &quot;name&quot;: &quot;image&quot;,
+      &quot;variants&quot;: [
+        &quot;wide&quot;
+      ],
+      &quot;id&quot;: &quot;a1b2c3&quot;,
+      &quot;rows&quot;: [
+        [
+          {
+            &quot;image&quot;: &quot;dining-room.jpg&quot;,
+            &quot;alt&quot;: &quot;Our dining room&quot;
+          },
+          &quot;The dining room, ready for the evening.&quot;
+        ]
+      ]
+    },
+    {
+      &quot;name&quot;: &quot;/main&quot;,
+      &quot;rows&quot;: []
+    }
+  ]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Entry</p></th><th scope="col"><p>What it is</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>{ &quot;h1&quot;: text }, h2, h3</p></td><td><p>A heading.</p></td></tr>
+                            <tr><td><p>{ &quot;p&quot;: text }</p></td><td><p>A paragraph.</p></td></tr>
+                            <tr><td><p>{ &quot;ul&quot;: [text, ...] }</p></td><td><p>A bulleted list, one entry per item.</p></td></tr>
+                            <tr><td><p>{ &quot;hr&quot;: true }</p></td><td><p>A horizontal line.</p></td></tr>
+                            <tr><td><p>{ &quot;name&quot;, &quot;variants&quot;?, &quot;id&quot;?, &quot;rows&quot; }</p></td><td><p>A component: its name, its variants, a stable id the console gives it, and its rows of cells, as the table in a Google Doc.</p></td></tr>
+                            <tr><td><p>{ &quot;name&quot;: &quot;main&quot;, &quot;rows&quot;: [] } and &quot;/main&quot;</p></td><td><p>The start and end of a container. Between them, what the page writes in it.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Text, here and in a cell, is a string, or a list of strings and links. A link is { &quot;link&quot;: text, &quot;page&quot;: &quot;en/contact&quot; } for a page of the site, { &quot;link&quot;, &quot;fragment&quot; } for a fragment, or { &quot;link&quot;, &quot;href&quot; } for any other address. A written part can also be { &quot;text&quot;, &quot;bold&quot;, &quot;italic&quot;, &quot;href&quot; }.</p><h2 id="cells">Cells</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Cell</p></th><th scope="col"><p>Written as</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Text</p></td><td><p>A string, or a list of strings and links.</p></td></tr>
+                            <tr><td><p>Paragraphs</p></td><td><p>A list of paragraphs: a string, or { &quot;text&quot;, &quot;style&quot;: &quot;HEADING_2&quot;, &quot;bullet&quot;: true, &quot;runs&quot;: [...] }.</p></td></tr>
+                            <tr><td><p>Link</p></td><td><p>{ &quot;link&quot;: text, &quot;page&quot; | &quot;fragment&quot; | &quot;href&quot; }</p></td></tr>
+                            <tr><td><p>Image</p></td><td><p>{ &quot;image&quot;: file name in content/assets, &quot;alt&quot;: description }</p></td></tr>
+                            <tr><td><p>List</p></td><td><p>{ &quot;list&quot;: [text or link, ...] }</p></td></tr>
+                            <tr><td><p>Title and text</p></td><td><p>{ &quot;title&quot;, &quot;text&quot;, &quot;level&quot;? }, a heading when it has a level.</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Which cell each field of a component takes is in its component.json; <a href="/en/docs/reference/field-kinds/">Field kinds</a> lists them all. When SeedPage reads a page, a page or asset written by path is turned into a reference of the store (cms-ref:), so a page can be renamed or moved without breaking what links to it.</p><h2 id="collections">Collections</h2><p>A collection is a list of rows, each an object of column and value:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">content/data/en/menu.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">[
+  {
+    &quot;Name&quot;: &quot;Pumpkin soup&quot;,
+    &quot;Description&quot;: &quot;Roasted pumpkin, ginger and toasted seeds.&quot;,
+    &quot;Price&quot;: &quot;7.50&quot;,
+    &quot;Category&quot;: &quot;Starters&quot;,
+    &quot;Image&quot;: &quot;soup.jpg&quot;
+  }
+]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="related">Related</h2><ul><li><a href="/en/docs/developers/model/">The model</a></li><li><a href="/en/docs/google/site-folder/">The site folder in Drive</a></li><li><a href="/en/docs/developers/">Developers</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">For developers</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/model/" rel="next"><span class="pager__label">Next</span><span class="pager__title">The model</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#settings-files">Settings files</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-page-file">The page file</a></li>
+            <li class="toc__item"><a class="toc__link" href="#cells">Cells</a></li>
+            <li class="toc__item"><a class="toc__link" href="#collections">Collections</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>

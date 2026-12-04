@@ -289,8 +289,16 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
+    <loc>https://seedpage.uk/en/docs/developers/model/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/developers/site-files/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://seedpage.uk/en/docs/developers/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/developers/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/developers/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/"/>
