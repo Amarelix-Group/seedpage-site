@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scripts · SeedPage</title>
+  <meta name="description" content="JavaScript on a SeedPage site: component scripts, theme scripts, external scripts in conf/resources, the Content Security Policy, and what is allowed and why.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/scripts/">
+  <meta property="og:title" content="Scripts">
+  <meta property="og:description" content="JavaScript on a SeedPage site: component scripts, theme scripts, external scripts in conf/resources, the Content Security Policy, and what is allowed and why.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/scripts/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Scripts","item":"https://seedpage.uk/en/docs/developers/scripts/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/scripts/">Scripts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/styling/">Styling</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/themes/">Themes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Scripts</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Scripts</h1><p>A SeedPage page is complete HTML before any script runs: it reads, links and works with JavaScript turned off. Scripts only improve it, as a carousel&#39;s buttons or a menu that folds on a phone do. This keeps pages fast, keeps them at 100 in Lighthouse, and keeps the published site safe from what someone types into a page.</p><h2 id="where-a-script-goes">Where a script goes</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>You want</p></th><th scope="col"><p>Put it in</p></th><th scope="col"><p>Loads on</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>Behaviour for one component</p></td><td><p>components/&lt;name&gt;/&lt;name&gt;.js in the theme</p></td><td><p>Pages that use the component</p></td></tr>
+                            <tr><td><p>A script for the whole site or one template</p></td><td><p>A theme script, listed in theme.json</p></td><td><p>Every page, or the pages you choose</p></td></tr>
+                            <tr><td><p>A script hosted elsewhere</p></td><td><p>conf/resources</p></td><td><p>The pages you list</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Pages never carry a script written inside them. Every script is a file of its own, so the Content Security Policy can refuse any script that is not one of the site&#39;s files.</p><h2 id="component-scripts">Component scripts</h2><p>A file named after its component, in the component&#39;s folder of the theme, exporting decorate. SeedPage calls decorate once for each element of that component on the page, after the page has loaded. It is the block script of Adobe Edge Delivery Services.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">themes/&lt;your theme&gt;/components/departures/departures.js</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">export default function decorate(block) {
+  const button = document.createElement(&#39;button&#39;);
+  button.type = &#39;button&#39;;
+  button.className = &#39;departures__more&#39;;
+  button.textContent = block.dataset.more;
+  button.addEventListener(&#39;click&#39;, () =&gt; block.classList.toggle(&#39;departures--all&#39;));
+  block.append(button);
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>block is the component&#39;s root element, the one with the component&#39;s class.</li><li>The script loads only on pages that use the component, as a module, with an integrity value.</li><li>Words the script shows come from the markup, such as a data attribute the Liquid template writes with the t filter, so they follow the page&#39;s language.</li><li>A theme higher in the chain replaces a lower one&#39;s script of the same name.</li><li>The script is published as it is: keep it to one file. An import of another file of the theme is not published with it.</li></ul><p>SeedPage&#39;s own components that need a script (carousel, code, language switcher, list of pages, menu, search, tabs) work the same way, from SeedPage&#39;s files.</p><h2 id="theme-scripts">Theme scripts</h2><p>A script that is not about one component is listed under scripts in theme.json, with an id and its src. It can be narrowed, as a stylesheet can, with templates or blocks:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">theme.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">&quot;scripts&quot;: [
+  { &quot;id&quot;: &quot;reveal&quot;, &quot;src&quot;: &quot;js/reveal.js&quot; },
+  { &quot;id&quot;: &quot;booking&quot;, &quot;src&quot;: &quot;js/booking.js&quot;, &quot;templates&quot;: [&quot;adventure&quot;], &quot;position&quot;: &quot;body-end&quot; }
+]</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Key</p></th><th scope="col"><p>Values</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>load</p></td><td><p>module (the default) or async, for a classic script</p></td></tr>
+                            <tr><td><p>position</p></td><td><p>head (the default) or body-end</p></td></tr>
+                            <tr><td><p>templates</p></td><td><p>only on pages of these templates</p></td></tr>
+                            <tr><td><p>blocks</p></td><td><p>only on pages that use one of these components</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A module in the head runs after the page has been read, like defer, so head is the right place almost always.</p><h2 id="external-scripts">External scripts</h2><p>A script hosted elsewhere is listed in the resources tab of conf/resources, with its address and where it loads, as for a stylesheet:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>address</p></th><th scope="col"><p>where</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>https://widgets.example.com/booking.js</p></td><td><p>/en/book</p></td></tr>
+                            <tr><td><p>https://cdn.example.com/map.js</p></td><td><p>template:place</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>It loads with defer at the end of the page, and the page&#39;s policy lets that host&#39;s scripts in, on every page of the site. Only the address is in the site&#39;s settings, never the code. An external script runs with the full rights of your pages and can change at any time without you knowing, so prefer a copy in the theme when its licence allows.</p><h2 id="the-content-security-policy">The Content Security Policy</h2><p>Every published page carries this policy, as a meta tag and, where the host reads header files, as a header:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Directive</p></th><th scope="col"><p>Allows</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>default-src</p></td><td><p>the site itself</p></td></tr>
+                            <tr><td><p>script-src</p></td><td><p>the site itself, and the hosts of external scripts in conf/resources</p></td></tr>
+                            <tr><td><p>style-src</p></td><td><p>the site itself, and the hosts of external stylesheets</p></td></tr>
+                            <tr><td><p>img-src</p></td><td><p>the site, any https address, and data: images</p></td></tr>
+                            <tr><td><p>font-src</p></td><td><p>the site itself</p></td></tr>
+                            <tr><td><p>connect-src</p></td><td><p>the site itself</p></td></tr>
+                            <tr><td><p>media-src</p></td><td><p>the site and any https address</p></td></tr>
+                            <tr><td><p>frame-src</p></td><td><p>only the embed component&#39;s hosts: YouTube, Vimeo, Google Maps and Forms</p></td></tr>
+                            <tr><td><p>object-src</p></td><td><p>nothing</p></td></tr>
+                            <tr><td><p>base-uri, form-action</p></td><td><p>the site itself</p></td></tr>
+                            <tr><td><p>frame-ancestors</p></td><td><p>the site itself, so no other site can frame your pages (as a header only)</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The host also sends X-Content-Type-Options: nosniff, Referrer-Policy: strict-origin-when-cross-origin and a Permissions-Policy that turns off camera, microphone, location, payment and USB.</p><p>What this means for a script:</p><ul><li>No script inside the HTML, and no onclick or other inline handler: listen with addEventListener.</li><li>No eval or new Function.</li><li>fetch reaches only the site&#39;s own files, such as a JSON file the build publishes. A call to another host&#39;s API is refused, even for a host listed in conf/resources.</li></ul><h2 id="why-it-is-this-strict">Why it is this strict</h2><ul><li>Pages are written by many people, sometimes in a shared Google Drive. Whatever they type is escaped, and the policy is the second wall: even text that slipped through could not run as a script.</li><li>Code comes only from the theme, in Git, which people who can review it change. Editors of content/ never supply code, and only the settings in conf/ name an external address.</li><li>Whoever can change conf/resources can put a script on the public site. Share conf/ only with the people trusted with the site&#39;s code.</li><li>A page that works without scripts is faster, works on poor connections, is read correctly by search engines and AI tools, and fails gently.</li></ul><h2 id="check-a-script">Check a script</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Build the site and open a page that uses the script in the preview.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Open the browser&#39;s console: a line about the Content Security Policy names what was refused.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Turn JavaScript off and reload: the page must still read and link.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Run Lighthouse on the page: SeedPage&#39;s pages keep 100 in every category.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="related">Related</h2><ul><li><a href="/en/docs/developers/creating-components/">Creating a component</a></li><li><a href="/en/docs/developers/extending-components/">Extending a component</a></li><li><a href="/en/docs/developers/styling/">Styling</a></li><li><a href="/en/docs/developers/themes/">Themes</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/layout/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Layout and the grid</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/styling/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Styling</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#where-a-script-goes">Where a script goes</a></li>
+            <li class="toc__item"><a class="toc__link" href="#component-scripts">Component scripts</a></li>
+            <li class="toc__item"><a class="toc__link" href="#theme-scripts">Theme scripts</a></li>
+            <li class="toc__item"><a class="toc__link" href="#external-scripts">External scripts</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-content-security-policy">The Content Security Policy</a></li>
+            <li class="toc__item"><a class="toc__link" href="#why-it-is-this-strict">Why it is this strict</a></li>
+            <li class="toc__item"><a class="toc__link" href="#check-a-script">Check a script</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
