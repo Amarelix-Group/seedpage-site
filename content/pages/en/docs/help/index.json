@@ -44,6 +44,13 @@
         ],
         [
           {
+            "link": "Release notes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Frelease-notes.json"
+          },
+          ": what each version brings, newest first."
+        ],
+        [
+          {
             "link": "Known limits",
             "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fknown-limits.json"
           },

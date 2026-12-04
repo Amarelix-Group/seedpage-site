@@ -1,0 +1,187 @@
+{
+  "title": "Release notes",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "4ed49598be46"
+    },
+    {
+      "h1": "Release notes"
+    },
+    {
+      "p": [
+        "Each version of SeedPage is listed here, newest first: what it brings, what it changes, and anything you need to do when you update. How to update is in ",
+        {
+          "link": "Updating and uninstalling",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fupdating.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "0.1.0: the first public version"
+    },
+    {
+      "p": "The first version open to everyone. Since it is the first, there is nothing to change when installing it."
+    },
+    {
+      "h3": "What it brings"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "Sites in three places",
+            "bold": true
+          },
+          ". A site lives in a folder on this computer, in a GitHub repository or in Google Drive, and is edited the same way in each. ",
+          {
+            "link": "Create a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fcreate.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "An editor on the page itself",
+            "bold": true
+          },
+          ". Pages are made of components placed on the page and changed in dialogs, with containers, layouts and templates. ",
+          {
+            "link": "The page editor",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Google Docs as an editor",
+            "bold": true
+          },
+          ". On a site in Drive, a page is a Google Doc and the settings are Google Sheets. ",
+          {
+            "link": "Google Drive",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Components",
+            "bold": true
+          },
+          ". More than thirty components, from heroes and cards to products, schedules, search and a language switcher. ",
+          {
+            "link": "Component catalog",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fcomponents%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Content types",
+            "bold": true
+          },
+          ". Collections of items, such as recipes or events, each with its own page. ",
+          {
+            "link": "Content types",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fcontent-types.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Ready-made sites and themes",
+            "bold": true
+          },
+          ". Ten designed sites to start from, such as a restaurant, a shop or a portfolio, each with its own theme. ",
+          {
+            "link": "Pick a starter",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fready.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Several languages",
+            "bold": true
+          },
+          ". A site in several languages, and the interface in English, Spanish and Portuguese (Brazil). ",
+          {
+            "link": "Translate a page",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Feditor%2Ftranslate.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Publishing",
+            "bold": true
+          },
+          ". Static pages published to GitHub Pages or Cloudflare Pages, on your own domain, with a Lighthouse score of 100 as the goal. ",
+          {
+            "link": "Publishing",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Findex.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "AI",
+            "bold": true
+          },
+          ". A chat in the console with your own key, and SeedPage's tools for AI agents such as Claude Code or Codex. ",
+          {
+            "link": "The chat in the console",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fai%2Fchat.json"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "h3": "Before you start"
+    },
+    {
+      "p": [
+        "Read ",
+        {
+          "link": "Known limits",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fknown-limits.json"
+        },
+        ": what this version does not do yet, and what to do instead."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Updating and uninstalling",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Fupdating.json"
+          }
+        ],
+        [
+          {
+            "link": "Known limits",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fknown-limits.json"
+          }
+        ],
+        [
+          {
+            "link": "Getting help",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fgetting-help.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "6a23c913b648"
+    }
+  ]
+}
