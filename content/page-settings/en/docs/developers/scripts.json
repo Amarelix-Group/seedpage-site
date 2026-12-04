@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "JavaScript on a SeedPage site: component scripts, theme scripts, external scripts in conf/resources, the Content Security Policy, and what is allowed and why."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/scripts.json"
+    ]
+  ]
+}

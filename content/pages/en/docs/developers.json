@@ -300,6 +300,12 @@
           "link": "Themes",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fthemes.json"
         },
+        ".",
+        " JavaScript, the Content Security Policy and what it allows: ",
+        {
+          "link": "Scripts",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fscripts.json"
+        },
         "."
       ]
     },

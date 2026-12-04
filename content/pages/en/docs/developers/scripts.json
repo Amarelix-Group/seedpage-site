@@ -1,0 +1,359 @@
+{
+  "title": "Scripts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c6792a5d6099"
+    },
+    {
+      "h1": "Scripts"
+    },
+    {
+      "p": "A SeedPage page is complete HTML before any script runs: it reads, links and works with JavaScript turned off. Scripts only improve it, as a carousel's buttons or a menu that folds on a phone do. This keeps pages fast, keeps them at 100 in Lighthouse, and keeps the published site safe from what someone types into a page."
+    },
+    {
+      "h2": "Where a script goes"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "You want",
+          "Put it in",
+          "Loads on"
+        ],
+        [
+          "Behaviour for one component",
+          "components/<name>/<name>.js in the theme",
+          "Pages that use the component"
+        ],
+        [
+          "A script for the whole site or one template",
+          "A theme script, listed in theme.json",
+          "Every page, or the pages you choose"
+        ],
+        [
+          "A script hosted elsewhere",
+          "conf/resources",
+          "The pages you list"
+        ]
+      ],
+      "id": "5f14f9d21b65"
+    },
+    {
+      "p": "Pages never carry a script written inside them. Every script is a file of its own, so the Content Security Policy can refuse any script that is not one of the site's files."
+    },
+    {
+      "h2": "Component scripts"
+    },
+    {
+      "p": "A file named after its component, in the component's folder of the theme, exporting decorate. SeedPage calls decorate once for each element of that component on the page, after the page has loaded. It is the block script of Adobe Edge Delivery Services."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "export default function decorate(block) {"
+            },
+            {
+              "text": "  const button = document.createElement('button');"
+            },
+            {
+              "text": "  button.type = 'button';"
+            },
+            {
+              "text": "  button.className = 'departures__more';"
+            },
+            {
+              "text": "  button.textContent = block.dataset.more;"
+            },
+            {
+              "text": "  button.addEventListener('click', () => block.classList.toggle('departures--all'));"
+            },
+            {
+              "text": "  block.append(button);"
+            },
+            {
+              "text": "}"
+            }
+          ]
+        ],
+        [
+          "language",
+          "themes/<your theme>/components/departures/departures.js"
+        ]
+      ],
+      "id": "6d00804b05fa"
+    },
+    {
+      "ul": [
+        [
+          "block is the component's root element, the one with the component's class."
+        ],
+        [
+          "The script loads only on pages that use the component, as a module, with an integrity value."
+        ],
+        [
+          "Words the script shows come from the markup, such as a data attribute the Liquid template writes with the t filter, so they follow the page's language."
+        ],
+        [
+          "A theme higher in the chain replaces a lower one's script of the same name."
+        ],
+        [
+          "The script is published as it is: keep it to one file. An import of another file of the theme is not published with it."
+        ]
+      ]
+    },
+    {
+      "p": "SeedPage's own components that need a script (carousel, code, language switcher, list of pages, menu, search, tabs) work the same way, from SeedPage's files."
+    },
+    {
+      "h2": "Theme scripts"
+    },
+    {
+      "p": "A script that is not about one component is listed under scripts in theme.json, with an id and its src. It can be narrowed, as a stylesheet can, with templates or blocks:"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "\"scripts\": ["
+            },
+            {
+              "text": "  { \"id\": \"reveal\", \"src\": \"js/reveal.js\" },"
+            },
+            {
+              "text": "  { \"id\": \"booking\", \"src\": \"js/booking.js\", \"templates\": [\"adventure\"], \"position\": \"body-end\" }"
+            },
+            {
+              "text": "]"
+            }
+          ]
+        ],
+        [
+          "language",
+          "theme.json"
+        ]
+      ],
+      "id": "ed4a899907c6"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Key",
+          "Values"
+        ],
+        [
+          "load",
+          "module (the default) or async, for a classic script"
+        ],
+        [
+          "position",
+          "head (the default) or body-end"
+        ],
+        [
+          "templates",
+          "only on pages of these templates"
+        ],
+        [
+          "blocks",
+          "only on pages that use one of these components"
+        ]
+      ],
+      "id": "c38915467101"
+    },
+    {
+      "p": "A module in the head runs after the page has been read, like defer, so head is the right place almost always."
+    },
+    {
+      "h2": "External scripts"
+    },
+    {
+      "p": "A script hosted elsewhere is listed in the resources tab of conf/resources, with its address and where it loads, as for a stylesheet:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "address",
+          "where"
+        ],
+        [
+          "https://widgets.example.com/booking.js",
+          "/en/book"
+        ],
+        [
+          "https://cdn.example.com/map.js",
+          "template:place"
+        ]
+      ],
+      "id": "f5e2bbf2f1a3"
+    },
+    {
+      "p": "It loads with defer at the end of the page, and the page's policy lets that host's scripts in, on every page of the site. Only the address is in the site's settings, never the code. An external script runs with the full rights of your pages and can change at any time without you knowing, so prefer a copy in the theme when its licence allows."
+    },
+    {
+      "h2": "The Content Security Policy"
+    },
+    {
+      "p": "Every published page carries this policy, as a meta tag and, where the host reads header files, as a header:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Directive",
+          "Allows"
+        ],
+        [
+          "default-src",
+          "the site itself"
+        ],
+        [
+          "script-src",
+          "the site itself, and the hosts of external scripts in conf/resources"
+        ],
+        [
+          "style-src",
+          "the site itself, and the hosts of external stylesheets"
+        ],
+        [
+          "img-src",
+          "the site, any https address, and data: images"
+        ],
+        [
+          "font-src",
+          "the site itself"
+        ],
+        [
+          "connect-src",
+          "the site itself"
+        ],
+        [
+          "media-src",
+          "the site and any https address"
+        ],
+        [
+          "frame-src",
+          "only the embed component's hosts: YouTube, Vimeo, Google Maps and Forms"
+        ],
+        [
+          "object-src",
+          "nothing"
+        ],
+        [
+          "base-uri, form-action",
+          "the site itself"
+        ],
+        [
+          "frame-ancestors",
+          "the site itself, so no other site can frame your pages (as a header only)"
+        ]
+      ],
+      "id": "e8f18be65ce3"
+    },
+    {
+      "p": "The host also sends X-Content-Type-Options: nosniff, Referrer-Policy: strict-origin-when-cross-origin and a Permissions-Policy that turns off camera, microphone, location, payment and USB."
+    },
+    {
+      "p": "What this means for a script:"
+    },
+    {
+      "ul": [
+        [
+          "No script inside the HTML, and no onclick or other inline handler: listen with addEventListener."
+        ],
+        [
+          "No eval or new Function."
+        ],
+        [
+          "fetch reaches only the site's own files, such as a JSON file the build publishes. A call to another host's API is refused, even for a host listed in conf/resources."
+        ]
+      ]
+    },
+    {
+      "h2": "Why it is this strict"
+    },
+    {
+      "ul": [
+        [
+          "Pages are written by many people, sometimes in a shared Google Drive. Whatever they type is escaped, and the policy is the second wall: even text that slipped through could not run as a script."
+        ],
+        [
+          "Code comes only from the theme, in Git, which people who can review it change. Editors of content/ never supply code, and only the settings in conf/ name an external address."
+        ],
+        [
+          "Whoever can change conf/resources can put a script on the public site. Share conf/ only with the people trusted with the site's code."
+        ],
+        [
+          "A page that works without scripts is faster, works on poor connections, is read correctly by search engines and AI tools, and fails gently."
+        ]
+      ]
+    },
+    {
+      "h2": "Check a script"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Build the site and open a page that uses the script in the preview."
+        ],
+        [
+          "Open the browser's console: a line about the Content Security Policy names what was refused."
+        ],
+        [
+          "Turn JavaScript off and reload: the page must still read and link."
+        ],
+        [
+          "Run Lighthouse on the page: SeedPage's pages keep 100 in every category."
+        ]
+      ],
+      "id": "5f9b8f4f31f7"
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Creating a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Extending a component",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fextending-components.json"
+          }
+        ],
+        [
+          {
+            "link": "Styling",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstyling.json"
+          }
+        ],
+        [
+          {
+            "link": "Themes",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fthemes.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "cb92cee7876e"
+    }
+  ]
+}
