@@ -8,6 +8,13 @@
 - [Documentation](https://seedpage.uk/en/docs/): How SeedPage works and how to use it: for authors, developers and administrators, with AI and the component catalog.
 - [For administrators](https://seedpage.uk/en/docs/admins/): Installing SeedPage, where sites are kept, Google and GitHub access, publishing, your own domain and security.
 - [AI](https://seedpage.uk/en/docs/ai/): The AI chat in the SeedPage console, and connecting your own AI agent (Claude, Codex, Gemini and others) through MCP.
+- [Your own agent, through MCP](https://seedpage.uk/en/docs/ai/agents/): Let the AI agent you already use, such as Claude Code, Codex or Gemini CLI, work on your sites: turning agents on, the key, connecting by command or by address.
+- [Antigravity](https://seedpage.uk/en/docs/ai/agents/antigravity/): Connect Google's Antigravity to SeedPage through its MCP configuration, so its agent can change your sites.
+- [Claude Code](https://seedpage.uk/en/docs/ai/agents/claude-code/): Connect Claude Code to SeedPage with one command, so it can create, translate and change pages of your sites from its chat.
+- [Claude Desktop](https://seedpage.uk/en/docs/ai/agents/claude-desktop/): Connect the Claude Desktop app to SeedPage through its configuration file, so Claude can change your sites from its chat.
+- [Codex](https://seedpage.uk/en/docs/ai/agents/codex/): Connect OpenAI's Codex to SeedPage by adding SeedPage to its config.toml, so it can change your sites from its chat.
+- [Gemini CLI](https://seedpage.uk/en/docs/ai/agents/gemini-cli/): Connect Google's Gemini CLI to SeedPage by adding SeedPage to its settings.json, so it can change your sites from its chat.
+- [Any other agent](https://seedpage.uk/en/docs/ai/agents/other/): Connect any MCP client to SeedPage: by command through the bridge, or by address over Streamable HTTP with the key.
 - [Anthropic through ant auth login](https://seedpage.uk/en/docs/ai/anthropic-signin/): For people who already use Anthropic's command-line tool: let the console's chat use this computer's Anthropic sign-in, with no key kept by SeedPage.
 - [A key from Anthropic](https://seedpage.uk/en/docs/ai/anthropic/): Use Claude in SeedPage's console: make an Anthropic API key, add credit, test and save it, and choose between Opus, Sonnet and Haiku.
 - [The chat in the console](https://seedpage.uk/en/docs/ai/chat/): Ask an AI to change your site in plain words: choosing a provider, your own key, the model and its cost, plans you apply or cancel, and where things are kept.

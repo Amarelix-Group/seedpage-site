@@ -8,6 +8,34 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
   </url>
   <url>
+    <loc>https://seedpage.uk/en/docs/ai/agents/antigravity/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/ai/agents/claude-code/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/ai/agents/claude-desktop/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/ai/agents/codex/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/ai/agents/gemini-cli/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/ai/agents/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://seedpage.uk/en/docs/ai/agents/other/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://seedpage.uk/en/docs/ai/anthropic-signin/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
