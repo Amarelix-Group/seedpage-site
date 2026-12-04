@@ -1,0 +1,436 @@
+{
+  "title": "Troubleshooting",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "fe561898096b"
+    },
+    {
+      "h1": "Troubleshooting"
+    },
+    {
+      "p": [
+        "Find what you see below. When SeedPage shows a message, it is also listed, with what to do, in ",
+        {
+          "link": "Errors",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+        },
+        " (when something cannot be done) and ",
+        {
+          "link": "Warnings",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+        },
+        " (when a page needs a fix)."
+      ]
+    },
+    {
+      "h2": "SeedPage does not start"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "\"SeedPage needs Node.js 22 or later\"",
+            "bold": true
+          },
+          ": install the current LTS version from nodejs.org and start SeedPage again."
+        ],
+        [
+          {
+            "text": "The first start stops while installing",
+            "bold": true
+          },
+          ": it downloads its packages from npm the first time. Check the internet connection and start again."
+        ],
+        [
+          {
+            "text": "macOS will not open start.command",
+            "bold": true
+          },
+          ": Control-click it, choose Open, then Open again.",
+          " ",
+          {
+            "link": "Install on macOS",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Finstall-macos.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Windows SmartScreen stops start.bat",
+            "bold": true
+          },
+          ": choose More info, then Run anyway.",
+          " ",
+          {
+            "link": "Install on Windows",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgetting-started%2Finstall-windows.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Another program uses port 8787",
+            "bold": true
+          },
+          ": nothing to do: SeedPage takes another free port and prints its address."
+        ]
+      ]
+    },
+    {
+      "h2": "SeedPage runs, but the page does not open"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "The browser says \"Not found\" at a localhost address",
+            "bold": true
+          },
+          ": that address needs its key. Open SeedPage from the link it printed when it started, or from the list of sites, which lets the browser in.",
+          " ",
+          {
+            "link": "The service",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fservice.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "The browser did not open",
+            "bold": true
+          },
+          ": copy the address SeedPage printed in its window into the browser."
+        ],
+        [
+          {
+            "text": "The page says \"SeedPage is shut down\"",
+            "bold": true
+          },
+          ": it was shut down from the list, or its window was closed. Start it again; nothing was lost."
+        ]
+      ]
+    },
+    {
+      "h2": "The preview"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "The preview shows \"Building the preview\"",
+            "bold": true
+          },
+          ": it reloads by itself when the build ends. A large site's first build takes longer."
+        ],
+        [
+          {
+            "text": "The build failed",
+            "bold": true
+          },
+          ": the preview says why. Show the previous version keeps the last good version open while you fix it."
+        ],
+        [
+          {
+            "text": "A change made in Google Docs does not show",
+            "bold": true
+          },
+          ": SeedPage checks Drive every few seconds and builds the preview again; the editor shows it after you reload it."
+        ],
+        [
+          {
+            "text": "A component is missing on the page",
+            "bold": true
+          },
+          ": open the editor's warnings: it may not be allowed in its container, or be missing a required field.",
+          " ",
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "h2": "Signing in"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "\"The Google client file was not found\"",
+            "bold": true
+          },
+          ": the Google setup was not done on this computer.",
+          " ",
+          {
+            "link": "Set up Google access",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsetup.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Google says the app is not verified",
+            "bold": true
+          },
+          ": expected with your own Google Cloud project: choose Advanced, then Go to SeedPage.",
+          " ",
+          {
+            "link": "Set up Google access",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Fsetup.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "\"Google no longer accepts the sign-in\"",
+            "bold": true
+          },
+          ": sign in again from the list of sites. If it keeps happening every 7 days, the consent screen was left in Testing: publish it.",
+          " ",
+          {
+            "link": "Troubleshooting Google",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Ftroubleshooting.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "Access blocked or the app is not allowed",
+            "bold": true
+          },
+          ": the account is outside the organization of an Internal app, or not a test user of an app in Testing."
+        ],
+        [
+          {
+            "text": "\"GitHub was not authorized\" or \"GitHub's code expired\"",
+            "bold": true
+          },
+          ": the code lasts about fifteen minutes. Start again and type the new code on GitHub's page.",
+          " ",
+          {
+            "link": "GitHub Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fgithub-pages.json"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "h2": "Publishing"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "\"This site is only on this computer\"",
+            "bold": true
+          },
+          ": move it to GitHub or Google Drive first, from the list of sites.",
+          " ",
+          {
+            "link": "Move or remove a site",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fsites%2Fmove-remove.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "\"GitHub Pages could not publish the site\" or \"GitHub refused the publish\"",
+            "bold": true
+          },
+          ": often for a moment. Wait a few minutes and publish again."
+        ],
+        [
+          {
+            "text": "A Cloudflare token is refused",
+            "bold": true
+          },
+          ": copy it whole again, and check it has Account, Cloudflare Pages, Edit.",
+          " ",
+          {
+            "link": "Cloudflare Pages",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fcloudflare-pages.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "The published site does not show the change",
+            "bold": true
+          },
+          ": pages can be cached for up to ten minutes. Reload, or open the page with ?1 at the end of its address."
+        ],
+        [
+          {
+            "text": "A new page answers \"Not found\" after publishing",
+            "bold": true
+          },
+          ": GitHub Pages can take a minute or two to show new files. Wait, then publish again if it still does not appear."
+        ]
+      ]
+    },
+    {
+      "h2": "Your own domain and HTTPS"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "The domain does not open",
+            "bold": true
+          },
+          ": new DNS records take from minutes to hours to reach everyone. Check them with a DNS lookup tool against the records SeedPage showed.",
+          " ",
+          {
+            "link": "A domain of your own",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fown-domain.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "It opens without https, or the browser warns",
+            "bold": true
+          },
+          ": GitHub makes the certificate once the records reach it, which can take up to a day. Then publish again, so SeedPage asks for https."
+        ],
+        [
+          {
+            "text": "Cloudflare shows an error page",
+            "bold": true
+          },
+          ": turn its proxy off for these records (DNS only) until the site opens with https."
+        ],
+        [
+          {
+            "text": "\"GitHub did not accept the domain\"",
+            "bold": true
+          },
+          ": another GitHub Pages site may already use it, or the name is not valid. GitHub's own reason follows the message."
+        ]
+      ]
+    },
+    {
+      "h2": "Sync with GitHub"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "\"Changes not sent\"",
+            "bold": true
+          },
+          ": they are saved on this computer and are sent once GitHub can be reached. Nothing to do."
+        ],
+        [
+          {
+            "text": "\"Sign in to GitHub again\"",
+            "bold": true
+          },
+          ": GitHub no longer accepts this computer's sign-in. Sign in from the list of sites; waiting changes are then sent."
+        ],
+        [
+          {
+            "text": "\"Changes to settle\"",
+            "bold": true
+          },
+          ": someone changed the same component as you. Open the sync panel and keep one version of each.",
+          " ",
+          {
+            "link": "Sync with GitHub",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fconsole%2Fsync.json"
+          },
+          "."
+        ],
+        [
+          {
+            "text": "\"Cannot bring in changes\"",
+            "bold": true
+          },
+          ": the same image or file was replaced on both sides. Someone who knows Git settles it in the repository."
+        ]
+      ]
+    },
+    {
+      "h2": "Google Drive"
+    },
+    {
+      "ul": [
+        [
+          {
+            "text": "\"Google asked SeedPage to slow down\"",
+            "bold": true
+          },
+          ": too many reads in a minute, usually the first build of a large site. SeedPage waits and goes on by itself."
+        ],
+        [
+          {
+            "text": "An API has not been used in this project or is disabled",
+            "bold": true
+          },
+          ": turn on the API the message names in your Google Cloud project, and wait a minute."
+        ],
+        [
+          {
+            "text": "A page or file cannot be read",
+            "bold": true
+          },
+          ": check it still exists and is shared with the account SeedPage signs in with.",
+          " ",
+          {
+            "link": "Troubleshooting Google",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Ftroubleshooting.json"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "h2": "Still stuck"
+    },
+    {
+      "p": [
+        "Ask in ",
+        {
+          "link": "GitHub Discussions",
+          "href": "https://github.com/concriz-group/seedpage/discussions"
+        },
+        " with what you did, what you expected and the message you saw, or open an issue if it looks like a bug."
+      ]
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Errors",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+          }
+        ],
+        [
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          }
+        ],
+        [
+          {
+            "link": "Troubleshooting Google",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fgoogle%2Ftroubleshooting.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "737ec96d293d"
+    }
+  ]
+}

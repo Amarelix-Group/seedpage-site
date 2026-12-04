@@ -1,0 +1,64 @@
+{
+  "title": "Help",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "a70d4b0c9113"
+    },
+    {
+      "h1": "Help"
+    },
+    {
+      "p": "When something does not work, start here."
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "Troubleshooting",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ftroubleshooting.json"
+          },
+          ": what to do when SeedPage does not start, a sign-in or a publish fails, a domain does not open or sync stops."
+        ],
+        [
+          {
+            "link": "Errors",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Ferrors.json"
+          },
+          ": every message SeedPage shows when it cannot do something, and what to do."
+        ],
+        [
+          {
+            "link": "Warnings",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fwarnings.json"
+          },
+          ": every warning about a page or a setting, and how to fix it."
+        ]
+      ]
+    },
+    {
+      "h2": "Asking for help"
+    },
+    {
+      "p": [
+        "Questions and ideas go to ",
+        {
+          "link": "GitHub Discussions",
+          "href": "https://github.com/concriz-group/seedpage/discussions"
+        },
+        "; bugs to ",
+        {
+          "link": "GitHub Issues",
+          "href": "https://github.com/concriz-group/seedpage/issues"
+        },
+        ". A security problem is reported privately, never in an issue: see Contributing."
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "c88da61e3c8a"
+    }
+  ]
+}

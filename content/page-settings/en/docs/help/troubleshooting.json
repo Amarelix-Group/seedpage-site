@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "What to do when SeedPage does not start, a sign-in fails, a publish fails, your domain or HTTPS does not work, sync stops or Google refuses."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/help/troubleshooting.json"
+    ]
+  ]
+}
