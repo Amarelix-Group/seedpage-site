@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storage · SeedPage</title>
+  <meta name="description" content="How SeedPage keeps a site: one store interface over a folder, Git and Google Drive, Git sync with GitHub, the outbox, merging and conflicts.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/storage/">
+  <meta property="og:title" content="Storage">
+  <meta property="og:description" content="How SeedPage keeps a site: one store interface over a folder, Git and Google Drive, Git sync with GitHub, the outbox, merging and conflicts.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/storage/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Storage","item":"https://seedpage.uk/en/docs/developers/storage/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/build/">Build and output</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/scripts/">Scripts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/storage/">Storage</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/styling/">Styling</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/themes/">Themes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Storage</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Storage</h1><p>A site can live in a folder on this computer, in a GitHub repository, or in a folder in Google Drive. Everything above the storage (the build, the editor, the console, AI tools) talks to one interface, the site store, and never knows which it is. Moving a site from one place to another changes no page.</p><h2 id="the-site-store">The site store</h2><p>One store per site, with a read half and a write half:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Operation</p></th><th scope="col"><p>Returns</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>map()</p></td><td><p>The site&#39;s files: pages, fragments, settings, templates, data and assets, with their paths and stamps</p></td></tr>
+                            <tr><td><p>page(id)</p></td><td><p>A page or fragment as components in order, each with its stable id, its images and links</p></td></tr>
+                            <tr><td><p>tabs(id)</p></td><td><p>A settings file as tabs of rows</p></td></tr>
+                            <tr><td><p>bytes(id)</p></td><td><p>An asset or a data collection</p></td></tr>
+                            <tr><td><p>openUrl(kind, id)</p></td><td><p>Where a person opens the raw file (Google Docs, Sheets, Drive), or nothing</p></td></tr>
+                            <tr><td><p>check(id)</p></td><td><p>The problems of a page&#39;s containers, with fixes (Google Docs only)</p></td></tr>
+                            <tr><td><p>writes()</p></td><td><p>The editor&#39;s operations: add, change, move and remove components, pages and settings</p></td></tr>
+                            <tr><td><p>writable, concurrency</p></td><td><p>Whether it can be written, and how many reads it takes at once</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The editor, the console&#39;s routes, the MCP tools and the AI chat all call the same writes, so a change made by an AI agent is the same change a person makes.</p><h2 id="a-folder-of-files">A folder of files</h2><p>The same folders as a site in Drive, with JSON where Drive has Docs and Sheets. The format of each file is in <a href="/en/docs/developers/site-files/">The files of a site</a>.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">conf/site.json                     { &quot;site&quot;: [[&quot;key&quot;, &quot;value&quot;], …] }
+conf/templates/page.json
+content/pages/en/index.json        { &quot;title&quot;: …, &quot;content&quot;: [components] }
+content/page-settings/en/index.json
+content/fragments/header.json
+content/data/en/menu.json
+content/assets/hero.jpg</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><ul><li>A page is one file, and each component in it has a stable id.</li><li>Writing is plain JSON, which makes a folder site the fastest to edit and to build.</li><li>A folder made in the setup wizard is kept in SeedPage home, in sites/, with its own Git history.</li></ul><h2 id="git-and-github">Git and GitHub</h2><p>A site on GitHub is a folder site that is also a Git repository, kept in step with its copy on GitHub. No git needs to be installed: SeedPage carries its own (isomorphic-git).</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>When</p></th><th scope="col"><p>What happens</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>A change in the console</p></td><td><p>One commit, named after it, such as &quot;Insert /en/&quot;</p></td></tr>
+                            <tr><td><p>5 seconds after the last change</p></td><td><p>The commits are sent to GitHub</p></td></tr>
+                            <tr><td><p>SeedPage starts, and every 5 minutes</p></td><td><p>Others&#39; commits are brought in and merged; the preview is built again</p></td></tr>
+                            <tr><td><p>A file changed by hand in the folder</p></td><td><p>Committed as &quot;Changes made outside the console&quot; at the next pull</p></td></tr>
+                            <tr><td><p>Before publishing</p></td><td><p>Everything is brought in and sent</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>With private sources, the default, a site has two repositories: a private one for its pages, settings and images, and a public one with only the published pages, because GitHub Pages on a free plan publishes only from public repositories. With everything public, one repository holds both: the sources at the root, the published site in docs/.</p><h2 id="the-outbox">The outbox</h2><p>Sending and bringing in commits goes through an outbox, a small SQLite file in SeedPage home, so closing SeedPage or a slow connection loses nothing.</p><ul><li>Each job is &quot;send site X&quot; or &quot;bring in site X&quot;, and is safe to repeat.</li><li>The same job asked again while it waits is merged into one.</li><li>When GitHub is out of reach or asks to slow down, the job waits 2, 4, 8 seconds and so on, up to 5 minutes, or as long as GitHub asked.</li><li>Any other failure is kept as the site&#39;s error and shown in the console until it is fixed, such as a sign-in to GitHub that expired.</li></ul><h2 id="merging-and-conflicts">Merging and conflicts</h2><p>When two people changed the same file, SeedPage merges it as JSON, not as lines of text:</p><ul><li>What only one side changed is taken.</li><li>A page&#39;s components are matched by their id, a settings tab&#39;s rows by their first cell, a collection&#39;s items by their first field. Two people changing different components of one page both keep their changes.</li><li>One component, row or item changed by both in different ways is a conflict. Ours stays in the file, and both versions are kept in .git/seedpage-conflicts.json, which is never sent.</li><li>An image changed on both sides cannot be merged: bringing in stops with an error, to be settled in Git.</li></ul><p>The console&#39;s sync button shows the state (Synced, changes not sent, Sending, GitHub out of reach, changes to settle). Its panel shows each conflict field by field; choosing a version is one more commit. See <a href="/en/docs/console/sync/">Sync with GitHub</a>.</p><h2 id="google-drive">Google Drive</h2><p>On Drive, pages are Google Docs, settings are Google Sheets, and assets are files; the store reads and writes them with the Drive, Docs and Sheets APIs as the person signed in. The layout of the folders is in <a href="/en/docs/google/site-folder/">The site folder in Drive</a>.</p><ul><li>Docs and Sheets have no checksum in Drive, so a file&#39;s stamp is its last change.</li><li>Docs and Sheets already read are kept, and read again only when Drive shows they changed, including edits made in Google Docs.</li><li>A Doc&#39;s image addresses expire after 30 minutes, so a Doc with images is read again after that.</li><li>When Google asks SeedPage to slow down, it waits and tries again by itself, and counts how often.</li><li>A component is a table with a named range cms:&lt;id&gt; around it, which keeps its identity when people edit the Doc.</li></ul><p>Drive keeps its own version history, so there are no commits or conflicts: two people editing one Doc at once see each other&#39;s changes as they type.</p><h2 id="moving-a-site">Moving a site</h2><p>A site only on this computer can move to GitHub (its history is sent to a new repository) or to Google Drive (its files are written as Docs and Sheets, and the folder goes to SeedPage&#39;s trash). Every starter builds to the same pages from a folder and from Drive. See <a href="/en/docs/sites/move-remove/">Move or remove a site</a>.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/developers/site-files/">The files of a site</a></li><li><a href="/en/docs/console/sync/">Sync with GitHub</a></li><li><a href="/en/docs/developers/build/">Build and output</a></li><li><a href="/en/docs/google/site-folder/">The site folder in Drive</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/scripts/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">Scripts</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/styling/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Styling</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-site-store">The site store</a></li>
+            <li class="toc__item"><a class="toc__link" href="#a-folder-of-files">A folder of files</a></li>
+            <li class="toc__item"><a class="toc__link" href="#git-and-github">Git and GitHub</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-outbox">The outbox</a></li>
+            <li class="toc__item"><a class="toc__link" href="#merging-and-conflicts">Merging and conflicts</a></li>
+            <li class="toc__item"><a class="toc__link" href="#google-drive">Google Drive</a></li>
+            <li class="toc__item"><a class="toc__link" href="#moving-a-site">Moving a site</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
