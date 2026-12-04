@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing templates · SeedPage</title>
+  <meta name="description" content="Writing a template by hand: the structure, locked and editable containers, policies, HTML elements, layout, and templates that lay out content types.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/templates/">
+  <meta property="og:title" content="Writing templates">
+  <meta property="og:description" content="Writing a template by hand: the structure, locked and editable containers, policies, HTML elements, layout, and templates that lay out content types.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/templates/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Writing templates","item":"https://seedpage.uk/en/docs/developers/templates/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Writing templates</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Writing templates</h1><p>A template is the part of a page that is the same on every page made from it: header, footer, the areas where content goes. The console&#39;s Templates section writes templates for you; this page explains the file, for reading it, reviewing it in Git, or writing one by hand. Every column is in <a href="/en/docs/reference/templates/">Template columns</a>.</p><h2 id="an-article-template">An article template</h2><p>A header, a breadcrumb, a body with a main column and a sidebar, and a footer:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">conf/templates/article.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;template&quot;: [
+    [&quot;key&quot;, &quot;value&quot;],
+    [&quot;label&quot;, &quot;Article&quot;]
+  ],
+  &quot;structure&quot;: [
+    [&quot;component_id&quot;, &quot;component_type&quot;, &quot;parent&quot;, &quot;editable&quot;, &quot;policy&quot;, &quot;element&quot;, &quot;fragment&quot;, &quot;variants&quot;],
+    [&quot;header&quot;, &quot;fragment&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;header&quot;, &quot;header&quot;, &quot;sticky&quot;],
+    [&quot;trail&quot;, &quot;breadcrumb&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;],
+    [&quot;body&quot;, &quot;container&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;div&quot;, &quot;&quot;, &quot;&quot;],
+    [&quot;main&quot;, &quot;container&quot;, &quot;body&quot;, &quot;yes&quot;, &quot;main&quot;, &quot;main&quot;, &quot;&quot;, &quot;&quot;],
+    [&quot;aside&quot;, &quot;container&quot;, &quot;body&quot;, &quot;yes&quot;, &quot;sidebar&quot;, &quot;aside&quot;, &quot;&quot;, &quot;&quot;],
+    [&quot;footer&quot;, &quot;fragment&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;footer&quot;, &quot;footer&quot;, &quot;dark&quot;]
+  ],
+  &quot;layout&quot;: [
+    [&quot;component_id&quot;, &quot;md&quot;, &quot;lg&quot;, &quot;width&quot;],
+    [&quot;main&quot;, &quot;8&quot;, &quot;8&quot;, &quot;&quot;],
+    [&quot;aside&quot;, &quot;4&quot;, &quot;4&quot;, &quot;&quot;],
+    [&quot;footer&quot;, &quot;&quot;, &quot;&quot;, &quot;band&quot;]
+  ]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="the-structure">The structure</h2><p>One row per component, in the order they appear. parent puts a row inside a container of the structure, so main and aside sit inside body. Every template also has a root container, the whole page, which is not a row.</p><ul><li>Locked: every row is locked unless marked editable. A locked component is the same on every page and changes only here; the breadcrumb and the fragments above are locked.</li><li>Editable: only a container can be editable. It is where each page writes its own components. The page file holds that content between the container&#39;s markers, by its component_id.</li><li>Fragments: a header or footer is a fragment component naming its fragment. The fragment has languages; the template has none, so a page in Spanish shows the Spanish header.</li><li>Variants: the component&#39;s variants, as in the editor, separated by commas.</li></ul><h2 id="policies">Policies</h2><p>A policy says which components a container accepts, and the editor offers only those. Policies are shared, in conf/policies, so changing one changes every template that names it:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">conf/policies.json</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;policies&quot;: [
+    [&quot;policy&quot;, &quot;allowed&quot;],
+    [&quot;main&quot;, &quot;title, text, image, cards, columns, quote, video, cta&quot;],
+    [&quot;sidebar&quot;, &quot;text, teaser, list-pages&quot;]
+  ]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A container with no policy accepts every component. A simple site never needs one.</p><h2 id="html-elements">HTML elements</h2><p>element is the HTML element a container or fragment becomes: div, section, article, aside, nav, main, header or footer. Pick the one that says what the area is: one main per page, header and footer for the page&#39;s own. It matters to screen readers and search engines, not to the look.</p><h2 id="layout">Layout</h2><p>The layout tab gives the structure&#39;s spans: how many of the 12 columns a component takes from each breakpoint up, its offset, where it is hidden, and for a container or fragment its width (content, band or full). A row left out spans 12 everywhere. See <a href="/en/docs/developers/layout/">Layout and the grid</a>.</p><p>The template&#39;s layout sets its own structure. A page&#39;s layout, in its settings file, sets the components inside its editable containers. A page cannot change the template&#39;s locked components, so changing the template&#39;s layout changes every page at the next build.</p><h2 id="templates-of-content-types">Templates of content types</h2><p>A content type lays out its items&#39; pages with a template. In such a template, a locked component can take its values from the item&#39;s fields, in a fields column:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">conf/templates/event.json (structure tab)</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">{
+  &quot;structure&quot;: [
+    [&quot;component_id&quot;, &quot;component_type&quot;, &quot;parent&quot;, &quot;editable&quot;, &quot;policy&quot;, &quot;element&quot;, &quot;fragment&quot;, &quot;variants&quot;, &quot;fields&quot;],
+    [&quot;main&quot;, &quot;container&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;main&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;],
+    [&quot;heading&quot;, &quot;title&quot;, &quot;main&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;title=title&quot;],
+    [&quot;photo&quot;, &quot;image&quot;, &quot;main&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;wide&quot;, &quot;image=image&quot;],
+    [&quot;when&quot;, &quot;facts&quot;, &quot;main&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;items=start,place&quot;],
+    [&quot;about&quot;, &quot;text&quot;, &quot;main&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;text=description&quot;]
+  ]
+}</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>field=item fields: the component&#39;s field on the left, the item&#39;s fields on the right; a list such as facts takes several. The template&#39;s template tab can list allowed_models, the content types whose pages it may make. If the template also has an editable container, each item&#39;s page can have components of its own there.</p><h2 id="when-a-template-changes">When a template changes</h2><ul><li>The structure, policies and layout apply to every page of the template at the next build.</li><li>A page moved to a template without one of its containers keeps that content in its file, does not show it, and gets a warning naming the container. Nothing is deleted.</li><li>A page whose template was deleted uses page, with a warning. A page with no template set uses home at the site&#39;s root and page everywhere else.</li></ul><h2 id="related">Related</h2><ul><li><a href="/en/docs/reference/templates/">Template columns</a></li><li><a href="/en/docs/console/templates/">Templates in the console</a></li><li><a href="/en/docs/developers/model/">The model</a></li><li><a href="/en/docs/developers/site-files/">The files of a site</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/model/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">The model</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/admins/" rel="next"><span class="pager__label">Next</span><span class="pager__title">For administrators</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#an-article-template">An article template</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-structure">The structure</a></li>
+            <li class="toc__item"><a class="toc__link" href="#policies">Policies</a></li>
+            <li class="toc__item"><a class="toc__link" href="#html-elements">HTML elements</a></li>
+            <li class="toc__item"><a class="toc__link" href="#layout">Layout</a></li>
+            <li class="toc__item"><a class="toc__link" href="#templates-of-content-types">Templates of content types</a></li>
+            <li class="toc__item"><a class="toc__link" href="#when-a-template-changes">When a template changes</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
