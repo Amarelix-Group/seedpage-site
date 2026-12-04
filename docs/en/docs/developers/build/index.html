@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com https://www.google.com https://docs.google.com https://open.spotify.com https://w.soundcloud.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build and output · SeedPage</title>
+  <meta name="description" content="How SeedPage builds a site: the pipeline, incremental builds, images, head tags, structured data, sitemap, robots.txt, _headers, search index, link rules.">
+  <link rel="canonical" href="https://seedpage.uk/en/docs/developers/build/">
+  <meta property="og:title" content="Build and output">
+  <meta property="og:description" content="How SeedPage builds a site: the pipeline, incremental builds, images, head tags, structured data, sitemap, robots.txt, _headers, search index, link rules.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://seedpage.uk/en/docs/developers/build/">
+  <meta property="og:site_name" content="SeedPage">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="https://seedpage.uk/assets/img/dd7b78b2bd40-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="generator" content="SeedPage">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SeedPage","item":"https://seedpage.uk/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://seedpage.uk/en/docs/"},{"@type":"ListItem","position":3,"name":"For developers","item":"https://seedpage.uk/en/docs/developers/"},{"@type":"ListItem","position":4,"name":"Build and output","item":"https://seedpage.uk/en/docs/developers/build/"}]}]</script>
+  <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/theme/pages/styles-1b3358b40f.css" integrity="sha256-GzNYtA/lLO7uf9a5evnBiTs51Xc+RALRVl+5Z+PXEbU=">
+</head>
+<body class="template-docs">
+<div class="page-root">
+  <div class="row">
+    <div class="col-12">
+      <header class="fragment fragment-header fragment--width-content">
+        <div class="row">
+          <div class="col-12">
+            <a class="site-logo site-logo--with-name with-name" href="/en/"><img src="/assets/img/c3366678b532-100.webp" srcset="/assets/img/c3366678b532-100.webp 100w" sizes="(max-width: 800px) 100vw, 800px" alt="" width="100" height="100" loading="lazy" decoding="async"><span class="site-logo__name">SeedPage</span></a>
+          </div>
+          <div class="col-12">
+            <nav class="nav nav--enhanced" aria-label="Main navigation" data-nav>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="header-nav-1">Menu</button>
+            <ul class="nav__list" id="header-nav-1">
+            <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
+            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
+            </ul>
+            </nav>
+
+          </div>
+          <div class="col-12">
+            <nav class="language-switcher language-switcher--short short" aria-label="Language" data-language-switcher>
+            <ul class="language-switcher__list">
+            <li class="language-switcher__item"><span class="language-switcher__link" aria-current="true" lang="en" title="English">EN</span></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a></li>
+            <li class="language-switcher__item"><a class="language-switcher__link" href="/es/" lang="es" hreflang="es" title="Español">ES</a></li>
+            </ul>
+            </nav>
+
+          </div>
+        </div>
+      </header>
+    </div>
+    <div class="col-12">
+      <div class="container container-body container--width-content">
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-3">
+            <aside class="fragment fragment-menu">
+              <div class="row">
+                <div class="col-12">
+                  <div class="search" data-messages="{&quot;results&quot;:{&quot;one&quot;:&quot;{count} result&quot;,&quot;other&quot;:&quot;{count} results&quot;},&quot;noResults&quot;:&quot;Nothing found for \&quot;{query}\&quot;.&quot;,&quot;loadError&quot;:&quot;Search could not be loaded.&quot;}" data-index="/en/search-index.json">
+                    <form class="search__form" role="search" method="get">
+                      <label class="visually-hidden" for="q">Search the site</label>
+                      <input type="search" id="q" name="q" placeholder="Search the site" autocomplete="off">
+                      <button type="submit" class="button">Search</button>
+                    </form>
+                    <p class="search__status" role="status" aria-live="polite"></p>
+                    <ul class="search__results"></ul>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <nav class="nav nav--side side" aria-label="Section navigation" data-nav>
+                  <ul class="nav__list" id="menu-nav-1">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/getting-started/">Getting started</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/tutorial/">Tutorial: your first site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/sites/">The list of sites</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/console/">The console</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/editor/">The page editor</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/publishing/">Publishing</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/google/">Google Drive</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/authors/">For authors</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/components/">Component catalog</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/">For developers</a>
+                  <ul class="nav__sublist">
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/build/">Build and output</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/creating-components/">Creating a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/extending-components/">Extending a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/layout/">Layout and the grid</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/scripts/">Scripts</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/styling/">Styling</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/site-files/">The files of a site</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/model/">The model</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/themes/">Themes</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/understanding-components/">Understanding a component</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/developers/templates/">Writing templates</a></li>
+                  </ul></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/admins/">For administrators</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/ai/">AI</a></li>
+                  <li class="nav__item"><a class="nav__link" href="/en/docs/reference/">Reference</a></li>
+                  </ul>
+                  </nav>
+
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-md-8 col-lg-7">
+            <div class="container container-article">
+              <div class="row">
+                <div class="col-12">
+                  <nav class="breadcrumb" aria-label="Breadcrumb">
+                  <ol class="breadcrumb__list">
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/">Documentation</a></li>
+                  <li class="breadcrumb__item"><a class="breadcrumb__link" href="/en/docs/developers/">For developers</a></li>
+                  <li class="breadcrumb__item" aria-current="page">Build and output</li>
+                  </ol>
+                  </nav>
+                </div>
+                <div class="col-12">
+                  <main class="container container-main">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="text"><h1>Build and output</h1><p>A build turns a site&#39;s pages and settings into plain files: HTML, CSS, images, a few scripts and the files search engines read. Nothing runs on a server when someone opens a page. This page follows a build from start to end; what a visitor gets is summed up in <a href="/en/docs/publishing/what-is-published/">What is published</a>.</p><h2 id="the-pipeline">The pipeline</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <ol class="steps">
+                          <li class="steps__step">
+                            <p class="steps__title">Read the site: its settings, theme, templates, policies and resources once, then the list of pages, fragments, assets and data.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Plan: compare every file with the last build and decide which pages to build again.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Build each page: split its components into the template&#39;s containers, fill its fragments, apply its layout, resolve links and images.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Render: each component through its Liquid markup, the page into its shell, with head tags, structured data and the theme&#39;s files.</p>
+                          </li>
+                          <li class="steps__step">
+                            <p class="steps__title">Site files: the stylesheet, the search index, the sitemap, robots.txt, llms.txt, the 404 page and _headers.</p>
+                          </li>
+                        </ol>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The build only reads the site; it never changes a page. It returns the files, and the place they go (a folder, GitHub Pages, Cloudflare Pages) writes them. The same build runs in the preview, from the command line and in CI.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Terminal</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">node src/build-site.js <span class="code__keyword">--folder</span> &lt;site folder&gt; <span class="code__keyword">--out</span> dist
+node src/build-site.js <span class="code__keyword">--root</span> &lt;Drive folder id&gt; <span class="code__keyword">--out</span> dist</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><h2 id="incremental-builds">Incremental builds</h2><p>A build keeps build-state.json next to its output: every file&#39;s stamp (its checksum, or its last change for Google Docs and Sheets, which have no checksum), and what each page depends on. The next build rebuilds only what a change reaches:</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Changed</p></th><th scope="col"><p>Built again</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>A page</p></td><td><p>That page, and pages that show its summary if the summary changed</p></td></tr>
+                            <tr><td><p>A fragment, image or data collection</p></td><td><p>The pages that include it</p></td></tr>
+                            <tr><td><p>A page added, moved or removed</p></td><td><p>The pages that list or link to that place</p></td></tr>
+                            <tr><td><p>Site settings, policies, resources or a template</p></td><td><p>Every page</p></td></tr>
+                            <tr><td><p>The theme or SeedPage itself</p></td><td><p>Every page</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A page that shows another (a list, a teaser, a menu) depends on its summary: title, description, image, date. Changing the other page&#39;s text below them does not rebuild the list. The search index and the stylesheet are always written whole, from what each page gave them. On Google Drive, Docs and Sheets are kept between builds and read again only when Drive shows they changed.</p><h2 id="images">Images</h2><ul><li>Every image is downloaded and published on the site&#39;s own address; no Google address survives in a page.</li><li>Each is published in WebP at 400, 800 and 1600 pixels wide, never larger than the original, with srcset and sizes so the browser picks the one it needs.</li><li>The file name is a hash of the image, so the same logo on forty pages is one file, and files can be cached for a year.</li><li>Width and height are always written, so nothing moves while the page loads.</li><li>The first image of the main content loads at once with high priority; the others load as they come into view.</li><li>Each page&#39;s share image is also made 1200 by 630 pixels in JPEG, the size link previews read.</li><li>An SVG is drawn into a bitmap at each width; it is never published as SVG.</li></ul><h2 id="the-head-of-a-page">The head of a page</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>Tag</p></th><th scope="col"><p>From</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>title</p></td><td><p>The page title, through the site&#39;s title_template</p></td></tr>
+                            <tr><td><p>description</p></td><td><p>The page&#39;s description property</p></td></tr>
+                            <tr><td><p>canonical</p></td><td><p>The page&#39;s own address, or its canonical property</p></td></tr>
+                            <tr><td><p>hreflang alternates</p></td><td><p>The page&#39;s versions in other languages, and x-default</p></td></tr>
+                            <tr><td><p>Open Graph and X card</p></td><td><p>Title, description, share image and its size, site name, language</p></td></tr>
+                            <tr><td><p>robots noindex</p></td><td><p>The page&#39;s noindex property, and every preview</p></td></tr>
+                            <tr><td><p>favicon</p></td><td><p>favicon.png or favicon.ico in content/assets, or a default one: the site&#39;s initial on its primary colour</p></td></tr>
+                            <tr><td><p>Content Security Policy</p></td><td><p>The site&#39;s policy, as a meta tag</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The full list of properties is in <a href="/en/docs/reference/page-properties/">Page properties</a>. The build warns about a missing or long description, a long or repeated title, an image without a description and a link to a page that does not exist; the warnings appear in the editor and in the build&#39;s output.</p><h2 id="structured-data">Structured data</h2><p>Each page carries schema.org data as JSON-LD, from facts the build already has: on the home page the site (WebSite) and its organization with its logo; on every page an Article when it has a date when it has a date, and a BreadcrumbList from the page&#39;s place in the tree. Nothing is invented: a value the site does not have is left out. Without a domain in the site settings, nothing that needs an absolute address is written.</p><h2 id="site-files">Site files</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>File</p></th><th scope="col"><p>What it holds</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>sitemap.xml</p></td><td><p>Every page not marked noindex, with its last change and its versions in other languages</p></td></tr>
+                            <tr><td><p>robots.txt</p></td><td><p>Lets every crawler in and points to the sitemap</p></td></tr>
+                            <tr><td><p>llms.txt</p></td><td><p>The site&#39;s name, summary and pages by section, for AI tools</p></td></tr>
+                            <tr><td><p>404.html</p></td><td><p>The site&#39;s own not found page, or a default one</p></td></tr>
+                            <tr><td><p>index.html at the root</p></td><td><p>On a site with languages, sends visitors to the home page of their language</p></td></tr>
+                            <tr><td><p>search-index.json</p></td><td><p>One per language: each page&#39;s title, address and an excerpt, for the search component</p></td></tr>
+                            <tr><td><p>_headers</p></td><td><p>Caching and security headers, for hosts that read the file</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>The search index is downloaded once by the browser and searched there: for a site of up to a few hundred pages it is smaller and faster than a search service, and needs no other company.</p><h2 id="headers">_headers</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">_headers</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/styles.css
+  Cache-Control: public, max-age=3600
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: …
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Cloudflare Pages reads this file. GitHub Pages does not, so there the policy comes only from each page&#39;s meta tag, and caching is GitHub&#39;s own. The policy itself is explained in <a href="/en/docs/developers/scripts/">Scripts</a>.</p><h2 id="link-rules">Link rules</h2><p>Two site settings mark outgoing links for search engines. nofollow_links takes external, for every link to another site, or a list of domains; sponsored_links takes a list of domains. A domain covers its subdomains, and www is ignored.</p></div>
+                      </div>
+                      <div class="col-12">
+                        <div class="table">
+                        <table class="table__grid">
+                          <thead><tr><th scope="col"><p>key</p></th><th scope="col"><p>value</p></th></tr></thead>
+                          <tbody>
+                            <tr><td><p>nofollow_links</p></td><td><p>external</p></td></tr>
+                            <tr><td><p>sponsored_links</p></td><td><p>partner.example, shop.example</p></td></tr>
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>A theme component&#39;s markup is checked as it is rendered: an address other than http, https, mailto, tel or a path, such as javascript:, makes SeedPage drop the component with a warning.</p><h2 id="the-output-folder">The output folder</h2></div>
+                      </div>
+                      <div class="col-12">
+                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
+                          <figcaption class="code__language">Folder</figcaption>
+                          <pre class="code__pre" tabindex="0"><code class="code__text">dist/
+  index.html                 the home page, or the language redirect
+  en/about/index.html        one folder per page
+  styles.css                 SeedPage&#39;s styles and the site&#39;s tokens
+  assets/img/                images, named by hash
+  assets/theme/              theme files, named by hash
+  assets/core/               SeedPage&#39;s component scripts
+  assets/components/         theme component scripts
+  en/search-index.json
+  sitemap.xml  robots.txt  llms.txt  404.html  _headers</code></pre>
+                        </figure>
+
+                      </div>
+                      <div class="col-12">
+                        <div class="text"><p>Every page is a folder with an index.html, so addresses end in a slash and work on any static host.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/publishing/what-is-published/">What is published</a></li><li><a href="/en/docs/developers/scripts/">Scripts</a></li><li><a href="/en/docs/developers/styling/">Styling</a></li><li><a href="/en/docs/reference/commands/">Commands</a></li></ul></div>
+                      </div>
+                    </div>
+                  </main>
+                </div>
+                <div class="col-12">
+                  <div class="fragment fragment-pager">
+                    <div class="row">
+                      <div class="col-12">
+                        <nav class="pager" aria-label="Pages of this guide">
+                          <a class="pager__link pager__link--previous" href="/en/docs/developers/" rel="prev"><span class="pager__label">Previous</span><span class="pager__title">For developers</span></a>
+                          <a class="pager__link pager__link--next" href="/en/docs/developers/creating-components/" rel="next"><span class="pager__label">Next</span><span class="pager__title">Creating a component</span></a>
+                        </nav>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 d-none col-lg-2 d-lg-block">
+            <nav class="toc" aria-label="On this page">
+            <ol class="toc__list">
+            <li class="toc__item"><a class="toc__link" href="#the-pipeline">The pipeline</a></li>
+            <li class="toc__item"><a class="toc__link" href="#incremental-builds">Incremental builds</a></li>
+            <li class="toc__item"><a class="toc__link" href="#images">Images</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-head-of-a-page">The head of a page</a></li>
+            <li class="toc__item"><a class="toc__link" href="#structured-data">Structured data</a></li>
+            <li class="toc__item"><a class="toc__link" href="#site-files">Site files</a></li>
+            <li class="toc__item"><a class="toc__link" href="#headers">_headers</a></li>
+            <li class="toc__item"><a class="toc__link" href="#link-rules">Link rules</a></li>
+            <li class="toc__item"><a class="toc__link" href="#the-output-folder">The output folder</a></li>
+            <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
+            </ol>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12">
+      <footer class="fragment fragment--dark dark fragment-footer fragment--width-band">
+        <div class="row">
+          <div class="col-12">
+            <div class="columns">
+                <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
+                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/concriz-group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/concriz-group/seedpage/discussions">Community</a></p><p><a href="https://github.com/concriz-group/seedpage-site">This site on GitHub</a></p></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="text"><p>© SeedPage. This site is made and published with SeedPage.</p></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+<script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
+<script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
+<script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
+<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
+</body>
+</html>
