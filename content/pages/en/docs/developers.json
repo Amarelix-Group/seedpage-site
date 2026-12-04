@@ -352,7 +352,14 @@
       "h2": "The build"
     },
     {
-      "p": "The build reads the site, composes each page from its template, its components and its layout, renders the components, and writes static files: HTML pages with responsive images, a sitemap, robots.txt, structured data and a strict Content Security Policy. Only what changed is built again."
+      "p": [
+        "The build reads the site, composes each page from its template, its components and its layout, renders the components, and writes static files: HTML pages with responsive images, a sitemap, robots.txt, structured data and a strict Content Security Policy. Only what changed is built again. Step by step: ",
+        {
+          "link": "Build and output",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fbuild.json"
+        },
+        "."
+      ]
     },
     {
       "name": "code",

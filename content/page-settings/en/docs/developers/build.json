@@ -1,0 +1,20 @@
+{
+  "properties": [
+    [
+      "key",
+      "value"
+    ],
+    [
+      "description",
+      "How SeedPage builds a site: the pipeline, incremental builds, images, head tags, structured data, sitemap, robots.txt, _headers, search index, link rules."
+    ],
+    [
+      "template",
+      "docs"
+    ],
+    [
+      "doc_id",
+      "content/pages/en/docs/developers/build.json"
+    ]
+  ]
+}

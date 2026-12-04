@@ -1,0 +1,418 @@
+{
+  "title": "Build and output",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "6c2081b5b5d4"
+    },
+    {
+      "h1": "Build and output"
+    },
+    {
+      "p": [
+        "A build turns a site's pages and settings into plain files: HTML, CSS, images, a few scripts and the files search engines read. Nothing runs on a server when someone opens a page. This page follows a build from start to end; what a visitor gets is summed up in ",
+        {
+          "link": "What is published",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fwhat-is-published.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "The pipeline"
+    },
+    {
+      "name": "steps",
+      "rows": [
+        [
+          "Read the site: its settings, theme, templates, policies and resources once, then the list of pages, fragments, assets and data."
+        ],
+        [
+          "Plan: compare every file with the last build and decide which pages to build again."
+        ],
+        [
+          "Build each page: split its components into the template's containers, fill its fragments, apply its layout, resolve links and images."
+        ],
+        [
+          "Render: each component through its Liquid markup, the page into its shell, with head tags, structured data and the theme's files."
+        ],
+        [
+          "Site files: the stylesheet, the search index, the sitemap, robots.txt, llms.txt, the 404 page and _headers."
+        ]
+      ],
+      "id": "8718bf62168d"
+    },
+    {
+      "p": "The build only reads the site; it never changes a page. It returns the files, and the place they go (a folder, GitHub Pages, Cloudflare Pages) writes them. The same build runs in the preview, from the command line and in CI."
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "node src/build-site.js --folder <site folder> --out dist"
+            },
+            {
+              "text": "node src/build-site.js --root <Drive folder id> --out dist"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Terminal"
+        ]
+      ],
+      "id": "9426484a32de"
+    },
+    {
+      "h2": "Incremental builds"
+    },
+    {
+      "p": "A build keeps build-state.json next to its output: every file's stamp (its checksum, or its last change for Google Docs and Sheets, which have no checksum), and what each page depends on. The next build rebuilds only what a change reaches:"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Changed",
+          "Built again"
+        ],
+        [
+          "A page",
+          "That page, and pages that show its summary if the summary changed"
+        ],
+        [
+          "A fragment, image or data collection",
+          "The pages that include it"
+        ],
+        [
+          "A page added, moved or removed",
+          "The pages that list or link to that place"
+        ],
+        [
+          "Site settings, policies, resources or a template",
+          "Every page"
+        ],
+        [
+          "The theme or SeedPage itself",
+          "Every page"
+        ]
+      ],
+      "id": "d23396605749"
+    },
+    {
+      "p": "A page that shows another (a list, a teaser, a menu) depends on its summary: title, description, image, date. Changing the other page's text below them does not rebuild the list. The search index and the stylesheet are always written whole, from what each page gave them. On Google Drive, Docs and Sheets are kept between builds and read again only when Drive shows they changed."
+    },
+    {
+      "h2": "Images"
+    },
+    {
+      "ul": [
+        [
+          "Every image is downloaded and published on the site's own address; no Google address survives in a page."
+        ],
+        [
+          "Each is published in WebP at 400, 800 and 1600 pixels wide, never larger than the original, with srcset and sizes so the browser picks the one it needs."
+        ],
+        [
+          "The file name is a hash of the image, so the same logo on forty pages is one file, and files can be cached for a year."
+        ],
+        [
+          "Width and height are always written, so nothing moves while the page loads."
+        ],
+        [
+          "The first image of the main content loads at once with high priority; the others load as they come into view."
+        ],
+        [
+          "Each page's share image is also made 1200 by 630 pixels in JPEG, the size link previews read."
+        ],
+        [
+          "An SVG is drawn into a bitmap at each width; it is never published as SVG."
+        ]
+      ]
+    },
+    {
+      "h2": "The head of a page"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "Tag",
+          "From"
+        ],
+        [
+          "title",
+          "The page title, through the site's title_template"
+        ],
+        [
+          "description",
+          "The page's description property"
+        ],
+        [
+          "canonical",
+          "The page's own address, or its canonical property"
+        ],
+        [
+          "hreflang alternates",
+          "The page's versions in other languages, and x-default"
+        ],
+        [
+          "Open Graph and X card",
+          "Title, description, share image and its size, site name, language"
+        ],
+        [
+          "robots noindex",
+          "The page's noindex property, and every preview"
+        ],
+        [
+          "favicon",
+          "favicon.png or favicon.ico in content/assets, or a default one: the site's initial on its primary colour"
+        ],
+        [
+          "Content Security Policy",
+          "The site's policy, as a meta tag"
+        ]
+      ],
+      "id": "f7f4a98736cc"
+    },
+    {
+      "p": [
+        "The full list of properties is in ",
+        {
+          "link": "Page properties",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fpage-properties.json"
+        },
+        ". The build warns about a missing or long description, a long or repeated title, an image without a description and a link to a page that does not exist; the warnings appear in the editor and in the build's output."
+      ]
+    },
+    {
+      "h2": "Structured data"
+    },
+    {
+      "p": "Each page carries schema.org data as JSON-LD, from facts the build already has: on the home page the site (WebSite) and its organization with its logo; on every page an Article when it has a date when it has a date, and a BreadcrumbList from the page's place in the tree. Nothing is invented: a value the site does not have is left out. Without a domain in the site settings, nothing that needs an absolute address is written."
+    },
+    {
+      "h2": "Site files"
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "File",
+          "What it holds"
+        ],
+        [
+          "sitemap.xml",
+          "Every page not marked noindex, with its last change and its versions in other languages"
+        ],
+        [
+          "robots.txt",
+          "Lets every crawler in and points to the sitemap"
+        ],
+        [
+          "llms.txt",
+          "The site's name, summary and pages by section, for AI tools"
+        ],
+        [
+          "404.html",
+          "The site's own not found page, or a default one"
+        ],
+        [
+          "index.html at the root",
+          "On a site with languages, sends visitors to the home page of their language"
+        ],
+        [
+          "search-index.json",
+          "One per language: each page's title, address and an excerpt, for the search component"
+        ],
+        [
+          "_headers",
+          "Caching and security headers, for hosts that read the file"
+        ]
+      ],
+      "id": "4ed7425e54d2"
+    },
+    {
+      "p": "The search index is downloaded once by the browser and searched there: for a site of up to a few hundred pages it is smaller and faster than a search service, and needs no other company."
+    },
+    {
+      "h2": "_headers"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "/assets/*"
+            },
+            {
+              "text": "  Cache-Control: public, max-age=31536000, immutable"
+            },
+            {
+              "text": "/styles.css"
+            },
+            {
+              "text": "  Cache-Control: public, max-age=3600"
+            },
+            {
+              "text": "/*.html"
+            },
+            {
+              "text": "  Cache-Control: public, max-age=0, must-revalidate"
+            },
+            {
+              "text": "/*"
+            },
+            {
+              "text": "  X-Content-Type-Options: nosniff"
+            },
+            {
+              "text": "  Referrer-Policy: strict-origin-when-cross-origin"
+            },
+            {
+              "text": "  Content-Security-Policy: …"
+            },
+            {
+              "text": "  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+            }
+          ]
+        ],
+        [
+          "language",
+          "_headers"
+        ]
+      ],
+      "id": "b77b593007e8"
+    },
+    {
+      "p": [
+        "Cloudflare Pages reads this file. GitHub Pages does not, so there the policy comes only from each page's meta tag, and caching is GitHub's own. The policy itself is explained in ",
+        {
+          "link": "Scripts",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fscripts.json"
+        },
+        "."
+      ]
+    },
+    {
+      "h2": "Link rules"
+    },
+    {
+      "p": "Two site settings mark outgoing links for search engines. nofollow_links takes external, for every link to another site, or a list of domains; sponsored_links takes a list of domains. A domain covers its subdomains, and www is ignored."
+    },
+    {
+      "name": "table",
+      "rows": [
+        [
+          "key",
+          "value"
+        ],
+        [
+          "nofollow_links",
+          "external"
+        ],
+        [
+          "sponsored_links",
+          "partner.example, shop.example"
+        ]
+      ],
+      "id": "3f2bf68e0cb1"
+    },
+    {
+      "p": "A theme component's markup is checked as it is rendered: an address other than http, https, mailto, tel or a path, such as javascript:, makes SeedPage drop the component with a warning."
+    },
+    {
+      "h2": "The output folder"
+    },
+    {
+      "name": "code",
+      "rows": [
+        [
+          "code",
+          [
+            {
+              "text": "dist/"
+            },
+            {
+              "text": "  index.html                 the home page, or the language redirect"
+            },
+            {
+              "text": "  en/about/index.html        one folder per page"
+            },
+            {
+              "text": "  styles.css                 SeedPage's styles and the site's tokens"
+            },
+            {
+              "text": "  assets/img/                images, named by hash"
+            },
+            {
+              "text": "  assets/theme/              theme files, named by hash"
+            },
+            {
+              "text": "  assets/core/               SeedPage's component scripts"
+            },
+            {
+              "text": "  assets/components/         theme component scripts"
+            },
+            {
+              "text": "  en/search-index.json"
+            },
+            {
+              "text": "  sitemap.xml  robots.txt  llms.txt  404.html  _headers"
+            }
+          ]
+        ],
+        [
+          "language",
+          "Folder"
+        ]
+      ],
+      "id": "570fce78b122"
+    },
+    {
+      "p": "Every page is a folder with an index.html, so addresses end in a slash and work on any static host."
+    },
+    {
+      "h2": "Related"
+    },
+    {
+      "ul": [
+        [
+          {
+            "link": "What is published",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fpublishing%2Fwhat-is-published.json"
+          }
+        ],
+        [
+          {
+            "link": "Scripts",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fscripts.json"
+          }
+        ],
+        [
+          {
+            "link": "Styling",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fstyling.json"
+          }
+        ],
+        [
+          {
+            "link": "Commands",
+            "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Freference%2Fcommands.json"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "6b974d6c2992"
+    }
+  ]
+}
