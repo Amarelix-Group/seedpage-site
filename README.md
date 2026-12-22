@@ -1,6 +1,6 @@
 # seedpage.uk
 
-The website of [SeedPage](https://github.com/concriz-group/seedpage), made and published
+The website of [SeedPage](https://github.com/Amarelix-Group/seedpage), made and published
 with SeedPage itself: [seedpage.uk](https://seedpage.uk), in English, Portuguese and
 Spanish.
 
@@ -13,4 +13,4 @@ Every page is a file here, written in SeedPage's editor:
 
 To open it in SeedPage: clone this repository, start SeedPage (`npm start` in its folder)
 and, in the list of sites, choose "Add existing site" with the clone's full path. Questions go to
-[Discussions](https://github.com/concriz-group/seedpage/discussions).
+[Discussions](https://github.com/Amarelix-Group/seedpage/discussions).

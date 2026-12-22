@@ -10,7 +10,7 @@
       "h1": "Contributing"
     },
     {
-      "p": "SeedPage is open source under the MIT licence, on GitHub at concriz-group/seedpage. Questions, ideas and sites you made go to Discussions; bugs go to Issues. For anything larger than a fix, open a discussion first, so the design is agreed before the code."
+      "p": "SeedPage is open source under the MIT licence, on GitHub at Amarelix-Group/seedpage. Questions, ideas and sites you made go to Discussions; bugs go to Issues. For anything larger than a fix, open a discussion first, so the design is agreed before the code."
     },
     {
       "h2": "Ways to help"
@@ -41,7 +41,7 @@
           "code",
           [
             {
-              "text": "git clone https://github.com/concriz-group/seedpage.git"
+              "text": "git clone https://github.com/Amarelix-Group/seedpage.git"
             },
             {
               "text": "cd seedpage"

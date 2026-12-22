@@ -65,11 +65,11 @@
         [
           [
             {
-              "text": "Download it from GitHub, or clone it: git clone https://github.com/concriz-group/seedpage.git, then npm install in its folder."
+              "text": "Download it from GitHub, or clone it: git clone https://github.com/Amarelix-Group/seedpage.git, then npm install in its folder."
             },
             {
               "text": "SeedPage on GitHub",
-              "href": "https://github.com/concriz-group/seedpage"
+              "href": "https://github.com/Amarelix-Group/seedpage"
             }
           ]
         ]
