@@ -16,29 +16,27 @@
       "h2": "How to report"
     },
     {
+      "p": [
+        "Write to ",
+        {
+          "link": "hello@seedpage.uk",
+          "href": "mailto:hello@seedpage.uk"
+        },
+        ", with the word Vulnerability in the subject."
+      ],
+      "id": "9218ef3e4855"
+    },
+    {
       "name": "steps",
       "rows": [
         [
-          "Do not open a public issue or discussion about it."
+          "Do not post about it in public."
         ],
         [
-          "Open a private security advisory on GitHub (the address is below). Only the people who look after SeedPage can read it."
-        ],
-        [
-          "Describe the steps to reproduce it, what an attacker could do with it, and the version of SeedPage you tested."
+          "Describe the steps to reproduce it, what an attacker could do with it, and the version of SeedPage you tested. The version is in the user menu of every screen."
         ]
       ],
       "id": "26f00df405a1"
-    },
-    {
-      "p": [
-        "Open ",
-        {
-          "link": "a private security advisory",
-          "href": "https://github.com/Amarelix-Group/seedpage/security/advisories/new"
-        },
-        "."
-      ]
     },
     {
       "h2": "What happens next"
@@ -49,13 +47,13 @@
           "You get an answer within a week."
         ],
         [
-          "We agree with you on the problem and its fix in the advisory, and tell you when it is released."
+          "We agree with you on the problem and its fix, and tell you when it is released."
         ],
         [
           "You are credited in the fix, unless you prefer otherwise."
         ],
         [
-          "Fixes go into the latest version on the main branch; update SeedPage to get them."
+          "Fixes come in a new version of SeedPage; update it to get them."
         ]
       ]
     },

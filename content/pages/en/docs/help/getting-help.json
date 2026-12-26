@@ -11,7 +11,7 @@
     },
     {
       "p": [
-        "SeedPage is open source, and help happens in the open, on GitHub. Before asking, look at ",
+        "Before asking, look at ",
         {
           "link": "Troubleshooting",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Ftroubleshooting.json"
@@ -36,27 +36,15 @@
       "ul": [
         [
           {
-            "text": "A question, an idea or a site you made",
+            "text": "A question, an idea or a bug",
             "bold": true
           },
-          ": ",
+          ": write to ",
           {
-            "link": "GitHub Discussions",
-            "href": "https://github.com/Amarelix-Group/seedpage/discussions"
+            "link": "hello@seedpage.uk",
+            "href": "mailto:hello@seedpage.uk"
           },
-          ". Search first; someone may have asked already."
-        ],
-        [
-          {
-            "text": "Something that does not work as these pages say",
-            "bold": true
-          },
-          ": ",
-          {
-            "link": "GitHub Issues",
-            "href": "https://github.com/Amarelix-Group/seedpage/issues"
-          },
-          ". One problem per issue."
+          ", with what the list below asks for."
         ],
         [
           {
@@ -71,9 +59,6 @@
           "."
         ]
       ]
-    },
-    {
-      "p": "A GitHub account is free and is all you need to write in either place. Write in English if you can; otherwise write in your own language and someone will help translate."
     },
     {
       "h2": "What to include in a bug report"
@@ -93,36 +78,12 @@
           "Where the site lives: on this computer, on GitHub or in Google Drive; and where it is published."
         ],
         [
-          "The lines shown in the window where SeedPage runs, around the time it went wrong."
+          "On Windows and Linux, the lines shown in the window where SeedPage runs, around the time it went wrong."
         ],
         [
-          "Your system, your browser, and the versions of SeedPage and Node.js:"
+          "Your system, your browser, and the version of SeedPage. It is in the user menu of every screen, such as SeedPage 0.1.0."
         ]
       ]
-    },
-    {
-      "name": "code",
-      "rows": [
-        [
-          "code",
-          [
-            {
-              "text": "node --version"
-            },
-            {
-              "text": "git log -1 --format=\"%h %cd\""
-            }
-          ]
-        ],
-        [
-          "language",
-          "Terminal"
-        ]
-      ],
-      "id": "85f2b3310ebf"
-    },
-    {
-      "p": "Run them in the SeedPage folder; the second line names the version of SeedPage you have."
     },
     {
       "h2": "What to leave out"
@@ -142,7 +103,7 @@
     },
     {
       "p": [
-        "Answering a question in Discussions, confirming a bug on your own computer, or fixing a page of these docs all help. See ",
+        "Fixing a page of these docs helps too. See ",
         {
           "link": "Contributing",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcontributing.json"

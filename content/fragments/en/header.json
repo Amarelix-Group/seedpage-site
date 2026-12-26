@@ -26,11 +26,6 @@
               "href": "cms-ref:content%2Fpages%2Fen%2Ffeatures.json"
             },
             {
-              "text": "Open source",
-              "bullet": true,
-              "href": "cms-ref:content%2Fpages%2Fen%2Fpricing.json"
-            },
-            {
               "text": "Get started",
               "bullet": true,
               "href": "cms-ref:content%2Fpages%2Fen%2Fguide.json"

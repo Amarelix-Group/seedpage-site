@@ -176,7 +176,6 @@
 - [Tutorial: your first site](https://seedpage.uk/en/docs/tutorial/): From nothing to a site online with SeedPage in about fifteen minutes.
 - [Features](https://seedpage.uk/en/features/): What SeedPage does: an editor on the page itself, designed starters, components, translations, and publishing to free hosts.
 - [Get started](https://seedpage.uk/en/guide/): From nothing to a site online with SeedPage, step by step.
-- [Open source](https://seedpage.uk/en/open-source/): This site is a public SeedPage site, and SeedPage's own code is open source under the MIT License.
 
 ## Português
 
@@ -190,7 +189,6 @@
 - [Tutorial: seu primeiro site](https://seedpage.uk/pt-br/docs/tutorial/): Do zero a um site no ar com o SeedPage em uns quinze minutos.
 - [Recursos](https://seedpage.uk/pt-br/features/): O que o SeedPage faz: um editor na própria página, starters prontos, componentes, traduções e publicação em serviços gratuitos.
 - [Primeiros passos](https://seedpage.uk/pt-br/guide/): Do zero a um site no ar com o SeedPage, passo a passo.
-- [Código aberto](https://seedpage.uk/pt-br/open-source/): Este site é um site SeedPage público, e o código do SeedPage é aberto, sob a licença MIT.
 
 ## Español
 
@@ -204,4 +202,3 @@
 - [Tutorial: tu primer sitio](https://seedpage.uk/es/docs/tutorial/): De cero a un sitio en línea con SeedPage en unos quince minutos.
 - [Funciones](https://seedpage.uk/es/features/): Lo que hace SeedPage: un editor en la propia página, starters diseñados, componentes, traducciones y publicación en servicios gratuitos.
 - [Primeros pasos](https://seedpage.uk/es/guide/): De cero a un sitio publicado con SeedPage, paso a paso.
-- [Código abierto](https://seedpage.uk/es/open-source/): Este sitio es un sitio SeedPage público, y el código de SeedPage es abierto, bajo la licencia MIT.

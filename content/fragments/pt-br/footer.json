@@ -27,24 +27,16 @@
             {
               "text": "Primeiros passos",
               "href": "/pt-br/guide/"
-            },
-            {
-              "text": "Código aberto",
-              "href": "/pt-br/open-source/"
             }
           ],
           [
             {
-              "text": "Código",
+              "text": "Mais",
               "bold": true
             },
             {
-              "text": "SeedPage no GitHub",
-              "href": "https://github.com/Amarelix-Group/seedpage"
-            },
-            {
-              "text": "Comunidade",
-              "href": "https://github.com/Amarelix-Group/seedpage/discussions"
+              "text": "Documentação",
+              "href": "/pt-br/docs/"
             },
             {
               "text": "Este site no GitHub",

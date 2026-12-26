@@ -135,10 +135,10 @@
     },
     {
       "p": [
-        "SeedPage is open source under the MIT license. Found something wrong or missing here? ",
+        "Found something wrong or missing here? These pages are a SeedPage site kept in ",
         {
-          "link": "Tell us in Discussions",
-          "href": "https://github.com/Amarelix-Group/seedpage/discussions"
+          "link": "a public GitHub repository",
+          "href": "https://github.com/Amarelix-Group/seedpage-site"
         },
         "."
       ]

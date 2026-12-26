@@ -93,7 +93,7 @@ Open : AI
 Help
 Troubleshooting by symptom, the messages SeedPage shows, and where to ask.
 Open : Help
-SeedPage is open source under the MIT license. Found something wrong or missing here? Tell us in Discussions .
+Found something wrong or missing here? These pages are a SeedPage site kept in a public GitHub repository .
 
 ### For administrators
 
@@ -6138,70 +6138,20 @@ Source: https://seedpage.uk/en/docs/developers/contributing/
 How to contribute to SeedPage: tests and the coverage gate, Spec Kit, commits, translating it, adding a starter or a theme, and reporting a security issue.
 
 Contributing
-SeedPage is open source under the MIT licence, on GitHub at Amarelix-Group/seedpage. Questions, ideas and sites you made go to Discussions; bugs go to Issues. For anything larger than a fix, open a discussion first, so the design is agreed before the code.
+SeedPage's code is not public. You can still help, and make components and themes of your own. This page says how.
 Ways to help
-Try a starter and say what got in your way.
+Try a starter and tell us what got in your way at hello@seedpage.uk .
 Translate SeedPage into your language.
-Make a component or a theme.
-Fix a bug or build a feature from an issue.
-Getting the code
-Terminal
-git clone https://github.com/Amarelix-Group/seedpage.git
-cd seedpage
-npm ci
-npm test
-npm start
-SeedPage needs Node.js 22 or later and nothing else: no database, no git installed, no build step. npm run author:demo opens the editor on a demo site kept in memory, which is handy to try a change without any account.
-The rules
-The project's rules are in .specify/memory/constitution.md, which wins over anything else in the repository. In short:
-One responsibility per module; the core is pure, and anything that touches the disk, the network or Google is an adapter passed in.
-Tests first. npm test runs every test offline in a few seconds.
-Code, comments and commit messages in English; every text a person reads is a key in every file of locales/, English first.
-Comments only for a reason the code cannot show: an API's quirk, a security rule, a trade-off.
-A problem in a site's content never breaks a build: it is a warning that says where to fix it. A mistake in code or configuration fails at once with a clear message.
-Pages SeedPage makes keep 100 in every Lighthouse category.
-No keys, tokens or passwords in the repository.
-Before a pull request
-Run npm run test:coverage. It fails when lines, functions or branches covered fall under 90%; the limits only go up.
-If the change touches what sites look like, run npm run lighthouse, which builds every starter and fails under 100.
-Add every new text to each file of locales/; the catalog test fails otherwise. A new warning code needs its editor.warning.<code> text.
-Update the module table in README.md if you added or changed a module, and record a new design decision in docs/design/ with the alternatives you set aside.
-CI runs the same coverage gate, Lighthouse on the starters, the tests on Windows, and gitleaks over the history for anything that looks like a secret.
-Commits
-One logical change per commit, with its tests. A refactor, a change of behaviour and a change of formatting never share one.
-One line in English, in the imperative, up to 72 characters, no period, no body, no trailers.
-Every commit passes npm run test:coverage, so main is always green.
-Commit message
-Add pagination to the list-pages component
-Features: Spec Kit
-A feature goes through Spec Kit, one folder per feature under specs/: a specification of what and why (spec.md), a plan of how, with a check against the rules (plan.md), and the tasks in order (tasks.md), then the code. Read a recent folder in specs/ to see the shape. A fix does not need one.
+Make a component or a theme for your own site.
 Translating SeedPage
 SeedPage speaks English, Spanish and Portuguese (Brazil). A site can only be made in a language SeedPage speaks, since the texts its visitors read (menus, search, buttons) come from SeedPage.
 Start SeedPage and open the address /translate in the list of sites, or the link "Don't see your language?" when creating a site.
 Choose New language and type its code, such as fr, de or pt-PT.
 Fill each row, starting with the part named site, which visitors read. Keep words in braces, such as {name}, as they are. A text with plural forms has a row per form.
-Your work is saved on this computer as you go. When every row is done, Use in this SeedPage installs it; Download file gives the file.
-Send locales/<code>.json as a pull request, or attach it to an issue or discussion.
-By hand: copy locales/en.json to locales/<code>.json and translate every value, keeping the keys and the placeholders. npm test checks that every key is there with the same placeholders.
-Adding a starter
-A starter is a designed example site, made from real content, in starters/<name>/:
-Folder
-starters/<name>/
- starter.json name, title, kind, segment, description, language, image credits, translations
- conf/ site.json (its theme) and templates/
- pages/<lang>/ page files
- page-settings/<lang>/
- fragments/<lang>/ header, footer
- data/<lang>/ collections
- images/ photos with a free licence, credited in starter.json
- thumbs/<lang>.webp the picture in the wizard (npm run thumbs -- --only <name>)
-A starter is a real site, not a list of components: its own theme, photos that fit it and texts a business of that kind would write.
-Write it in every language it offers. starters.test.js builds each starter in each language, alone and together, and fails on any warning; add the new one to the list of starters it expects.
-npm run starters builds the gallery of every starter to look at, and npm run lighthouse measures them.
-Adding a theme or a component
-A theme is a folder in themes/ with a theme.json; see Themes . A theme added to SeedPage itself must keep its contrast pairs on every palette (theme-palettes.test.js checks them) and 100 in Lighthouse. A component of SeedPage's own is a module in src/components/<name>.js with its Liquid markup, added to the registry, with editor fields, variants and an example, and its component.<name>.purpose text in every locale; see Creating a component .
-Reporting a security issue
-Please do not open a public issue. Report it privately through GitHub's security advisories on the repository, with the steps to reproduce it and what an attacker could do. You get an answer within a week, and credit in the fix unless you prefer otherwise. Fixes go into the latest release on main.
+Your work is saved on this computer as you go. When every row is done, Download file gives the language file.
+Send the file to hello@seedpage.uk , so the language can come in a new version of SeedPage.
+Making a component or a theme
+A theme is a folder with a theme.json; see Themes . A component of your own extends one of SeedPage's or starts from nothing, with its fields and its Liquid markup; see Creating a component . To share one with others, send it to hello@seedpage.uk .
 Related
 Commands
 Creating a component
@@ -8512,7 +8462,7 @@ Developers who want to add their own components and themes: a component is a sma
 Compared with a hosted CMS
 A CMS such as WordPress runs on a server: each visit runs its code and reads its database, and its login page and plugins are public. That is what attackers look for, and why such sites need updates every week. SeedPage does its work on your computer, before publishing; what reaches the internet is only the result. The trade-off: features that need a server at visit time, such as comments or a shop checkout, come from outside services, not from SeedPage.
 Ideas it borrows
-SeedPage takes ideas from Adobe Experience Manager and Adobe Edge Delivery Services: pages built from components, templates and layouts, authoring in documents, static delivery from a CDN. It is an independent, open source project under the MIT license: no code, design or trademark of theirs is used.
+SeedPage takes ideas from Adobe Experience Manager and Adobe Edge Delivery Services: pages built from components, templates and layouts, authoring in documents, static delivery from a CDN. It is an independent project: no code, design or trademark of theirs is used.
 Next
 How it works
 Tutorial: your first site
@@ -9453,7 +9403,7 @@ Glossary : the words SeedPage uses, each with the page that explains it.
 Errors : every message SeedPage shows when it cannot do something, and what to do.
 Warnings : every warning about a page or a setting, and how to fix it.
 Asking for help
-Questions and ideas go to GitHub Discussions ; bugs to GitHub Issues . What to include: Getting help . A security problem is reported privately, never in an issue: Reporting a vulnerability .
+What to note down when something goes wrong: Getting help . Then write to hello@seedpage.uk . A security problem is reported privately, never in public: Reporting a vulnerability .
 
 ### Questions and answers
 
@@ -9466,7 +9416,7 @@ The basics
 What is SeedPage?
 A content management system that runs on your computer and publishes your site as plain static pages on a free host. You edit pages in your browser, or in Google Docs if the site lives in Google Drive.
 What does it cost?
-SeedPage is free and open source under the MIT licence. Publishing on GitHub Pages or Cloudflare Pages is free for most sites. You pay only for a domain of your own, if you want one, and for an AI provider, if you use the AI chat with a key.
+SeedPage is free to use. Publishing on GitHub Pages or Cloudflare Pages is free for most sites. You pay only for a domain of your own, if you want one, and for an AI provider, if you use the AI chat with a key.
 Do I need to know how to code?
 No. You pick a starter site, change its words and photos, and publish. Code is only for people who want new components or a theme of their own: see For developers .
 Which computers does it run on?
@@ -9522,28 +9472,22 @@ Source: https://seedpage.uk/en/docs/help/getting-help/
 Where to ask a question, share an idea or report a bug in SeedPage, and what to include so someone can help you quickly.
 
 Getting help
-SeedPage is open source, and help happens in the open, on GitHub. Before asking, look at Troubleshooting , Questions and answers and Known limits : many answers are already there.
+Before asking, look at Troubleshooting , Questions and answers and Known limits : many answers are already there.
 Where to go
-A question, an idea or a site you made : GitHub Discussions . Search first; someone may have asked already.
-Something that does not work as these pages say : GitHub Issues . One problem per issue.
+A question, an idea or a bug : write to hello@seedpage.uk , with what the list below asks for.
 A security problem : never in public. See Reporting a vulnerability .
-A GitHub account is free and is all you need to write in either place. Write in English if you can; otherwise write in your own language and someone will help translate.
 What to include in a bug report
 What you did, step by step, from opening SeedPage.
 What you expected, and what happened instead.
 The exact message SeedPage showed, or a screenshot of it. Warnings and errors have a code, such as missing_alt; include it.
 Where the site lives: on this computer, on GitHub or in Google Drive; and where it is published.
-The lines shown in the window where SeedPage runs, around the time it went wrong.
-Your system, your browser, and the versions of SeedPage and Node.js:
-Terminal
-node --version 
-git log -1 --format = "%h %cd"
-Run them in the SeedPage folder; the second line names the version of SeedPage you have.
+On Windows and Linux, the lines shown in the window where SeedPage runs, around the time it went wrong.
+Your system, your browser, and the version of SeedPage. It is in the user menu of every screen, such as SeedPage 0.1.0.
 What to leave out
 Keys and passwords: your AI provider's key, a GitHub token, google-user.json or google-client.json. If one ended up in a post by mistake, remove the post and change the key.
 Private content of a site that is not published yet. A small example that shows the same problem is better.
 Helping others
-Answering a question in Discussions, confirming a bug on your own computer, or fixing a page of these docs all help. See Contributing .
+Fixing a page of these docs helps too. See Contributing .
 Related
 Troubleshooting
 Errors
@@ -9606,7 +9550,7 @@ Source: https://seedpage.uk/en/docs/help/known-limits/
 What SeedPage does not do yet, and how to work around it: forms, analytics, approval, sign-out, translations, publishing and sync limits.
 
 Known limits
-What SeedPage cannot do today, so you know before you need it. Each limit says what to do instead. To ask for one to be lifted, or to see whether someone already did, use GitHub Discussions .
+What SeedPage cannot do today, so you know before you need it. Each limit says what to do instead. If a limit stops you, tell us at hello@seedpage.uk .
 On the published site
 No forms . There is no form component yet. Embed a Google Form with the embed component, or link to a form page elsewhere.
 No analytics . The pages do not let scripts send data to other servers, which analytics services need, so an analytics script is blocked.
@@ -9675,15 +9619,14 @@ How to report a security problem in SeedPage privately, what to include, what ha
 Reporting a vulnerability
 If you found a way to make SeedPage do something it should not, such as reading files it was not given, running code from a page, or reaching a Google or GitHub account without permission, please tell us privately first, so it can be fixed before anyone else learns of it.
 How to report
-Do not open a public issue or discussion about it.
-Open a private security advisory on GitHub (the address is below). Only the people who look after SeedPage can read it.
-Describe the steps to reproduce it, what an attacker could do with it, and the version of SeedPage you tested.
-Open a private security advisory .
+Write to hello@seedpage.uk , with the word Vulnerability in the subject.
+Do not post about it in public.
+Describe the steps to reproduce it, what an attacker could do with it, and the version of SeedPage you tested. The version is in the user menu of every screen.
 What happens next
 You get an answer within a week.
-We agree with you on the problem and its fix in the advisory, and tell you when it is released.
+We agree with you on the problem and its fix, and tell you when it is released.
 You are credited in the fix, unless you prefer otherwise.
-Fixes go into the latest version on the main branch; update SeedPage to get them.
+Fixes come in a new version of SeedPage; update it to get them.
 What SeedPage protects
 A published site is static files: there is no server or sign-in to attack, and each page carries a policy that limits what scripts can do. The parts that run are SeedPage on your computer, the editor and the builder, and the Google and GitHub access it holds for you. Reports about those matter most. See What is published and Scripts for what a page may and may not do.
 Related
@@ -9740,7 +9683,7 @@ Google Drive
 An API has not been used in this project or is disabled : turn on the API the message names in your Google Cloud project, and wait a minute.
 A page or file cannot be read : check it still exists and is shared with the account SeedPage signs in with. Troubleshooting Google .
 Still stuck
-Ask in GitHub Discussions with what you did, what you expected and the message you saw, or open an issue if it looks like a bug.
+See Getting help for what to note down: what you did, what you expected and the message you saw, then write to hello@seedpage.uk .
 Related
 Errors
 Warnings
@@ -15074,31 +15017,6 @@ Open the site and pick a page. Click a component to change its words and images,
 Put it online
 Press Publish and choose GitHub Pages or Cloudflare Pages. The first time, SeedPage asks you to sign in to GitHub or to paste a Cloudflare token, with the steps on screen. When it is done, the live address appears.
 
-### Open source
-
-Source: https://seedpage.uk/en/open-source/
-
-This site is a public SeedPage site, and SeedPage's own code is open source under the MIT License.
-
-Open source
-This site is its own example
-This website is a SeedPage site kept in a public GitHub repository. Every page here is a file in it, written in SeedPage's editor.
-See this site's source
-SeedPage's own code
-SeedPage is open source under the MIT License: use it, change it and share it, for any site, at no cost. Questions, ideas and the sites you made go to Discussions.
-SeedPage on GitHub
-Discussions
-MIT License
-Ways to help
-Try a starter
-Make a site from one of the starters and tell us what got in your way.
-Translate SeedPage
-The whole interface is in plain text files, one per language. Add yours.
-Build a component
-A component is a small module and its markup. Make one your site needs and share it.
-Ideas we learned from
-SeedPage borrows ideas from Adobe Experience Manager, Adobe Edge Delivery Services and OpenText: pages built from components, templates and layouts, authoring in documents, static delivery from a CDN. It is an independent project: no code, design or trademark of theirs is used, and it has no affiliation with Adobe or OpenText.
-
 ## Português
 
 ### Mais uma semana, mais um site invadido. Não o seu.
@@ -15187,7 +15105,7 @@ Abrir : Para administradores
 IA
 O chat de IA no console e como ligar o seu próprio agente de IA pelo MCP.
 Abrir : IA
-O SeedPage é código aberto, sob a licença MIT. Achou algo errado ou faltando aqui? Conte nas Discussions .
+Achou algo errado ou faltando aqui? Estas páginas são um site do SeedPage guardado num repositório público no GitHub .
 
 ### Para administradores
 
@@ -15521,31 +15439,6 @@ Abra o site e escolha uma página. Clique num componente para mudar textos e ima
 Coloque no ar
 Publique e escolha GitHub Pages ou Cloudflare Pages. Na primeira vez, o SeedPage pede para entrar no GitHub ou colar um token do Cloudflare, com os passos na tela. No fim, aparece o endereço do site no ar.
 
-### Código aberto
-
-Source: https://seedpage.uk/pt-br/open-source/
-
-Este site é um site SeedPage público, e o código do SeedPage é aberto, sob a licença MIT.
-
-Código aberto
-Este site é o próprio exemplo
-Este site é um site SeedPage guardado num repositório público do GitHub. Cada página aqui é um arquivo nele, escrito no editor do SeedPage.
-Veja o código deste site
-O código do SeedPage
-O SeedPage é código aberto, sob a licença MIT: use, mude e compartilhe, para qualquer site, sem custo. Dúvidas, ideias e os sites que você fez vão para as Discussions.
-SeedPage no GitHub
-Discussions
-Licença MIT
-Como ajudar
-Teste um starter
-Faça um site com um dos starters e conte o que atrapalhou.
-Traduza o SeedPage
-A interface inteira está em arquivos de texto simples, um por língua. Inclua o seu.
-Crie um componente
-Um componente é um pequeno módulo e o seu HTML. Faça um que o seu site precisa e compartilhe.
-Ideias em que nos inspiramos
-O SeedPage se inspira em ideias do Adobe Experience Manager, do Adobe Edge Delivery Services e do OpenText: páginas feitas de componentes, templates e layouts, escrita em documentos, entrega estática por CDN. É um projeto independente: nenhum código, design ou marca deles é usado, e não tem vínculo com a Adobe nem com a OpenText.
-
 ## Español
 
 ### Otra semana, otro sitio hackeado. No el tuyo.
@@ -15634,7 +15527,7 @@ Abrir : Para administradores
 IA
 El chat de IA en la consola y cómo conectar tu propio agente de IA por MCP.
 Abrir : IA
-SeedPage es código abierto bajo la licencia MIT. ¿Encontraste algo mal o que falta? Cuéntanos en Discussions .
+¿Encontraste algo mal o que falta? Estas páginas son un sitio de SeedPage guardado en un repositorio público de GitHub .
 
 ### Para administradores
 
@@ -15967,28 +15860,3 @@ Edita una página
 Abre el sitio y elige una página. Haz clic en un componente para cambiar sus textos e imágenes, arrastra nuevos desde el panel lateral y mira la página tal como se verá. Cada cambio se guarda donde vive el sitio.
 Publícalo
 Publica y elige GitHub Pages o Cloudflare Pages. La primera vez, SeedPage te pide entrar en GitHub o pegar un token de Cloudflare, con los pasos en pantalla. Al terminar, aparece la dirección del sitio publicado.
-
-### Código abierto
-
-Source: https://seedpage.uk/es/open-source/
-
-Este sitio es un sitio SeedPage público, y el código de SeedPage es abierto, bajo la licencia MIT.
-
-Código abierto
-Este sitio es su propio ejemplo
-Este sitio web es un sitio SeedPage guardado en un repositorio público de GitHub. Cada página que lees aquí es un archivo en él, escrito en el editor de SeedPage.
-Ver el código de este sitio
-El código de SeedPage
-SeedPage es código abierto, bajo la licencia MIT: úsalo, cámbialo y compártelo, para cualquier sitio, sin costo. Preguntas, ideas y los sitios que hiciste van a Discussions.
-SeedPage en GitHub
-Discussions
-Licencia MIT
-Cómo ayudar
-Prueba un starter
-Haz un sitio con uno de los starters y cuéntanos qué te estorbó.
-Traduce SeedPage
-Toda la interfaz está en archivos de texto simples, uno por idioma. Añade el tuyo.
-Crea un componente
-Un componente es un pequeño módulo y su HTML. Haz el que tu sitio necesita y compártelo.
-Ideas que nos inspiraron
-SeedPage toma ideas de Adobe Experience Manager, Adobe Edge Delivery Services y OpenText: páginas hechas de componentes, plantillas y layouts, escritura en documentos, entrega estática desde una CDN. Es un proyecto independiente: no usa código, diseño ni marcas de ellos, y no tiene vínculo con Adobe ni con OpenText.

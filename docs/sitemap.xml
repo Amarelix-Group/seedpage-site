@@ -2,881 +2,860 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://seedpage.uk/en/docs/admins/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/agents/antigravity/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/agents/claude-code/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/agents/claude-desktop/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/agents/codex/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/agents/gemini-cli/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/agents/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/agents/other/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/anthropic-signin/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/anthropic/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/chat/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/gemini/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/openai/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/openrouter/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/plans/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/ai/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/ai/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/ai/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/ai/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/authors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/authors/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/authors/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/authors/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/accordion/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/breadcrumb/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/button/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/buttons/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/cards/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/carousel/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/code/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/columns/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/cta/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/dishes/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/embed/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/facts/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/gallery/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/hero/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/image/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/components/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/components/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/components/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/language-switcher/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/lead/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/list-pages/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/nav/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/note/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/pager/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/products/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/profile/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/profiles/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/quote/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/schedule/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/search/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/separator/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/share/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/site-logo/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/steps/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/table/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/tabs/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/teaser/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/title/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/toc/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/components/video/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/assets/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/content-types/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/content/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/data/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/fragments/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/pages/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/settings-languages/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/settings-look/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/settings-search-engines/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/settings/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/sync/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/tags/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/console/templates/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/build/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/contributing/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/creating-components/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/extending-components/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/layout/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/model/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/scripts/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/service/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/site-files/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/storage/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/styling/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/templates/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/themes/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/understanding-components/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/developers/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/developers/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/developers/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/choice-fields/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/components-panel/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/containers/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/dialog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/fragment/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/image-fields/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/layout/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/link-fields/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/linked-fields/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/page/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/preview/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/required-fields/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/template/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/text-fields/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/text/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/toolbar/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/editor/translate/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/how-it-works/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/install-linux/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/install-macos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/install-windows/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/seedpage-home/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/updating/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/containers/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/docs-and-seedpage/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/fragments-and-files/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/identity/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/setup/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/sheets-content/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/sheets/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/site-folder/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/troubleshooting/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/write-page/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/help/faq/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/help/getting-help/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/help/glossary/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/help/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/help/known-limits/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/help/release-notes/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/help/security/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/help/troubleshooting/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/change-destination/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/ci/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/cloudflare-pages/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/github-pages/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/own-domain/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/what-is-published/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/commands/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/errors/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/field-kinds/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/ai/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/assets/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/console/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/content/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/data/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/fragments/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/list-of-sites/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/messages/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/page-editor/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/publishing/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/settings/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/setup-wizard/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/tags/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/templates/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/interface-texts/translate/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/keyboard-shortcuts/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/mcp-tools/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/page-properties/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/site-settings/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/templates/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/visitor-texts/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/reference/warnings/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/sites/create/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/sites/customize/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/sites/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/sites/move-remove/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/sites/ready/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/tutorial/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/features/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/features/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/features/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/features/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/guide/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/guide/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/en/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/"/>
   </url>
   <url>
-    <loc>https://seedpage.uk/en/open-source/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/open-source/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/open-source/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/open-source/"/>
-  </url>
-  <url>
     <loc>https://seedpage.uk/es/docs/admins/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/docs/ai/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/ai/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/ai/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/ai/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/docs/authors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/authors/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/authors/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/authors/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/docs/components/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/components/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/components/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/components/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/docs/developers/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/developers/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/developers/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/docs/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/docs/tutorial/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/features/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/features/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/features/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/features/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/guide/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/guide/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/es/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/"/>
   </url>
   <url>
-    <loc>https://seedpage.uk/es/open-source/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/open-source/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/open-source/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/open-source/"/>
-  </url>
-  <url>
     <loc>https://seedpage.uk/pt-br/docs/admins/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/docs/ai/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/ai/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/ai/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/ai/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/docs/authors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/authors/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/authors/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/authors/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/docs/components/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/components/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/components/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/components/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/docs/developers/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/developers/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/developers/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/developers/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/docs/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/docs/tutorial/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/features/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/features/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/features/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/features/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/guide/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/guide/"/>
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/"/>
-  </url>
-  <url>
-    <loc>https://seedpage.uk/pt-br/open-source/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/open-source/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/open-source/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/open-source/"/>
   </url>
 </urlset>

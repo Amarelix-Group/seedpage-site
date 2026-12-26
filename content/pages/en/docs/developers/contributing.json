@@ -10,7 +10,7 @@
       "h1": "Contributing"
     },
     {
-      "p": "SeedPage is open source under the MIT licence, on GitHub at Amarelix-Group/seedpage. Questions, ideas and sites you made go to Discussions; bugs go to Issues. For anything larger than a fix, open a discussion first, so the design is agreed before the code."
+      "p": "SeedPage's code is not public. You can still help, and make components and themes of your own. This page says how."
     },
     {
       "h2": "Ways to help"
@@ -18,149 +18,20 @@
     {
       "ul": [
         [
-          "Try a starter and say what got in your way."
+          "Try a starter and tell us what got in your way at ",
+          {
+            "link": "hello@seedpage.uk",
+            "href": "mailto:hello@seedpage.uk"
+          },
+          "."
         ],
         [
           "Translate SeedPage into your language."
         ],
         [
-          "Make a component or a theme."
-        ],
-        [
-          "Fix a bug or build a feature from an issue."
+          "Make a component or a theme for your own site."
         ]
       ]
-    },
-    {
-      "h2": "Getting the code"
-    },
-    {
-      "name": "code",
-      "rows": [
-        [
-          "code",
-          [
-            {
-              "text": "git clone https://github.com/Amarelix-Group/seedpage.git"
-            },
-            {
-              "text": "cd seedpage"
-            },
-            {
-              "text": "npm ci"
-            },
-            {
-              "text": "npm test"
-            },
-            {
-              "text": "npm start"
-            }
-          ]
-        ],
-        [
-          "language",
-          "Terminal"
-        ]
-      ],
-      "id": "7af743247f6c"
-    },
-    {
-      "p": "SeedPage needs Node.js 22 or later and nothing else: no database, no git installed, no build step. npm run author:demo opens the editor on a demo site kept in memory, which is handy to try a change without any account."
-    },
-    {
-      "h2": "The rules"
-    },
-    {
-      "p": "The project's rules are in .specify/memory/constitution.md, which wins over anything else in the repository. In short:"
-    },
-    {
-      "ul": [
-        [
-          "One responsibility per module; the core is pure, and anything that touches the disk, the network or Google is an adapter passed in."
-        ],
-        [
-          "Tests first. npm test runs every test offline in a few seconds."
-        ],
-        [
-          "Code, comments and commit messages in English; every text a person reads is a key in every file of locales/, English first."
-        ],
-        [
-          "Comments only for a reason the code cannot show: an API's quirk, a security rule, a trade-off."
-        ],
-        [
-          "A problem in a site's content never breaks a build: it is a warning that says where to fix it. A mistake in code or configuration fails at once with a clear message."
-        ],
-        [
-          "Pages SeedPage makes keep 100 in every Lighthouse category."
-        ],
-        [
-          "No keys, tokens or passwords in the repository."
-        ]
-      ]
-    },
-    {
-      "h2": "Before a pull request"
-    },
-    {
-      "name": "steps",
-      "rows": [
-        [
-          "Run npm run test:coverage. It fails when lines, functions or branches covered fall under 90%; the limits only go up."
-        ],
-        [
-          "If the change touches what sites look like, run npm run lighthouse, which builds every starter and fails under 100."
-        ],
-        [
-          "Add every new text to each file of locales/; the catalog test fails otherwise. A new warning code needs its editor.warning.<code> text."
-        ],
-        [
-          "Update the module table in README.md if you added or changed a module, and record a new design decision in docs/design/ with the alternatives you set aside."
-        ]
-      ],
-      "id": "afa0456b9242"
-    },
-    {
-      "p": "CI runs the same coverage gate, Lighthouse on the starters, the tests on Windows, and gitleaks over the history for anything that looks like a secret."
-    },
-    {
-      "h2": "Commits"
-    },
-    {
-      "ul": [
-        [
-          "One logical change per commit, with its tests. A refactor, a change of behaviour and a change of formatting never share one."
-        ],
-        [
-          "One line in English, in the imperative, up to 72 characters, no period, no body, no trailers."
-        ],
-        [
-          "Every commit passes npm run test:coverage, so main is always green."
-        ]
-      ]
-    },
-    {
-      "name": "code",
-      "rows": [
-        [
-          "code",
-          [
-            {
-              "text": "Add pagination to the list-pages component"
-            }
-          ]
-        ],
-        [
-          "language",
-          "Commit message"
-        ]
-      ],
-      "id": "9b3217d20051"
-    },
-    {
-      "h2": "Features: Spec Kit"
-    },
-    {
-      "p": "A feature goes through Spec Kit, one folder per feature under specs/: a specification of what and why (spec.md), a plan of how, with a check against the rules (plan.md), and the tasks in order (tasks.md), then the code. Read a recent folder in specs/ to see the shape. A fix does not need one."
     },
     {
       "h2": "Translating SeedPage"
@@ -181,101 +52,44 @@
           "Fill each row, starting with the part named site, which visitors read. Keep words in braces, such as {name}, as they are. A text with plural forms has a row per form."
         ],
         [
-          "Your work is saved on this computer as you go. When every row is done, Use in this SeedPage installs it; Download file gives the file."
-        ],
-        [
-          "Send locales/<code>.json as a pull request, or attach it to an issue or discussion."
+          "Your work is saved on this computer as you go. When every row is done, Download file gives the language file."
         ]
       ],
       "id": "bd13b466f8b8"
     },
     {
-      "p": "By hand: copy locales/en.json to locales/<code>.json and translate every value, keeping the keys and the placeholders. npm test checks that every key is there with the same placeholders."
-    },
-    {
-      "h2": "Adding a starter"
-    },
-    {
-      "p": "A starter is a designed example site, made from real content, in starters/<name>/:"
-    },
-    {
-      "name": "code",
-      "rows": [
-        [
-          "code",
-          [
-            {
-              "text": "starters/<name>/"
-            },
-            {
-              "text": "  starter.json       name, title, kind, segment, description, language, image credits, translations"
-            },
-            {
-              "text": "  conf/              site.json (its theme) and templates/"
-            },
-            {
-              "text": "  pages/<lang>/      page files"
-            },
-            {
-              "text": "  page-settings/<lang>/"
-            },
-            {
-              "text": "  fragments/<lang>/  header, footer"
-            },
-            {
-              "text": "  data/<lang>/       collections"
-            },
-            {
-              "text": "  images/            photos with a free licence, credited in starter.json"
-            },
-            {
-              "text": "  thumbs/<lang>.webp the picture in the wizard (npm run thumbs -- --only <name>)"
-            }
-          ]
-        ],
-        [
-          "language",
-          "Folder"
-        ]
+      "p": [
+        "Send the file to ",
+        {
+          "link": "hello@seedpage.uk",
+          "href": "mailto:hello@seedpage.uk"
+        },
+        ", so the language can come in a new version of SeedPage."
       ],
-      "id": "cde6ee91dc7a"
+      "id": "35c68fdeb894"
     },
     {
-      "ul": [
-        [
-          "A starter is a real site, not a list of components: its own theme, photos that fit it and texts a business of that kind would write."
-        ],
-        [
-          "Write it in every language it offers. starters.test.js builds each starter in each language, alone and together, and fails on any warning; add the new one to the list of starters it expects."
-        ],
-        [
-          "npm run starters builds the gallery of every starter to look at, and npm run lighthouse measures them."
-        ]
-      ]
-    },
-    {
-      "h2": "Adding a theme or a component"
+      "h2": "Making a component or a theme"
     },
     {
       "p": [
-        "A theme is a folder in themes/ with a theme.json; see ",
+        "A theme is a folder with a theme.json; see ",
         {
           "link": "Themes",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fthemes.json"
         },
-        ". A theme added to SeedPage itself must keep its contrast pairs on every palette (theme-palettes.test.js checks them) and 100 in Lighthouse. A component of SeedPage's own is a module in src/components/<name>.js with its Liquid markup, added to the registry, with editor fields, variants and an example, and its component.<name>.purpose text in every locale; see ",
+        ". A component of your own extends one of SeedPage's or starts from nothing, with its fields and its Liquid markup; see ",
         {
           "link": "Creating a component",
           "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fdevelopers%2Fcreating-components.json"
         },
+        ". To share one with others, send it to ",
+        {
+          "link": "hello@seedpage.uk",
+          "href": "mailto:hello@seedpage.uk"
+        },
         "."
       ]
-    },
-    {
-      "h2": "Reporting a security issue"
-    },
-    {
-      "p": "Please do not open a public issue. Report it privately through GitHub's security advisories on the repository, with the steps to reproduce it and what an attacker could do. You get an answer within a week, and credit in the fix unless you prefer otherwise. Fixes go into the latest release on main."
     },
     {
       "h2": "Related"

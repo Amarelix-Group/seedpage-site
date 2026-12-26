@@ -39,7 +39,6 @@
             <li class="nav__item"><a class="nav__link" href="/en/docs/">Documentation</a></li>
             <li class="nav__item"><a class="nav__link" href="/en/features/">Features</a></li>
             <li class="nav__item"><a class="nav__link" href="/en/guide/">Get started</a></li>
-            <li class="nav__item"><a class="nav__link" href="/en/open-source/">Open source</a></li>
             </ul>
             </nav>
 
@@ -129,51 +128,7 @@
                   <main class="container container-main">
                     <div class="row">
                       <div class="col-12">
-                        <div class="text"><h1>Contributing</h1><p>SeedPage is open source under the MIT licence, on GitHub at Amarelix-Group/seedpage. Questions, ideas and sites you made go to Discussions; bugs go to Issues. For anything larger than a fix, open a discussion first, so the design is agreed before the code.</p><h2 id="ways-to-help">Ways to help</h2><ul><li>Try a starter and say what got in your way.</li><li>Translate SeedPage into your language.</li><li>Make a component or a theme.</li><li>Fix a bug or build a feature from an issue.</li></ul><h2 id="getting-the-code">Getting the code</h2></div>
-                      </div>
-                      <div class="col-12">
-                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
-                          <figcaption class="code__language">Terminal</figcaption>
-                          <pre class="code__pre" tabindex="0"><code class="code__text">git clone https://github.com/Amarelix-Group/seedpage.git
-cd seedpage
-npm ci
-npm test
-npm start</code></pre>
-                        </figure>
-
-                      </div>
-                      <div class="col-12">
-                        <div class="text"><p>SeedPage needs Node.js 22 or later and nothing else: no database, no git installed, no build step. npm run author:demo opens the editor on a demo site kept in memory, which is handy to try a change without any account.</p><h2 id="the-rules">The rules</h2><p>The project&#39;s rules are in .specify/memory/constitution.md, which wins over anything else in the repository. In short:</p><ul><li>One responsibility per module; the core is pure, and anything that touches the disk, the network or Google is an adapter passed in.</li><li>Tests first. npm test runs every test offline in a few seconds.</li><li>Code, comments and commit messages in English; every text a person reads is a key in every file of locales/, English first.</li><li>Comments only for a reason the code cannot show: an API&#39;s quirk, a security rule, a trade-off.</li><li>A problem in a site&#39;s content never breaks a build: it is a warning that says where to fix it. A mistake in code or configuration fails at once with a clear message.</li><li>Pages SeedPage makes keep 100 in every Lighthouse category.</li><li>No keys, tokens or passwords in the repository.</li></ul><h2 id="before-a-pull-request">Before a pull request</h2></div>
-                      </div>
-                      <div class="col-12">
-                        <ol class="steps">
-                          <li class="steps__step">
-                            <p class="steps__title">Run npm run test:coverage. It fails when lines, functions or branches covered fall under 90%; the limits only go up.</p>
-                          </li>
-                          <li class="steps__step">
-                            <p class="steps__title">If the change touches what sites look like, run npm run lighthouse, which builds every starter and fails under 100.</p>
-                          </li>
-                          <li class="steps__step">
-                            <p class="steps__title">Add every new text to each file of locales/; the catalog test fails otherwise. A new warning code needs its editor.warning.&lt;code&gt; text.</p>
-                          </li>
-                          <li class="steps__step">
-                            <p class="steps__title">Update the module table in README.md if you added or changed a module, and record a new design decision in docs/design/ with the alternatives you set aside.</p>
-                          </li>
-                        </ol>
-
-                      </div>
-                      <div class="col-12">
-                        <div class="text"><p>CI runs the same coverage gate, Lighthouse on the starters, the tests on Windows, and gitleaks over the history for anything that looks like a secret.</p><h2 id="commits">Commits</h2><ul><li>One logical change per commit, with its tests. A refactor, a change of behaviour and a change of formatting never share one.</li><li>One line in English, in the imperative, up to 72 characters, no period, no body, no trailers.</li><li>Every commit passes npm run test:coverage, so main is always green.</li></ul></div>
-                      </div>
-                      <div class="col-12">
-                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
-                          <figcaption class="code__language">Commit message</figcaption>
-                          <pre class="code__pre" tabindex="0"><code class="code__text">Add pagination to the list-pages component</code></pre>
-                        </figure>
-
-                      </div>
-                      <div class="col-12">
-                        <div class="text"><h2 id="features-spec-kit">Features: Spec Kit</h2><p>A feature goes through Spec Kit, one folder per feature under specs/: a specification of what and why (spec.md), a plan of how, with a check against the rules (plan.md), and the tasks in order (tasks.md), then the code. Read a recent folder in specs/ to see the shape. A fix does not need one.</p><h2 id="translating-seedpage">Translating SeedPage</h2><p>SeedPage speaks English, Spanish and Portuguese (Brazil). A site can only be made in a language SeedPage speaks, since the texts its visitors read (menus, search, buttons) come from SeedPage.</p></div>
+                        <div class="text"><h1>Contributing</h1><p>SeedPage&#39;s code is not public. You can still help, and make components and themes of your own. This page says how.</p><h2 id="ways-to-help">Ways to help</h2><ul><li>Try a starter and tell us what got in your way at <a href="mailto:hello@seedpage.uk">hello@seedpage.uk</a>.</li><li>Translate SeedPage into your language.</li><li>Make a component or a theme for your own site.</li></ul><h2 id="translating-seedpage">Translating SeedPage</h2><p>SeedPage speaks English, Spanish and Portuguese (Brazil). A site can only be made in a language SeedPage speaks, since the texts its visitors read (menus, search, buttons) come from SeedPage.</p></div>
                       </div>
                       <div class="col-12">
                         <ol class="steps">
@@ -187,34 +142,13 @@ npm start</code></pre>
                             <p class="steps__title">Fill each row, starting with the part named site, which visitors read. Keep words in braces, such as {name}, as they are. A text with plural forms has a row per form.</p>
                           </li>
                           <li class="steps__step">
-                            <p class="steps__title">Your work is saved on this computer as you go. When every row is done, Use in this SeedPage installs it; Download file gives the file.</p>
-                          </li>
-                          <li class="steps__step">
-                            <p class="steps__title">Send locales/&lt;code&gt;.json as a pull request, or attach it to an issue or discussion.</p>
+                            <p class="steps__title">Your work is saved on this computer as you go. When every row is done, Download file gives the language file.</p>
                           </li>
                         </ol>
 
                       </div>
                       <div class="col-12">
-                        <div class="text"><p>By hand: copy locales/en.json to locales/&lt;code&gt;.json and translate every value, keeping the keys and the placeholders. npm test checks that every key is there with the same placeholders.</p><h2 id="adding-a-starter">Adding a starter</h2><p>A starter is a designed example site, made from real content, in starters/&lt;name&gt;/:</p></div>
-                      </div>
-                      <div class="col-12">
-                        <figure class="code" data-code data-copy="Copy" data-copied="Copied">
-                          <figcaption class="code__language">Folder</figcaption>
-                          <pre class="code__pre" tabindex="0"><code class="code__text">starters/&lt;name&gt;/
-  starter.json       name, title, kind, segment, description, language, image credits, translations
-  conf/              site.json (its theme) and templates/
-  pages/&lt;lang&gt;/      page files
-  page-settings/&lt;lang&gt;/
-  fragments/&lt;lang&gt;/  header, footer
-  data/&lt;lang&gt;/       collections
-  images/            photos with a free licence, credited in starter.json
-  thumbs/&lt;lang&gt;.webp the picture in the wizard (npm run thumbs -- --only &lt;name&gt;)</code></pre>
-                        </figure>
-
-                      </div>
-                      <div class="col-12">
-                        <div class="text"><ul><li>A starter is a real site, not a list of components: its own theme, photos that fit it and texts a business of that kind would write.</li><li>Write it in every language it offers. starters.test.js builds each starter in each language, alone and together, and fails on any warning; add the new one to the list of starters it expects.</li><li>npm run starters builds the gallery of every starter to look at, and npm run lighthouse measures them.</li></ul><h2 id="adding-a-theme-or-a-component">Adding a theme or a component</h2><p>A theme is a folder in themes/ with a theme.json; see <a href="/en/docs/developers/themes/">Themes</a>. A theme added to SeedPage itself must keep its contrast pairs on every palette (theme-palettes.test.js checks them) and 100 in Lighthouse. A component of SeedPage&#39;s own is a module in src/components/&lt;name&gt;.js with its Liquid markup, added to the registry, with editor fields, variants and an example, and its component.&lt;name&gt;.purpose text in every locale; see <a href="/en/docs/developers/creating-components/">Creating a component</a>.</p><h2 id="reporting-a-security-issue">Reporting a security issue</h2><p>Please do not open a public issue. Report it privately through GitHub&#39;s security advisories on the repository, with the steps to reproduce it and what an attacker could do. You get an answer within a week, and credit in the fix unless you prefer otherwise. Fixes go into the latest release on main.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/reference/commands/">Commands</a></li><li><a href="/en/docs/developers/creating-components/">Creating a component</a></li><li><a href="/en/docs/developers/themes/">Themes</a></li><li><a href="/en/docs/developers/model/">The model</a></li></ul></div>
+                        <div class="text"><p>Send the file to <a href="mailto:hello@seedpage.uk">hello@seedpage.uk</a>, so the language can come in a new version of SeedPage.</p><h2 id="making-a-component-or-a-theme">Making a component or a theme</h2><p>A theme is a folder with a theme.json; see <a href="/en/docs/developers/themes/">Themes</a>. A component of your own extends one of SeedPage&#39;s or starts from nothing, with its fields and its Liquid markup; see <a href="/en/docs/developers/creating-components/">Creating a component</a>. To share one with others, send it to <a href="mailto:hello@seedpage.uk">hello@seedpage.uk</a>.</p><h2 id="related">Related</h2><ul><li><a href="/en/docs/reference/commands/">Commands</a></li><li><a href="/en/docs/developers/creating-components/">Creating a component</a></li><li><a href="/en/docs/developers/themes/">Themes</a></li><li><a href="/en/docs/developers/model/">The model</a></li></ul></div>
                       </div>
                     </div>
                   </main>
@@ -239,15 +173,8 @@ npm start</code></pre>
             <nav class="toc" aria-label="On this page">
             <ol class="toc__list">
             <li class="toc__item"><a class="toc__link" href="#ways-to-help">Ways to help</a></li>
-            <li class="toc__item"><a class="toc__link" href="#getting-the-code">Getting the code</a></li>
-            <li class="toc__item"><a class="toc__link" href="#the-rules">The rules</a></li>
-            <li class="toc__item"><a class="toc__link" href="#before-a-pull-request">Before a pull request</a></li>
-            <li class="toc__item"><a class="toc__link" href="#commits">Commits</a></li>
-            <li class="toc__item"><a class="toc__link" href="#features-spec-kit">Features: Spec Kit</a></li>
             <li class="toc__item"><a class="toc__link" href="#translating-seedpage">Translating SeedPage</a></li>
-            <li class="toc__item"><a class="toc__link" href="#adding-a-starter">Adding a starter</a></li>
-            <li class="toc__item"><a class="toc__link" href="#adding-a-theme-or-a-component">Adding a theme or a component</a></li>
-            <li class="toc__item"><a class="toc__link" href="#reporting-a-security-issue">Reporting a security issue</a></li>
+            <li class="toc__item"><a class="toc__link" href="#making-a-component-or-a-theme">Making a component or a theme</a></li>
             <li class="toc__item"><a class="toc__link" href="#related">Related</a></li>
             </ol>
             </nav>
@@ -261,8 +188,8 @@ npm start</code></pre>
           <div class="col-12">
             <div class="columns">
                 <div class="columns__column"><p><strong>SeedPage</strong></p><p>Websites without a server.</p></div>
-                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p><p><a href="/en/open-source/">Open source</a></p></div>
-                <div class="columns__column"><p><strong>Source</strong></p><p><a href="https://github.com/Amarelix-Group/seedpage">SeedPage on GitHub</a></p><p><a href="https://github.com/Amarelix-Group/seedpage/discussions">Community</a></p><p><a href="https://github.com/Amarelix-Group/seedpage-site">This site on GitHub</a></p></div>
+                <div class="columns__column"><p><strong>Product</strong></p><p><a href="/en/features/">Features</a></p><p><a href="/en/guide/">Get started</a></p></div>
+                <div class="columns__column"><p><strong>More</strong></p><p><a href="/en/docs/">Documentation</a></p><p><a href="https://github.com/Amarelix-Group/seedpage-site">This site on GitHub</a></p></div>
             </div>
           </div>
           <div class="col-12">
@@ -276,6 +203,5 @@ npm start</code></pre>
 <script type="module" src="/assets/core/nav-450ff44eb2.js" integrity="sha256-RQ/0TrIQFQB1q9o6J2NO/b2q5NusueEeZEj2WiY/XI4="></script>
 <script type="module" src="/assets/core/language-switcher-f75d28d1fa.js" integrity="sha256-910o0fq32/WXinK8YBL/K2ievlUY+yTd+TCnOpRUls8="></script>
 <script type="module" src="/assets/core/search-4e24e56121.js" integrity="sha256-TiTlYSG9JIjeL5Foqc20wghIUKLJLd0zT64WvijYIXk="></script>
-<script type="module" src="/assets/core/code-82e2f4e234.js" integrity="sha256-guL04jQ3WUhuC5cIAAbg5ZLsQ2NhPEaHn9Lo75lAu9c="></script>
 </body>
 </html>

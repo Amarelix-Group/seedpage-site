@@ -119,10 +119,10 @@
     },
     {
       "p": [
-        "SeedPage es código abierto bajo la licencia MIT. ¿Encontraste algo mal o que falta? ",
+        "¿Encontraste algo mal o que falta? Estas páginas son un sitio de SeedPage guardado en un ",
         {
-          "link": "Cuéntanos en Discussions",
-          "href": "https://github.com/Amarelix-Group/seedpage/discussions"
+          "link": "repositorio público de GitHub",
+          "href": "https://github.com/Amarelix-Group/seedpage-site"
         },
         "."
       ]

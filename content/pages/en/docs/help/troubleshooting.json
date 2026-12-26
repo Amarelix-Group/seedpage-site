@@ -394,12 +394,17 @@
     },
     {
       "p": [
-        "Ask in ",
+        "See ",
         {
-          "link": "GitHub Discussions",
-          "href": "https://github.com/Amarelix-Group/seedpage/discussions"
+          "link": "Getting help",
+          "href": "cms-ref:content%2Fpages%2Fen%2Fdocs%2Fhelp%2Fgetting-help.json"
         },
-        " with what you did, what you expected and the message you saw, or open an issue if it looks like a bug."
+        " for what to note down: what you did, what you expected and the message you saw, then write to ",
+        {
+          "link": "hello@seedpage.uk",
+          "href": "mailto:hello@seedpage.uk"
+        },
+        "."
       ]
     },
     {
