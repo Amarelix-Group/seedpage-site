@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://seedpage.uk/en/docs/admins/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
@@ -433,15 +433,15 @@
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/install-linux/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/install-macos/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/install-windows/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/seedpage-home/</loc>
@@ -449,7 +449,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/getting-started/updating/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/google/containers/</loc>
@@ -540,7 +540,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/ci/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/publishing/cloudflare-pages/</loc>
@@ -692,7 +692,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/en/docs/tutorial/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
@@ -706,7 +706,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/en/guide/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/guide/"/>
@@ -720,7 +720,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/es/docs/admins/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
@@ -762,7 +762,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/es/docs/tutorial/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
@@ -776,7 +776,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/es/guide/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/guide/"/>
@@ -790,7 +790,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/docs/admins/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/admins/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/admins/"/>
@@ -832,7 +832,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/docs/tutorial/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/docs/tutorial/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/docs/tutorial/"/>
@@ -846,7 +846,7 @@
   </url>
   <url>
     <loc>https://seedpage.uk/pt-br/guide/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://seedpage.uk/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seedpage.uk/pt-br/guide/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://seedpage.uk/es/guide/"/>

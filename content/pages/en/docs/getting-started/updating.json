@@ -22,12 +22,8 @@
       "name": "steps",
       "rows": [
         [
-          "If you cloned it with Git",
-          "In the SeedPage folder, run git pull."
-        ],
-        [
-          "If you downloaded the ZIP",
-          "Download the new ZIP from GitHub and unzip it. Copy your seedpage.env, if you made one, into the new folder, then delete the old folder."
+          "Replace the folder",
+          "Unzip the new version. Copy your seedpage.env, if you made one, into the new folder, then delete the old folder."
         ],
         [
           "Start it again",
@@ -43,7 +39,7 @@
           "code",
           [
             {
-              "text": "git pull"
+              "text": "npm install"
             },
             {
               "text": "npm start"
@@ -56,9 +52,6 @@
         ]
       ],
       "id": "885572c30ec7"
-    },
-    {
-      "p": "Started with npm start, run npm install after git pull when SeedPage says its packages are missing."
     },
     {
       "h2": "Uninstalling"

@@ -65,11 +65,11 @@
         [
           [
             {
-              "text": "Download it from GitHub, or clone it: git clone https://github.com/Amarelix-Group/seedpage.git, then npm install in its folder."
+              "text": "SeedPage is not open for download yet. Write to hello@seedpage.uk and we tell you when it is."
             },
             {
-              "text": "SeedPage on GitHub",
-              "href": "https://github.com/Amarelix-Group/seedpage"
+              "text": "Write to us",
+              "href": "mailto:hello@seedpage.uk"
             }
           ]
         ]

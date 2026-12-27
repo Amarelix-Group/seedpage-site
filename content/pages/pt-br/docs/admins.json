@@ -13,7 +13,17 @@
       "h2": "Instalação"
     },
     {
-      "p": "O SeedPage precisa do Node.js 22 ou mais novo, no macOS, Windows ou Linux. Clone ou baixe, rode npm install uma vez e depois npm start. Ele abre a lista de sites no seu navegador, num endereço que só este computador alcança."
+      "p": [
+        "O SeedPage ainda não está aberto para download. Escreva para ",
+        {
+          "link": "hello@seedpage.uk",
+          "href": "mailto:hello@seedpage.uk"
+        },
+        " e avisamos quando estiver."
+      ]
+    },
+    {
+      "p": "O SeedPage precisa do Node.js 22 ou mais novo, no macOS, Windows ou Linux. Na pasta dele, rode npm install uma vez e depois npm start. Ele abre a lista de sites no seu navegador, num endereço que só este computador alcança."
     },
     {
       "name": "code",
@@ -22,9 +32,6 @@
         [
           "code",
           [
-            {
-              "text": "git clone https://github.com/Amarelix-Group/seedpage.git"
-            },
             {
               "text": "cd seedpage && npm install && npm start"
             }

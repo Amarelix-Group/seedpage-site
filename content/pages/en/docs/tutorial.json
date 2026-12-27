@@ -40,15 +40,22 @@
       "h2": "Get SeedPage and start it"
     },
     {
+      "p": [
+        "SeedPage is not open for download yet. Write to ",
+        {
+          "link": "hello@seedpage.uk",
+          "href": "mailto:hello@seedpage.uk"
+        },
+        " and we tell you when it is."
+      ]
+    },
+    {
       "name": "code",
       "id": "c4492ea70ba5",
       "rows": [
         [
           "code",
           [
-            {
-              "text": "git clone https://github.com/Amarelix-Group/seedpage.git"
-            },
             {
               "text": "cd seedpage"
             },

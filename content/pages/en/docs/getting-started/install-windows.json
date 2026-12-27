@@ -34,11 +34,21 @@
       "h2": "Install and start"
     },
     {
+      "p": [
+        "SeedPage is not open for download yet. Write to ",
+        {
+          "link": "hello@seedpage.uk",
+          "href": "mailto:hello@seedpage.uk"
+        },
+        " and we tell you when it is."
+      ]
+    },
+    {
       "name": "steps",
       "rows": [
         [
-          "Download SeedPage",
-          "Open https://github.com/Amarelix-Group/seedpage, choose Code, then Download ZIP. Unzip it into your user folder, such as C:\\Users\\you. It makes a folder named seedpage-main: this is the SeedPage folder, which you can rename."
+          "Get SeedPage",
+          "Unzip the file we send you into your user folder, such as C:\\Users\\you. It makes a folder: this is the SeedPage folder, which you can rename."
         ],
         [
           "Start SeedPage",
@@ -55,7 +65,7 @@
       "h2": "From a terminal"
     },
     {
-      "p": "If you prefer a terminal, or have Git installed, clone SeedPage and start it with npm:"
+      "p": "If you prefer a terminal, start SeedPage with npm, from its folder:"
     },
     {
       "name": "code",
@@ -63,9 +73,6 @@
         [
           "code",
           [
-            {
-              "text": "git clone https://github.com/Amarelix-Group/seedpage.git"
-            },
             {
               "text": "cd seedpage"
             },
