@@ -13,7 +13,7 @@
       "p": "Layout mode arranges the page without changing its content. Each row of the page has 12 columns, and a component takes some of them: 12 is the whole width, 6 is half. The width can differ on a phone, a tablet and a desktop."
     },
     {
-      "p": "Choose Layout in the mode menu at the top right. It is there when Advanced is turned on in the user menu."
+      "p": "Choose Layout in the mode menu at the top right."
     },
     {
       "h2": "Columns, on each device"
@@ -41,7 +41,7 @@
         [
           "1",
           "Device",
-          "The screen being arranged: Phone, Tablet or Desktop, with the width where each one starts. The page is shown at that width."
+          "The screen being arranged: Phone, Tablet or Desktop, with the width where each one starts. The page is shown at that width. What you set holds on every screen of that size: Phone below 768 px, Tablet from 768 px, Desktop from 992 px up."
         ],
         [
           "2",

@@ -161,7 +161,7 @@
         [
           "2",
           "Layout",
-          "Widths of components and columns per device (phone, tablet, desktop), with a device switcher above the page. An advanced option."
+          "Widths of components and columns per device (phone, tablet, desktop), with a device switcher above the page."
         ],
         [
           "3",
@@ -172,7 +172,7 @@
       "id": "2fde51c57b4e"
     },
     {
-      "p": "Layout appears only with Show advanced options on, in your menu. A style chosen in Edit arranges what is inside a component; its width on each device is set only in Layout."
+      "p": "A style chosen in Edit arranges what is inside a component; its width on each device is set only in Layout."
     },
     {
       "h2": "Saving"
