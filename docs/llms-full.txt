@@ -7539,11 +7539,11 @@ Edit
 Add, change, move and remove components. The mode the editor opens in.
 2
 Layout
-Widths of components and columns per device (phone, tablet, desktop), with a device switcher above the page. An advanced option.
+Widths of components and columns per device (phone, tablet, desktop), with a device switcher above the page.
 3
 Preview
 The page without the editor’s outlines and toolbars, links working, as a visitor sees it.
-Layout appears only with Show advanced options on, in your menu. A style chosen in Edit arranges what is inside a component; its width on each device is set only in Layout.
+A style chosen in Edit arranges what is inside a component; its width on each device is set only in Layout.
 Saving
 There is no Save button. Each change is saved as soon as it is made, and the site’s preview follows it. Publishing puts the saved pages online; until then, visitors see the last published version.
 Related
@@ -7883,14 +7883,14 @@ How wide each component is on a phone, a tablet and a desktop: columns, empty co
 
 Layout mode
 Layout mode arranges the page without changing its content. Each row of the page has 12 columns, and a component takes some of them: 12 is the whole width, 6 is half. The width can differ on a phone, a tablet and a desktop.
-Choose Layout in the mode menu at the top right. It is there when Advanced is turned on in the user menu.
+Choose Layout in the mode menu at the top right.
 Columns, on each device
 Number
 Part
 What it does
 1
 Device
-The screen being arranged: Phone, Tablet or Desktop, with the width where each one starts. The page is shown at that width.
+The screen being arranged: Phone, Tablet or Desktop, with the width where each one starts. The page is shown at that width. What you set holds on every screen of that size: Phone below 768 px, Tablet from 768 px, Desktop from 992 px up.
 2
 Columns
 How many of the 12 columns the component takes on this device, and after a plus, how many it leaves empty before it.
@@ -14683,7 +14683,7 @@ Language of this interface
 The language of SeedPage’s own screens, on this computer. It does not change the languages of your sites.
 2
 Show advanced options
-Off by default. On, the console and the page editor also show what is for whoever builds the site: templates, the layout mode, the advanced settings and more. Kept on this computer.
+Off by default. On, the console and the page editor also show what is for whoever builds the site: templates, the advanced settings and more. Kept on this computer.
 Add existing site
 Number
 Part
